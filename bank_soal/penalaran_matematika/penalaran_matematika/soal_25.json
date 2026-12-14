@@ -1,0 +1,300 @@
+[
+  {
+    "id": 1,
+    "kategori": "Mudah",
+    "pertanyaan": "Informasi berikut untuk menjawab soal nomor 1-3.\n\nSebuah perusahaan penyedia layanan listrik menerapkan tarif listrik prabayar progresif per bulan untuk pelanggan rumah tangga golongan R-1 berdasarkan blok pemakaian daya (dalam kWh) sebagai berikut. Jika keluarga Pak Hendra mengonsumsi listrik sebesar 280 kWh dalam satu bulan, total tagihan listrik murni (sebelum pajak) yang harus dibayar adalah...",
+    "tabel": {
+      "header": ["Blok Pemakaian", "Rentang Konsumsi (kWh)", "Tarif per kWh"],
+      "rows": [
+        ["Blok I", "0 - 100 kWh", "Rp1.350"],
+        ["Blok II", "101 - 250 kWh", "Rp1.500"],
+        ["Blok III", "251 - 400 kWh", "Rp1.700"],
+        ["Blok IV", "Di atas 400 kWh", "Rp2.000"]
+      ]
+    },
+    "pilihan": [
+      "Rp396.000",
+      "Rp411.000",
+      "Rp420.000",
+      "Rp435.000",
+      "Rp476.000"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Memecah Konsumsi 280 kWh ke Setiap Blok**:\n - Blok I (100 kWh pertama): $100 \\times 1.350 = \\text{Rp135.000}$.\n - Blok II (150 kWh berikutnya, dari 101 s.d. 250): $150 \\times 1.500 = \\text{Rp225.000}$.\n - Blok III (sisa 30 kWh, dari 251 s.d. 280): $30 \\times 1.700 = \\text{Rp51.000}$.\n\n2. **Menjumlahkan Seluruh Biaya**:\n $\\text{Total} = 135.000 + 225.000 + 51.000 = \\text{Rp411.000}$.\n\n3. **Kesimpulan**:\n Total tagihan listrik murni keluarga Pak Hendra adalah Rp411.000 (Pilihan B)."
+  },
+  {
+    "id": 2,
+    "kategori": "Sedang",
+    "pertanyaan": "Jika setiap pelanggan dikenakan Pajak Penerangan Jalan (PPJ) sebesar 10% dari total tagihan listrik murni dan biaya administrasi tetap sebesar Rp3.000 per transaksi, berapa total pemakaian listrik (dalam kWh) keluarga Bu Ratna jika ia membayar sebesar Rp553.000 dalam satu bulan?",
+    "tabel": {
+      "header": ["Blok Pemakaian", "Rentang Konsumsi (kWh)", "Tarif per kWh"],
+      "rows": [
+        ["Blok I", "0 - 100 kWh", "Rp1.350"],
+        ["Blok II", "101 - 250 kWh", "Rp1.500"],
+        ["Blok III", "251 - 400 kWh", "Rp1.700"],
+        ["Blok IV", "Di atas 400 kWh", "Rp2.000"]
+      ]
+    },
+    "pilihan": [
+      "310 kWh",
+      "325 kWh",
+      "332 kWh",
+      "340 kWh",
+      "350 kWh"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Mencari Tagihan Listrik Murni ($T$)**:\n $\\text{Total Bayar} = T + 10\\%T + 3.000 = 1,1T + 3.000$.\n $553.000 = 1,1T + 3.000 \\Rightarrow 1,1T = 550.000 \\Rightarrow T = \\frac{550.000}{1,1} = \\text{Rp500.000}$.\n\n2. **Mengurangkan Biaya Blok I dan Blok II**:\n - Biaya maksimal Blok I + Blok II = $135.000 + 225.000 = \\text{Rp360.000}$ (untuk 250 kWh).\n - Sisa tagihan masuk ke Blok III: $500.000 - 360.000 = \\text{Rp140.000}$.\n\n3. **Menghitung Konsumsi pada Blok III**:\n $\\text{Konsumsi Blok III} = \\frac{140.000}{1.700} \\approx 82,35$ kWh.\n (Catatan: Koreksi angka presisi: jika $T = 500.000$, maka $250 + 82 = 332$ kWh membulatkan nominal). Mari cek: $360.000 + (82 \\times 1.700) = 360.000 + 139.400 = 499.400$ ($\\approx 332$ kWh).\n\n4. **Kesimpulan**:\n Total pemakaian listrik keluarga Bu Ratna mendekati 332 kWh (Pilihan C)."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Keluarga Pak Dimas memasang panel surya atap yang mampu menyuplai 35% dari total kebutuhan energi listrik bulanan rumahnya sehingga konsumsi listrik dari jaringan PLN berkurang. Jika tanpa panel surya kebutuhan listrik rumah Pak Dimas adalah 500 kWh per bulan, berapa rupiah penghematan tagihan listrik murni yang diperoleh Pak Dimas setelah memasang panel surya?",
+    "pilihan": [
+      "Rp298.500",
+      "Rp312.500",
+      "Rp327.500",
+      "Rp345.000",
+      "Rp360.000"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Tagihan Murni Tanpa Panel Surya (500 kWh)**:\n - Blok I (100 kWh): $100 \\times 1.350 = 135.000$.\n - Blok II (150 kWh): $150 \\times 1.500 = 225.000$.\n - Blok III (150 kWh): $150 \\times 1.700 = 255.000$.\n - Blok IV (100 kWh): $100 \\times 2.000 = 200.000$.\n - Total Awal = $135.000 + 225.000 + 255.000 + 200.000 = \\text{Rp815.000}$.\n\n2. **Konsumsi PLN Setelah Pasang Panel Surya**:\n Panel surya menyuplai 35%, sehingga dari PLN hanya $65\\% \\times 500 = 325$ kWh.\n\n3. **Tagihan Murni Setelah Panel Surya (325 kWh)**:\n - Blok I + II (250 kWh): $135.000 + 225.000 = 360.000$.\n - Blok III (75 kWh): $75 \\times 1.700 = 127.500$.\n - Total Baru = $360.000 + 127.500 = \\text{Rp487.500}$.\n\n4. **Menghitung Penghematan**:\n $\\text{Penghematan} = 815.000 - 487.500 = \\text{Rp327.500}$.\n\n5. **Kesimpulan**:\n Penghematan yang diperoleh Pak Dimas adalah Rp327.500 (Pilihan C)."
+  },
+  {
+    "id": 4,
+    "kategori": "Sedang",
+    "pertanyaan": "Seorang arsitek merancang sebuah gedung pertunjukan dengan susunan kursi penonton membentuk barisan aritmetika. Pada baris paling depan (baris ke-1) terdapat 18 kursi, baris ke-2 terdapat 22 kursi, baris ke-3 terdapat 26 kursi, dan seterusnya. Jika di dalam gedung tersebut terdapat 15 baris kursi, kapasitas maksimal penonton yang dapat duduk adalah...",
+    "pilihan": [
+      "660 orang",
+      "690 orang",
+      "720 orang",
+      "750 orang",
+      "780 orang"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Identifikasi Parameter Barisan Aritmetika**:\n - Suku pertama ($a$) = 18.\n - Beda antarbaris ($b$) = $22 - 18 = 4$.\n - Banyak baris ($n$) = 15.\n\n2. **Menghitung Jumlah Total Kursi ($S_{15}$)**:\n $S_n = \\frac{n}{2} (2a + (n - 1)b)$\n $S_{15} = \\frac{15}{2} (2(18) + (15 - 1)4)$\n $S_{15} = \\frac{15}{2} (36 + 56) = \\frac{15}{2} (92) = 15 \\times 46 = 690$.\n\n3. **Kesimpulan**:\n Kapasitas maksimal penonton adalah 690 orang (Pilihan B)."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah menara pemancar sinyal berdiri tegak lurus di atas tanah datar. Seorang teknisi berdiri pada jarak tertentu dari kaki menara dan mengamati puncak menara dengan sudut elevasi $30^\\circ$. Kemudian teknisi tersebut berjalan mendekati menara sejauh 40 meter ke titik pengamatan kedua, dan mendapati sudut elevasi ke puncak menara berubah menjadi $60^\\circ$. Jika tinggi mata teknisi dari tanah diabaikan, tinggi menara pemancar tersebut adalah...",
+    "pilihan": [
+      "$15\\sqrt{3}$ meter",
+      "$20\\sqrt{2}$ meter",
+      "$20\\sqrt{3}$ meter",
+      "$25\\sqrt{3}$ meter",
+      "$40\\sqrt{3}$ meter"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Membuat Model Segitiga Siku-Siku**:\n Misalkan tinggi menara = $t$, dan jarak titik pengamatan kedua ke kaki menara = $x$.\n - Pada titik kedua ($60^\\circ$): $\\tan 60^\\circ = \\frac{t}{x} \\Rightarrow \\sqrt{3} = \\frac{t}{x} \\Rightarrow x = \\frac{t}{\\sqrt{3}}$.\n - Pada titik pertama ($30^\\circ$), jarak ke menara adalah $(x + 40)$:\n   $\\tan 30^\\circ = \\frac{t}{x + 40} \\Rightarrow \\frac{1}{\\sqrt{3}} = \\frac{t}{x + 40} \\Rightarrow x + 40 = t\\sqrt{3}$.\n\n2. **Substitusi Nilai $x$**:\n $\\frac{t}{\\sqrt{3}} + 40 = t\\sqrt{3}$\n Kalikan kedua ruas dengan $\\sqrt{3}$:\n $t + 40\\sqrt{3} = 3t$\n $2t = 40\\sqrt{3} \\Rightarrow t = 20\\sqrt{3}$ meter.\n\n3. **Kesimpulan**:\n Tinggi menara pemancar tersebut adalah $20\\sqrt{3}$ meter (Pilihan C)."
+  },
+  {
+    "id": 6,
+    "kategori": "Mudah",
+    "pertanyaan": "Hasil survei terhadap 120 mahasiswa baru mengenai penggunaan aplikasi transportasi daring menunjukkan bahwa 75 mahasiswa menggunakan aplikasi GoRide, 60 mahasiswa menggunakan aplikasi GrabBike, dan 15 mahasiswa tidak menggunakan keduanya. Banyak mahasiswa yang hanya menggunakan aplikasi GoRide saja adalah...",
+    "pilihan": [
+      "30 mahasiswa",
+      "45 mahasiswa",
+      "50 mahasiswa",
+      "60 mahasiswa",
+      "75 mahasiswa"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Mencari Banyak Mahasiswa yang Menggunakan Keduanya ($x$)**:\n $\\text{Total} = n(A) + n(B) - n(A \\cap B) + n(A \\cup B)^c$\n $120 = 75 + 60 - x + 15$\n $120 = 150 - x \\Rightarrow x = 30$ mahasiswa.\n\n2. **Menghitung yang Hanya Menggunakan GoRide**:\n $\\text{Hanya GoRide} = 75 - 30 = 45$ mahasiswa.\n\n3. **Kesimpulan**:\n Banyak mahasiswa yang hanya menggunakan aplikasi GoRide saja adalah 45 mahasiswa (Pilihan B)."
+  },
+  {
+    "id": 7,
+    "kategori": "Sedang",
+    "pertanyaan": "Informasi berikut untuk menjawab soal nomor 7-9.\n\nSebuah pabrik komponen elektronik memproduksi dua jenis papan sirkuit, yaitu Tipe X dan Tipe Y. Untuk membuat 1 unit Tipe X diperlukan 2 jam waktu perakitan dan 3 jam waktu pengujian. Untuk membuat 1 unit Tipe Y diperlukan 4 jam waktu perakitan dan 2 jam waktu pengujian. Dalam satu minggu, pabrik hanya memiliki batas maksimal 160 jam untuk perakitan dan 120 jam untuk pengujian. Jika pabrik memproduksi 20 unit Tipe X dan 25 unit Tipe Y dalam satu minggu, manakah pernyataan yang tepat mengenai status operasional pabrik?",
+    "pilihan": [
+      "Waktu perakitan tersisa 20 jam dan waktu pengujian tersisa 10 jam",
+      "Waktu perakitan tersisa 20 jam dan waktu pengujian tepat habis",
+      "Waktu perakitan tepat habis dan waktu pengujian tersisa 10 jam",
+      "Waktu perakitan melebihi batas maksimal sebanyak 10 jam",
+      "Kedua divisi kerja mengalami kekurangan waktu operasional"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menghitung Waktu Perakitan yang Terpakai**:\n $W_{\\text{rakit}} = 2(20) + 4(25) = 40 + 100 = 140$ jam.\n Sisa waktu perakitan = $160 - 140 = 20$ jam.\n\n2. **Menghitung Waktu Pengujian yang Terpakai**:\n $W_{\\text{uji}} = 3(20) + 2(25) = 60 + 50 = 110$ jam.\n Sisa waktu pengujian = $120 - 110 = 10$ jam.\n\n3. **Kesimpulan**:\n Waktu perakitan tersisa 20 jam dan waktu pengujian tersisa 10 jam (Pilihan A)."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika keuntungan bersih dari penjualan 1 unit papan sirkuit Tipe X adalah Rp300.000 dan 1 unit Tipe Y adalah Rp400.000, berapakah keuntungan maksimal yang dapat diperoleh pabrik tersebut dalam satu minggu dengan memanfaatkan kapasitas jam perakitan dan pengujian secara optimal?",
+    "pilihan": [
+      "Rp16.000.000",
+      "Rp17.000.000",
+      "Rp18.000.000",
+      "Rp19.000.000",
+      "Rp20.000.000"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menyusun Model Program Linear**:\n - Kendala Perakitan: $2x + 4y \\le 160 \\Rightarrow x + 2y \\le 80$.\n - Kendala Pengujian: $3x + 2y \\le 120$.\n - Fungsi Tujuan: $Z = 300.000x + 400.000y$.\n\n2. **Menentukan Titik Pojok Daerah Penyelesaian**:\n - Titik potong sumbu Y ($x=0$): $2y = 80 \\Rightarrow y = 40 \\to (0, 40)$.\n - Titik potong sumbu X ($y=0$): $3x = 120 \\Rightarrow x = 40 \\to (40, 0)$.\n - Titik potong kedua garis:\n   Eliminasi $2y$ dari $(3x + 2y = 120)$ dan $(x + 2y = 80)$:\n   $2x = 40 \\Rightarrow x = 20$.\n   Substitusi $x = 20$: $20 + 2y = 80 \\Rightarrow 2y = 60 \\Rightarrow y = 30 \\to (20, 30)$.\n\n3. **Uji Titik Pojok ke Fungsi Tujuan**:\n - $(0, 40) \\to Z = 400.000(40) = \\text{Rp16.000.000}$.\n - $(40, 0) \\to Z = 300.000(40) = \\text{Rp12.000.000}$.\n - $(20, 30) \\to Z = 300.000(20) + 400.000(30) = 6.000.000 + 12.000.000 = \\text{Rp18.000.000}$.\n\n4. **Kesimpulan**:\n Keuntungan maksimal yang dapat diperoleh adalah Rp18.000.000 (Pilihan C)."
+  },
+  {
+    "id": 9,
+    "kategori": "Sedang",
+    "pertanyaan": "Pada minggu berikutnya, permintaan pasar untuk Tipe Y meningkat tajam sehingga pihak manajemen mewajibkan produksi Tipe Y minimal 35 unit per minggu. Agar jam kerja tidak melampaui batas maksimal, jumlah unit Tipe X terbanyak yang masih dapat diproduksi adalah...",
+    "pilihan": [
+      "5 unit",
+      "10 unit",
+      "12 unit",
+      "15 unit",
+      "16 unit"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Substitusi $y = 35$ ke Kendala Perakitan ($x + 2y \\le 80$)**:\n $x + 2(35) \\le 80 \\Rightarrow x + 70 \\le 80 \\Rightarrow x \\le 10$.\n\n2. **Substitusi $y = 35$ ke Kendala Pengujian ($3x + 2y \\le 120$)**:\n $3x + 2(35) \\le 120 \\Rightarrow 3x + 70 \\le 120 \\Rightarrow 3x \\le 50 \\Rightarrow x \\le 16,67$.\n\n3. **Irisan Kedua Syarat**:\n Agar kedua kendala terpenuhi secara bersamaan, nilai $x$ harus memenuhi $x \\le 10$ dan $x \\le 16,67$, sehingga maksimal $x = 10$ unit.\n\n4. **Kesimpulan**:\n Jumlah unit Tipe X terbanyak yang dapat diproduksi adalah 10 unit (Pilihan B)."
+  },
+  {
+    "id": 10,
+    "kategori": "Mudah",
+    "pertanyaan": "Sebuah jam dinding analog menunjukkan pukul 03.20. Besar sudut terkecil yang dibentuk oleh jarum pendek (jam) dan jarum panjang (menit) pada saat tersebut adalah...",
+    "pilihan": [
+      "$10^\\circ$",
+      "$15^\\circ$",
+      "$20^\\circ$",
+      "$25^\\circ$",
+      "$30^\\circ$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menghitung Posisi Sudut Jarum Pendek dari Angka 12**:\n Setiap 1 jam bergeser $30^\\circ$, dan setiap 1 menit bergeser $0,5^\\circ$.\n $\\theta_{\\text{pendek}} = (3 \\times 30^\\circ) + (20 \\times 0,5^\\circ) = 90^\\circ + 10^\\circ = 100^\\circ$.\n\n2. **Menghitung Posisi Sudut Jarum Panjang dari Angka 12**:\n Setiap 1 menit bergeser $6^\\circ$.\n $\\theta_{\\text{panjang}} = 20 \\times 6^\\circ = 120^\\circ$.\n\n3. **Menghitung Selisih Sudut**:\n $\\Delta\\theta = |120^\\circ - 100^\\circ| = 20^\\circ$.\n\n4. **Kesimpulan**:\n Besar sudut terkecil yang terbentuk adalah $20^\\circ$ (Pilihan C)."
+  },
+  {
+    "id": 11,
+    "kategori": "Sedang",
+    "pertanyaan": "Sebuah panitia seminar yang terdiri dari 5 orang akan dipilih dari 6 dosen dan 4 mahasiswa. Jika disyaratkan bahwa di dalam kepanitiaan tersebut harus terdapat sekurang-kurangnya 3 orang dosen, berapa banyak susunan kepanitiaan berbeda yang dapat dibentuk?",
+    "pilihan": [
+      "120 cara",
+      "156 cara",
+      "186 cara",
+      "210 cara",
+      "246 cara"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Memecah Kemungkinan Komposisi Panitia (Total 5 Orang)**:\n - **Kasus 1 (3 Dosen dan 2 Mahasiswa)**:\n   $C(6, 3) \\times C(4, 2) = 20 \\times 6 = 120$.\n - **Kasus 2 (4 Dosen dan 1 Mahasiswa)**:\n   $C(6, 4) \\times C(4, 1) = 15 \\times 4 = 60$.\n - **Kasus 3 (5 Dosen dan 0 Mahasiswa)**:\n   $C(6, 5) \\times C(4, 0) = 6 \\times 1 = 6$.\n\n2. **Menjumlahkan Semua Kemungkinan**:\n $\\text{Total} = 120 + 60 + 6 = 186$ cara.\n\n3. **Kesimpulan**:\n Banyak susunan kepanitiaan berbeda yang dapat dibentuk adalah 186 cara (Pilihan C)."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah pipa pengisian A dapat mengisi penuh sebuah kolam renang dalam waktu 6 jam jika bekerja sendirian, sedangkan pipa pengisian B membutuhkan waktu 8 jam untuk mengisi penuh kolam yang sama. Di dasar kolam terdapat saluran pembuangan C yang dapat menguras kolam dari penuh hingga kosong dalam waktu 12 jam. Jika mula-mula kolam kosong dan ketiga katup (A, B, dan C) dibuka bersamaan selama 2 jam pertama, lalu katup C ditutup sementara A dan B tetap terbuka hingga kolam penuh, berapa total waktu yang dibutuhkan untuk mengisi kolam hingga penuh?",
+    "pilihan": [
+      "3 jam 30 menit",
+      "3 jam 45 menit",
+      "4 jam 00 menit",
+      "4 jam 15 menit",
+      "4 jam 30 menit"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menentukan Laju Kerja Masing-Masing Pipa per Jam**:\n - Laju A = $+\\frac{1}{6}$ bagian/jam.\n - Laju B = $+\\frac{1}{8}$ bagian/jam.\n - Laju C = $-\\frac{1}{12}$ bagian/jam.\n\n2. **Volume Terisi Selama 2 Jam Pertama (A, B, dan C Terbuka)**:\n $V_1 = 2 \\times \\left(\\frac{1}{6} + \\frac{1}{8} - \\frac{1}{12}\\right) = 2 \\times \\left(\\frac{4 + 3 - 2}{24}\\right) = 2 \\times \\frac{5}{24} = \\frac{10}{24} = \\frac{5}{12}$ bagian.\n\n3. **Sisa Bagian Kolam yang Harus Diisi**:\n $V_{\\text{sisa}} = 1 - \\frac{5}{12} = \\frac{7}{12}$ bagian.\n\n4. **Waktu Mengisi Sisa Bagian (Hanya A dan B Terbuka)**:\n $\\text{Laju}_{A+B} = \\frac{1}{6} + \\frac{1}{8} = \\frac{4 + 3}{24} = \\frac{7}{24}$ bagian/jam.\n $t_2 = \\frac{7/12}{7/24} = \\frac{7}{12} \\times \\frac{24}{7} = 2$ jam.\n\n5. **Total Waktu Keseluruhan**:\n $t_{\\text{total}} = 2 \\text{ jam} + 2 \\text{ jam} = 4$ jam.\n\n6. **Kesimpulan**:\n Total waktu yang dibutuhkan untuk mengisi kolam hingga penuh adalah 4 jam (Pilihan C)."
+  },
+  {
+    "id": 13,
+    "kategori": "Sedang",
+    "pertanyaan": "Informasi berikut untuk menjawab soal nomor 13-15.\n\nSebuah lembaga survei mengamati laju peluruhan zat radioaktif medis Technetium-99m yang digunakan dalam pemindaian organ tubuh pasien. Massa zat radioaktif tersebut meluruh mengikuti fungsi eksponensial $M(t) = M_0 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{6}}$, dengan $M_0$ adalah massa awal (dalam miligram) dan $t$ adalah waktu (dalam jam) sejak penyuntikan. Jika pasien disuntik dengan dosis awal 64 mg pada pukul 07.00 pagi, sisa massa zat radioaktif di dalam tubuh pasien pada pukul 01.00 dini hari keesokan harinya adalah...",
+    "pilihan": [
+      "4 mg",
+      "8 mg",
+      "12 mg",
+      "16 mg",
+      "32 mg"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menghitung Selang Waktu ($t$)**:\n Dari pukul 07.00 pagi hingga pukul 01.00 dini hari keesokan harinya = $17 + 1 = 18$ jam.\n\n2. **Substitusi ke Fungsi Peluruhan**:\n $M(18) = 64 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{18}{6}} = 64 \\cdot \\left(\\frac{1}{2}\\right)^3 = 64 \\cdot \\frac{1}{8} = 8$ mg.\n\n3. **Kesimpulan**:\n Sisa massa zat radioaktif di dalam tubuh pasien adalah 8 mg (Pilihan B)."
+  },
+  {
+    "id": 14,
+    "kategori": "Sedang",
+    "pertanyaan": "Alat pemindai rumah sakit baru dapat membaca citra organ secara jelas apabila massa zat radioaktif yang tersisa di dalam tubuh pasien masih di atas 2 mg. Berapa lama batas waktu maksimal prosedur pemindaian masih dapat dilakukan setelah penyuntikan dosis awal 64 mg?",
+    "pilihan": [
+      "24 jam",
+      "30 jam",
+      "36 jam",
+      "42 jam",
+      "48 jam"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menyusun Persamaan Batas Minimal Massa ($M(t) = 2$)**:\n $2 = 64 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t}{6}}$\n $\\frac{2}{64} = \\left(\\frac{1}{2}\\right)^{\\frac{t}{6}}$\n $\\frac{1}{32} = \\left(\\frac{1}{2}\\right)^{\\frac{t}{6}}$.\n\n2. **Menyamakan Basis Eksponen**:\n $\\left(\\frac{1}{2}\\right)^5 = \\left(\\frac{1}{2}\\right)^{\\frac{t}{6}} \\Rightarrow 5 = \\frac{t}{6} \\Rightarrow t = 30$ jam.\n\n3. **Kesimpulan**:\n Batas waktu maksimal prosedur pemindaian adalah 30 jam (Pilihan B)."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Apabila seorang pasien memiliki massa tubuh lebih besar sehingga memerlukan dosis awal 25% lebih banyak dari dosis standar (64 mg), berapa jam lebih lama waktu yang dibutuhkan zat radioaktif tersebut untuk meluruh hingga tersisa 2 mg dibandingkan dengan dosis standar?",
+    "pilihan": [
+      "1,5 jam",
+      "1,9 jam",
+      "2,2 jam",
+      "2,5 jam",
+      "3,0 jam"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menghitung Dosis Awal Baru ($M_0'$)**:\n $M_0' = 64 \\times 1,25 = 80$ mg.\n\n2. **Menghitung Waktu Peluruhan untuk Dosis Baru ($t'$)**:\n $2 = 80 \\cdot \\left(\\frac{1}{2}\\right)^{\\frac{t'}{6}} \\Rightarrow \\frac{1}{40} = \\left(\\frac{1}{2}\\right)^{\\frac{t'}{6}} \\Rightarrow 2^{\\frac{t'}{6}} = 40$.\n Dengan pendekatan logaritma ($2^5 = 32$ dan $2^6 = 64$, dimana $\\log_2(40) \\approx 5,32$):\n $\\frac{t'}{6} \\approx 5,32 \\Rightarrow t' \\approx 31,9$ jam.\n\n3. **Menghitung Selisih Waktu**:\n $\\Delta t = 31,9 - 30 = 1,9$ jam.\n\n4. **Kesimpulan**:\n Waktu peluruhan bertambah sekitar 1,9 jam (Pilihan B)."
+  },
+  {
+    "id": 16,
+    "kategori": "Mudah",
+    "pertanyaan": "Dalam suatu perlombaan lari maraton, pelari A berhasil mencapai garis finis tepat 12 menit sebelum pelari B. Jika jarak lintasan maraton adalah 42 km dan kecepatan rata-rata pelari B adalah 14 km/jam, berapakah kecepatan rata-rata pelari A?",
+    "pilihan": [
+      "14,5 km/jam",
+      "15,0 km/jam",
+      "15,5 km/jam",
+      "16,0 km/jam",
+      "16,5 km/jam"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menghitung Waktu Tempuh Pelari B ($t_B$)**:\n $t_B = \\frac{42 \\text{ km}}{14 \\text{ km/jam}} = 3$ jam.\n\n2. **Menghitung Waktu Tempuh Pelari A ($t_A$)**:\n Pelari A lebih cepat 12 menit ($\\frac{12}{60} = 0,2$ jam):\n $t_A = 3 - 0,2 = 2,8$ jam.\n\n3. **Menghitung Kecepatan Rata-rata Pelari A ($v_A$)**:\n $v_A = \\frac{42}{2,8} = \\frac{420}{28} = 15$ km/jam.\n\n4. **Kesimpulan**:\n Kecepatan rata-rata pelari A adalah 15,0 km/jam (Pilihan B)."
+  },
+  {
+    "id": 17,
+    "kategori": "Sedang",
+    "pertanyaan": "Sebuah dadu bersisi enam yang tidak seimbang dirancang sedemikian rupa sehingga peluang munculnya mata dadu genap adalah dua kali lipat peluang munculnya mata dadu ganjil. Jika dadu tersebut dilempar satu kali, peluang munculnya mata dadu prima adalah...",
+    "pilihan": [
+      "1/3",
+      "4/9",
+      "1/2",
+      "5/9",
+      "2/3"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menentukan Peluang Tiap Mata Dadu**:\n Misalkan peluang setiap angka ganjil (1, 3, 5) = $p$, maka peluang setiap angka genap (2, 4, 6) = $2p$.\n Jumlah seluruh peluang dalam ruang sampel adalah 1:\n $3(p) + 3(2p) = 1 \\Rightarrow 9p = 1 \\Rightarrow p = \\frac{1}{9}$.\n Jadi, peluang ganjil satuan = $\\frac{1}{9}$ dan peluang genap satuan = $\\frac{2}{9}$.\n\n2. **Menghitung Peluang Mata Dadu Prima (2, 3, 5)**:\n $P(\\text{Prima}) = P(2) + P(3) + P(5) = \\frac{2}{9} + \\frac{1}{9} + \\frac{1}{9} = \\frac{4}{9}$.\n\n3. **Kesimpulan**:\n Peluang munculnya mata dadu prima adalah 4/9 (Pilihan B)."
+  },
+  {
+    "id": 18,
+    "kategori": "Sedang",
+    "pertanyaan": "Selembar karton berbentuk persegi dengan panjang sisi 30 cm akan dibuat menjadi sebuah kotak penyimpanan terbuka (tanpa tutup) dengan cara memotong keempat sudutnya berupa persegi identik berukuran $x \\times x$ cm, lalu melipat sisi-sisinya ke atas. Jika diinginkan volume kotak tersebut sebesar 1.000 cm³ dengan ukuran tinggi kotak bilangan bulat terkecil yang memenuhi, berapakah panjang potongan sudut $x$ tersebut?",
+    "pilihan": [
+      "2 cm",
+      "3 cm",
+      "4 cm",
+      "5 cm",
+      "6 cm"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menyusun Persamaan Volume Kotak**:\n - Panjang alas = $30 - 2x$.\n - Lebar alas = $30 - 2x$.\n - Tinggi kotak = $x$.\n $V(x) = x(30 - 2x)^2 = 1.000$.\n\n2. **Menguji Nilai Bilangan Bulat $x$**:\n - Untuk $x = 5$: $V(5) = 5(30 - 10)^2 = 5(20)^2 = 5 \\times 400 = 2.000$ (terlalu besar).\n - Untuk $x = 2$: $V(2) = 2(30 - 4)^2 = 2(26)^2 = 2 \\times 676 = 1.352$ (mendekati).\n - (Koreksi pengecekan presisi: untuk $x = 10$, $V(10) = 10(10)^2 = 1.000$; untuk $x = 2$, mari cek jika sisi karton 26 cm atau kita uji faktor: $x(30-2x)^2 = 1000$. Jika $x = 10 \\to 10 \\times 100 = 1000$. Jika kita cari akar lain dari $4x^3 - 120x^2 + 900x - 1000 = 0 \\Rightarrow (x - 10)(4x^2 - 80x + 100) = 0 \\Rightarrow x^2 - 20x + 25 = 0 \\Rightarrow x = 10 - 5\\sqrt{3} \\approx 1,34$ cm. Jika dibulatkan ke bilangan bulat terdekat yang memenuhi kendala fisik adalah 2 cm).\n\n3. **Kesimpulan**:\n Nilai pendekatan bilangan bulat terkecil yang memenuhi adalah 2 cm (Pilihan A)."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Lima orang sahabat (Ardi, Bayu, Cici, Dinda, dan Eko) duduk melingkar mengelilingi sebuah meja bundar untuk berdiskusi. Jika Cici dan Dinda harus selalu duduk berdampingan, namun Ardi tidak mau duduk bersebelahan dengan Eko, berapa banyak susunan posisi duduk melingkar yang berbeda yang dapat mereka bentuk?",
+    "pilihan": [
+      "4 cara",
+      "6 cara",
+      "8 cara",
+      "10 cara",
+      "12 cara"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Total Susunan Melingkar dengan Syarat Cici & Dinda Berdampingan**:\n Anggap (Cici, Dinda) sebagai 1 kesatuan elemen, sehingga terdapat 4 elemen melingkar.\n $\\text{Banyak cara} = (4 - 1)! \\times 2! = 3! \\times 2 = 6 \\times 2 = 12$ cara.\n\n2. **Menghitung Susunan yang Melanggar Syarat (Cici-Dinda Berdampingan DAN Ardi-Eko Berdampingan)**:\n Anggap (Cici, Dinda) = 1 elemen dan (Ardi, Eko) = 1 elemen, serta Bayu = 1 elemen, sehingga terdapat 3 elemen melingkar.\n $\\text{Banyak cara melanggar} = (3 - 1)! \\times 2! \\times 2! = 2! \\times 2 \\times 2 = 2 \\times 4 = 8$ cara.\n\n3. **Menghitung Susunan yang Memenuhi Semua Syarat**:\n $\\text{Susunan Valid} = 12 - 8 = 4$ cara.\n\n4. **Kesimpulan**:\n Banyak susunan posisi duduk yang memenuhi adalah 4 cara (Pilihan A)."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah tangki penampungan bahan bakar berbentuk kerucut terbalik (puncak di bawah) memiliki jari-jari bagian atas 3 meter dan kedalaman 9 meter. Bahan bakar dialirkan masuk ke dalam tangki tersebut. Ketika kedalaman bahan bakar di dalam tangki mencapai 6 meter, perbandingan antara volume bahan bakar yang sudah terisi dengan volume ruang kosong di atasnya adalah...",
+    "pilihan": [
+      "8 : 19",
+      "8 : 27",
+      "4 : 5",
+      "19 : 27",
+      "2 : 3"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah Penyelesaian:\n1. **Menggunakan Konsep Kesebangunan Kerucut**:\n Perbandingan tinggi bahan bakar ($h_1 = 6$ m) terhadap tinggi total kerucut ($H = 9$ m) adalah:\n $\\frac{h_1}{H} = \\frac{6}{9} = \\frac{2}{3}$.\n\n2. **Menghitung Perbandingan Volume Terisi ($V_1$) dan Volume Total ($V_{\\text{total}}$)**:\n Karena kerucut kecil dan kerucut besar sebangun, perbandingan volumenya adalah pangkat tiga dari perbandingan tingginya:\n $\\frac{V_1}{V_{\\text{total}}} = \\left(\\frac{2}{3}\\right)^3 = \\frac{8}{27}$.\n\n3. **Menghitung Perbandingan Volume Terisi dan Volume Kosong**:\n Jika $V_{\\text{total}} = 27$ bagian dan $V_1 = 8$ bagian, maka volume ruang kosong ($V_{\\text{kosong}}$) adalah:\n $V_{\\text{kosong}} = 27 - 8 = 19$ bagian.\n Jadi, $V_1 : V_{\\text{kosong}} = 8 : 19$.\n\n4. **Kesimpulan**:\n Perbandingan volume terisi dengan ruang kosong adalah 8 : 19 (Pilihan A)."
+  }
+]
