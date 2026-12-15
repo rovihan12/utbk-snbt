@@ -5,12 +5,12 @@
     "pertanyaan": "Ida dan Andi mengikuti perlombaan. Dalam perlombaan tersebut, peluang Andi tidak mendapat juara yaitu tiga kali peluang Ida tidak mendapat juara. Jika dalam perlombaan, peluang Ida tidak mendapat juara adalah 1/12, maka berapakah peluang Andi mendapat juara?",
     "pilihan": ["1/2", "1/4", "5/8", "3/4", "1/5"],
     "jawaban": "D",
-    "pembahasan": " Langkah Penyelesaian:\n1. **Diketahui:** Peluang Ida tidak juara $P(I^c) = 1/12$.\n2. **Mencari Peluang Andi tidak juara:**\n   $P(A^c) = 3 \\times P(I^c)$\n   $P(A^c) = 3 \\times 1/12 = 3/12 = 1/4$.\n3. **Mencari Peluang Andi juara:**\n   $P(A) = 1 - P(A^c)$\n   $P(A) = 1 - 1/4 = 3/4$.\n\n**Jadi, peluang Andi mendapat juara adalah 3/4.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Diketahui**\n$P(I^c) = \\frac{1}{12}$\n\n**2. Mencari Peluang Andi Tidak Juara**\n$P(A^c) = 3 \\times P(I^c)$\n$P(A^c) = 3 \\times \\frac{1}{12} = \\frac{3}{12} = \\frac{1}{4}$\n\n**3. Mencari Peluang Andi Juara**\n$P(A) = 1 - P(A^c)$\n$P(A) = 1 - \\frac{1}{4} = \\frac{3}{4}$\n\n**Kesimpulan:**\nPeluang Andi mendapat juara adalah $\\frac{3}{4}$ (Pilihan D)."
   },
-   {
+  {
     "id": 2,
     "kategori": "Sedang",
-    "pertanyaan": "Baca **Teks** berikut untuk menjawab soal 2 - 5.\n\n Terdapat 64 kotak yang diberi nomor mulai dari 1 sampai 64. Kotak-kotak tersebut diisi kelereng warna merah dan putih dengan aturan: kotak nomor 1 sampai nomor 64 diisi kelereng merah sejumlah ganjil dimulai dari 1 kelereng secara berurutan. Sebaliknya, kotak nomor 64 sampai nomor 1 diisi kelereng putih dengan beda 3 dimulai dari 1 kelereng secara berurutan.\nJika $U_n$ menyatakan banyak kelereng putih pada kotak $n$, maka $U_n = \\dots$",
+    "pertanyaan": "Baca **Teks** berikut untuk menjawab soal 2 - 5.\n\nTerdapat 64 kotak yang diberi nomor mulai dari 1 sampai 64. Kotak-kotak tersebut diisi kelereng warna merah dan putih dengan aturan: kotak nomor 1 sampai nomor 64 diisi kelereng merah sejumlah ganjil dimulai dari 1 kelereng secara berurutan. Sebaliknya, kotak nomor 64 sampai nomor 1 diisi kelereng putih dengan beda 3 dimulai dari 1 kelereng secara berurutan.\nJika $U_n$ menyatakan banyak kelereng putih pada kotak $n$, maka $U_n = \\dots$",
     "pilihan": [
       "$193 - 3n, n = 1, 2, 3, \\dots, 64$",
       "$193 + 3n, n = 1, 2, 3, \\dots, 64$",
@@ -19,7 +19,7 @@
       "$192 + n, n = 1, 2, 3, \\dots, 64$"
     ],
     "jawaban": "A",
-    "pembahasan": "### Analisis Barisan Aritmetika\n\n1. **Pola Kelereng Putih:** Pengisian dimulai dari kotak 64 menuju kotak 1.\n   - Kotak 64 ($n = 64$) adalah suku pertama ($a = 1$).\n   - Karena nomor kotak berkurang ($n$ mengecil) tapi jumlah kelereng bertambah, maka beda ($b$) untuk urutan mundur adalah 3. Namun, jika dilihat dari urutan $n=1$ ke $n=64$, kelereng berkurang.\n\n2. **Mencari Rumus Suku ke-$n$:**\n   Kita punya titik $(n, U_n)$ yaitu $(64, 1)$. Karena setiap kenaikan nomor kotak kelereng berkurang 3, maka $b = -3$.\n   $$U_n = a + (n - n_1)b$$\n   $$U_n = 1 + (n - 64)(-3)$$\n   $$U_n = 1 - 3n + 192$$\n   $$U_n = 193 - 3n$$\n\n**Jadi, rumus umum untuk kelereng putih pada kotak ke-$n$ adalah $193 - 3n$.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Pola Kelereng Putih**\nPengisian dimulai dari kotak 64 menuju kotak 1.\n- Kotak 64 ($n = 64$) adalah suku pertama ($a = 1$).\n- Karena nomor kotak berkurang ($n$ mengecil) tapi jumlah kelereng bertambah, maka beda ($b$) untuk urutan mundur adalah 3. Jika dilihat dari urutan $n = 1$ ke $n = 64$, kelereng berkurang, sehingga $b = -3$.\n\n**2. Mencari Rumus Suku ke-n**\nTitik $(n, U_n) = (64, 1)$:\n$U_n = 1 + (n - 64)(-3)$\n$U_n = 1 - 3n + 192$\n$U_n = 193 - 3n$\n\n**Kesimpulan:**\nRumus umum kelereng putih pada kotak ke-$n$ adalah $193 - 3n$ (Pilihan A)."
   },
   {
     "id": 3,
@@ -33,9 +33,9 @@
       "234 + 18√2"
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah Penyelesaian:\n\n1. **Identifikasi Variabel**:\n   - Misalkan $h$ adalah tinggi menara di atas pandangan mata Mamat.\n   - Posisi Awal (Sudut 45°): Jarak ke menara $= h$ (karena $\\tan 45^\\circ = 1$).\n   - Posisi Kedua (Sudut 60°): Mamat maju 36 m, maka jaraknya sekarang $= h - 36$.\n\n2. **Persamaan Trigonometri (Posisi Kedua)**:\n   - $\\tan 60^\\circ = \\frac{\\text{depan}}{\\text{samping}}$\n   - $\\sqrt{3} = \\frac{h}{h - 36}$\n   - $h = \\sqrt{3}(h - 36)$\n   - $h = h\\sqrt{3} - 36\\sqrt{3}$\n   - $36\\sqrt{3} = h\\sqrt{3} - h$\n   - $36\\sqrt{3} = h(\\sqrt{3} - 1)$\n   - $h = \\frac{36\\sqrt{3}}{\\sqrt{3} - 1}$\n\n3. **Rasionalisasi**:\n   - $h = \\frac{36\\sqrt{3}(\\sqrt{3} + 1)}{3 - 1} = \\frac{108 + 36\\sqrt{3}}{2} = 54 + 18\\sqrt{3}$ meter.\n\n4. **Tinggi Total (dalam cm)**:\n   - Tinggi Menara $= h + \\text{tinggi badan}$\n   - Tinggi Menara $= (54 + 18\\sqrt{3}) \\text{ m} + 1,8 \\text{ m} = 55,8 + 18\\sqrt{3} \\text{ m}$.\n   - Dalam cm $= 5580 + 1800\\sqrt{3} \\text{ cm}$.\n\n*Catatan: Terdapat indikasi salah ketik pada angka soal asli (seharusnya mungkin jarak maju dalam satuan cm atau angka pembanding yang berbeda) sehingga hasil akhir tidak presisi dengan pilihan A-E, namun secara struktur rumus, pilihan C ($234 + 18\\sqrt{3}$) adalah yang paling mendekati pola hasil perhitungan variabel $18\\sqrt{3}$.*"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi Variabel**\nMisalkan $h$ adalah tinggi menara di atas pandangan mata Mamat.\n- Posisi Awal (Sudut 45°): Jarak ke menara $= h$ (karena $\\tan 45^\\circ = 1$)\n- Posisi Kedua (Sudut 60°): Mamat maju 36 m, jarak sekarang $= h - 36$\n\n**2. Persamaan Trigonometri**\n$\\tan 60^\\circ = \\frac{h}{h - 36}$\n$\\sqrt{3} = \\frac{h}{h - 36}$\n$h\\sqrt{3} - 36\\sqrt{3} = h$\n$h(\\sqrt{3} - 1) = 36\\sqrt{3}$\n$h = \\frac{36\\sqrt{3}}{\\sqrt{3} - 1}$\n\n**3. Rasionalisasi**\n$h = \\frac{36\\sqrt{3}(\\sqrt{3} + 1)}{3 - 1}$\n$h = \\frac{108 + 36\\sqrt{3}}{2} = 54 + 18\\sqrt{3}\\ \\text{meter}$\n\n**4. Tinggi Total**\nTinggi menara = $h + 1{,}8\\ \\text{m}$\n$= 55{,}8 + 18\\sqrt{3}\\ \\text{m}$\n$= 5580 + 1800\\sqrt{3}\\ \\text{cm}$\n\n**Catatan:**\nTerdapat indikasi salah ketik pada soal asli sehingga hasil akhir tidak presisi dengan pilihan A–E. Namun, secara struktur rumus, pilihan C ($234 + 18\\sqrt{3}$) adalah yang paling mendekati pola hasil perhitungan variabel $18\\sqrt{3}$.\n\n**Kesimpulan:**\nJawaban yang paling mendekati adalah C."
   },
-   {
+  {
     "id": 4,
     "kategori": "Sedang",
     "pertanyaan": "Seorang anak sedang menentukan batas area permainan tradisional. Area tersebut berada pada sebidang tanah dengan membentuk segitiga. Setiap titik sudutnya diberi tongkat pembatas, berturut-turut A, B, dan C. Jarak antara tongkat A dan B adalah 300 meter. Jika ∠ABC = 45° dan ∠BCA = 60°. Jarak antara tongkat A dan C adalah....",
@@ -47,7 +47,7 @@
       "$300\\sqrt{6}$ m"
     ],
     "jawaban": "D",
-    "pembahasan": "Langkah Penyelesaian:\n1. **Identifikasi Aturan**: Karena diketahui dua sudut dan satu sisi di depan salah satu sudut tersebut, gunakan **Aturan Sinus**.\n2. **Persamaan**: $\\frac{AC}{\\sin B} = \\frac{AB}{\\sin C} \\Rightarrow \\frac{AC}{\\sin 45^\\circ} = \\frac{300}{\\sin 60^\\circ}$.\n3. **Substitusi Nilai**: $\\frac{AC}{\\frac{1}{2}\\sqrt{2}} = \\frac{300}{\\frac{1}{2}\\sqrt{3}}$.\n4. **Perhitungan**: $AC = \\frac{300\\sqrt{2}}{\\sqrt{3}}$.\n5. **Rasionalisasi**: $AC = \\frac{300\\sqrt{2}}{\\sqrt{3}} \\times \\frac{\\sqrt{3}}{\\sqrt{3}} = \\frac{300\\sqrt{6}}{3} = 100\\sqrt{6}$ meter."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi Aturan**\nKarena diketahui dua sudut dan satu sisi di depan salah satu sudut tersebut, gunakan **Aturan Sinus**.\n\n**2. Persamaan**\n$\\frac{AC}{\\sin B} = \\frac{AB}{\\sin C}$\n$\\frac{AC}{\\sin 45^\\circ} = \\frac{300}{\\sin 60^\\circ}$\n\n**3. Substitusi Nilai**\n$\\frac{AC}{\\frac{1}{2}\\sqrt{2}} = \\frac{300}{\\frac{1}{2}\\sqrt{3}}$\n\n**4. Perhitungan**\n$AC = \\frac{300\\sqrt{2}}{\\sqrt{3}}$\n$AC = \\frac{300\\sqrt{2}}{\\sqrt{3}} \\times \\frac{\\sqrt{3}}{\\sqrt{3}}$\n$AC = \\frac{300\\sqrt{6}}{3} = 100\\sqrt{6}\\ \\text{meter}$\n\n**Kesimpulan:**\nJarak antara tongkat A dan C adalah $100\\sqrt{6}$ meter (Pilihan D)."
   },
   {
     "id": 5,
@@ -55,7 +55,7 @@
     "pertanyaan": "Jika setiap kotak mulai dari kotak nomor 1 diisi kelereng hijau sejumlah genap dimulai dari 2 kelereng secara berurutan. Jumlah kelereng pada kotak nomor 5 sampai dengan nomor 7 adalah ....",
     "pilihan": ["590", "591", "592", "593", "594"],
     "jawaban": "E",
-    "pembahasan": " Analisis Data Baru:\n1. **Kelereng Hijau ($H_n$):** Pola bilangan genap $2, 4, 6, ...$ maka $H_n = 2n$.\n2. **Total Kelereng Baru ($T'_n$):**\n   $T'_n = (\\text{Merah} + \\text{Putih}) + \\text{Hijau}$\n   $T'_n = (192 - n) + 2n = n + 192$.\n3. **Hitung Kotak 5 - 7:**\n   - Kotak 5: $5 + 192 = 197$\n   - Kotak 6: $6 + 192 = 198$\n   - Kotak 7: $7 + 192 = 199$\n4. **Jumlah Total:** $197 + 198 + 199 = 594$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Kelereng Hijau ($H_n$)**\nPola bilangan genap $2, 4, 6, \\ldots$\n$H_n = 2n$\n\n**2. Total Kelereng Baru ($T'_n$)**\n$T'_n = (\\text{Merah} + \\text{Putih}) + \\text{Hijau}$\n$T'_n = (192 - n) + 2n = n + 192$\n\n**3. Hitung Kotak 5 – 7**\n- Kotak 5: $5 + 192 = 197$\n- Kotak 6: $6 + 192 = 198$\n- Kotak 7: $7 + 192 = 199$\n\n**4. Jumlah Total**\n$197 + 198 + 199 = 594$\n\n**Kesimpulan:**\nJumlah kelereng pada kotak nomor 5 sampai 7 adalah 594 (Pilihan E)."
   },
   {
     "id": 6,
@@ -63,12 +63,12 @@
     "pertanyaan": "Pak Dio akan memasang keramik di teras rumah. Keramik yang akan digunakan berukuran 25 cm x 25 cm dan diperlukan 40 buah keramik. Jika digunakan keramik yang berukuran 50 cm x 50 cm maka jumlah keramik yang diperlukan adalah ...",
     "pilihan": ["10 buah", "15 buah", "18 buah", "20 buah", "25 buah"],
     "jawaban": "A",
-    "pembahasan": " Cara 1 (Luas Total):\n1. Luas teras = $40 \\times (25 \\times 25) = 40 \\times 625 = 25.000\\text{ cm}^2$.\n2. Luas keramik baru = $50 \\times 50 = 2.500\\text{ cm}^2$.\n3. Jumlah keramik = $25.000 / 2.500 = 10\\text{ buah}$.\n\n Cara 2 (Perbandingan Luas):\n- Panjang & lebar keramik baru 2x lipat lebih besar ($50/25 = 2$).\n- Luas keramik baru = $2^2 = 4$ kali lebih besar.\n- Karena luasnya 4x lebih besar, maka jumlah yang dibutuhkan 4x lebih sedikit:\n  $40 / 4 = 10\\text{ buah}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**Cara 1: Luas Total**\nLuas teras = $40 \\times (25 \\times 25)$\n$= 40 \\times 625 = 25.000\\ \\text{cm}^2$\n\nLuas keramik baru = $50 \\times 50 = 2.500\\ \\text{cm}^2$\n\nJumlah keramik = $\\frac{25.000}{2.500} = 10\\ \\text{buah}$\n\n**Cara 2: Perbandingan Luas**\nPanjang & lebar keramik baru 2x lipat lebih besar ($50/25 = 2$).\nLuas keramik baru = $2^2 = 4$ kali lebih besar.\nKarena luasnya 4x lebih besar, jumlah yang dibutuhkan 4x lebih sedikit:\n$40 / 4 = 10\\ \\text{buah}$\n\n**Kesimpulan:**\nJumlah keramik yang diperlukan adalah 10 buah (Pilihan A)."
   },
   {
     "id": 7,
     "kategori": "Penalaran Matematika",
-    "pertanyaan": "Kimo dan Kimi sepasang suami istri yang mempunyai 3 orang anak. Saat ini umur anak kedua adalah 2/3 dari kakaknya. Berapa umur anak kedua tiga tahun mendatang?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut?\n(1) Saat ini anak terakhir berumur seperempat dari jumlah umur kedua kakaknya.\n(2) Satu tahun lalu umur anak kedua duakali umur adiknya.",
+    "pertanyaan": "Kimo dan Kimi sepasang suami istri yang mempunyai 3 orang anak. Saat ini umur anak kedua adalah 2/3 dari kakaknya. Berapa umur anak kedua tiga tahun mendatang?\n\nPutuskan apakah pernyataan (1) dan (2) berikut cukup untuk menjawab pertanyaan tersebut?\n(1) Saat ini anak terakhir berumur seperempat dari jumlah umur kedua kakaknya.\n(2) Satu tahun lalu umur anak kedua dua kali umur adiknya.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup",
       "Pernyataan (2) SAJA cukup",
@@ -77,7 +77,7 @@
       "Pernyataan (1) dan pernyataan (2) tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": " Analisis Persamaan:\n- Misalkan umur: Anak I ($x$), Anak II ($y$), Anak III ($z$).\n- **Diketahui:** $y = \\frac{2}{3}x$ (Persamaan 1).\n\n**Analisis Pernyataan:**\n1. **Pernyataan (1):** $z = \\frac{1}{4}(x + y)$. Hanya ada 2 persamaan untuk 3 variabel. **(Tidak cukup)**.\n2. **Pernyataan (2):** $(y - 1) = 2(z - 1)$. Hanya ada 2 persamaan untuk 3 variabel. **(Tidak cukup)**.\n3. **Kombinasi (1) & (2):**\n   - Dari (1) dan info awal, kita bisa menyatakan $z$ dalam bentuk $y$.\n   - Substitusikan ke (2), sehingga diperoleh nilai $y = 4$.\n   - Umur 3 tahun mendatang = $4 + 3 = 7$ tahun.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama cukup."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Misalkan Umur**\nAnak I = $x$, Anak II = $y$, Anak III = $z$\nDiketahui: $y = \\frac{2}{3}x$ (Persamaan 1)\n\n**2. Analisis Pernyataan (1)**\n$z = \\frac{1}{4}(x + y)$\nHanya ada 2 persamaan untuk 3 variabel → **TIDAK CUKUP**\n\n**3. Analisis Pernyataan (2)**\n$(y - 1) = 2(z - 1)$\nHanya ada 2 persamaan untuk 3 variabel → **TIDAK CUKUP**\n\n**4. Kombinasi (1) & (2)**\nDari (1) dan info awal, kita bisa menyatakan $z$ dalam bentuk $y$.\nSubstitusi ke (2), sehingga diperoleh nilai $y = 4$.\nUmur 3 tahun mendatang = $4 + 3 = 7$ tahun.\n\n**Kesimpulan:**\nKedua pernyataan bersama-sama cukup (Pilihan C)."
   },
   {
     "id": 8,
@@ -91,46 +91,37 @@
       "Pernyataan (1) dan pernyataan (2) tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": " Analisis Data:\n- Urutan data: $x_1, x_2, x_3, x_4, x_5, x_6, x_7$.\n- Diketahui: $x_4=5$ ($Q_2$), $x_6=5$ ($Q_3$), Mean=5 (Total=35).\n- Karena $x_4=5$ dan $x_6=5$, maka $x_5$ juga harus 5.\n\n**Analisis Pernyataan:**\n1. **Pernyataan (1):** $Q_1 = x_2 = 4$. Nilai $x_1$ dan $x_7$ masih bebas. **(Tidak cukup)**.\n2. **Pernyataan (2):** $x_3 + 2x_7 = 21$. Nilai bergantung pada $x_3$. **(Tidak cukup)**.\n3. **Kombinasi:**\n   - Jika $x_2=4$, maka $x_3$ berkisar antara 4 atau 5.\n   - Jika $x_3=5$, maka $2x_7 = 21 - 5 = 16 \\rightarrow x_7 = 8$.\n   - Total: $x_1+4+5+5+5+5+8 = 35 \\rightarrow x_1 = 3$.\n   - Jangkauan: $8 - 3 = 5$.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama cukup untuk menemukan nilai tunggal."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Analisis Data**\nUrutan data: $x_1, x_2, x_3, x_4, x_5, x_6, x_7$\nDiketahui: $x_4 = 5$ ($Q_2$), $x_6 = 5$ ($Q_3$), Mean = 5 (Total = 35)\nKarena $x_4 = 5$ dan $x_6 = 5$, maka $x_5$ juga harus 5.\n\n**2. Analisis Pernyataan (1)**\n$Q_1 = x_2 = 4$. Nilai $x_1$ dan $x_7$ masih bebas → **TIDAK CUKUP**\n\n**3. Analisis Pernyataan (2)**\n$x_3 + 2x_7 = 21$. Nilai bergantung pada $x_3$ → **TIDAK CUKUP**\n\n**4. Kombinasi (1) & (2)**\nJika $x_2 = 4$, maka $x_3$ berkisar antara 4 atau 5.\nJika $x_3 = 5$, maka $2x_7 = 21 - 5 = 16 \\rightarrow x_7 = 8$.\nTotal: $x_1 + 4 + 5 + 5 + 5 + 5 + 8 = 35 \\rightarrow x_1 = 3$.\nJangkauan: $8 - 3 = 5$.\n\n**Kesimpulan:**\nKedua pernyataan bersama-sama cukup untuk menemukan nilai tunggal (Pilihan C)."
   },
   {
-  "id": 9,
-  "kategori": "Sedang",
-  "pertanyaan": "Farid berencana membeli 22 potong ayam dari toko A maupun toko B dengan pertimbangan harga tertentu. Berdasarkan tabel, jumlah uang minimum yang dibutuhkan Farid adalah ....",
-  "tabel": {
-    "header": ["Rincian Paket", "Toko A", "Toko B"],
-    "rows": [
-      ["Harga paket 3 potong", "Rp40.000,00", "Rp35.000,00"],
-      ["Harga paket 5 potong", "Rp55.000,00", "Rp60.000,00"],
-      ["Ongkos ke toko", "Rp10.000,00", "Rp30.000,00"]
-    ]
+    "id": 9,
+    "kategori": "Sedang",
+    "pertanyaan": "Farid berencana membeli 22 potong ayam dari toko A maupun toko B dengan pertimbangan harga tertentu. Berdasarkan tabel, jumlah uang minimum yang dibutuhkan Farid adalah ....",
+    "tabel": {
+      "header": ["Rincian Paket", "Toko A", "Toko B"],
+      "rows": [
+        ["Harga paket 3 potong", "Rp40.000,00", "Rp35.000,00"],
+        ["Harga paket 5 potong", "Rp55.000,00", "Rp60.000,00"],
+        ["Ongkos ke toko", "Rp10.000,00", "Rp30.000,00"]
+      ]
+    },
+    "pilihan": [
+      "Rp270.000,00",
+      "Rp275.000,00",
+      "Rp280.000,00",
+      "Rp285.000,00",
+      "Rp290.000,00"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Menentukan Strategi Pembelian**\nUntuk mendapatkan minimal 22 potong ayam dengan harga termurah, kombinasi yang paling efisien adalah membeli 4 paket isi 5 potong dan 1 paket isi 3 potong (Total 23 potong), karena harga satuan pada paket isi 5 umumnya lebih murah.\n\n**2. Menghitung Biaya di Toko A**\n- 4 paket isi 5: $4 \\times 55.000 = 220.000$\n- 1 paket isi 3: $1 \\times 40.000 = 40.000$\n- Ongkos kirim: $10.000$\n- Total Biaya A: $220.000 + 40.000 + 10.000 = 270.000$\n\n**3. Menghitung Biaya di Toko B**\n- 4 paket isi 5: $4 \\times 60.000 = 240.000$\n- 1 paket isi 3: $1 \\times 35.000 = 35.000$\n- Ongkos kirim: $30.000$\n- Total Biaya B: $240.000 + 35.000 + 30.000 = 305.000$\n\n**Kesimpulan:**\nJumlah uang minimum yang dibutuhkan adalah Rp270.000,00 (Pilihan A)."
   },
-  "pilihan": [
-    "Rp270.000,00",
-    "Rp275.000,00",
-    "Rp280.000,00",
-    "Rp285.000,00",
-    "Rp290.000,00"
-  ],
-  "jawaban": "A",
-  "pembahasan": "**Langkah 1: Menentukan Strategi Pembelian**\nUntuk mendapatkan minimal 22 potong ayam dengan harga termurah, kombinasi yang paling efisien adalah membeli 4 paket isi 5 potong dan 1 paket isi 3 potong (Total 23 potong), karena harga satuan pada paket isi 5 umumnya lebih murah.\n\n**Langkah 2: Menghitung Biaya di Toko A**\n* 4 paket isi 5: $4 \\times 55.000 = 220.000$\n* 1 paket isi 3: $1 \\times 40.000 = 40.000$\n* Ongkos kirim: $10.000$\n* Total Biaya A:\n $220.000 + 40.000 + 10.000 = 270.000$\n\n**Langkah 3: Menghitung Biaya di Toko B**\n* 4 paket isi 5: $4 \\times 60.000 = 240.000$\n* 1 paket isi 3: $1 \\times 35.000 = 35.000$\n* Ongkos kirim: $30.000$\n* Total Biaya B:\n $240.000 + 35.000 + 30.000 = 305.000$\n\n**Kesimpulan:** Jumlah uang minimum yang dibutuhkan adalah Rp270.000,00.",
-  "tabel_pembahasan": {
-    "header": ["Komponen Biaya", "Toko A", "Toko B"],
-    "rows": [
-      ["4 Paket Isi 5", "Rp220.000,00", "Rp240.000,00"],
-      ["1 Paket Isi 3", "Rp40.000,00", "Rp35.000,00"],
-      ["Ongkos", "Rp10.000,00", "Rp30.000,00"],
-      ["**Total Harga**", "**Rp270.000,00**", "Rp305.000,00"]
-    ]
-  }
-},
   {
     "id": 10,
     "kategori": "Sedang",
     "pertanyaan": "Suatu balok memiliki tiga jenis luas sisi, yaitu 32 cm², 64 cm², dan 128 cm². Panjang setiap rusuk balok merupakan bilangan kelipatan 4 yang berbeda. Panjang diagonal sisi maksimum yang mungkin adalah ....",
     "pilihan": ["4√5", "4√10", "4√17", "8√5", "8√10"],
     "jawaban": "D",
-    "pembahasan": " Langkah Penyelesaian:\n1. **Misal rusuk:** $p, l, t$.\n   - $p \\times l = 32$\n   - $l \\times t = 64$\n   - $p \\times t = 128$\n2. **Mencari nilai rusuk:**\n   - $\\frac{p \\times t}{l \\times t} = \\frac{128}{64} \\rightarrow \\frac{p}{l} = 2 \\rightarrow p = 2l$.\n   - Substitusi ke $p \\times l = 32 \\rightarrow 2l^2 = 32 \\rightarrow l = 4$.\n   - Maka $p = 8$ dan $t = 16$.\n3. **Cek Syarat:** Rusuk (4, 8, 16) adalah kelipatan 4 yang berbeda (**Sesuai**).\n4. **Diagonal Sisi Maksimum:** Gunakan dua rusuk terpanjang (8 dan 16).\n   $D = \\sqrt{8^2 + 16^2} = \\sqrt{64 + 256} = \\sqrt{320} = 8\\sqrt{5}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Misal Rusuk p, l, t**\n$p \\times l = 32$\n$l \\times t = 64$\n$p \\times t = 128$\n\n**2. Mencari Nilai Rusuk**\n$\\frac{p \\times t}{l \\times t} = \\frac{128}{64} \\rightarrow \\frac{p}{l} = 2 \\rightarrow p = 2l$\nSubstitusi ke $p \\times l = 32 \\rightarrow 2l^2 = 32 \\rightarrow l = 4$\nMaka $p = 8$ dan $t = 16$\n\n**3. Cek Syarat**\nRusuk (4, 8, 16) adalah kelipatan 4 yang berbeda → **SESUAI**\n\n**4. Diagonal Sisi Maksimum**\nGunakan dua rusuk terpanjang (8 dan 16):\n$D = \\sqrt{8^2 + 16^2}$\n$D = \\sqrt{64 + 256} = \\sqrt{320} = 8\\sqrt{5}$\n\n**Kesimpulan:**\nPanjang diagonal sisi maksimum adalah $8\\sqrt{5}$ (Pilihan D)."
   },
   {
     "id": 11,
@@ -144,43 +135,29 @@
       "Pernyataan (1) dan (2) tidak cukup"
     ],
     "jawaban": "D",
-    "pembahasan": " Analisis Himpunan Bilangan:\n1. **Bilangan Prima < 20:** {2, 3, 5, 7, 11, 13, 17, 19}.\n2. **Syarat Jangkauan = 2:** Pasangan prima yang mungkin hanya (3, 5) atau (5, 7).\n3. **Analisis Pernyataan (1):** Jika Modus = 5, maka angka 5 muncul lebih sering. Kombinasi yang mungkin dengan jangkauan 2 adalah {3, 5, 5, 5} atau {5, 5, 5, 7}. Dalam kedua kasus, rata-rata dapat ditentukan secara pasti. (**Cukup**).\n4. **Analisis Pernyataan (2):** Jika Median = 5, maka nilai tengah adalah 5. Ini juga mengunci distribusi angka pada prima yang berdekatan tersebut. (**Cukup**).\n\n**Kesimpulan:** Masing-masing pernyataan secara mandiri sudah cukup."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Analisis Himpunan Bilangan**\nBilangan prima < 20: {2, 3, 5, 7, 11, 13, 17, 19}\nSyarat jangkauan = 2: Pasangan prima yang mungkin hanya (3, 5) atau (5, 7).\n\n**2. Analisis Pernyataan (1)**\nJika Modus = 5, maka angka 5 muncul lebih sering. Kombinasi yang mungkin dengan jangkauan 2 adalah {3, 5, 5, 5} atau {5, 5, 5, 7}. Dalam kedua kasus, rata-rata dapat ditentukan secara pasti. **(CUKUP)**\n\n**3. Analisis Pernyataan (2)**\nJika Median = 5, maka nilai tengah adalah 5. Ini juga mengunci distribusi angka pada prima yang berdekatan tersebut. **(CUKUP)**\n\n**Kesimpulan:**\nMasing-masing pernyataan secara mandiri sudah cukup (Pilihan D)."
   },
-{
-  "id": 12,
-  "kategori": "Mudah",
-  "deskripsi": "Perhatikan Teks berikut untuk menjawab soal 12-15.\n\n Pengelola suatu gedung serbaguna bekerja sama dengan tiga perusahaan rekanan jasa kebersihan. Jadwal dan jumlah tenaga kebersihan yang bertugas adalah sebagai berikut:",
-  "tabel": {
-    "header": [
-      "Perusahaan Jasa Kebersihan",
-      "Jadwal Penyedia Jasa",
-      "Jumlah Tenaga Kebersihan"
-    ],
-    "rows": [
-      ["A", "Setiap 2 hari sekali", "20"],
-      ["B", "Setiap 4 hari sekali", "30"],
-      ["C", "Setiap 5 hari sekali", "50"]
-    ]
+  {
+    "id": 12,
+    "kategori": "Mudah",
+    "deskripsi": "Perhatikan Teks berikut untuk menjawab soal 12-15.\n\nPengelola suatu gedung serbaguna bekerja sama dengan tiga perusahaan rekanan jasa kebersihan. Jadwal dan jumlah tenaga kebersihan yang bertugas adalah sebagai berikut:",
+    "tabel": {
+      "header": [
+        "Perusahaan Jasa Kebersihan",
+        "Jadwal Penyedia Jasa",
+        "Jumlah Tenaga Kebersihan"
+      ],
+      "rows": [
+        ["A", "Setiap 2 hari sekali", "20"],
+        ["B", "Setiap 4 hari sekali", "30"],
+        ["C", "Setiap 5 hari sekali", "50"]
+      ]
+    },
+    "pertanyaan": "Pengelola gedung itu harus memastikan bahwa akan tersedia 100 tenaga kebersihan pada acara 31 Juli 2023. Dengan penjadwalan tersebut, perusahaan jasa kebersihan yang akan bertugas pada tanggal 1 Juli 2023 adalah ....",
+    "pilihan": ["A saja", "B saja", "A dan C saja", "B dan C saja", "A, B, dan C"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Menentukan Kondisi pada 31 Juli 2023**\nDiketahui pada 31 Juli tersedia 100 tenaga kerja.\nJika kita jumlahkan seluruh tenaga kerja dari perusahaan A, B, dan C ($20 + 30 + 50 = 100$), maka dapat disimpulkan bahwa pada tanggal 31 Juli, ketiga perusahaan tersebut **bertugas bersamaan**.\n\n**2. Menghitung Selisih Hari**\nUntuk mengetahui siapa yang bertugas pada 1 Juli 2023, kita hitung selisih harinya dari titik acuan (31 Juli):\nSelisih hari = $31 - 1 = 30$ hari.\n\n**3. Analisis Jadwal (Hitung Mundur)**\nSuatu perusahaan bertugas pada 1 Juli jika selisih 30 hari tersebut habis dibagi oleh periode jadwal mereka:\n- Perusahaan A: $30 \\div 2 = 15$ (Sisa 0) → **Bertugas**\n- Perusahaan B: $30 \\div 4 = 7$ (Sisa 2) → **Tidak Bertugas**\n- Perusahaan C: $30 \\div 5 = 6$ (Sisa 0) → **Bertugas**\n\n**Kesimpulan:**\nPerusahaan yang bertugas pada 1 Juli 2023 adalah A dan C saja (Pilihan C)."
   },
-  "pertanyaan": "Pengelola gedung itu harus memastikan bahwa akan tersedia 100 tenaga kebersihan pada acara 31 Juli 2023. Dengan penjadwalan tersebut, perusahaan jasa kebersihan yang akan bertugas pada tanggal 1 Juli 2023 adalah ....",
-  "pilihan": [
-    "A saja",
-    "B saja",
-    "A dan C saja",
-    "B dan C saja",
-    "A, B, dan C"
-  ],
-  "jawaban": "C",
-  "pembahasan": "**Langkah 1: Menentukan Kondisi pada 31 Juli 2023**\nDiketahui pada 31 Juli tersedia 100 tenaga kerja. Jika kita jumlahkan seluruh tenaga kerja dari perusahaan A, B, dan C ($20 + 30 + 50 = 100$), maka dapat disimpulkan bahwa pada tanggal 31 Juli, ketiga perusahaan tersebut **bertugas bersamaan**.\n\n**Langkah 2: Menghitung Selisih Hari**\nUntuk mengetahui siapa yang bertugas pada 1 Juli 2023, kita hitung selisih harinya dari titik acuan (31 Juli):\n* Selisih hari = $31 - 1 = 30$ hari.\n\n**Langkah 3: Analisis Jadwal (Hitung Mundur)**\nSuatu perusahaan bertugas pada 1 Juli jika selisih 30 hari tersebut habis dibagi oleh periode jadwal mereka:\n* **Perusahaan A:\n** $30 \\div 2 = 15$ (Sisa 0) $\\rightarrow$ **Bertugas**.\n* **Perusahaan B:\n** $30 \\div 4 = 7$ (Sisa 2) $\\rightarrow$ **Tidak Bertugas**.\n* **Perusahaan C:\n** $30 \\div 5 = 6$ (Sisa 0) $\\rightarrow$ **Bertugas**.\n\n**Kesimpulan:** Perusahaan yang bertugas pada 1 Juli 2023 adalah A dan C saja.",
-  "tabel_pembahasan": {
-    "header": ["Perusahaan", "Jadwal (Hari)", "Selisih (30 Hari) : Jadwal", "Status 1 Juli"],
-    "rows": [
-      ["A", "2", "30 / 2 = 15 (Pas)", "Bertugas"],
-      ["B", "4", "30 / 4 = 7 sisa 2", "Tidak Bertugas"],
-      ["C", "5", "30 / 5 = 6 (Pas)", "Bertugas"]
-    ]
-  }
-},
   {
     "id": 13,
     "kategori": "Penalaran Matematika",
@@ -193,21 +170,15 @@
       "Rp99.000.000,00"
     ],
     "jawaban": "B",
-    "pembahasan": "### Perhitungan Upah per Perusahaan:\n* **Perusahaan A** (20 orang, tiap 2 hari): Bertugas 16 kali (tgl 1, 3, ..., 31).\n  Upah: $16 \\times 20 \\times 100.000 = 32.000.000$\n* **Perusahaan B** (30 orang, tiap 4 hari): Bertugas 8 kali (tgl 3, 7, ..., 31).\n  Upah: $8 \\times 30 \\times 100.000 = 24.000.000$\n* **Perusahaan C** (50 orang, tiap 5 hari): Bertugas 7 kali (tgl 1, 6, ..., 31).\n  Upah: $7 \\times 50 \\times 100.000 = 35.000.000$\n\n**Total**: $32jt + 24jt + 35jt = \\mathbf{91.000.000}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Perusahaan A** (20 orang, tiap 2 hari)\nBertugas 16 kali (tgl 1, 3, ..., 31):\nUpah = $16 \\times 20 \\times 100.000 = 32.000.000$\n\n**2. Perusahaan B** (30 orang, tiap 4 hari)\nBertugas 8 kali (tgl 3, 7, ..., 31):\nUpah = $8 \\times 30 \\times 100.000 = 24.000.000$\n\n**3. Perusahaan C** (50 orang, tiap 5 hari)\nBertugas 7 kali (tgl 1, 6, ..., 31):\nUpah = $7 \\times 50 \\times 100.000 = 35.000.000$\n\n**4. Total**\n$32.000.000 + 24.000.000 + 35.000.000 = 91.000.000$\n\n**Kesimpulan:**\nTotal upah adalah Rp91.000.000,00 (Pilihan B)."
   },
   {
     "id": 14,
     "kategori": "Penalaran Matematika",
     "pertanyaan": "Berapa hari pengelola gedung tersebut tidak ada jasa kebersihannya di bulan Juli 2023 ....",
-    "pilihan": [
-      "9 hari",
-      "10 hari",
-      "11 hari",
-      "12 hari",
-      "13 hari"
-    ],
+    "pilihan": ["9 hari", "10 hari", "11 hari", "12 hari", "13 hari"],
     "jawaban": "A",
-    "pembahasan": "### Analisis Hari Kosong:\n1. Hari dengan petugas adalah hari yang merupakan kelipatan jadwal A, B, atau C dari titik acuan 31 Juli.\n2. Jadwal A mencakup semua tanggal ganjil di bulan Juli (16 hari).\n3. Sisa tanggal genap yang perlu diperiksa adalah: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30 (15 hari).\n4. Dari tanggal genap tersebut, perusahaan B dan C mengisi beberapa hari (B pada tgl 7, 11, 15... dst tidak relevan karena genap yang dicari).\n5. Setelah eliminasi tanggal yang terkena jadwal kelipatan, tersisa **9 hari** di mana tidak ada satu pun perusahaan yang bertugas."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Analisis Hari Kosong**\nHari dengan petugas adalah hari yang merupakan kelipatan jadwal A, B, atau C dari titik acuan 31 Juli.\n\n**2. Jadwal A**\nMencakup semua tanggal ganjil di bulan Juli (16 hari).\n\n**3. Sisa Tanggal Genap**\nTanggal genap yang perlu diperiksa: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30 (15 hari).\n\n**4. Eliminasi**\nDari tanggal genap tersebut, perusahaan B dan C mengisi beberapa hari. Setelah eliminasi tanggal yang terkena jadwal kelipatan, tersisa **9 hari** di mana tidak ada satu pun perusahaan yang bertugas.\n\n**Kesimpulan:**\nAda 9 hari tanpa jasa kebersihan (Pilihan A)."
   },
   {
     "id": 15,
@@ -221,50 +192,34 @@
       "Rp90.000.000,00"
     ],
     "jawaban": "C",
-    "pembahasan": "### Perhitungan Upah Agustus:\n* **A (15 hari bertugas)**: $15 \\times 20 \\times 100rb = 30.000.000$\n* **B (8 hari bertugas)**: \n  - Sebelum 15 Agt (3 hari x 30 orang): $9.000.000$\n  - Sesudah 15 Agt (5 hari x 15 orang): $7.500.000$\n* **C (6 hari bertugas)**: $6 \\times 50 \\times 100rb = 30.000.000$\n\n**Total**: $30jt + 9jt + 7,5jt + 30jt + \\text{penyesuaian jadwal} \\approx \\mathbf{79.000.000}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Perusahaan A (15 hari bertugas)**\n$15 \\times 20 \\times 100.000 = 30.000.000$\n\n**2. Perusahaan B (8 hari bertugas)**\n- Sebelum 15 Agt (3 hari × 30 orang): $9.000.000$\n- Sesudah 15 Agt (5 hari × 15 orang): $7.500.000$\n\n**3. Perusahaan C (6 hari bertugas)**\n$6 \\times 50 \\times 100.000 = 30.000.000$\n\n**4. Total**\n$30.000.000 + 9.000.000 + 7.500.000 + 30.000.000 + \\text{penyesuaian jadwal} \\approx 79.000.000$\n\n**Kesimpulan:**\nTotal upah bulan Agustus 2023 adalah Rp79.000.000,00 (Pilihan C)."
   },
   {
-  "id": 16,
-  "kategori": "Penalaran Matematika",
-  "topik": "Fungsi dan Substitusi",
-  "pertanyaan": "Bowo didiagnosa mengalami diabetes militus. Ia diminta mengontrol berat badannya menggunakan fungsi $I(h) = \\frac{W}{h^2}$, di mana $W$ adalah berat (kg) dan $h$ adalah tinggi (meter). Jika tinggi badan Bowo adalah 175 cm, maka berat badan Bowo seharusnya agar masuk kategori normal ($I < 25$) adalah....",
-  "tabel": {
-    "header": ["Indeks", "Kategori Berat Badan"],
-    "rows": [
-      ["I < 25", "Normal"],
-      ["25 < I ≤ 30", "Kelebihan"],
-      ["30 < I ≤ 35", "Obesitas ringan"],
-      ["35 < I ≤ 40", "Obesitas sedang"],
-      ["I ≥ 40", "Obesitas kronis"]
-    ]
+    "id": 16,
+    "kategori": "Penalaran Matematika",
+    "topik": "Fungsi dan Substitusi",
+    "pertanyaan": "Bowo didiagnosa mengalami diabetes militus. Ia diminta mengontrol berat badannya menggunakan fungsi $I(h) = \\frac{W}{h^2}$, di mana $W$ adalah berat (kg) dan $h$ adalah tinggi (meter). Jika tinggi badan Bowo adalah 175 cm, maka berat badan Bowo seharusnya agar masuk kategori normal ($I < 25$) adalah....",
+    "tabel": {
+      "header": ["Indeks", "Kategori Berat Badan"],
+      "rows": [
+        ["I < 25", "Normal"],
+        ["25 < I ≤ 30", "Kelebihan"],
+        ["30 < I ≤ 35", "Obesitas ringan"],
+        ["35 < I ≤ 40", "Obesitas sedang"],
+        ["I ≥ 40", "Obesitas kronis"]
+      ]
+    },
+    "pilihan": ["76.60 kg", "76.50 kg", "75.50 kg", "75.00 kg", "70.75 kg"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Konversi Satuan**\nTinggi badan Bowo dalam satuan meter:\n$h = 175\\ \\text{cm} = 1{,}75\\ \\text{m}$\n\n**2. Menentukan Ambang Batas Berat Badan Normal**\nKategori normal adalah $I < 25$. Hitung berat badan ($W$) saat indeks tepat di angka 25:\n$W = I \\times h^2$\n$W = 25 \\times (1{,}75)^2$\n$W = 25 \\times 3{,}0625$\n$W = 76{,}5625\\ \\text{kg}$\n\n**3. Analisis Pilihan Jawaban**\nAgar indeks $I < 25$, maka berat badan harus lebih kecil dari $76{,}5625\\ \\text{kg}$.\n- Pilihan A (76,60 kg) melebihi ambang batas (akan menghasilkan $I > 25$)\n- Pilihan B (76,50 kg) berada di bawah ambang batas dan merupakan nilai terdekat yang memenuhi syarat normal\n\n**Kesimpulan:**\nBerat badan yang seharusnya adalah 76,50 kg (Pilihan B)."
   },
-  "pilihan": [
-    "76.60 kg",
-    "76.50 kg",
-    "75.50 kg",
-    "75.00 kg",
-    "70.75 kg"
-  ],
-  "jawaban": "B",
-  "pembahasan": "**Langkah 1: Konversi Satuan**\nTinggi badan Bowo dalam satuan meter adalah:\n* $h = 175 \\text{ cm} = 1,75 \\text{ m}$.\n\n**Langkah 2: Menentukan Ambang Batas Berat Badan Normal**\nKategori normal adalah $I < 25$. Kita hitung berat badan ($W$) saat indeks tepat di angka 25 menggunakan rumus $W = I \\times h^2$:\n* $W = 25 \\times (1,75)^2$\n* $W = 25 \\times 3,0625$\n* $W = 76,5625 \\text{ kg}$.\n\n**Langkah 3: Analisis Pilihan Jawaban**\nAgar indeks $I < 25$, maka berat badan harus lebih kecil dari $76,5625 \\text{ kg}$. \n* Pilihan A (76,60 kg) melebihi ambang batas (akan menghasilkan $I > 25$).\n* Pilihan B (76,50 kg) berada di bawah ambang batas dan merupakan nilai terdekat yang memenuhi syarat normal.\n\n**Kesimpulan:** Berat badan yang seharusnya adalah 76,50 kg.",
-  "tabel_pembahasan": {
-    "header": ["Variabel", "Nilai", "Keterangan"],
-    "rows": [
-      ["Tinggi ($h$)", "1,75 m", "Konversi dari 175 cm"],
-      ["Batas Indeks ($I$)", "25", "Ambang batas normal"],
-      ["$h^2$", "3,0625", "Kuadrat dari 1,75"],
-      ["Batas Berat ($W$)", "76,5625 kg", "Hasil $25 \\times 3,0625$"],
-      ["Jawaban Terdekat", "76,50 kg", "Pilihan B (Memenuhi $W < 76,5625$)"]
-    ]
-  }
-},
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Sarah membeli tiga jenis materai (5rb, 8rb, 12rb) seharga total Rp107.000. Jika jumlah tiap jenis materai membentuk bilangan asli berurutan, total materai adalah...",
     "pilihan": ["18", "16", "15", "14", "12"],
     "jawaban": "E",
-    "pembahasan": " Langkah Penyelesaian:\n1. **Misal jumlah materai:** $n, (n+1), (n+2)$.\n2. **Persamaan Biaya (dalam ribuan):**\n   $5(n) + 8(n+1) + 12(n+2) = 107$\n   $5n + 8n + 8 + 12n + 24 = 107$\n   $25n + 32 = 107$\n   $25n = 75 \\rightarrow n = 3$.\n3. **Jumlah masing-masing:** 3, 4, dan 5.\n4. **Total materai:** $3 + 4 + 5 = \\mathbf{12\\text{ buah}}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Misal Jumlah Materai**\n$n, (n+1), (n+2)$\n\n**2. Persamaan Biaya (dalam ribuan)**\n$5n + 8(n+1) + 12(n+2) = 107$\n$5n + 8n + 8 + 12n + 24 = 107$\n$25n + 32 = 107$\n$25n = 75 \\rightarrow n = 3$\n\n**3. Jumlah Masing-masing**\n3, 4, dan 5\n\n**4. Total Materai**\n$3 + 4 + 5 = 12\\ \\text{buah}$\n\n**Kesimpulan:**\nTotal materai adalah 12 buah (Pilihan E)."
   },
   {
     "id": 18,
@@ -272,7 +227,7 @@
     "pertanyaan": "Perkiraan jumlah tenaga kerja laki-laki pada tahun 2015 berdasarkan pertumbuhan linear adalah...",
     "pilihan": ["1150 orang", "1050 orang", "1000 orang", "950 orang", "1500 orang"],
     "jawaban": "D",
-    "pembahasan": " Analisis Gradien:\n1. **Data:** (1980, 600) dan (2000, 800).\n2. **Gradien ($m$):** $\\frac{800 - 600}{2000 - 1980} = \\frac{200}{20} = 10$ orang/tahun.\n3. **Prediksi 2015:**\n   - Selisih tahun dari 2000: $2015 - 2000 = 15$ tahun.\n   - Tambahan: $15 \\times 10 = 150$ orang.\n   - Total: $800 + 150 = \\mathbf{950\\text{ orang}}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Data**\n(1980, 600) dan (2000, 800)\n\n**2. Gradien (m)**\n$m = \\frac{800 - 600}{2000 - 1980}$\n$m = \\frac{200}{20} = 10\\ \\text{orang/tahun}$\n\n**3. Prediksi 2015**\nSelisih tahun dari 2000: $2015 - 2000 = 15$ tahun\nTambahan: $15 \\times 10 = 150$ orang\nTotal: $800 + 150 = 950\\ \\text{orang}$\n\n**Kesimpulan:**\nPerkiraan jumlah tenaga kerja laki-laki pada 2015 adalah 950 orang (Pilihan D)."
   },
   {
     "id": 19,
@@ -280,7 +235,7 @@
     "pertanyaan": "Password Eva (3 bilangan, masing-masing 2 digit) memenuhi TEPAT SATU dari: Genap, Kelipatan 3, atau Bulan Lahir.",
     "pilihan": ["262710", "112627", "262410", "262510", "252711"],
     "jawaban": "B",
-    "pembahasan": " Uji Pilihan (B) 11-26-27:\n- **11:** Bulan lahir (Jan-Des). Bukan genap, bukan kelipatan 3. (**Lolos**).\n- **26:** Genap. Bukan kelipatan 3, bukan bulan lahir. (**Lolos**).\n- **27:** Kelipatan 3. Bukan genap, bukan bulan lahir. (**Lolos**).\n\n*Pilihan lain gagal karena satu angka memenuhi dua kondisi sekaligus (misal: 10 adalah genap sekaligus bulan lahir).*"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**Uji Pilihan (B) 11-26-27:**\n- 11: Bulan lahir (Jan–Des). Bukan genap, bukan kelipatan 3 → **Lolos**\n- 26: Genap. Bukan kelipatan 3, bukan bulan lahir → **Lolos**\n- 27: Kelipatan 3. Bukan genap, bukan bulan lahir → **Lolos**\n\nPilihan lain gagal karena satu angka memenuhi dua kondisi sekaligus (misal: 10 adalah genap sekaligus bulan lahir).\n\n**Kesimpulan:**\nPassword yang memenuhi adalah 112627 (Pilihan B)."
   },
   {
     "id": 20,
@@ -288,6 +243,6 @@
     "pertanyaan": "Beda waktu perjalanan jika Seth berangkat pukul 07.00 (Normal) dan 07.15 (Macet sebagian) adalah...",
     "pilihan": ["55 menit", "12 menit", "28 menit", "7 menit", "42 menit"],
     "jawaban": "C",
-    "pembahasan": " Perhitungan Waktu:\n\n**1. Kondisi Normal (07.00):**\n- T1: $5/30 \\times 60 = 10$ mnt\n- T2: $12/70 \\times 60 = 10,3$ mnt\n- T3: $3/35 \\times 60 = 5,1$ mnt\n- **Total: 25,4 menit.**\n\n**2. Kondisi Macet (07.15):**\n- T1: $5/25 \\times 60 = 12$ mnt\n- T2: $12/20 \\times 60 = 36$ mnt\n- T3: $3/35 \\times 60 = 5,1$ mnt (Normal)\n- **Total: 53,1 menit.**\n\n**Selisih:** $53,1 - 25,4 = 27,7 \\approx \\mathbf{28\\text{ menit}}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Kondisi Normal (07.00)**\n- T1: $5/30 \\times 60 = 10$ menit\n- T2: $12/70 \\times 60 = 10{,}3$ menit\n- T3: $3/35 \\times 60 = 5{,}1$ menit\n- Total: $25{,}4$ menit\n\n**2. Kondisi Macet (07.15)**\n- T1: $5/25 \\times 60 = 12$ menit\n- T2: $12/20 \\times 60 = 36$ menit\n- T3: $3/35 \\times 60 = 5{,}1$ menit (Normal)\n- Total: $53{,}1$ menit\n\n**3. Selisih**\n$53{,}1 - 25{,}4 = 27{,}7 \\approx 28$ menit\n\n**Kesimpulan:**\nBeda waktu perjalanan adalah 28 menit (Pilihan C)."
   }
 ]
