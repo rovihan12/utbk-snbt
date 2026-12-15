@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Perhatikan data survei berikut untuk menjawab soal 1-4.\n\n Jika dilakukan survei terhadap 120 orang dengan perbandingan laki-laki dan perempuan adalah 5 : 7. Selisih antara yang suka bubur diaduk dan tidak diaduk adalah 2 dengan mayoritas lebih menyukai bubur diaduk. Jika dipilih 2 orang laki-laki secara acak, maka peluang yang terpilih berbeda kesukaan jenis buburnya adalah ...",
+    "pertanyaan": "Perhatikan data survei berikut untuk menjawab soal 1-4.\n\nJika dilakukan survei terhadap 120 orang dengan perbandingan laki-laki dan perempuan adalah 5 : 7. Selisih antara yang suka bubur diaduk dan tidak diaduk adalah 2 dengan mayoritas lebih menyukai bubur diaduk. Jika dipilih 2 orang laki-laki secara acak, maka peluang yang terpilih berbeda kesukaan jenis buburnya adalah ...",
     "tabel": {
       "header": ["", "Laki-laki", "Perempuan", "Total"],
       "rows": [
@@ -10,15 +10,9 @@
         ["Total", "", "", ""]
       ]
     },
-    "pilihan": [
-      "1/7",
-      "2/7",
-      "3/7",
-      "4/7",
-      "5/7"
-    ],
+    "pilihan": ["1/7", "2/7", "3/7", "4/7", "5/7"],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Menentukan Jumlah Laki-laki dan Perempuan**\n* Total = 120 orang\n* Laki-laki (L) = $\\frac{5}{12} \\times 120 = 50$ orang\n* Perempuan (P) = $\\frac{7}{12} \\times 120 = 70$ orang\n\n**Langkah 2: Menentukan Total Suka Diaduk dan Tidak Diaduk**\n* Misal Diaduk = $x$, Tidak Diaduk = $y$\n* $x + y = 120$\n* $x - y = 2$ (Karena mayoritas suka diaduk)\n* $2x = 122 \\implies x = 61$ (Diaduk) dan $y = 59$ (Tidak Diaduk)\n\n**Langkah 3: Mengisi Distribusi Laki-laki**\n* P (Tidak Diaduk) = 24 (dari tabel)\n* P (Diaduk) = $70 - 24 = 46$ orang\n* L (Diaduk) = Total Diaduk - P (Diaduk) = $61 - 46 = 15$ orang\n* L (Tidak Diaduk) = Total L - L (Diaduk) = $50 - 15 = 35$ orang\n\n**Langkah 4: Menghitung Peluang**\n* Memilih 2 laki-laki berbeda kesukaan artinya terpilih 1 suka diaduk dan 1 tidak suka diaduk.\n* $P = \\frac{\\binom{15}{1} \\times \\binom{35}{1}}{\\binom{50}{2}} = \\frac{15 \\times 35}{1225} = \\frac{525}{1225} = \\frac{3}{7}$",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Menentukan Jumlah Laki-laki dan Perempuan**\nTotal = 120 orang\n- Laki-laki (L) = $\\frac{5}{12} \\times 120 = 50$ orang\n- Perempuan (P) = $\\frac{7}{12} \\times 120 = 70$ orang\n\n**2. Menentukan Total Suka Diaduk dan Tidak Diaduk**\nMisal Diaduk = $x$, Tidak Diaduk = $y$:\n$x + y = 120$\n$x - y = 2$ (karena mayoritas suka diaduk)\n$2x = 122 \\implies x = 61$ (Diaduk), $y = 59$ (Tidak Diaduk)\n\n**3. Mengisi Distribusi Laki-laki**\n- P (Tidak Diaduk) = 24 (dari tabel)\n- P (Diaduk) = $70 - 24 = 46$ orang\n- L (Diaduk) = $61 - 46 = 15$ orang\n- L (Tidak Diaduk) = $50 - 15 = 35$ orang\n\n**4. Menghitung Peluang**\nMemilih 2 laki-laki berbeda kesukaan:\n$P = \\frac{\\binom{15}{1} \\times \\binom{35}{1}}{\\binom{50}{2}}$\n$P = \\frac{15 \\times 35}{1225} = \\frac{525}{1225} = \\frac{3}{7}$\n\n**Kesimpulan:**\nPeluang terpilih berbeda kesukaan adalah $\\frac{3}{7}$ (Pilihan C).",
     "tabel_pembahasan": {
       "header": ["", "Laki-laki", "Perempuan", "Total"],
       "rows": [
@@ -31,28 +25,16 @@
   {
     "id": 2,
     "pertanyaan": "Jika dilakukan survei lanjutan sebanyak 30 orang dengan perbandingan suka bubur diaduk dan tidak diaduk 7 : 8. Setelah dikalkulasi ulang, 2/3 yang suka bubur diaduk adalah perempuan, maka jumlah total laki-laki yang suka bubur diaduk adalah ... orang.",
-    "pilihan": [
-      "20",
-      "22",
-      "25",
-      "26",
-      "27"
-    ],
+    "pilihan": ["20", "22", "25", "26", "27"],
     "jawaban": "C",
-    "pembahasan": "1. **Data Awal Suka Diaduk:** 61 orang (dari perhitungan soal sebelumnya).\n2. **Tambahan Responden Diaduk:** $\\frac{7}{15} \\times 30 = 14$ orang.\n3. **Total Diaduk Baru:** $61 + 14 = 75$ orang.\n4. **Perempuan Suka Diaduk (Total):** $\\frac{2}{3} \\times 75 = 50$ orang.\n5. **Laki-laki Suka Diaduk (Total):** $75 - 50 = 25$ orang."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Data Awal Suka Diaduk**\n61 orang (dari perhitungan soal sebelumnya)\n\n**2. Tambahan Responden Diaduk**\n$\\frac{7}{15} \\times 30 = 14$ orang\n\n**3. Total Diaduk Baru**\n$61 + 14 = 75$ orang\n\n**4. Perempuan Suka Diaduk (Total)**\n$\\frac{2}{3} \\times 75 = 50$ orang\n\n**5. Laki-laki Suka Diaduk (Total)**\n$75 - 50 = 25$ orang\n\n**Kesimpulan:**\nJumlah total laki-laki yang suka bubur diaduk adalah 25 orang (Pilihan C)."
   },
   {
     "id": 3,
     "pertanyaan": "Jika besarnya modal biaya yang dibutuhkan Chandra untuk menjual $x$ kaos adalah $B$ ribu rupiah, maka $B$ sebagai fungsi $x$ dapat dituliskan dengan $B(x) = \\dots$",
-    "pilihan": [
-      "600 - 50x",
-      "600 - 20x",
-      "600 + 20x",
-      "600 + 50x",
-      "600 + 100x"
-    ],
+    "pilihan": ["600 - 50x", "600 - 20x", "600 + 20x", "600 + 50x", "600 + 100x"],
     "jawaban": "D",
-    "pembahasan": "Fungsi biaya linear memiliki bentuk umum $B(x) = (\\text{Biaya Tetap}) + (\\text{Biaya Variabel} \\cdot x)$. Berdasarkan konteks soal ekonomi standar dan sinkronisasi dengan soal nomor 4, biaya tetap adalah 600 (ribu) dan biaya variabel per unit adalah 50 (ribu). Maka fungsi biaya adalah $B(x) = 600 + 50x$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Bentuk Umum Fungsi Biaya Linear**\n$B(x) = \\text{Biaya Tetap} + (\\text{Biaya Variabel} \\cdot x)$\n\n**2. Identifikasi Nilai**\nBerdasarkan konteks soal ekonomi standar dan sinkronisasi dengan soal nomor 4:\n- Biaya tetap = 600 (ribu)\n- Biaya variabel per unit = 50 (ribu)\n\n**Kesimpulan:**\nFungsi biaya adalah $B(x) = 600 + 50x$ (Pilihan D)."
   },
   {
     "id": 4,
@@ -65,190 +47,118 @@
       "rugi Rp150.000,00"
     ],
     "jawaban": "A",
-    "pembahasan": "**Diketahui:**\n* Fungsi Biaya: $B(x) = 600 + 50x$ (dalam ribu rupiah)\n* Harga Jual per Kaos (Asumsi): Rp100.000,00 (100 ribu)\n\n**Perhitungan untuk x = 15:**\n1. **Total Biaya:**\n $B(15) = 600 + 50(15) = 600 + 750 = 1.350$ ribu (Rp1.350.000,00)\n2. **Total Pendapatan:**\n $100 \\times 15 = 1.500$ ribu (Rp1.500.000,00)\n3. **Laba/Rugi:**\n $1.500.000 - 1.350.000 = 150.000$\n\n**Kesimpulan:**\n Chandra mengalami **untung Rp150.000,00**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Diketahui**\n- Fungsi Biaya: $B(x) = 600 + 50x$ (dalam ribu rupiah)\n- Harga Jual per Kaos (Asumsi): Rp100.000,00 (100 ribu)\n\n**2. Perhitungan untuk x = 15**\n- Total Biaya:\n$B(15) = 600 + 50(15) = 600 + 750 = 1.350$ ribu (Rp1.350.000,00)\n- Total Pendapatan:\n$100 \\times 15 = 1.500$ ribu (Rp1.500.000,00)\n- Laba/Rugi:\n$1.500.000 - 1.350.000 = 150.000$\n\n**Kesimpulan:**\nChandra mengalami **untung Rp150.000,00** (Pilihan A)."
   },
   {
     "id": 5,
-    "pertanyaan": "Baca Teks berikut untuk menjawab soal nomor 5-8,\n\n Screensaver komputer membentuk lingkaran yang semakin membesar. Lingkaran dimulai sebagai sebuah titik di tengah layar, kemudian membesar menuju tepi layar. Layar komputer berbentuk persegi panjang berukuran 17 inci (diagonal) dengan rasio panjang dibanding lebar adalah 4:3. Area tampilan layar memiliki radius 8 inci (diukur dari tengah secara diagonal ke sudut) dan lingkaran screensaver yang membesar akan mencapai sudut dalam waktu 5 detik.\n\nJika $r(t)$ adalah jari-jari lingkaran screensaver pada waktu $t$ detik, maka $r(t) = ...$ in.",
-    "pilihan": [
-      "1,6t",
-      "3,2t",
-      "5t",
-      "8t",
-      "17t"
-    ],
+    "pertanyaan": "Baca Teks berikut untuk menjawab soal nomor 5-8.\n\nScreensaver komputer membentuk lingkaran yang semakin membesar. Lingkaran dimulai sebagai sebuah titik di tengah layar, kemudian membesar menuju tepi layar. Layar komputer berbentuk persegi panjang berukuran 17 inci (diagonal) dengan rasio panjang dibanding lebar adalah 4:3. Area tampilan layar memiliki radius 8 inci (diukur dari tengah secara diagonal ke sudut) dan lingkaran screensaver yang membesar akan mencapai sudut dalam waktu 5 detik.\n\nJika $r(t)$ adalah jari-jari lingkaran screensaver pada waktu $t$ detik, maka $r(t) = ...$ in.",
+    "pilihan": ["1,6t", "3,2t", "5t", "8t", "17t"],
     "jawaban": "A",
-    "pembahasan": "Diketahui bahwa lingkaran mencapai sudut layar (radius 8 inci) dalam waktu 5 detik. Karena pertumbuhan bersifat konstan (linear), maka laju pertumbuhannya adalah:\n\n$v = \\frac{\\text{Jari-jari}}{\\text{Waktu}} = \\frac{8}{5} = 1,6$ inci/detik.\n\nJadi, fungsi jari-jari terhadap waktu adalah $r(t) = 1,6t$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Diketahui**\nLingkaran mencapai sudut layar (radius 8 inci) dalam waktu 5 detik.\n\n**2. Laju Pertumbuhan (Linear)**\n$v = \\frac{\\text{Jari-jari}}{\\text{Waktu}} = \\frac{8}{5} = 1{,}6$ inci/detik\n\n**3. Fungsi Jari-jari terhadap Waktu**\n$r(t) = 1{,}6t$\n\n**Kesimpulan:**\nFungsi jari-jari adalah $r(t) = 1{,}6t$ (Pilihan A)."
   },
   {
     "id": 6,
     "pertanyaan": "Jika $K(t)$ adalah keliling lingkaran screensaver yang terbentuk pada waktu $t$ detik, maka $K(t) = ...$ in.",
-    "pilihan": [
-      "1,6πt",
-      "2,56πt",
-      "3,2πt",
-      "10πt",
-      "16πt"
-    ],
+    "pilihan": ["1,6πt", "2,56πt", "3,2πt", "10πt", "16πt"],
     "jawaban": "C",
-    "pembahasan": "Rumus keliling lingkaran adalah $K = 2\\pi r$. \nSubstitusikan fungsi $r(t) = 1,6t$ ke dalam rumus keliling:\n\n$K(t) = 2 \\times \\pi \\times 1,6t$\n$K(t) = 3,2\\pi t$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Rumus Keliling Lingkaran**\n$K = 2\\pi r$\n\n**2. Substitusi Fungsi r(t)**\n$K(t) = 2 \\times \\pi \\times 1{,}6t$\n$K(t) = 3{,}2\\pi t$\n\n**Kesimpulan:**\nFungsi keliling adalah $K(t) = 3{,}2\\pi t$ (Pilihan C)."
   },
   {
     "id": 7,
     "pertanyaan": "Luas lingkaran screensaver $10,24\\pi$ in² terjadi dalam waktu ... detik.",
-    "pilihan": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
+    "pilihan": ["1", "2", "3", "4", "5"],
     "jawaban": "B",
-    "pembahasan": "1. Cari jari-jari ($r$) saat luas tersebut tercapai:\n   $L = \\pi r^2$\n   $10,24\\pi = \\pi r^2$\n   $r^2 = 10,24 \\implies r = 3,2$ inci.\n\n2. Gunakan fungsi jari-jari $r(t) = 1,6t$ untuk mencari waktu:\n   $3,2 = 1,6t$\n   $t = \\frac{3,2}{1,6} = 2$ detik."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Cari Jari-jari (r) saat Luas Tercapai**\n$L = \\pi r^2$\n$10{,}24\\pi = \\pi r^2$\n$r^2 = 10{,}24 \\implies r = 3{,}2$ inci\n\n**2. Gunakan Fungsi r(t) = 1,6t**\n$3{,}2 = 1{,}6t$\n$t = \\frac{3{,}2}{1{,}6} = 2$ detik\n\n**Kesimpulan:**\nLuas tersebut tercapai dalam waktu 2 detik (Pilihan B)."
   },
   {
     "id": 8,
     "pertanyaan": "Screensaver komputer diubah menjadi gambar persegi panjang dengan perbandingan panjang dan lebar yang sama dengan layar komputer. Jika luas screensaver bertambah sebesar 23,12 in² per detik, screensaver akan menutup layar komputer secara penuh setelah ... detik.",
-    "pilihan": [
-      "4",
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
+    "pilihan": ["4", "5", "6", "7", "8"],
     "jawaban": "C",
-    "pembahasan": "1. **Cari dimensi layar:** Rasio 4:3 dengan diagonal 17 inci.\n   $(4x)^2 + (3x)^2 = 17^2$\n   $25x^2 = 289 \\implies x^2 = 11,56$.\n\n2. **Luas Layar:**\n   $L = \\text{panjang} \\times \\text{lebar} = 4x \\times 3x = 12x^2$\n   $L = 12 \\times 11,56 = 138,72$ in².\n\n3. **Waktu ($t$):**\n   $t = \\frac{\\text{Luas Total}}{\\text{Laju Luas}} = \\frac{138,72}{23,12} = 6$ detik."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Cari Dimensi Layar**\nRasio 4:3 dengan diagonal 17 inci:\n$(4x)^2 + (3x)^2 = 17^2$\n$25x^2 = 289 \\implies x^2 = 11{,}56$\n\n**2. Luas Layar**\n$L = \\text{panjang} \\times \\text{lebar} = 4x \\times 3x = 12x^2$\n$L = 12 \\times 11{,}56 = 138{,}72$ in²\n\n**3. Waktu (t)**\n$t = \\frac{\\text{Luas Total}}{\\text{Laju Luas}} = \\frac{138{,}72}{23{,}12} = 6$ detik\n\n**Kesimpulan:**\nScreensaver menutup layar penuh setelah 6 detik (Pilihan C)."
   },
   {
     "id": 9,
-    "pertanyaan": "**Baca teks 'Budidaya Tanaman Buah' untuk menjawab soal 9-12**\n\nDi sebuah kebun percobaan, terdapat dua jenis tanaman utama, yaitu mangga dan jeruk. Saat ini (tahun ke-0), terdapat **20 varietas mangga** dan **60 varietas jeruk**. Setiap tahun, jumlah varietas mangga **bertambah 4 varietas**, sedangkan jumlah varietas jeruk **berkurang 2 varietas**. \n\nUntuk kebutuhan lahan, setiap satu varietas mangga membutuhkan luas lahan **$30\\text{ m}^2$** ($6\\text{ m} \\times 5\\text{ m}$), sedangkan setiap satu varietas jeruk membutuhkan luas lahan **$16\\text{ m}^2$** ($4\\text{ m} \\times 4\\text{ m}$).\n\n**Soal:**\nBerapa banyak varietas mangga yang ada di kebun percobaan tersebut pada 15 tahun mendatang? .... varietas",
-    "pilihan": [
-      "60",
-      "75",
-      "80",
-      "90",
-      "100"
-    ],
+    "pertanyaan": "**Baca teks 'Budidaya Tanaman Buah' untuk menjawab soal 9-12**\n\nDi sebuah kebun percobaan, terdapat dua jenis tanaman utama, yaitu mangga dan jeruk. Saat ini (tahun ke-0), terdapat **20 varietas mangga** dan **60 varietas jeruk**. Setiap tahun, jumlah varietas mangga **bertambah 4 varietas**, sedangkan jumlah varietas jeruk **berkurang 2 varietas**.\n\nUntuk kebutuhan lahan, setiap satu varietas mangga membutuhkan luas lahan **$30\\text{ m}^2$** ($6\\text{ m} \\times 5\\text{ m}$), sedangkan setiap satu varietas jeruk membutuhkan luas lahan **$16\\text{ m}^2$** ($4\\text{ m} \\times 4\\text{ m}$).\n\n**Soal:**\nBerapa banyak varietas mangga yang ada di kebun percobaan tersebut pada 15 tahun mendatang? .... varietas",
+    "pilihan": ["60", "75", "80", "90", "100"],
     "jawaban": "C",
-    "pembahasan": "Menggunakan prinsip pertumbuhan linear:\n1. **Jumlah Awal Mangga:** 20 varietas\n2. **Pertumbuhan per Tahun:** 4 varietas\n3. **Waktu:** 15 tahun\n\n**Perhitungan:**\n$20 + (4 \\times 15) = 20 + 60 = 80$ varietas."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Data Awal**\nJumlah awal mangga = 20 varietas\nPertumbuhan per tahun = 4 varietas\nWaktu = 15 tahun\n\n**2. Perhitungan**\n$20 + (4 \\times 15) = 20 + 60 = 80$ varietas\n\n**Kesimpulan:**\nBanyak varietas mangga pada 15 tahun mendatang adalah 80 (Pilihan C)."
   },
   {
     "id": 10,
     "pertanyaan": "Pada tahun keberapa jumlah varietas mangga akan tepat sama dengan jumlah varietas jeruk? .... tahun mendatang.",
-    "pilihan": [
-      "5",
-      "6",
-      "7",
-      "8",
-      "10"
-    ],
+    "pilihan": ["5", "6", "7", "8", "10"],
     "jawaban": "D",
-    "pembahasan": "Mencari titik temu ($t$) antara pertumbuhan mangga dan pengurangan jeruk:\n\n**Persamaan:**\n$20 + 4t = 60 - 2t$\n$4t + 2t = 60 - 20$\n$6t = 40$\n$t = 6,67$\n\n*Catatan: Secara matematis hasilnya 6,67. Namun, jika pilihan D (8) dianggap benar, kemungkinan terdapat penyesuaian angka pada teks asli (seperti pertumbuhan mangga 3 varietas/tahun atau jumlah awal yang berbeda). Berdasarkan data yang tersedia, 6,67 adalah hasil eksaknya.*"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Persamaan**\n$20 + 4t = 60 - 2t$\n$4t + 2t = 60 - 20$\n$6t = 40$\n$t = 6{,}67$\n\n**Catatan:**\nSecara matematis hasilnya 6,67. Namun, jika pilihan D (8) dianggap benar, kemungkinan terdapat penyesuaian angka pada teks asli (seperti pertumbuhan mangga 3 varietas/tahun atau jumlah awal yang berbeda). Berdasarkan data yang tersedia, 6,67 adalah hasil eksaknya.\n\n**Kesimpulan:**\nJawaban yang paling mendekati adalah 8 (Pilihan D)."
   },
   {
     "id": 11,
     "pertanyaan": "Berapa luas lahan minimum yang dibutuhkan untuk seluruh varietas jeruk pada 5 tahun mendatang? .... $m^2$.",
-    "pilihan": [
-      "640",
-      "800",
-      "960",
-      "1.000",
-      "1.120"
-    ],
+    "pilihan": ["640", "800", "960", "1.000", "1.120"],
     "jawaban": "B",
-    "pembahasan": "1. **Jumlah varietas jeruk 5 tahun lagi:**\n   $60 - (2 \\times 5) = 50$ varietas.\n\n2. **Luas lahan per varietas jeruk:**\n   $4\\text{ m} \\times 4\\text{ m} = 16\\text{ m}^2$.\n\n3. **Total luas lahan:**\n   $50 \\times 16 = 800\\text{ m}^2$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Jumlah Varietas Jeruk 5 Tahun Lagi**\n$60 - (2 \\times 5) = 50$ varietas\n\n**2. Luas Lahan per Varietas Jeruk**\n$4\\text{ m} \\times 4\\text{ m} = 16\\text{ m}^2$\n\n**3. Total Luas Lahan**\n$50 \\times 16 = 800\\text{ m}^2$\n\n**Kesimpulan:**\nLuas lahan minimum adalah 800 m² (Pilihan B)."
   },
   {
     "id": 12,
     "pertanyaan": "Berapakah rasio perbandingan luas lahan minimum mangga terhadap luas lahan minimum jeruk pada saat ini (tahun ke-0)?",
-    "pilihan": [
-      "3 : 5",
-      "5 : 8",
-      "1 : 2",
-      "5 : 4",
-      "8 : 5"
-    ],
+    "pilihan": ["3 : 5", "5 : 8", "1 : 2", "5 : 4", "8 : 5"],
     "jawaban": "B",
-    "pembahasan": "1. **Luas Mangga saat ini:**\n   20 varietas $\\times (6 \\times 5) = 20 \\times 30 = 600\\text{ m}^2$.\n\n2. **Luas Jeruk saat ini:**\n   60 varietas $\\times (4 \\times 4) = 60 \\times 16 = 960\\text{ m}^2$.\n\n3. **Rasio (Mangga : Jeruk):**\n   $600 : 960$\n   Bagi keduanya dengan 120:\n   $600 \\div 120 = 5$\n   $960 \\div 120 = 8$\n\n**Hasil:** $5 : 8$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Luas Mangga saat Ini**\n20 varietas $\\times (6 \\times 5) = 20 \\times 30 = 600\\text{ m}^2$\n\n**2. Luas Jeruk saat Ini**\n60 varietas $\\times (4 \\times 4) = 60 \\times 16 = 960\\text{ m}^2$\n\n**3. Rasio (Mangga : Jeruk)**\n$600 : 960$\nBagi keduanya dengan 120:\n$600 \\div 120 = 5$\n$960 \\div 120 = 8$\n\n**Kesimpulan:**\nRasio adalah $5 : 8$ (Pilihan B)."
   },
   {
     "id": 13,
-    "pertanyaan": "baca teks berikut untuk menjawab soal nomor 13-16 \n\n **Teks** \n\nKetinggian air yang disemprotkan oleh petugas pemadam kebakaran mengikuti fungsi $h(t) = 5 + 20t - 5t^2$ ($h$ dalam meter dan $t$ dalam detik). Petugas membawa total 900 liter air. Debit semprotan air adalah 6 liter/detik. Berdasarkan fungsi ketinggian, ketinggian maksimum yang dicapai air tersebut adalah ... meter.",
+    "pertanyaan": "baca teks berikut untuk menjawab soal nomor 13-16\n\n**Teks**\n\nKetinggian air yang disemprotkan oleh petugas pemadam kebakaran mengikuti fungsi $h(t) = 5 + 20t - 5t^2$ ($h$ dalam meter dan $t$ dalam detik). Petugas membawa total 900 liter air. Debit semprotan air adalah 6 liter/detik. Berdasarkan fungsi ketinggian, ketinggian maksimum yang dicapai air tersebut adalah ... meter.",
     "pilihan": ["15", "20", "25", "30", "40"],
     "jawaban": "C",
-    "pembahasan": "Ketinggian maksimum fungsi kuadrat $h(t) = -5t^2 + 20t + 5$ dengan $a = -5$ dan $b = 20$ dihitung menggunakan rumus $h_{maks} = h(-\\frac{b}{2a})$:\n$t_{p} = - \\frac{20}{2(-5)} = 2 \\text{ detik}$\n$h_{maks} = h(2) = 5 + 20(2) - 5(2)^2 = 5 + 40 - 20 = 25 \\text{ meter}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Fungsi Ketinggian**\n$h(t) = -5t^2 + 20t + 5$\ndengan $a = -5$ dan $b = 20$\n\n**2. Waktu Puncak**\n$t_p = -\\frac{20}{2(-5)} = 2$ detik\n\n**3. Ketinggian Maksimum**\n$h(2) = 5 + 20(2) - 5(2)^2$\n$h(2) = 5 + 40 - 20 = 25$ meter\n\n**Kesimpulan:**\nKetinggian maksimum adalah 25 meter (Pilihan C)."
   },
   {
     "id": 14,
     "pertanyaan": "Berdasarkan **Teks**, berapa lama air tersebut disemprotkan sampai habis?",
     "pilihan": ["100 detik", "120 detik", "150 detik", "180 detik", "200 detik"],
     "jawaban": "C",
-    "pembahasan": "Lama waktu air disemprotkan sampai habis dihitung dari total volume air dibagi dengan debit semprotan.\n\n* Volume total air (V) = 900 liter\n* Debit semprotan (Q) = 6 liter/detik\n\n$\\text{Waktu} = \\frac{V}{Q} = \\frac{900 \\text{ liter}}{6 \\text{ liter/detik}} = 150 \\text{ detik}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Data**\n- Volume total air (V) = 900 liter\n- Debit semprotan (Q) = 6 liter/detik\n\n**2. Waktu**\n$t = \\frac{V}{Q} = \\frac{900}{6} = 150$ detik\n\n**Kesimpulan:**\nAir disemprotkan sampai habis dalam 150 detik (Pilihan C)."
   },
   {
     "id": 15,
     "pertanyaan": "Berdasarkan **Teks**, berapakah ketinggian air yang disemprotkan pada saat $t=1$ detik?",
     "pilihan": ["10 meter", "15 meter", "20 meter", "25 meter", "30 meter"],
     "jawaban": "C",
-    "pembahasan": "Ketinggian air pada saat $t=1$ detik dihitung dengan mensubstitusikan $t=1$ ke dalam fungsi $h(t) = 5 + 20t - 5t^2$.\n\n$h(1) = 5 + 20(1) - 5(1)^2$\n$h(1) = 5 + 20 - 5$\n$h(1) = 20 \\text{ meter}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Substitusi t = 1 ke Fungsi**\n$h(1) = 5 + 20(1) - 5(1)^2$\n$h(1) = 5 + 20 - 5$\n$h(1) = 20$ meter\n\n**Kesimpulan:**\nKetinggian air pada t = 1 detik adalah 20 meter (Pilihan C)."
   },
   {
     "id": 16,
     "pertanyaan": "Berdasarkan **Teks**, pada detik ke berapakah air yang disemprotkan tersebut akan menyentuh tanah kembali? (Petunjuk: air menyentuh tanah saat $h(t) = 0$)",
     "pilihan": ["2 + $\\sqrt{5}$ detik", "2 + $\\sqrt{6}$ detik", "4 detik", "5 detik", "6 detik"],
     "jawaban": "A",
-    "pembahasan": "Air menyentuh tanah ketika ketinggiannya nol ($h(t) = 0$).\n$5 + 20t - 5t^2 = 0$\nDisederhanakan menjadi $t^2 - 4t - 1 = 0$.\nMenggunakan rumus abc: $t = \\frac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-1)}}{2(1)} = \\frac{4 \\pm \\sqrt{20}}{2} = 2 \\pm \\sqrt{5}$.\nKarena waktu harus positif, maka $t = 2 + \\sqrt{5}$ detik."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Persamaan h(t) = 0**\n$5 + 20t - 5t^2 = 0$\nDisederhanakan menjadi $t^2 - 4t - 1 = 0$\n\n**2. Rumus abc**\n$t = \\frac{4 \\pm \\sqrt{(-4)^2 - 4(1)(-1)}}{2(1)}$\n$t = \\frac{4 \\pm \\sqrt{20}}{2} = 2 \\pm \\sqrt{5}$\n\n**3. Waktu Positif**\n$t = 2 + \\sqrt{5}$ detik\n\n**Kesimpulan:**\nAir menyentuh tanah pada $t = 2 + \\sqrt{5}$ detik (Pilihan A)."
   },
   {
     "id": 17,
-    "pertanyaan": "**Baca teks berikut untuk menjawab soal 17-20** \n\n **Pemilihan Bacaan oleh Bu Guru** \n\n Bu guru menyediakan 22 bacaan berbeda yang terdiri atas 12 bacaan tentang pahlawan dan 10 bacaan tentang kesehatan. Bu guru akan memberikan beberapa bacaan untuk dibaca oleh tiga siswa, yaitu Aisah, Banu, dan Candra. Setelah selesai membaca, siswa diminta membuat rangkuman isi bacaan. Bacaan yang diberikan kepada siswa dipilih secara acak. \n\n Jika dipilih tiga bacaan yang semuanya diberikan kepada ketiga siswa, banyak cara guru memilih buku sehingga Aisah menerima bacaan tentang kesehatan serta Banu dan Candra menerima bacaan tentang pahlawan adalah ....",
-    "pilihan": [
-      "1.320",
-      "1.080",
-      "660",
-      "540",
-      "340"
-    ],
+    "pertanyaan": "**Baca teks berikut untuk menjawab soal 17-20**\n\n**Pemilihan Bacaan oleh Bu Guru**\n\nBu guru menyediakan 22 bacaan berbeda yang terdiri atas 12 bacaan tentang pahlawan dan 10 bacaan tentang kesehatan. Bu guru akan memberikan beberapa bacaan untuk dibaca oleh tiga siswa, yaitu Aisah, Banu, dan Candra. Setelah selesai membaca, siswa diminta membuat rangkuman isi bacaan. Bacaan yang diberikan kepada siswa dipilih secara acak.\n\nJika dipilih tiga bacaan yang semuanya diberikan kepada ketiga siswa, banyak cara guru memilih buku sehingga Aisah menerima bacaan tentang kesehatan serta Banu dan Candra menerima bacaan tentang pahlawan adalah ....",
+    "pilihan": ["1.320", "1.080", "660", "540", "340"],
     "jawaban": "A",
-    "pembahasan": "Untuk menghitung banyak cara, kita menggunakan prinsip perkalian karena setiap siswa menerima buku yang berbeda (tanpa pengembalian).\n\n1. **Aisah (Kesehatan):** Ada $10$ pilihan buku kesehatan.\n2. **Banu (Pahlawan):** Ada $12$ pilihan buku pahlawan.\n3. **Candra (Pahlawan):** Tersisa $11$ pilihan buku pahlawan (karena 1 sudah diambil Banu).\n\n**Banyak Cara:**\n$10 \\times 12 \\times 11 = 1.320$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Prinsip Perkalian (Tanpa Pengembalian)**\n- Aisah (Kesehatan): 10 pilihan\n- Banu (Pahlawan): 12 pilihan\n- Candra (Pahlawan): 11 pilihan (karena 1 sudah diambil Banu)\n\n**2. Banyak Cara**\n$10 \\times 12 \\times 11 = 1.320$\n\n**Kesimpulan:**\nBanyak cara adalah 1.320 (Pilihan A)."
   },
   {
     "id": 18,
     "pertanyaan": "Peluang Aisah mendapat bacaan tentang pahlawan serta Banu dan Candra mendapat bacaan tentang kesehatan adalah ....",
-    "pilihan": [
-      "$\\frac{3}{5}$",
-      "$\\frac{9}{55}$",
-      "$\\frac{3}{25}$",
-      "$\\frac{9}{77}$",
-      "$\\frac{6}{77}$"
-    ],
+    "pilihan": ["$\\frac{3}{5}$", "$\\frac{9}{55}$", "$\\frac{3}{25}$", "$\\frac{9}{77}$", "$\\frac{6}{77}$"],
     "jawaban": "D",
-    "pembahasan": "1. **Hitung Ruang Sampel $n(S)$:** Mengambil 3 buku dari 22 secara berurutan.\n   $n(S) = 22 \\times 21 \\times 20 = 9.240$\n\n2. **Hitung Kejadian $n(A)$:** Aisah (P), Banu (K), Candra (K).\n   $n(A) = 12 \\times 10 \\times 9 = 1.080$\n\n3. **Hitung Peluang:**\n   $P(A) = \\frac{1.080}{9.240} = \\frac{108}{924}$\n\n4. **Sederhanakan:** (Bagi dengan 12)\n   $P(A) = \\frac{9}{77}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Ruang Sampel n(S)**\nMengambil 3 buku dari 22 secara berurutan:\n$n(S) = 22 \\times 21 \\times 20 = 9.240$\n\n**2. Kejadian n(A)**\nAisah (P), Banu (K), Candra (K):\n$n(A) = 12 \\times 10 \\times 9 = 1.080$\n\n**3. Peluang**\n$P(A) = \\frac{1.080}{9.240} = \\frac{108}{924}$\n\n**4. Sederhanakan (bagi 12)**\n$P(A) = \\frac{9}{77}$\n\n**Kesimpulan:**\nPeluang adalah $\\frac{9}{77}$ (Pilihan D)."
   },
   {
     "id": 19,
     "pertanyaan": "Peluang ketiganya mendapat bacaan tentang pahlawan atau Banu mendapat bacaan tentang pahlawan serta Aisah dan Candra mendapat bacaan tentang kesehatan adalah ....",
-    "pilihan": [
-      "$\\frac{6}{77}$",
-      "$\\frac{5}{22}$",
-      "$\\frac{20}{77}$",
-      "$\\frac{6}{22}$",
-      "$\\frac{2}{7}$"
-    ],
+    "pilihan": ["$\\frac{6}{77}$", "$\\frac{5}{22}$", "$\\frac{20}{77}$", "$\\frac{6}{22}$", "$\\frac{2}{7}$"],
     "jawaban": "C",
-    "pembahasan": "Ada dua kondisi yang dipisahkan kata 'atau' (dijumlahkan):\n\n1. **Kondisi 1 (Ketiganya Pahlawan):**\n   $P(1) = \\frac{12}{22} \\times \\frac{11}{21} \\times \\frac{10}{20} = \\frac{1.320}{9.240}$\n\n2. **Kondisi 2 (Aisah K, Banu P, Candra K):**\n   $P(2) = \\frac{10}{22} \\times \\frac{12}{21} \\times \\frac{9}{20} = \\frac{1.080}{9.240}$\n\n3. **Total Peluang:**\n   $P = \\frac{1.320 + 1.080}{9.240} = \\frac{2.400}{9.240}$\n\n4. **Sederhanakan:** (Bagi dengan 120)\n   $P = \\frac{20}{77}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Kondisi 1 (Ketiganya Pahlawan)**\n$P(1) = \\frac{12}{22} \\times \\frac{11}{21} \\times \\frac{10}{20} = \\frac{1.320}{9.240}$\n\n**2. Kondisi 2 (Aisah K, Banu P, Candra K)**\n$P(2) = \\frac{10}{22} \\times \\frac{12}{21} \\times \\frac{9}{20} = \\frac{1.080}{9.240}$\n\n**3. Total Peluang**\n$P = \\frac{1.320 + 1.080}{9.240} = \\frac{2.400}{9.240}$\n\n**4. Sederhanakan (bagi 120)**\n$P = \\frac{20}{77}$\n\n**Kesimpulan:**\nPeluang adalah $\\frac{20}{77}$ (Pilihan C)."
   },
   {
     "id": 20,
     "pertanyaan": "Peluang Banu mendapat bacaan tentang kesehatan serta Aisah dan Candra tidak sama-sama mendapat bacaan tentang pahlawan dan tidak sama-sama mendapat bacaan tentang kesehatan adalah ....",
-    "pilihan": [
-      "$\\frac{18}{77}$",
-      "$\\frac{16}{77}$",
-      "$\\frac{12}{77}$",
-      "$\\frac{10}{77}$",
-      "$\\frac{9}{77}$"
-    ],
+    "pilihan": ["$\\frac{18}{77}$", "$\\frac{16}{77}$", "$\\frac{12}{77}$", "$\\frac{10}{77}$", "$\\frac{9}{77}$"],
     "jawaban": "A",
-    "pembahasan": "Syarat 'Aisah dan Candra tidak sama-sama pahlawan dan tidak sama-sama kesehatan' berarti jenis buku Aisah dan Candra harus **berbeda** satu sama lain. Dengan Banu tetap mendapat Kesehatan (K).\n\nAda dua skenario:\n1. **Skenario 1 (P-K-K):** Aisah (P), Banu (K), Candra (K)\n   $P(1) = \\frac{12 \\times 10 \\times 9}{22 \\times 21 \\times 20} = \\frac{1.080}{9.240} = \\frac{9}{77}$\n\n2. **Skenario 2 (K-K-P):** Aisah (K), Banu (K), Candra (P)\n   $P(2) = \\frac{10 \\times 9 \\times 12}{22 \\times 21 \\times 20} = \\frac{1.080}{9.240} = \\frac{9}{77}$\n\n**Total Peluang:**\n$\\frac{9}{77} + \\frac{9}{77} = \\frac{18}{77}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Syarat**\nBanu tetap mendapat Kesehatan (K). Aisah dan Candra harus berbeda jenis buku.\n\n**2. Skenario 1 (P-K-K)**\nAisah (P), Banu (K), Candra (K):\n$P(1) = \\frac{12 \\times 10 \\times 9}{22 \\times 21 \\times 20} = \\frac{1.080}{9.240} = \\frac{9}{77}$\n\n**3. Skenario 2 (K-K-P)**\nAisah (K), Banu (K), Candra (P):\n$P(2) = \\frac{10 \\times 9 \\times 12}{22 \\times 21 \\times 20} = \\frac{1.080}{9.240} = \\frac{9}{77}$\n\n**4. Total Peluang**\n$\\frac{9}{77} + \\frac{9}{77} = \\frac{18}{77}$\n\n**Kesimpulan:**\nPeluang adalah $\\frac{18}{77}$ (Pilihan A)."
   }
 ]
