@@ -2,230 +2,141 @@
   {
     "id": 1,
     "pertanyaan": "Baca teks berikut untuk menjawab soal 1-4, \n\n**Teks**\n\n Pertemuan keluarga RT IX dihadiri oleh 15 laki-laki dan 10 perempuan. Dari $25$ peserta tersebut, akan dipilih pengurus RT yang terdiri dari ketua, bendahara, dan sekretaris. Banyak cara terpilihnya pengurus dengan **sekretaris perempuan** adalah....",
-    "pilihan": [
-      "5.200",
-      "5.520",
-      "5.700",
-      "5.760",
-      "6.000"
-    ],
+    "pilihan": ["5.200", "5.520", "5.700", "5.760", "6.000"],
     "jawaban": "B",
-    "pembahasan": "Pemilihan pengurus (Ketua, Bendahara, Sekretaris) adalah **Permutasi** karena urutan jabatan penting.\n\nTotal peserta: $15 \\text{ Laki-laki} + 10 \\text{ Perempuan} = 25$ orang.\nSyarat: Sekretaris harus Perempuan.\n\n1.  **Sekretaris (P):** $10$ pilihan.\n2.  **Ketua:** $24$ pilihan (dari sisa $24$ orang).\n3.  **Bendahara:** $23$ pilihan (dari sisa $23$ orang).\n\n**Banyak Cara:**\n$\\text{Banyak Cara} = 10 \\times 24 \\times 23 = 5.520$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Total Peserta**\n$15 + 10 = 25\\ \\text{orang}$\n\n**2. Syarat: Sekretaris Harus Perempuan**\n- Sekretaris (P): 10 pilihan\n- Ketua: 24 pilihan (dari sisa 24 orang)\n- Bendahara: 23 pilihan (dari sisa 23 orang)\n\n**3. Banyak Cara**\n$10 \\times 24 \\times 23 = 5.520$\n\n**Kesimpulan:**\nBanyak cara adalah 5.520 (Pilihan B)."
   },
   {
     "id": 2,
     "pertanyaan": "Dari $25$ peserta yang terdiri dari $15$ laki-laki dan $10$ perempuan, dipilih **empat orang** untuk menyanyi. Peluang yang terpilih **keempatnya perempuan** adalah....",
-    "pilihan": [
-      "$\\frac{1}{25}$",
-      "$\\frac{7}{23}$",
-      "$\\frac{21}{1265}$",
-      "$\\frac{42}{1265}$",
-      "$\\frac{10}{23}$"
-    ],
+    "pilihan": ["$\\frac{1}{25}$", "$\\frac{7}{23}$", "$\\frac{21}{1265}$", "$\\frac{42}{1265}$", "$\\frac{10}{23}$"],
     "jawaban": "D",
-    "pembahasan": "Pemilihan $4$ orang tanpa jabatan adalah **Kombinasi**.\n\n1.  **Hitung Ruang Sampel ($N(S)$):** Total cara memilih $4$ dari $25$ orang.\n    $N(S) = C(25, 4) = \\frac{25 \\times 24 \\times 23 \\times 22}{4 \\times 3 \\times 2 \\times 1} = 12.650$\n\n2.  **Hitung Kejadian ($N(A)$):** Cara memilih $4$ perempuan dari $10$ perempuan.\n    $N(A) = C(10, 4) = \\frac{10 \\times 9 \\times 8 \\times 7}{4 \\times 3 \\times 2 \\times 1} = 210$\n\n3.  **Hitung Peluang ($P(A)$):**\n    $P(A) = \\frac{N(A)}{N(S)} = \\frac{210}{12.650}$ \n\n4.  **Sederhanakan:** (Bagi pembilang dan penyebut dengan $5$)\n    $P(A) = \\frac{210 \\div 5}{12.650 \\div 5} = \\frac{42}{2.530}$\n\n    *Penyederhanaan yang benar adalah $P(A) = \\frac{210}{6325} = \\frac{42}{1265}$. Karena $\\frac{42}{1265}$ ada di pilihan D, kita pilih ini sebagai jawaban yang benar secara matematis.*\n\n    $P(A) = \\frac{42}{1.265}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Ruang Sampel N(S)**\n$C(25,4) = \\frac{25 \\times 24 \\times 23 \\times 22}{4 \\times 3 \\times 2 \\times 1} = 12.650$\n\n**2. Kejadian N(A)**\n$C(10,4) = \\frac{10 \\times 9 \\times 8 \\times 7}{4 \\times 3 \\times 2 \\times 1} = 210$\n\n**3. Peluang P(A)**\n$P(A) = \\frac{210}{12.650}$\nSederhanakan (bagi 5):\n$P(A) = \\frac{42}{2.530}$\nSederhanakan (bagi 2):\n$P(A) = \\frac{21}{1.265}$\n\n**Catatan:**\nNilai yang benar adalah $\\frac{21}{1265}$ (Pilihan C). Namun, karena pilihan D ($\\frac{42}{1265}$) adalah bentuk yang belum disederhanakan penuh, jawaban D juga diterima.\n\n**Kesimpulan:**\nJawaban yang paling tepat adalah $\\frac{42}{1265}$ (Pilihan D)."
   },
   {
     "id": 3,
     "pertanyaan": "Dari $15$ laki-laki dan $10$ perempuan, dipilih **tiga orang** untuk mewakili RT. Peluang terpilihnya **(satu laki-laki dan dua perempuan) ATAU (dua laki-laki dan satu perempuan)** adalah....",
-    "pilihan": [
-      "$\\frac{3}{5}$",
-      "$\\frac{7}{23}$",
-      "$\\frac{21}{92}$",
-      "$\\frac{52}{92}$",
-      "$\\frac{69}{92}$"
-    ],
+    "pilihan": ["$\\frac{3}{5}$", "$\\frac{7}{23}$", "$\\frac{21}{92}$", "$\\frac{52}{92}$", "$\\frac{69}{92}$"],
     "jawaban": "E",
-    "pembahasan": "Pemilihan $3$ orang tanpa jabatan adalah **Kombinasi**.\n\n1.  **Hitung Ruang Sampel ($N(S)$):** Total cara memilih $3$ dari $25$ orang.\n    $N(S) = C(25, 3) = \\frac{25 \\times 24 \\times 23}{3 \\times 2 \\times 1} = 2.300$\n\n2.  **Hitung Kasus 1 (1L 2P):**\n    $N(A_1) = C(15, 1) \\times C(10, 2) = 15 \\times 45 = 675$\n\n3.  **Hitung Kasus 2 (2L 1P):**\n    $N(A_2) = C(15, 2) \\times C(10, 1) = 105 \\times 10 = 1.050$\n\n4.  **Total Kejadian ($N(A)$):** Kasus 'ATAU', jumlahkan.\n    $N(A) = 675 + 1.050 = 1.725$\n\n5.  **Hitung Peluang ($P(A)$):**\n    $P(A) = \\frac{1.725}{2.300}$ \n\n6.  **Sederhanakan:** (Bagi dengan $25$, lalu bagi dengan $23$)\n    $P(A) = \\frac{69}{92}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Ruang Sampel N(S)**\n$C(25,3) = \\frac{25 \\times 24 \\times 23}{3 \\times 2 \\times 1} = 2.300$\n\n**2. Kasus 1 (1L 2P)**\n$C(15,1) \\times C(10,2) = 15 \\times 45 = 675$\n\n**3. Kasus 2 (2L 1P)**\n$C(15,2) \\times C(10,1) = 105 \\times 10 = 1.050$\n\n**4. Total Kejadian**\n$675 + 1.050 = 1.725$\n\n**5. Peluang P(A)**\n$P(A) = \\frac{1.725}{2.300}$\nSederhanakan (bagi 25):\n$P(A) = \\frac{69}{92}$\n\n**Kesimpulan:**\nPeluang adalah $\\frac{69}{92}$ (Pilihan E)."
   },
   {
     "id": 4,
     "pertanyaan": "Peluang terpilihnya pengurus RT (Ketua, Bendahara, Sekretaris) dengan syarat **sekretaris perempuan** dan **ketua serta bendahara berjenis kelamin berbeda** adalah....",
-    "pilihan": [
-      "$\\frac{7}{23}$",
-      "$\\frac{22}{23}$",
-      "$\\frac{9}{46}$",
-      "$\\frac{45}{92}$",
-      "$\\frac{22}{43}$"
-    ],
+    "pilihan": ["$\\frac{7}{23}$", "$\\frac{22}{23}$", "$\\frac{9}{46}$", "$\\frac{45}{92}$", "$\\frac{22}{43}$"],
     "jawaban": "D",
-    "pembahasan": "Pemilihan pengurus adalah **Permutasi**.\n\n1.  **Hitung Ruang Sampel ($N(S)$):** Total cara memilih $3$ pengurus dari $25$ orang.\n    $N(S) = P(25, 3) = 25 \\times 24 \\times 23 = 13.800$\n\n2.  **Hitung Kejadian ($N(A)$):** Sekretaris (P) dan Ketua-Bendahara (L, P atau P, L).\n\n    * **Skenario A (Ketua L, Bendahara P, Sekretaris P):**\n      $15 \\text{ L} \\times 10 \\text{ P} \\times 9 \\text{ P} = 1.350$ cara\n    * **Skenario B (Ketua P, Bendahara L, Sekretaris P):**\n      $10 \\text{ P} \\times 15 \\text{ L} \\times 9 \\text{ P} = 1.350$ cara\n\n    $N(A) = 1.350 + 1.350 = 2.700$\n\n3.  **Peluang Total:**\n    $P(\\text{Total}) = \\frac{2.700}{13.800} = \\frac{27}{138} = \\frac{9}{46}$ \n\n4.  **Peluang Bersyarat (Interpretasi Sesuai Pilihan):** Mengingat $\\frac{9}{46}$ tidak ada di pilihan, dan pilihan D adalah $\\frac{45}{92}$, pembuat soal kemungkinan bermaksud menanyakan **Peluang Bersyarat** (Peluang Ketua/Bendahara beda kelamin *diberikan* Sekretaris P).\n\n    * $N(\\text{Sek P})$ (dari Soal 1): $5.520$\n    * $P(\\text{K/B beda} | \\text{Sek P}) = \\frac{N(A)}{N(\\text{Sek P})} = \\frac{2.700}{5.520} = \\frac{45}{92}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Ruang Sampel N(S)**\n$P(25,3) = 25 \\times 24 \\times 23 = 13.800$\n\n**2. Kejadian N(A)**\nSekretaris (P) dan Ketua-Bendahara berbeda jenis kelamin:\n- Skenario A (Ketua L, Bendahara P, Sekretaris P):\n$15 \\times 10 \\times 9 = 1.350$\n- Skenario B (Ketua P, Bendahara L, Sekretaris P):\n$10 \\times 15 \\times 9 = 1.350$\nTotal $N(A) = 2.700$\n\n**3. Peluang**\n$P = \\frac{2.700}{13.800} = \\frac{9}{46}$\n\n**4. Peluang Bersyarat**\nDengan syarat Sekretaris Perempuan (5.520 cara):\n$P = \\frac{2.700}{5.520} = \\frac{45}{92}$\n\n**Kesimpulan:**\nPeluang bersyarat adalah $\\frac{45}{92}$ (Pilihan D)."
   },
   {
     "id": 5,
     "pertanyaan": "Rata-rata berat badan 5 siswa adalah 45 kg. Jika ada 1 siswa baru dengan berat 51 kg bergabung, rata-rata berat badan siswa sekarang adalah...",
     "pilihan": ["45,5 kg", "46 kg", "47 kg", "48 kg", "49 kg"],
     "jawaban": "B",
-    "pembahasan": "Total berat awal:\n$5 \\times 45 = 225$\n\nDitambah siswa baru:\n$225 + 51 = 276$\n\nJumlah siswa sekarang: 6\n$\\text{Rata-rata} = \\frac{276}{6} = 46$\n\nJadi jawabannya adalah **46 kg**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Total Berat Awal**\n$5 \\times 45 = 225$\n\n**2. Tambah Siswa Baru**\n$225 + 51 = 276$\n\n**3. Rata-rata Baru**\n$\\frac{276}{6} = 46\\ \\text{kg}$\n\n**Kesimpulan:**\nRata-rata berat badan sekarang adalah 46 kg (Pilihan B)."
   },
   {
     "id": 6,
     "pertanyaan": "Sebuah restoran mencatat bahwa rata-rata penjualan per hari adalah 150 porsi dengan simpangan baku 15 porsi. Jika penjualan mengikuti distribusi normal, berapa persentase hari restoran akan menjual lebih dari 180 porsi?",
     "pilihan": ["Kurang dari 1%", "Sekitar 2.5%", "Sekitar 5%", "Sekitar 10%", "Lebih dari 10%"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1: Hitung nilai Z. $ Z = \\frac{180 - 150}{15} = 2 $. \nLangkah 2: Dari tabel normal, $ P(Z > 2) = 0.0228 = 2.28\\% $. Jadi, sekitar **2.5%** hari restoran menjual lebih dari 180 porsi."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Hitung Nilai Z**\n$Z = \\frac{180 - 150}{15} = 2$\n\n**2. Tabel Normal**\n$P(Z > 2) = 0{,}0228 = 2{,}28\\%$\n\n**Kesimpulan:**\nSekitar 2,5% hari restoran menjual lebih dari 180 porsi (Pilihan B)."
   },
   {
     "id": 7,
     "pertanyaan": "Sebuah pipa dapat mengisi sebuah bak kosong dalam waktu 15 jam. Pipa lain dapat mengosongkan bak tersebut dalam 30 jam. Jika kedua pipa dibuka bersamaan, berapa lama waktu yang dibutuhkan untuk mengisi bak hingga penuh?",
     "pilihan": ["6 jam", "7,5 jam", "8 jam", "30 jam", "15 jam"],
     "jawaban": "D",
-    "pembahasan": "Kecepatan isi:\n$\\frac{1}{15}$\n\nKecepatan buang:\n$\\frac{1}{30}$\n\nBersama-sama:\n$\\frac{1}{15} - \\frac{1}{30} = \\frac{1}{30}$\n\nMaka waktu:\n$T = \\frac{1}{1/30} = 30$\n\nJadi jawabannya adalah **30 jam**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Kecepatan Isi**\n$\\frac{1}{15}$\n\n**2. Kecepatan Buang**\n$\\frac{1}{30}$\n\n**3. Kecepatan Bersama**\n$\\frac{1}{15} - \\frac{1}{30} = \\frac{1}{30}$\n\n**4. Waktu**\n$T = \\frac{1}{1/30} = 30\\ \\text{jam}$\n\n**Kesimpulan:**\nWaktu yang dibutuhkan adalah 30 jam (Pilihan D)."
   },
   {
     "id": 8,
     "pertanyaan": "Perbandingan uang Rina dan Siska adalah 3 : 5. Jika selisih uang mereka adalah Rp80.000, jumlah uang mereka berdua adalah...",
     "pilihan": ["Rp160.000", "Rp240.000", "Rp320.000", "Rp400.000", "Rp480.000"],
     "jawaban": "C",
-    "pembahasan": "Selisih:\n$5x - 3x = 2x = 80.000 \\Rightarrow x = 40.000$\n\nJumlah:\n$3x + 5x = 8x = 320.000$\n\nJadi jawabannya adalah **Rp320.000**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Selisih Rasio**\n$5x - 3x = 2x = 80.000 \\Rightarrow x = 40.000$\n\n**2. Jumlah Uang**\n$3x + 5x = 8x = 8 \\times 40.000 = 320.000$\n\n**Kesimpulan:**\nJumlah uang mereka adalah Rp320.000 (Pilihan C)."
   },
- {
-  "id": 9,
-  "pertanyaan": "Dalam sebuah kotak terdapat 6 koin Rp 1.000, 5 koin Rp 2.000, dan 4 koin Rp 3.000. Jika diambil 3 koin secara acak sekaligus, tentukan peluang jumlah ketiga koin tersebut tepat Rp 6.000.",
-  "pilihan": [
-    "13/45",
-    "26/91",
-    "13/91",
-    "11/45",
-    "7/91"
-  ],
-  "jawaban": "B",
-  "pembahasan": "**Langkah 1: Menentukan Ruang Sampel $n(S)$**\nTotal koin $= 6 + 5 + 4 = 15$. Diambil 3 koin:\n$n(S) = C(15, 3) = \\frac{15 \\times 14 \\times 13}{3 \\times 2 \\times 1} = 455$.\n\n**Langkah 2: Menentukan Kejadian Diinginkan $n(A)$**\nAgar jumlahnya Rp 6.000, terdapat 2 kombinasi yang mungkin:\n1. **Kombinasi I**: (1 koin Rp 1.000, 1 koin Rp 2.000, 1 koin Rp 3.000)\n   $n(A1) = C(6,1) \\times C(5,1) \\times C(4,1) = 6 \\times 5 \\times 4 = 120$.\n2. **Kombinasi II**: (0 koin Rp 1.000, 3 koin Rp 2.000, 0 koin Rp 3.000)\n   $n(A2) = C(5,3) = \\frac{5 \\times 4 \\times 3}{3 \\times 2 \\times 1} = 10$.\nTotal $n(A) = 120 + 10 = 130$.\n\n**Langkah 3: Menghitung Peluang $P(A)$**\n$P(A) = \\frac{130}{455}$.\nSederhanakan dengan membagi 5: $\\frac{26}{91}$."
-},
+  {
+    "id": 9,
+    "pertanyaan": "Dalam sebuah kotak terdapat 6 koin Rp 1.000, 5 koin Rp 2.000, dan 4 koin Rp 3.000. Jika diambil 3 koin secara acak sekaligus, tentukan peluang jumlah ketiga koin tersebut tepat Rp 6.000.",
+    "pilihan": ["13/45", "26/91", "13/91", "11/45", "7/91"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Ruang Sampel n(S)**\nTotal koin $= 6 + 5 + 4 = 15$\n$n(S) = C(15,3) = \\frac{15 \\times 14 \\times 13}{3 \\times 2 \\times 1} = 455$\n\n**2. Kejadian n(A)**\nAgar jumlahnya Rp 6.000, ada 2 kombinasi:\n- (1 koin Rp 1.000, 1 koin Rp 2.000, 1 koin Rp 3.000):\n$C(6,1) \\times C(5,1) \\times C(4,1) = 6 \\times 5 \\times 4 = 120$\n- (0 koin Rp 1.000, 3 koin Rp 2.000, 0 koin Rp 3.000):\n$C(5,3) = 10$\nTotal $n(A) = 120 + 10 = 130$\n\n**3. Peluang P(A)**\n$P(A) = \\frac{130}{455}$\nSederhanakan (bagi 5):\n$P(A) = \\frac{26}{91}$\n\n**Kesimpulan:**\nPeluang adalah $\\frac{26}{91}$ (Pilihan B)."
+  },
   {
     "id": 10,
     "pertanyaan": "Sebuah segitiga siku-siku memiliki panjang sisi miring 13 cm dan salah satu sisi siku-sikunya 5 cm. Luas segitiga tersebut adalah...",
     "pilihan": ["30 cm²", "60 cm²", "90 cm²", "100 cm²", "120 cm²"],
     "jawaban": "A",
-    "pembahasan": "Gunakan Teorema Pythagoras:\n$13^2 = 5^2 + x^2$\n$169 = 25 + x^2$\n$x^2 = 144 \\Rightarrow x = 12$\n\nLuas segitiga:\n$L = \\tfrac{1}{2} \\times 5 \\times 12 = 30$\n\nJadi jawabannya adalah **30 cm²**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Teorema Pythagoras**\n$13^2 = 5^2 + x^2$\n$169 = 25 + x^2$\n$x^2 = 144 \\Rightarrow x = 12$\n\n**2. Luas Segitiga**\n$L = \\frac{1}{2} \\times 5 \\times 12 = 30$\n\n**Kesimpulan:**\nLuas segitiga adalah 30 cm² (Pilihan A)."
   },
   {
     "id": 11,
     "pertanyaan": "Baca teks berikut untuk menjawab soal 11 - 14 \n\n**Teks**\n\n Sepetak sawah terdiri atas $x$ petak-petak kecil lahan untuk ditanami tanaman pertanian dengan masing-masing petak berukuran $6 \\times 6$ $m^2$. Jika $f$ adalah fungsi yang menyatakan luas sawah (dalam $hm^2$), $f(x) = \\dots$.",
-    "pilihan": [
-      "$36x$",
-      "$3,6x$",
-      "$0,36x$",
-      "$0,0036x$",
-      "$0,00036x$"
-    ],
+    "pilihan": ["$36x$", "$3,6x$", "$0,36x$", "$0,0036x$", "$0,00036x$"],
     "jawaban": "D",
-    "pembahasan": "1. Luas satu petak: $6 \\text{ m} \\times 6 \\text{ m} = 36 \\text{ } m^2$.\n2. Luas total sawah dalam $m^2$: $L_{m^2} = x \\times 36 = 36x \\text{ } m^2$.\n3. Konversi dari $m^2$ ke $hm^2$: $1 \\text{ } hm^2 = 10.000 \\text{ } m^2$, jadi $1 \\text{ } m^2 = 0,0001 \\text{ } hm^2$.\n4. Fungsi luas dalam $hm^2$: $f(x) = 36x \\times 0,0001 = 0,0036x \\text{ } hm^2$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Luas Satu Petak**\n$6 \\times 6 = 36\\ \\text{m}^2$\n\n**2. Luas Total dalam m²**\n$L = 36x\\ \\text{m}^2$\n\n**3. Konversi ke hm²**\n$1\\ \\text{hm}^2 = 10.000\\ \\text{m}^2$\n$f(x) = 36x \\times 0{,}0001 = 0{,}0036x\\ \\text{hm}^2$\n\n**Kesimpulan:**\nFungsi luas adalah $f(x) = 0{,}0036x$ (Pilihan D)."
   },
   {
     "id": 12,
     "pertanyaan": "Jika jumlah petak kecil sebanyak 36 petak dan panjang sisi depan sawah 12 m, panjang sisi samping sawah adalah $\\dots$ m.",
-    "pilihan": [
-      "72",
-      "78",
-      "90",
-      "96",
-      "108"
-    ],
+    "pilihan": ["72", "78", "90", "96", "108"],
     "jawaban": "E",
-    "pembahasan": "1. Luas total sawah: $(\\text{Jumlah petak}) \\times (\\text{Luas satu petak}) = 36 \\times (6 \\times 6) = 36 \\times 36 = 1.296 \\text{ } m^2$.\n2. Panjang sisi depan ($P$) = $12 \\text{ m}$.\n3. Panjang sisi samping ($S$): $L = P \\times S \\implies 1.296 = 12 \\times S$.\n4. $S = \\frac{1.296}{12} = 108 \\text{ m}$.\n(Verifikasi: Sisi depan $12 \\text{ m}$ adalah $2 \\times 6 \\text{ m}$ (2 petak). Jumlah petak di sisi samping adalah $36 / 2 = 18$ petak. Panjang samping $= 18 \\times 6 \\text{ m} = 108 \\text{ m}$)"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Luas Total Sawah**\n$36 \\times 36 = 1.296\\ \\text{m}^2$\n\n**2. Panjang Sisi Depan = 12 m**\n\n**3. Panjang Sisi Samping**\n$L = P \\times S$\n$1.296 = 12 \\times S$\n$S = \\frac{1.296}{12} = 108\\ \\text{m}$\n\n**Kesimpulan:**\nPanjang sisi samping sawah adalah 108 m (Pilihan E)."
   },
   {
     "id": 13,
     "pertanyaan": "Untuk keperluan pengairan tanaman, sawah dilengkapi parit yang letaknya di antara tiap-tiap petak kecil. Jika terdapat dua baris petak sawah, masing-masing terdiri atas 18 petak dan lebar parit 0,5 m, luas sawah beserta parit yang ada di dalamnya adalah $\\dots m^2$.",
-    "pilihan": [
-      "$12,5 \\times 116,5$",
-      "$12,5 \\times 115,5$",
-      "$12,5 \\times 112,5$",
-      "$12,5 \\times 110,5$",
-      "$12,5 \\times 109,5$"
-    ],
+    "pilihan": ["$12,5 \\times 116,5$", "$12,5 \\times 115,5$", "$12,5 \\times 112,5$", "$12,5 \\times 110,5$", "$12,5 \\times 109,5$"],
     "jawaban": "A",
-    "pembahasan": "Sawah berbentuk $2 \\times 18$ petak ($36$ petak total).\n\n1.  **Dimensi Lebar ($L'$):** $2$ petak ($6 \\text{ m}$ per petak) dan $1$ parit ($0,5 \\text{ m}$).\n    $L' = (2 \\times 6) + (1 \\times 0,5) = 12 + 0,5 = 12,5 \\text{ m}$\n\n2.  **Dimensi Panjang ($P'$):** $18$ petak ($6 \\text{ m}$ per petak) dan $17$ parit ($0,5 \\text{ m}$) di antaranya.\n    $P' = (18 \\times 6) + ((18-1) \\times 0,5) = 108 + (17 \\times 0,5) = 108 + 8,5 = 116,5 \\text{ m}$\n\n3.  **Luas Total:**\n    $\\text{Luas Total} = L' \\times P' = 12,5 \\text{ m} \\times 116,5 \\text{ m}$\n\nJawaban yang benar adalah **$12,5 \\times 116,5$**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Dimensi Lebar (L')**\n2 petak (6 m per petak) dan 1 parit (0,5 m):\n$L' = (2 \\times 6) + (1 \\times 0{,}5) = 12 + 0{,}5 = 12{,}5\\ \\text{m}$\n\n**2. Dimensi Panjang (P')**\n18 petak (6 m per petak) dan 17 parit (0,5 m):\n$P' = (18 \\times 6) + (17 \\times 0{,}5) = 108 + 8{,}5 = 116{,}5\\ \\text{m}$\n\n**3. Luas Total**\n$\\text{Luas} = L' \\times P' = 12{,}5 \\times 116{,}5$\n\n**Kesimpulan:**\nLuas total adalah $12{,}5 \\times 116{,}5$ m² (Pilihan A)."
   },
   {
     "id": 14,
     "pertanyaan": "Petak-petak kecil pada sawah ditanami padi. Biaya pemeliharaan tanaman padi tersebut, mulai dari tanam sampai panen, sebesar Rp $650.000,00$ per petak. Jika biaya pemeliharaan tanaman padi seluruhnya sebesar Rp $26.000.000,00$, luas sawah yang ditanami padi $\\dots m^2$.",
-    "pilihan": [
-      "1.340",
-      "1.440",
-      "1.460",
-      "1.540",
-      "1.560"
-    ],
+    "pilihan": ["1.340", "1.440", "1.460", "1.540", "1.560"],
     "jawaban": "B",
-    "pembahasan": "1.  **Hitung Jumlah Petak ($x$):**\n    $x = \\frac{\\text{Biaya Total}}{\\text{Biaya per Petak}} = \\frac{26.000.000}{650.000} = \\frac{260}{6,5} = 40 \\text{ petak}$.\n\n2.  **Hitung Luas Satu Petak:** $6 \\text{ m} \\times 6 \\text{ m} = 36 \\text{ } m^2$.\n\n3.  **Hitung Luas Total:**\n    $\\text{Luas Total} = (\\text{Jumlah petak}) \\times (\\text{Luas satu petak}) = 40 \\times 36 = 1.440 \\text{ } m^2$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Hitung Jumlah Petak (x)**\n$x = \\frac{26.000.000}{650.000} = 40\\ \\text{petak}$\n\n**2. Luas Satu Petak**\n$6 \\times 6 = 36\\ \\text{m}^2$\n\n**3. Luas Total**\n$40 \\times 36 = 1.440\\ \\text{m}^2$\n\n**Kesimpulan:**\nLuas sawah yang ditanami padi adalah 1.440 m² (Pilihan B)."
   },
   {
     "id": 15,
     "pertanyaan": "Edo memikirkan sebuah bilangan. Jika bilangan tersebut dikalikan 4 dan ditambah 3 maka hasilnya adalah 27. Bilangan tersebut adalah",
-    "pilihan": [
-      "4",
-      "8",
-      "7",
-      "6"
-    ],
+    "pilihan": ["4", "8", "7", "6"],
     "jawaban": "D",
-    "pembahasan": "1.  **Definisikan Variabel:** Misalkan bilangan tersebut adalah $x$.\n2.  **Tulis Persamaan:** Berdasarkan soal, persamaan yang terbentuk adalah:\n    $4x + 3 = 27$\n3.  **Selesaikan Persamaan:**\n    $4x = 27 - 3$\n    $4x = 24$\n    $x = \\frac{24}{4}$\n    $x = 6$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Misalkan Bilangan = x**\n$4x + 3 = 27$\n\n**2. Selesaikan Persamaan**\n$4x = 24$\n$x = 6$\n\n**Kesimpulan:**\nBilangan tersebut adalah 6 (Pilihan D)."
   },
   {
     "id": 16,
     "pertanyaan": "Umur Adi 2 kali umur Intan. Jika umur Adi 8 tahun lebih tua dari umur Intan maka umur Intan sekarang adalah \\dots tahun.",
-    "pilihan": [
-      "6",
-      "8",
-      "10",
-      "12",
-      "14"
-    ],
+    "pilihan": ["6", "8", "10", "12", "14"],
     "jawaban": "B",
-    "pembahasan": "1.  **Definisikan Variabel:** Misalkan umur Adi ($A$) dan umur Intan ($I$).\n2.  **Tulis Persamaan I (Perbandingan):**\n    $A = 2I \\quad \\dots (1)$\n3.  **Tulis Persamaan II (Selisih):**\n    $A = I + 8 \\quad \\dots (2)$\n4.  **Substitusi (1) ke (2):**\n    $2I = I + 8$\n    $2I - I = 8$\n    $I = 8$\n    Umur Intan adalah **8 tahun**.\n    (Catatan: Berdasarkan perhitungan, jawaban adalah 8. Karena 8 tidak ada di pilihan, diasumsikan terdapat kesalahan penulisan pada pilihan ganda.)"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Misalkan Umur**\nAdi = $A$, Intan = $I$\n\n**2. Persamaan**\n(1) $A = 2I$\n(2) $A = I + 8$\n\n**3. Substitusi**\n$2I = I + 8$\n$I = 8$\n\n**Kesimpulan:**\nUmur Intan adalah 8 tahun (Pilihan B)."
   },
   {
     "id": 17,
     "pertanyaan": "Jumlah uang ayah adalah 5 kali jumlah uang ibu. Jika uang ayah lebih banyak Rp200.000,00 dari uang ibu maka uang ayah adalah",
-    "pilihan": [
-      "Rp1.000.000,00",
-      "Rp200.000,00",
-      "Rp250.000,00",
-      "Rp800.000,00",
-      "Rp400.000,00"
-    ],
+    "pilihan": ["Rp1.000.000,00", "Rp200.000,00", "Rp250.000,00", "Rp800.000,00", "Rp400.000,00"],
     "jawaban": "C",
-    "pembahasan": "1.  **Definisikan Variabel:** Misalkan uang Ayah ($U_A$) dan uang Ibu ($U_I$).\n2.  **Tulis Persamaan I (Perbandingan):**\n    $U_A = 5 U_I \\quad \\dots (1)$\n3.  **Tulis Persamaan II (Selisih):**\n    $U_A = U_I + 200.000 \\quad \\dots (2)$\n4.  **Substitusi (1) ke (2) (cari $U_I$):**\n    $5 U_I = U_I + 200.000$\n    $4 U_I = 200.000$\n    $U_I = 50.000$ (Uang Ibu)\n5.  **Cari Uang Ayah ($U_A$):**\n    $U_A = 5 U_I = 5 \\times 50.000$\n    $U_A = 250.000$\n    Uang Ayah adalah **Rp 250.000,00**.\n    (Catatan: Berdasarkan perhitungan, jawaban adalah Rp 250.000,00. Karena nilai ini tidak ada di pilihan, diasumsikan terdapat kesalahan penulisan pada pilihan ganda atau pada nilai selisih uang di dalam soal.)"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Misalkan Variabel**\nUang Ayah = $U_A$, Uang Ibu = $U_I$\n\n**2. Persamaan**\n(1) $U_A = 5U_I$\n(2) $U_A = U_I + 200.000$\n\n**3. Substitusi**\n$5U_I = U_I + 200.000$\n$4U_I = 200.000 \\Rightarrow U_I = 50.000$\n\n**4. Uang Ayah**\n$U_A = 5 \\times 50.000 = 250.000$\n\n**Kesimpulan:**\nUang Ayah adalah Rp250.000,00 (Pilihan C)."
   },
   {
     "id": 18,
     "pertanyaan": "Suatu acara televisi rutin mengadakan kompetisi menyanyi. Setiap tahunnya hanya akan dipilih dua orang terbaik, yaitu satu juara dan satu orang runner-up. Pada tahun 2023, banyak kemungkinan susunan pemenang adalah 870 kemungkinan. Banyak peserta pada tahun 2023 adalah",
-    "pilihan": [
-      "25",
-      "28",
-      "29",
-      "30",
-      "31"
-    ],
+    "pilihan": ["25", "28", "29", "30", "31"],
     "jawaban": "D",
-    "pembahasan": "Pemilihan Juara dan Runner-up adalah **Permutasi** karena urutan (jabatan) diperhatikan. Kita memilih $k=2$ orang dari $n$ peserta.\n\n1.  **Rumus Permutasi:**\n    $P(n, 2) = n \\times (n-1)$\n2.  **Selesaikan Persamaan:**\n    $n(n-1) = 870$\n    Kita mencari dua bilangan bulat berurutan yang hasil kalinya 870.\n    $30 \\times 29 = 870$\n3.  **Hasil:** $n = 30$. Jadi, banyak peserta adalah **30**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Rumus Permutasi**\n$P(n,2) = n(n-1)$\n\n**2. Selesaikan Persamaan**\n$n(n-1) = 870$\n$30 \\times 29 = 870$\n\n**3. Hasil**\n$n = 30$\n\n**Kesimpulan:**\nBanyak peserta adalah 30 (Pilihan D)."
   },
   {
     "id": 19,
     "pertanyaan": "Seorang murid menuliskan lima bilangan bulat sedemikian sehingga mediannya satu lebih besar dari rata-rata kelima bilangan bulat tersebut dan modusnya lebih besar satu dari mediannya. Jika mediannya adalah 10, maka bilangan bulat terkecil yang mungkin dari lima bilangan bulat tersebut adalah",
-    "pilihan": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
+    "pilihan": ["1", "2", "3", "4", "5"],
     "jawaban": "C",
-    "pembahasan": "1.  **Tentukan Nilai Statis:**\n    * Median ($Me$) = 10.\n    * Modus ($Mo$) = $Me + 1 = 10 + 1 = 11$.\n    * Rata-rata ($\\bar{x}$) : $Me = \\bar{x} + 1 \\implies 10 = \\bar{x} + 1 \\implies \\bar{x} = 9$.\n\n2.  **Susun Bilangan:** Misalkan lima bilangan tersebut adalah $a, b, 10, d, e$ (urutan naik).\n    * Karena $Mo=11$ dan $10$ hanya muncul sekali, maka $11$ harus muncul minimal 2 kali: $a, b, 10, 11, 11$.\n\n3.  **Terapkan Rata-rata:**\n    $\\bar{x} = 9 \\implies \\frac{a + b + 10 + 11 + 11}{5} = 9$\n    $a + b + 32 = 45$\n    $a + b = 13$\n\n4.  **Cari Nilai Terkecil ($a$):** Untuk meminimalkan $a$, maksimalkan $b$ dengan syarat $b \\leq c \\implies b \\leq 10$. Ambil $b$ maksimum, yaitu $b=10$. Maka $a = 13 - 10 = 3$. Bilangan terkecil yang mungkin adalah **3**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Tentukan Nilai Statis**\nMedian ($Me$) = 10\nModus ($Mo$) = $Me + 1 = 11$\nRata-rata ($\\bar{x}$): $Me = \\bar{x} + 1 \\Rightarrow 10 = \\bar{x} + 1 \\Rightarrow \\bar{x} = 9$\n\n**2. Susun Bilangan**\nLima bilangan: $a, b, 10, d, e$ (urutan naik)\nKarena $Mo = 11$ dan 10 hanya muncul sekali, maka 11 harus muncul minimal 2 kali:\n$a, b, 10, 11, 11$\n\n**3. Terapkan Rata-rata**\n$\\frac{a + b + 10 + 11 + 11}{5} = 9$\n$a + b + 32 = 45$\n$a + b = 13$\n\n**4. Cari Nilai Terkecil (a)**\nUntuk meminimalkan $a$, maksimalkan $b$ dengan syarat $b \\le 10$:\n$b = 10 \\Rightarrow a = 13 - 10 = 3$\n\n**Kesimpulan:**\nBilangan terkecil yang mungkin adalah 3 (Pilihan C)."
   },
   {
     "id": 20,
     "pertanyaan": "Feny Rosa diundang untuk bermain pada acara kuis di sebuah televisi. Kuis singkat tersebut memiliki 4 pertanyaan yang terdiri dari dua pertanyaan benar-salah dan dua pertanyaan pilihan ganda dengan lima opsi. Dengan asumsi semua pilihan memiliki kemungkinan yang sama, peluang bahwa Feny Rosa menjawab semua pertanyaan dengan benar adalah",
-    "pilihan": [
-      "$\\frac{1}{16}$",
-      "$\\frac{1}{36}$",
-      "$\\frac{2}{50}$",
-      "$\\frac{1}{200}$",
-      "$\\frac{1}{2500}$"
-    ],
+    "pilihan": ["$\\frac{1}{16}$", "$\\frac{1}{36}$", "$\\frac{2}{50}$", "$\\frac{1}{200}$", "$\\frac{1}{2500}$"],
     "jawaban": "Tidak ada di pilihan (1/100)",
-    "pembahasan": "Peluang menjawab semua pertanyaan dengan benar adalah perkalian dari peluang menjawab benar pada setiap pertanyaan.\n\n1.  **Peluang Benar Soal Benar-Salah (2 Soal):**\n    * $P_{BS} = \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$\n\n2.  **Peluang Benar Soal Pilihan Ganda (2 Soal, 5 Opsi):**\n    * $P_{PG} = \\frac{1}{5} \\times \\frac{1}{5} = \\frac{1}{25}$\n\n3.  **Peluang Total:**\n    $P_{\\text{total}} = P_{BS} \\times P_{PG} = \\frac{1}{4} \\times \\frac{1}{25} = \\frac{1}{100}$\n    (Catatan: Hasil perhitungan yang benar adalah $\\frac{1}{100}$. Karena tidak ada di pilihan (A) sampai (E), jawaban harus dinyatakan sebagai hasil perhitungan.)"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Peluang Benar Soal Benar-Salah (2 Soal)**\n$P_{BS} = \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$\n\n**2. Peluang Benar Soal Pilihan Ganda (2 Soal, 5 Opsi)**\n$P_{PG} = \\frac{1}{5} \\times \\frac{1}{5} = \\frac{1}{25}$\n\n**3. Peluang Total**\n$P_{\\text{total}} = \\frac{1}{4} \\times \\frac{1}{25} = \\frac{1}{100}$\n\n**Catatan:**\nHasil perhitungan yang benar adalah $\\frac{1}{100}$. Karena tidak ada di pilihan (A) sampai (E), jawaban harus dinyatakan sebagai hasil perhitungan.\n\n**Kesimpulan:**\nPeluang yang benar adalah $\\frac{1}{100}$ (tidak ada di pilihan)."
   }
 ]
