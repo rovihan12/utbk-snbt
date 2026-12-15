@@ -2,72 +2,131 @@
   {
     "id": 1,
     "pertanyaan": "Jika semua tanaman membutuhkan air, dan kaktus adalah tanaman, maka...",
-    "pilihan": ["Kaktus tidak butuh air", "Kaktus butuh air", "Kaktus adalah hewan", "Kaktus hidup di air", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Kaktus tidak butuh air",
+      "Kaktus butuh air",
+      "Kaktus adalah hewan",
+      "Kaktus hidup di air",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "B",
-    "pembahasan": "Premis: semua tanaman butuh air.\nKaktus adalah tanaman → maka kaktus butuh air (meskipun sedikit)."
+    "pembahasan": "**Premis:**\n- Semua tanaman membutuhkan air.\n- Kaktus adalah tanaman.\n\n**Analisis:**\nKarena kaktus termasuk tanaman, dan semua tanaman membutuhkan air, maka kaktus membutuhkan air (silogisme). Meskipun kaktus tahan kekeringan, tetap membutuhkan air dalam jumlah sedikit.\n\n**Kesimpulan:**\nKaktus butuh air (Pilihan B)."
   },
   {
     "id": 2,
     "pertanyaan": "Jika semua A adalah B, dan tidak ada B yang C, maka...",
-    "pilihan": ["Semua A adalah C", "Beberapa A adalah C", "Tidak ada A yang C", "Semua C adalah A", "B dan C sama"],
+    "pilihan": [
+      "Semua A adalah C",
+      "Beberapa A adalah C",
+      "Tidak ada A yang C",
+      "Semua C adalah A",
+      "B dan C sama"
+    ],
     "jawaban": "C",
-    "pembahasan": "Jika semua A adalah B, dan tidak ada B yang C → maka A tidak termasuk C."
+    "pembahasan": "**Premis:**\n- Semua $A$ adalah $B$.\n- Tidak ada $B$ yang $C$.\n\n**Analisis:**\nKarena $A \\subseteq B$ dan $B \\cap C = \\emptyset$, maka $A \\cap C = \\emptyset$. Artinya, tidak ada anggota $A$ yang merupakan $C$.\n\n**Kesimpulan:**\nTidak ada $A$ yang $C$ (Pilihan C)."
   },
   {
     "id": 3,
     "pertanyaan": "Semua orang pintar membaca buku. Danu tidak membaca buku. Maka...",
-    "pilihan": ["Danu pintar", "Danu tidak pintar", "Danu membaca buku lain", "Danu adalah dosen", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Danu pintar",
+      "Danu tidak pintar",
+      "Danu membaca buku lain",
+      "Danu adalah dosen",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "B",
-    "pembahasan": "Premis: orang pintar membaca buku.\nDanu tidak membaca buku → maka Danu bukan orang pintar (modus tollens)."
+    "pembahasan": "**Premis:**\n- Semua orang pintar membaca buku.\n- Danu tidak membaca buku.\n\n**Analisis:**\nDengan modus tollens: jika $p \\rightarrow q$ dan $\\neg q$, maka $\\neg p$. Karena Danu tidak membaca buku, maka Danu bukan orang pintar.\n\n**Kesimpulan:**\nDanu tidak pintar (Pilihan B)."
   },
   {
     "id": 4,
     "pertanyaan": "Jika seseorang bekerja keras, maka ia sukses. Aldi sukses. Maka...",
-    "pilihan": ["Aldi bekerja keras", "Aldi tidak bekerja", "Aldi malas", "Tidak bisa disimpulkan", "Aldi gagal"],
+    "pilihan": [
+      "Aldi bekerja keras",
+      "Aldi tidak bekerja",
+      "Aldi malas",
+      "Tidak bisa disimpulkan",
+      "Aldi gagal"
+    ],
     "jawaban": "D",
-    "pembahasan": "Premis: bekerja keras → sukses.\nSukses tidak menjamin bahwa ia bekerja keras (konvers tidak valid)."
+    "pembahasan": "**Premis:**\n- Jika bekerja keras, maka sukses.\n- Aldi sukses.\n\n**Analisis:**\nPremis berbentuk $p \\rightarrow q$. Yang diketahui adalah $q$ (Aldi sukses). Dari $q$ tidak dapat disimpulkan $p$ (Aldi bekerja keras). Ini adalah kesalahan logika *afirmasi konsekuen*. Aldi bisa saja sukses karena faktor lain (keberuntungan, koneksi, bakat).\n\n**Kesimpulan:**\nTidak bisa disimpulkan (Pilihan D)."
   },
   {
     "id": 5,
     "pertanyaan": "Semua kendaraan bermotor membutuhkan bahan bakar. Sepeda motor adalah kendaraan bermotor. Maka...",
-    "pilihan": ["Sepeda motor tidak butuh bahan bakar", "Sepeda motor butuh bahan bakar", "Sepeda motor bisa jalan tanpa bensin", "Sepeda motor bukan kendaraan bermotor", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Sepeda motor tidak butuh bahan bakar",
+      "Sepeda motor butuh bahan bakar",
+      "Sepeda motor bisa jalan tanpa bensin",
+      "Sepeda motor bukan kendaraan bermotor",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "B",
-    "pembahasan": "Premis: semua kendaraan bermotor butuh bahan bakar.\nSepeda motor termasuk → maka sepeda motor butuh bahan bakar."
+    "pembahasan": "**Premis:**\n- Semua kendaraan bermotor membutuhkan bahan bakar.\n- Sepeda motor adalah kendaraan bermotor.\n\n**Analisis:**\nKarena sepeda motor termasuk kendaraan bermotor, dan semua kendaraan bermotor membutuhkan bahan bakar, maka sepeda motor membutuhkan bahan bakar (silogisme).\n\n**Kesimpulan:**\nSepeda motor butuh bahan bakar (Pilihan B)."
   },
   {
     "id": 6,
     "pertanyaan": "Semua dosen membaca jurnal. Beberapa pembaca jurnal bukan dosen. Maka...",
-    "pilihan": ["Semua pembaca jurnal adalah dosen", "Beberapa dosen bukan pembaca jurnal", "Semua dosen bukan pembaca jurnal", "Beberapa pembaca jurnal bukan dosen", "Dosen tidak membaca jurnal"],
+    "pilihan": [
+      "Semua pembaca jurnal adalah dosen",
+      "Beberapa dosen bukan pembaca jurnal",
+      "Semua dosen bukan pembaca jurnal",
+      "Beberapa pembaca jurnal bukan dosen",
+      "Dosen tidak membaca jurnal"
+    ],
     "jawaban": "D",
-    "pembahasan": "Pernyataan eksplisit: 'beberapa pembaca jurnal bukan dosen'."
+    "pembahasan": "**Premis:**\n- Semua dosen membaca jurnal.\n- Beberapa pembaca jurnal bukan dosen.\n\n**Analisis:**\nPernyataan kedua sudah secara eksplisit menyatakan bahwa ada pembaca jurnal yang bukan dosen. Ini adalah informasi yang langsung bisa disimpulkan dari premis.\n\n**Kesimpulan:**\nBeberapa pembaca jurnal bukan dosen (Pilihan D)."
   },
   {
     "id": 7,
     "pertanyaan": "Jika seseorang adalah warga negara Indonesia, maka dia memiliki KTP. Riko tidak memiliki KTP. Maka...",
-    "pilihan": ["Riko WNI", "Riko bukan WNI", "Riko kehilangan KTP", "Riko tinggal di Indonesia", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Riko WNI",
+      "Riko bukan WNI",
+      "Riko kehilangan KTP",
+      "Riko tinggal di Indonesia",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "B",
-    "pembahasan": "Premis: WNI → punya KTP\nRiko tidak punya KTP → maka Riko bukan WNI (modus tollens)."
+    "pembahasan": "**Premis:**\n- Jika WNI, maka memiliki KTP.\n- Riko tidak memiliki KTP.\n\n**Analisis:**\nDengan modus tollens: jika $p \\rightarrow q$ dan $\\neg q$, maka $\\neg p$. Karena Riko tidak memiliki KTP, maka Riko bukan WNI.\n\n**Kesimpulan:**\nRiko bukan WNI (Pilihan B)."
   },
   {
     "id": 8,
     "pertanyaan": "Semua makhluk hidup bernafas. Virus tidak bernafas. Maka...",
-    "pilihan": ["Virus adalah makhluk hidup", "Virus bukan makhluk hidup", "Virus hidup kadang-kadang", "Virus bisa bernafas", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Virus adalah makhluk hidup",
+      "Virus bukan makhluk hidup",
+      "Virus hidup kadang-kadang",
+      "Virus bisa bernafas",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "B",
-    "pembahasan": "Premis: semua makhluk hidup → bernafas\nVirus tidak bernafas → maka virus bukan makhluk hidup."
+    "pembahasan": "**Premis:**\n- Semua makhluk hidup bernafas.\n- Virus tidak bernafas.\n\n**Analisis:**\nDengan modus tollens: jika $p \\rightarrow q$ dan $\\neg q$, maka $\\neg p$. Karena virus tidak bernafas, maka virus bukan makhluk hidup.\n\n**Kesimpulan:**\nVirus bukan makhluk hidup (Pilihan B)."
   },
   {
     "id": 9,
     "pertanyaan": "Jika seseorang sedang sakit, maka suhu tubuhnya naik. Awan tidak mengalami kenaikan suhu. Maka...",
-    "pilihan": ["Awan sedang sakit", "Awan tidak sedang sakit", "Awan demam", "Tidak bisa disimpulkan", "Awan mengalami penurunan suhu"],
+    "pilihan": [
+      "Awan sedang sakit",
+      "Awan tidak sedang sakit",
+      "Awan demam",
+      "Tidak bisa disimpulkan",
+      "Awan mengalami penurunan suhu"
+    ],
     "jawaban": "B",
-    "pembahasan": "Premis: sakit → suhu naik\nSuhu tidak naik → maka tidak sedang sakit (modus tollens)."
+    "pembahasan": "**Premis:**\n- Jika sakit, maka suhu tubuh naik.\n- Awan tidak mengalami kenaikan suhu.\n\n**Analisis:**\nDengan modus tollens: jika $p \\rightarrow q$ dan $\\neg q$, maka $\\neg p$. Karena suhu Awan tidak naik, maka Awan tidak sedang sakit. (Catatan: Awan di sini adalah nama orang, bukan awan di langit.)\n\n**Kesimpulan:**\nAwan tidak sedang sakit (Pilihan B)."
   },
   {
     "id": 10,
     "pertanyaan": "Semua benda yang jatuh dipengaruhi gravitasi. Sebuah apel jatuh dari pohon. Maka...",
-    "pilihan": ["Apel tidak dipengaruhi gravitasi", "Gravitasi tidak bekerja", "Apel dipengaruhi gravitasi", "Apel jatuh karena angin", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Apel tidak dipengaruhi gravitasi",
+      "Gravitasi tidak bekerja",
+      "Apel dipengaruhi gravitasi",
+      "Apel jatuh karena angin",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "C",
-    "pembahasan": "Premis: semua benda jatuh → dipengaruhi gravitasi\nApel jatuh → maka apel dipengaruhi gravitasi."
+    "pembahasan": "**Premis:**\n- Semua benda yang jatuh dipengaruhi gravitasi.\n- Sebuah apel jatuh dari pohon.\n\n**Analisis:**\nKarena apel termasuk benda yang jatuh, dan semua benda yang jatuh dipengaruhi gravitasi, maka apel dipengaruhi gravitasi (silogisme).\n\n**Kesimpulan:**\nApel dipengaruhi gravitasi (Pilihan C)."
   }
 ]
-
