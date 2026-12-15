@@ -2,119 +2,7 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ dan $B$ adalah matriks $2 \\times 2$ sedemikian rupa sehingga $det(AB) = -1$, maka $det(B)$ adalah...",
-    "pilihan": [
-      "$-2$",
-      "$-1$",
-      "$0$",
-      "$1$",
-      "$2$"
-    ],
-    "jawaban": "B",
-    "pembahasan": "Gunakan sifat determinan perkalian matriks:\n\n$det(AB) = det(A) \\cdot det(B)$\n\n$det(A) = (2)(2) - (1)(3) = 4 - 3 = 1$\n\n$-1 = 1 \\cdot det(B)$\n\n$det(B) = -1$"
-  },
-  {
-    "id": 2,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 3 & -1 \\\\ -2 & 1 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$, maka matriks $X$ yang memenuhi $AX = B$ adalah...",
-    "pilihan": [
-      "$\\begin{pmatrix} 6 & 4 \\\\ 16 & 11 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 10 & 6 \\\\ 4 & 3 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$",
-      "$\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Cari $X = A^{-1}B$\n\n$det(A) = (3)(1) - (-1)(-2) = 3 - 2 = 1$\n\n$A^{-1} = \\begin{pmatrix} 1 & 1 \\\\ 2 & 3 \\end{pmatrix}$\n\n$X = \\begin{pmatrix} 1 & 1 \\\\ 2 & 3 \\end{pmatrix} \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$\n\n$X = \\begin{pmatrix} 2+4 & 1+3 \\\\ 4+12 & 2+9 \\end{pmatrix}$\n\n$X = \\begin{pmatrix} 6 & 4 \\\\ 16 & 11 \\end{pmatrix}$"
-  },
-  {
-    "id": 3,
-    "kategori": "Sulit",
-    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix}$. Jika $C = AB$, maka $det(C^{-1})$ adalah...",
-    "pilihan": [
-      "$1$",
-      "$-1$",
-      "$2$",
-      "$-2$",
-      "$0$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Gunakan sifat determinan:\n\n$det(A) = (2)(2) - (3)(1) = 4 - 3 = 1$\n\n$det(B) = (1)(2) - (1)(1) = 2 - 1 = 1$\n\n$det(C) = det(A) \\cdot det(B) = 1 \\cdot 1 = 1$\n\n$det(C^{-1}) = \\frac{1}{det(C)} = \\frac{1}{1} = 1$"
-  },
-  {
-    "id": 4,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} x+1 & 2 \\\\ x & 1 \\end{pmatrix}$ adalah matriks singular, maka nilai $x^2 - 3x + 2$ adalah...",
-    "pilihan": [
-      "$0$",
-      "$1$",
-      "$2$",
-      "$3$",
-      "$4$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Matriks singular memiliki determinan nol\n\n$det(A) = (x+1)(1) - (2)(x) = x + 1 - 2x = 1 - x$\n\n$1 - x = 0 \\implies x = 1$\n\n$x^2 - 3x + 2 = 1^2 - 3(1) + 2 = 1 - 3 + 2 = 0$"
-  },
-  {
-    "id": 5,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & a \\\\ b & c \\end{pmatrix}$ dan $A^T = \\begin{pmatrix} 1 & 3 \\\\ 2 & 4 \\end{pmatrix}$, maka nilai $a+b+c$ adalah...",
-    "pilihan": [
-      "$5$",
-      "$6$",
-      "$7$",
-      "$8$",
-      "$9$"
-    ],
-    "jawaban": "E",
-    "pembahasan": "Transpose dari $A$ adalah:\n\n$A^T = \\begin{pmatrix} 1 & b \\\\ a & c \\end{pmatrix}$\n\nDari kesamaan matriks:\n\n$b = 3$, $a = 2$, $c = 4$\n\n$a + b + c = 2 + 3 + 4 = 9$"
-  },
-  {
-    "id": 6,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 2 \\\\ 2 & 3 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 3 & -2 \\\\ -2 & 1 \\end{pmatrix}$, maka $det(AB)$ adalah...",
-    "pilihan": [
-      "$1$",
-      "$-1$",
-      "$0$",
-      "$2$",
-      "$-2$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Gunakan sifat determinan perkalian:\n\n$det(A) = (1)(3) - (2)(2) = 3 - 4 = -1$\n\n$det(B) = (3)(1) - (-2)(-2) = 3 - 4 = -1$\n\n$det(AB) = det(A) \\cdot det(B) = (-1)(-1) = 1$"
-  },
-  {
-    "id": 7,
-    "kategori": "Sulit",
-    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$ dan $B = \\begin{pmatrix} -1 & 1 \\\\ 2 & 1 \\end{pmatrix}$. Tentukan matriks $C$ jika $C = (AB)^T$.",
-    "pilihan": [
-      "$\\begin{pmatrix} 0 & 2 \\\\ 3 & 7 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 0 & 3 \\\\ 2 & 7 \\end{pmatrix}$",
-      "$\\begin{pmatrix} -2 & 3 \\\\ -1 & 4 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 0 & 2 \\\\ -1 & 2 \\end{pmatrix}$",
-      "$\\begin{pmatrix} -3 & -3 \\\\ 0 & 2 \\end{pmatrix}$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Hitung $AB$ terlebih dahulu:\n\n$AB = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix} \\begin{pmatrix} -1 & 1 \\\\ 2 & 1 \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} -2+2 & 2+1 \\\\ -4+6 & 4+3 \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} 0 & 3 \\\\ 2 & 7 \\end{pmatrix}$\n\n$(AB)^T = \\begin{pmatrix} 0 & 2 \\\\ 3 & 7 \\end{pmatrix}$"
-  },
-  {
-    "id": 8,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & -2 \\\\ -3 & 5 \\end{pmatrix}$, dan $AX = I$, di mana $I$ adalah matriks identitas $2 \\times 2$, maka matriks $X$ adalah...",
-    "pilihan": [
-      "$\\begin{pmatrix} 5 & 2 \\\\ 3 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} -5 & -2 \\\\ -3 & -1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & -3 \\\\ -2 & 5 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 5 & -3 \\\\ -2 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
-    ],
-    "jawaban": "B",
-    "pembahasan": "$AX = I$, maka $X = A^{-1}$\n\n$det(A) = (1)(5) - (-2)(-3) = 5 - 6 = -1$\n\n$A^{-1} = \\frac{1}{-1} \\begin{pmatrix} 5 & 2 \\\\ 3 & 1 \\end{pmatrix}$\n\n$A^{-1} = \\begin{pmatrix} -5 & -2 \\\\ -3 & -1 \\end{pmatrix}$"
-  },
-  {
-    "id": 9,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $\\begin{pmatrix} 2x & y \\\\ x & -y \\end{pmatrix} = \\begin{pmatrix} 4 & 2 \\\\ 2 & -2 \\end{pmatrix}$, maka nilai $x+y$ adalah...",
+    "pertanyaan": "Diketahui matriks $A = \\begin{pmatrix} 2 & -1 \\\\ 3 & 4 \\end{pmatrix}$ dan $B = \\begin{pmatrix} x+y & 2 \\\\ 3 & x-y \\end{pmatrix}$. Jika $A^T = B$, maka nilai dari $x^2 - y^2$ adalah...",
     "pilihan": [
       "$4$",
       "$5$",
@@ -122,153 +10,41 @@
       "$8$",
       "$10$"
     ],
-    "jawaban": "A",
-    "pembahasan": "Dari kesamaan matriks:\n\n$2x = 4 \\implies x = 2$\n\n$y = 2$\n\n$-y = -2$ (konsisten)\n\n$x = 2$ (konsisten)\n\n$x + y = 2 + 2 = 4$"
+    "jawaban": "D",
+    "pembahasan": "Tentukan terlebih dahulu transpose dari matriks $A$:\n\n$A^T = \\begin{pmatrix} 2 & 3 \\\\ -1 & 4 \\end{pmatrix}$\n\nKarena $A^T = B$, maka diperoleh kesamaan elemen:\n\n$x + y = 2$\n$x - y = 4$\n\nDengan menggunakan identitas aljabar, nilai $x^2 - y^2$ dapat langsung dihitung tanpa mencari $x$ dan $y$ satu per satu:\n\n$x^2 - y^2 = (x + y)(x - y) = (2)(4) = 8$"
   },
   {
-    "id": 10,
+    "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 3 & 1 \\\\ 5 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 2 & -1 \\\\ -5 & 3 \\end{pmatrix}$, tentukan matriks $X$ yang memenuhi $X = AB$.",
+    "pertanyaan": "Matriks $P = \\begin{pmatrix} k-2 & 3 \\\\ 4 & k+2 \\end{pmatrix}$ merupakan matriks singular. Jika $k > 0$, maka invers dari matriks $Q = \\begin{pmatrix} k & 7 \\\\ 2 & 4 \\end{pmatrix}$ adalah...",
     "pilihan": [
-      "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 2 & -1 \\\\ -5 & 3 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 3 & 1 \\\\ 5 & 2 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$"
+      "$\\frac{1}{2} \\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}$",
+      "$\\frac{1}{2} \\begin{pmatrix} 4 & 7 \\\\ 2 & 4 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & -7 \\\\ -1 & 2 \\end{pmatrix}$",
+      "$\\frac{1}{30} \\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Hitung perkalian $AB$:\n\n$AB = \\begin{pmatrix} 3 & 1 \\\\ 5 & 2 \\end{pmatrix} \\begin{pmatrix} 2 & -1 \\\\ -5 & 3 \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} 6-5 & -3+3 \\\\ 10-10 & -5+6 \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
+    "pembahasan": "Karena $P$ adalah matriks singular, maka $\\det(P) = 0$:\n\n$(k-2)(k+2) - (3)(4) = 0$\n$k^2 - 4 - 12 = 0$\n$k^2 = 16 \\implies k = \\pm 4$\n\nKarena disyaratkan $k > 0$, maka $k = 4$. Substitusikan $k = 4$ ke matriks $Q$:\n\n$Q = \\begin{pmatrix} 4 & 7 \\\\ 2 & 4 \\end{pmatrix}$\n\nHitung determinan $Q$:\n$\\det(Q) = (4)(4) - (7)(2) = 16 - 14 = 2$\n\nMaka invers matriks $Q$ adalah:\n$Q^{-1} = \\frac{1}{2} \\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}$"
   },
   {
-    "id": 11,
+    "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 4 & 5 \\\\ 7 & 9 \\end{pmatrix}$, maka matriks $X$ yang memenuhi $AX=B$ adalah...",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 3 & 5 \\\\ 1 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 4 & -1 \\\\ 2 & 3 \\end{pmatrix}$, maka determinan dari matriks $(2A^{-1}B^T)$ adalah...",
     "pilihan": [
-      "$\\begin{pmatrix} 1 & 1 \\\\ 2 & 3 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & -1 \\\\ -3 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 1 \\\\ -1 & 3 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Cari $X = A^{-1}B$\n\n$det(A) = (2)(2) - (1)(3) = 4 - 3 = 1$\n\n$A^{-1} = \\begin{pmatrix} 2 & -1 \\\\ -3 & 2 \\end{pmatrix}$\n\n$X = \\begin{pmatrix} 2 & -1 \\\\ -3 & 2 \\end{pmatrix} \\begin{pmatrix} 4 & 5 \\\\ 7 & 9 \\end{pmatrix}$\n\n$X = \\begin{pmatrix} 8-7 & 10-9 \\\\ -12+14 & -15+18 \\end{pmatrix}$\n\n$X = \\begin{pmatrix} 1 & 1 \\\\ 2 & 3 \\end{pmatrix}$"
-  },
-  {
-    "id": 12,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ dan $B$ adalah matriks berordo $2 \\times 2$ sedemikian rupa sehingga $det(AB) = 2$, maka $det(B)$ adalah...",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$3$",
-      "$4$",
-      "$-1$"
-    ],
-    "jawaban": "B",
-    "pembahasan": "Gunakan sifat determinan:\n\n$det(AB) = det(A) \\cdot det(B)$\n\n$det(A) = (2)(2) - (1)(3) = 4 - 3 = 1$\n\n$2 = 1 \\cdot det(B)$\n\n$det(B) = 2$"
-  },
-  {
-    "id": 13,
-    "kategori": "Sulit",
-    "pertanyaan": "Diketahui sistem persamaan linear:\n$3x - y = 7$\n$2x + 3y = 1$\nJika sistem ini diselesaikan menggunakan metode matriks, matriks koefisiennya adalah $A$ dan matriks hasilnya adalah $B$. Tentukan $det(A)$.",
-    "pilihan": [
-      "$9$",
-      "$-9$",
-      "$11$",
-      "$-11$",
-      "$0$"
+      "$14$",
+      "$28$",
+      "$56$",
+      "$7$",
+      "$42$"
     ],
     "jawaban": "C",
-    "pembahasan": "Matriks koefisien:\n\n$A = \\begin{pmatrix} 3 & -1 \\\\ 2 & 3 \\end{pmatrix}$\n\n$det(A) = (3)(3) - (-1)(2) = 9 - (-2) = 11$"
+    "pembahasan": "Gunakan sifat-sifat determinan matriks berordo $2 \\times 2$:\n1. $\\det(kM) = k^2 \\det(M)$\n2. $\\det(M^{-1}) = \\frac{1}{\\det(M)}$\n3. $\\det(M^T) = \\det(M)$\n\nHitung masing-masing determinan:\n$\\det(A) = (3)(2) - (5)(1) = 6 - 5 = 1$\n$\\det(B) = (4)(3) - (-1)(2) = 12 + 2 = 14$\n\nMaka:\n$\\det(2A^{-1}B^T) = 2^2 \\cdot \\det(A^{-1}) \\cdot \\det(B^T)$\n$= 4 \\cdot \\frac{1}{1} \\cdot 14 = 56$"
   },
   {
-    "id": 14,
+    "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} x & 2 \\\\ 3 & y \\end{pmatrix}$ dan $A^T = \\begin{pmatrix} 2 & 3 \\\\ 2 & 4 \\end{pmatrix}$, maka nilai $x+y$ adalah...",
-    "pilihan": [
-      "$5$",
-      "$6$",
-      "$7$",
-      "$8$",
-      "$9$"
-    ],
-    "jawaban": "B",
-    "pembahasan": "Transpose dari $A$ adalah:\n\n$A^T = \\begin{pmatrix} x & 3 \\\\ 2 & y \\end{pmatrix}$\n\nDari kesamaan matriks:\n\n$x = 2$, $y = 4$\n\n$x + y = 2 + 4 = 6$"
-  },
-  {
-    "id": 15,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & -1 \\\\ 2 & 3 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 3 & 1 \\\\ -2 & 4 \\end{pmatrix}$, maka $det(A+B)$ adalah...",
-    "pilihan": [
-      "$28$",
-      "$11$",
-      "$12$",
-      "$13$",
-      "$14$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Hitung $A+B$:\n\n$A+B = \\begin{pmatrix} 1+3 & -1+1 \\\\ 2-2 & 3+4 \\end{pmatrix}$\n\n$A+B = \\begin{pmatrix} 4 & 0 \\\\ 0 & 7 \\end{pmatrix}$\n\n$det(A+B) = (4)(7) - (0)(0) = 28$"
-  },
-  {
-    "id": 16,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & x \\\\ 2 & 4 \\end{pmatrix}$ adalah matriks singular, dan $B = \\begin{pmatrix} x & 2 \\\\ 3 & 1 \\end{pmatrix}$, maka $det(B)$ adalah...",
-    "pilihan": [
-      "$-5$",
-      "$-4$",
-      "$0$",
-      "$4$",
-      "$5$"
-    ],
-    "jawaban": "B",
-    "pembahasan": "$A$ singular, maka $det(A) = 0$\n\n$det(A) = (1)(4) - (x)(2) = 4 - 2x = 0$\n\n$2x = 4 \\implies x = 2$\n\n$B = \\begin{pmatrix} 2 & 2 \\\\ 3 & 1 \\end{pmatrix}$\n\n$det(B) = (2)(1) - (2)(3) = 2 - 6 = -4$"
-  },
-  {
-    "id": 17,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $P = \\begin{pmatrix} a & 1 \\\\ 2 & 1 \\end{pmatrix}$ dan $det(P) = 3$, maka nilai $a$ adalah...",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$3$",
-      "$4$",
-      "$5$"
-    ],
-    "jawaban": "E",
-    "pembahasan": "$det(P) = (a)(1) - (1)(2) = a - 2$\n\n$a - 2 = 3$\n\n$a = 5$"
-  },
-  {
-    "id": 18,
-    "kategori": "Sulit",
-    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{pmatrix}$. Tentukan $A^2$.",
-    "pilihan": [
-      "$\\begin{pmatrix} 4 & 0 & 0 \\\\ 0 & 9 & 0 \\\\ 0 & 0 & 16 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 4 & 0 & 0 \\\\ 0 & 6 & 0 \\\\ 0 & 0 & 8 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 8 & 0 & 0 \\\\ 0 & 27 & 0 \\\\ 0 & 0 & 64 \\end{pmatrix}$"
-    ],
-    "jawaban": "A",
-    "pembahasan": "Untuk matriks diagonal, pangkatnya adalah pangkat dari setiap elemen diagonal:\n\n$A^2 = \\begin{pmatrix} 2^2 & 0 & 0 \\\\ 0 & 3^2 & 0 \\\\ 0 & 0 & 4^2 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 4 & 0 & 0 \\\\ 0 & 9 & 0 \\\\ 0 & 0 & 16 \\end{pmatrix}$"
-  },
-  {
-    "id": 19,
-    "kategori": "Sulit",
-    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$. Jika $A^{-1} = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$, maka nilai $a+b+c+d$ adalah...",
-    "pilihan": [
-      "$1$",
-      "$0$",
-      "$-1$",
-      "$2$",
-      "$-2$"
-    ],
-    "jawaban": "B",
-    "pembahasan": "Cari invers $A$:\n\n$det(A) = (2)(2) - (1)(3) = 4 - 3 = 1$\n\n$A^{-1} = \\begin{pmatrix} 2 & -1 \\\\ -3 & 2 \\end{pmatrix}$\n\n$a = 2$, $b = -1$, $c = -3$, $d = 2$\n\n$a + b + c + d = 2 + (-1) + (-3) + 2 = 0$"
-  },
-  {
-    "id": 20,
-    "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ dan $B$ adalah matriks $2 \\times 2$ sedemikian rupa sehingga $det(AB) = -1$, maka $det(B)$ adalah...",
+    "pertanyaan": "Diketahui persamaan matriks $X \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix} = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix}$. Jumlah semua elemen pada matriks $X$ adalah...",
     "pilihan": [
       "$-2$",
       "$-1$",
@@ -276,7 +52,91 @@
       "$1$",
       "$2$"
     ],
+    "jawaban": "C",
+    "pembahasan": "Misalkan $A = \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix}$.\n\nKarena $XA = B$, maka $X = BA^{-1}$.\n\nHitung $\\det(A) = (3)(3) - (2)(4) = 9 - 8 = 1$.\n$A^{-1} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}$\n\nHitung matriks $X$:\n$X = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}$\n$X = \\begin{pmatrix} 15-16 & -10+12 \\\\ 3-8 & -2+6 \\end{pmatrix} = \\begin{pmatrix} -1 & 2 \\\\ -5 & 4 \\end{pmatrix}$\n\nJumlah semua elemen matriks $X$ adalah:\n$-1 + 2 + (-5) + 4 = 0$"
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$, maka matriks $A^{2026}$ adalah...",
+    "pilihan": [
+      "$\\begin{pmatrix} 1 & 2026 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 4052 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2026 & 4052 \\\\ 0 & 2026 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 2^{2026} \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 0 \\\\ 4052 & 1 \\end{pmatrix}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Gunakan sifat determinan:\n\n$det(AB) = det(A) \\cdot det(B)$\n\n$det(A) = (2)(2) - (1)(3) = 4 - 3 = 1$\n\n$-1 = 1 \\cdot det(B)$\n\n$det(B) = -1$"
+    "pembahasan": "Cari pola perpangkatan matriks $A$:\n\n$A^1 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^3 = \\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 6 \\\\ 0 & 1 \\end{pmatrix}$\n\nSecara umum, diperoleh pola $A^n = \\begin{pmatrix} 1 & 2n \\\\ 0 & 1 \\end{pmatrix}$.\n\nUntuk $n = 2026$:\n$A^{2026} = \\begin{pmatrix} 1 & 2(2026) \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 4052 \\\\ 0 & 1 \\end{pmatrix}$"
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui matriks $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$ dan $I = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$. Jika $A^2 - pA + qI = O$ (dengan $O$ adalah matriks nol), maka nilai $p + q$ adalah...",
+    "pilihan": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Berdasarkan Teorema Cayley-Hamilton, setiap matriks persegi $2 \\times 2$ memenuhi persamaan karakteristik:\n$A^2 - \\text{tr}(A)A + \\det(A)I = O$\n\nHitung trace matriks $A$ ($\\text{tr}(A)$ = jumlah elemen diagonal utama):\n$p = 2 + 2 = 4$\n\nHitung determinan matriks $A$:\n$q = \\det(A) = (2)(2) - (3)(1) = 4 - 3 = 1$\n\nSehingga:\n$p + q = 4 + 1 = 5$"
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Diberikan sistem persamaan linear:\n$\\begin{cases} 2x + 3y = 8 \\\\ 5x + 7y = 19 \\end{cases}$\nJika penyelesaian sistem tersebut dinyatakan dalam bentuk perkalian matriks $\\begin{pmatrix} x \\\\ y \\end{pmatrix} = M \\begin{pmatrix} 8 \\\\ 19 \\end{pmatrix}$, maka matriks $M$ adalah...",
+    "pilihan": [
+      "$\\begin{pmatrix} -7 & 3 \\\\ 5 & -2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 7 & -3 \\\\ -5 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} -7 & -3 \\\\ 5 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix}$",
+      "$\\begin{pmatrix} -2 & 3 \\\\ 5 & -7 \\end{pmatrix}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Bentuk matriks dari sistem persamaan tersebut adalah:\n$\\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ 19 \\end{pmatrix}$\n\nMisalkan $A = \\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix}$, maka $\\begin{pmatrix} x \\\\ y \\end{pmatrix} = A^{-1} \\begin{pmatrix} 8 \\\\ 19 \\end{pmatrix}$, sehingga $M = A^{-1}$.\n\nHitung $\\det(A) = (2)(7) - (3)(5) = 14 - 15 = -1$.\n\n$M = A^{-1} = \\frac{1}{-1} \\begin{pmatrix} 7 & -3 \\\\ -5 & 2 \\end{pmatrix} = \\begin{pmatrix} -7 & 3 \\\\ 5 & -2 \\end{pmatrix}$"
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ memiliki determinan $5$, maka nilai determinan dari matriks $B = \\begin{pmatrix} 2a+c & 2b+d \\\\ 3c & 3d \\end{pmatrix}$ adalah...",
+    "pilihan": [
+      "$15$",
+      "$25$",
+      "$30$",
+      "$45$",
+      "$60$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Diketahui $\\det(A) = ad - bc = 5$.\n\nHitung determinan matriks $B$:\n$\\det(B) = (2a+c)(3d) - (2b+d)(3c)$\n$= 6ad + 3cd - (6bc + 3cd)$\n$= 6ad + 3cd - 6bc - 3cd$\n$= 6(ad - bc)$\n\nSubstitusikan $ad - bc = 5$:\n$\\det(B) = 6(5) = 30$"
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui matriks $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 0 & 2 \\\\ 2 & 3 \\end{pmatrix}$. Jika $C = 2A - B^T$, maka nilai dari $\\det(C)$ adalah...",
+    "pilihan": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "$-2$",
+      "$-4$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Tentukan transpose dari matriks $B$:\n$B^T = \\begin{pmatrix} 0 & 2 \\\\ 2 & 3 \\end{pmatrix}$\n\nHitung $2A$:\n$2A = \\begin{pmatrix} 2 & 4 \\\\ 6 & 8 \\end{pmatrix}$\n\nHitung matriks $C = 2A - B^T$:\n$C = \\begin{pmatrix} 2-0 & 4-2 \\\\ 6-2 & 8-3 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 4 & 5 \\end{pmatrix}$\n\nHitung determinan $C$:\n$\\det(C) = (2)(5) - (2)(4) = 10 - 8 = 2$"
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui matriks $A$ berordo $2 \\times 2$ yang memenuhi $A \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 4 \\\\ 5 \\end{pmatrix}$ dan $A \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ 8 \\end{pmatrix}$. Maka nilai dari $A \\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}$ adalah...",
+    "pilihan": [
+      "$\\begin{pmatrix} 10 \\\\ 12 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 11 \\\\ 13 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 12 \\\\ 14 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 9 \\\\ 11 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 11 \\\\ 15 \\end{pmatrix}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Perhatikan bahwa vektor kolom $\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}$ merupakan penjumlahan dari dua vektor yang diketahui:\n\n$\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$\n\nGunakan sifat distributif perkalian matriks $A(u + v) = Au + Av$:\n\n$A \\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} = A \\left( \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} \\right)$\n$= A \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + A \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$\n$= \\begin{pmatrix} 4 \\\\ 5 \\end{pmatrix} + \\begin{pmatrix} 7 \\\\ 8 \\end{pmatrix} = \\begin{pmatrix} 11 \\\\ 13 \\end{pmatrix}$"
   }
 ]
