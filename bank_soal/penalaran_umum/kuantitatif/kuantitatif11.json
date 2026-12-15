@@ -2,72 +2,131 @@
   {
     "id": 1,
     "pertanyaan": "Semua mahasiswa yang rajin belajar lulus ujian. Dito adalah mahasiswa rajin. Apa kesimpulan yang tepat?",
-    "pilihan": ["Dito pasti lulus ujian", "Dito belum tentu lulus", "Dito bukan mahasiswa", "Dito tidak ikut ujian", "Dito tidak rajin"],
+    "pilihan": [
+      "Dito pasti lulus ujian",
+      "Dito belum tentu lulus",
+      "Dito bukan mahasiswa",
+      "Dito tidak ikut ujian",
+      "Dito tidak rajin"
+    ],
     "jawaban": "A",
-    "pembahasan": "Premis: Semua mahasiswa rajin lulus ujian.\nDito adalah mahasiswa rajin → Maka Dito pasti lulus ujian (deduksi langsung)."
+    "pembahasan": "**Premis:**\n- Semua mahasiswa yang rajin belajar lulus ujian.\n- Dito adalah mahasiswa yang rajin.\n\n**Analisis:**\nKarena Dito termasuk mahasiswa yang rajin, dan semua mahasiswa yang rajin lulus ujian, maka Dito pasti lulus ujian (silogisme).\n\n**Kesimpulan:**\nDito pasti lulus ujian (Pilihan A)."
   },
   {
     "id": 2,
     "pertanyaan": "Jika semua burung bisa terbang dan elang adalah burung, maka...",
-    "pilihan": ["Elang pasti bisa terbang", "Elang bukan burung", "Elang tidak bisa terbang", "Burung tidak semuanya bisa terbang", "Tidak diketahui"],
+    "pilihan": [
+      "Elang pasti bisa terbang",
+      "Elang bukan burung",
+      "Elang tidak bisa terbang",
+      "Burung tidak semuanya bisa terbang",
+      "Tidak diketahui"
+    ],
     "jawaban": "A",
-    "pembahasan": "Premis: Semua burung bisa terbang.\nElang adalah burung → Maka elang bisa terbang (deduksi langsung)."
+    "pembahasan": "**Premis:**\n- Semua burung bisa terbang.\n- Elang adalah burung.\n\n**Analisis:**\nKarena elang termasuk burung, dan semua burung bisa terbang, maka elang pasti bisa terbang (silogisme).\n\n**Kesimpulan:**\nElang pasti bisa terbang (Pilihan A)."
   },
   {
     "id": 3,
     "pertanyaan": "Jika A > B dan B > C, maka kesimpulan yang benar adalah...",
-    "pilihan": ["A < C", "C > A", "A > C", "C > B", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "A < C",
+      "C > A",
+      "A > C",
+      "C > B",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "C",
-    "pembahasan": "Dari A > B dan B > C, maka dengan logika transitif: A > C."
+    "pembahasan": "**Premis:**\n- $A > B$\n- $B > C$\n\n**Analisis:**\nSifat transitif pertidaksamaan: jika $A > B$ dan $B > C$, maka $A > C$.\n\n**Kesimpulan:**\n$A > C$ (Pilihan C)."
   },
   {
     "id": 4,
     "pertanyaan": "Semua hewan menyusui adalah mamalia. Lumba-lumba adalah hewan menyusui. Maka...",
-    "pilihan": ["Lumba-lumba adalah ikan", "Lumba-lumba bukan mamalia", "Lumba-lumba adalah mamalia", "Lumba-lumba menyusui mamalia", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Lumba-lumba adalah ikan",
+      "Lumba-lumba bukan mamalia",
+      "Lumba-lumba adalah mamalia",
+      "Lumba-lumba menyusui mamalia",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "C",
-    "pembahasan": "Premis: Semua hewan menyusui adalah mamalia.\nLumba-lumba adalah hewan menyusui → Maka lumba-lumba adalah mamalia."
+    "pembahasan": "**Premis:**\n- Semua hewan menyusui adalah mamalia.\n- Lumba-lumba adalah hewan menyusui.\n\n**Analisis:**\nKarena lumba-lumba termasuk hewan menyusui, dan semua hewan menyusui adalah mamalia, maka lumba-lumba adalah mamalia (silogisme).\n\n**Kesimpulan:**\nLumba-lumba adalah mamalia (Pilihan C)."
   },
   {
     "id": 5,
     "pertanyaan": "Semua guru adalah orang sabar. Pak Toni adalah guru. Apakah Pak Toni sabar?",
-    "pilihan": ["Ya, karena semua guru sabar", "Tidak, karena tidak semua guru sabar", "Mungkin sabar", "Tidak dapat dipastikan", "Pak Toni bukan guru"],
+    "pilihan": [
+      "Ya, karena semua guru sabar",
+      "Tidak, karena tidak semua guru sabar",
+      "Mungkin sabar",
+      "Tidak dapat dipastikan",
+      "Pak Toni bukan guru"
+    ],
     "jawaban": "A",
-    "pembahasan": "Premis menyatakan semua guru adalah sabar.\nPak Toni adalah guru → Maka Pak Toni sabar (deduksi pasti)."
+    "pembahasan": "**Premis:**\n- Semua guru adalah orang sabar.\n- Pak Toni adalah guru.\n\n**Analisis:**\nKarena Pak Toni termasuk guru, dan semua guru adalah orang sabar, maka Pak Toni sabar (silogisme).\n\n**Kesimpulan:**\nYa, karena semua guru sabar (Pilihan A)."
   },
   {
     "id": 6,
     "pertanyaan": "Jika tidak semua mahasiswa pandai menulis, dan Budi adalah mahasiswa, maka...",
-    "pilihan": ["Budi tidak pandai menulis", "Budi pasti pandai menulis", "Tidak dapat disimpulkan", "Budi bukan mahasiswa", "Semua mahasiswa tidak pandai menulis"],
+    "pilihan": [
+      "Budi tidak pandai menulis",
+      "Budi pasti pandai menulis",
+      "Tidak dapat disimpulkan",
+      "Budi bukan mahasiswa",
+      "Semua mahasiswa tidak pandai menulis"
+    ],
     "jawaban": "C",
-    "pembahasan": "Premis menyatakan *tidak semua* mahasiswa pandai menulis → artinya ada yang bisa, ada yang tidak.\nTidak dapat disimpulkan status Budi."
+    "pembahasan": "**Premis:**\n- Tidak semua mahasiswa pandai menulis.\n- Budi adalah mahasiswa.\n\n**Analisis:**\n\"Tidak semua\" berarti ada mahasiswa yang pandai menulis dan ada yang tidak. Status Budi tidak dapat ditentukan dari premis ini saja.\n\n**Kesimpulan:**\nTidak dapat disimpulkan (Pilihan C)."
   },
   {
     "id": 7,
     "pertanyaan": "Jika semua siswa memakai seragam putih biru dan Andi tidak memakai seragam putih biru, maka...",
-    "pilihan": ["Andi bukan siswa", "Andi siswa bandel", "Andi sedang sakit", "Andi tidak hadir", "Andi bukan warga sekolah"],
+    "pilihan": [
+      "Andi bukan siswa",
+      "Andi siswa bandel",
+      "Andi sedang sakit",
+      "Andi tidak hadir",
+      "Andi bukan warga sekolah"
+    ],
     "jawaban": "A",
-    "pembahasan": "Premis: Semua siswa memakai seragam putih biru.\nAndi tidak memakai → Maka Andi bukan siswa (modus tollens)."
+    "pembahasan": "**Premis:**\n- Semua siswa memakai seragam putih biru.\n- Andi tidak memakai seragam putih biru.\n\n**Analisis:**\nDengan modus tollens: jika $p \\rightarrow q$ dan $\\neg q$, maka $\\neg p$. Karena Andi tidak memakai seragam putih biru, maka Andi bukan siswa.\n\n**Kesimpulan:**\nAndi bukan siswa (Pilihan A)."
   },
   {
     "id": 8,
     "pertanyaan": "Semua manusia akan mati. John adalah robot. Maka...",
-    "pilihan": ["John akan mati", "John bukan manusia", "John adalah manusia", "John bisa mati", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "John akan mati",
+      "John bukan manusia",
+      "John adalah manusia",
+      "John bisa mati",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "B",
-    "pembahasan": "Premis hanya menyatakan tentang manusia.\nJohn adalah robot → maka tidak termasuk dalam kategori manusia → tidak dapat disimpulkan ia akan mati."
+    "pembahasan": "**Premis:**\n- Semua manusia akan mati.\n- John adalah robot.\n\n**Analisis:**\nPremis hanya berlaku untuk manusia. Karena John adalah robot (bukan manusia), maka kita tidak dapat menyimpulkan apakah John akan mati atau tidak. Namun, dari premis dapat disimpulkan bahwa John **bukan manusia**.\n\n**Kesimpulan:**\nJohn bukan manusia (Pilihan B)."
   },
   {
     "id": 9,
     "pertanyaan": "Jika semua bunga memiliki kelopak, dan bunga matahari adalah bunga, maka...",
-    "pilihan": ["Bunga matahari tidak punya kelopak", "Kelopak adalah bunga matahari", "Bunga matahari memiliki kelopak", "Kelopak bukan bagian dari bunga", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Bunga matahari tidak punya kelopak",
+      "Kelopak adalah bunga matahari",
+      "Bunga matahari memiliki kelopak",
+      "Kelopak bukan bagian dari bunga",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "C",
-    "pembahasan": "Premis: Semua bunga memiliki kelopak.\nBunga matahari adalah bunga → Maka bunga matahari memiliki kelopak."
+    "pembahasan": "**Premis:**\n- Semua bunga memiliki kelopak.\n- Bunga matahari adalah bunga.\n\n**Analisis:**\nKarena bunga matahari termasuk bunga, dan semua bunga memiliki kelopak, maka bunga matahari memiliki kelopak (silogisme).\n\n**Kesimpulan:**\nBunga matahari memiliki kelopak (Pilihan C)."
   },
   {
     "id": 10,
     "pertanyaan": "Jika hujan turun, maka tanah basah. Sekarang tanah tidak basah. Apa kesimpulannya?",
-    "pilihan": ["Sedang hujan", "Tanah bukan tanah", "Tidak turun hujan", "Hujan turun di tempat lain", "Tidak bisa disimpulkan"],
+    "pilihan": [
+      "Sedang hujan",
+      "Tanah bukan tanah",
+      "Tidak turun hujan",
+      "Hujan turun di tempat lain",
+      "Tidak bisa disimpulkan"
+    ],
     "jawaban": "C",
-    "pembahasan": "Ini adalah logika deduktif Modus Tollens:\nJika hujan → tanah basah\nTanah tidak basah → maka hujan tidak turun."
+    "pembahasan": "**Premis:**\n- Jika hujan turun, maka tanah basah.\n- Sekarang tanah tidak basah.\n\n**Analisis:**\nIni adalah logika deduktif **Modus Tollens**: jika $p \\rightarrow q$ dan $\\neg q$, maka $\\neg p$. Karena tanah tidak basah, maka hujan tidak turun.\n\n**Kesimpulan:**\nTidak turun hujan (Pilihan C)."
   }
 ]
-
