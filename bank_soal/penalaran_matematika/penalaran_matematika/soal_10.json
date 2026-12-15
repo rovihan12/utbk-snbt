@@ -2,263 +2,143 @@
   {
     "id": 1,
     "pertanyaan": "Sebuah toko buku menjual 4 jenis novel dan 3 jenis komik. Jika Rani ingin membeli 2 jenis novel dan 1 jenis komik, banyaknya cara pemilihan yang mungkin adalah...",
-    "pilihan": [
-      "$7$",
-      "$12$",
-      "$18$",
-      "$24$",
-      "$36$"
-    ],
+    "pilihan": ["$7$", "$12$", "$18$", "$24$", "$36$"],
     "jawaban": "C",
-    "pembahasan": "Soal ini diselesaikan menggunakan **konsep kombinasi**.\n\nLangkah 1: Banyaknya cara memilih novel ($C^4_2$)\n$C^4_2 = \\frac{4!}{2!(4-2)!} = \\frac{4 \\times 3}{2 \\times 1} = 6$ cara\n\nLangkah 2: Banyaknya cara memilih komik ($C^3_1$).\n$C^3_1 = \\frac{3!}{1!(3-1)!} = 3$ cara\n\nLangkah 3: Total cara pemilihan\nTotal cara = $6 \\times 3 = 18$ cara."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Memilih Novel**\n$C(4,2) = \\frac{4!}{2!(4-2)!} = \\frac{4 \\times 3}{2 \\times 1} = 6$ cara\n\n**2. Memilih Komik**\n$C(3,1) = 3$ cara\n\n**3. Total Cara Pemilihan**\n$6 \\times 3 = 18$ cara\n\n**Kesimpulan:**\nBanyak cara pemilihan adalah 18 (Pilihan C)."
   },
   {
     "id": 2,
     "pertanyaan": "Pabrik garmen telah memproduksi 750 potong kemeja. Jumlah ini masih kurang 25% dari target produksi yang diinginkan. Berapa total kemeja yang sebenarnya ditargetkan oleh pabrik tersebut?",
-    "pilihan": [
-      "$800$ potong",
-      "$900$ potong",
-      "$950$ potong",
-      "$1.000$ potong",
-      "$1.200$ potong"
-    ],
+    "pilihan": ["$800$ potong", "$900$ potong", "$950$ potong", "$1.000$ potong", "$1.200$ potong"],
     "jawaban": "D",
-    "pembahasan": "Jika produksi $750$ potong masih kurang $25\\%$ dari target, maka $750$ potong adalah $75\\%$ dari target ($T$).\n\n$750 = 75\\% \\times T$\n$750 = 0.75 \\times T$\n$T = \\frac{750}{0.75} = 1.000$.\n\nJadi, total kemeja yang ditargetkan adalah **$1.000$ potong**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Produksi 750 adalah 75% dari Target**\n$750 = 75\\% \\times T$\n$750 = 0{,}75T$\n\n**2. Hitung Target (T)**\n$T = \\frac{750}{0{,}75} = 1.000$\n\n**Kesimpulan:**\nTotal kemeja yang ditargetkan adalah 1.000 potong (Pilihan D)."
   },
   {
     "id": 3,
     "pertanyaan": "Sebuah kerucut terbalik memiliki jari-jari alas 10 cm dan tinggi 24 cm. Volume kerucut tersebut adalah... $(\\pi = 3,14)$",
-    "pilihan": [
-      "$1.256\\text{ cm}^3$",
-      "$2.512\\text{ cm}^3$",
-      "$3.768\\text{ cm}^3$",
-      "$5.024\\text{ cm}^3$",
-      "$7.536\\text{ cm}^3$"
-    ],
+    "pilihan": ["$1.256\\text{ cm}^3$", "$2.512\\text{ cm}^3$", "$3.768\\text{ cm}^3$", "$5.024\\text{ cm}^3$", "$7.536\\text{ cm}^3$"],
     "jawaban": "B",
-    "pembahasan": "Rumus volume kerucut: $V = \\frac{1}{3} \\times \\pi \\times r^2 \\times t$.\n\n$V = \\frac{1}{3} \\times 3.14 \\times 10^2 \\times 24$\n$V = 3.14 \\times 100 \\times 8$\n$V = 314 \\times 8 = 2.512$.\n\nVolume kerucut tersebut adalah **$2.512\\text{ cm}^3$**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Rumus Volume Kerucut**\n$V = \\frac{1}{3} \\pi r^2 t$\n\n**2. Substitusi Nilai**\n$V = \\frac{1}{3} \\times 3{,}14 \\times 10^2 \\times 24$\n$V = 3{,}14 \\times 100 \\times 8$\n$V = 314 \\times 8 = 2.512$\n\n**Kesimpulan:**\nVolume kerucut adalah 2.512 cm³ (Pilihan B)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "25 orang pekerja dapat menyelesaikan pekerjaan dalam waktu 40 hari. Setelah bekerja selama 8 hari, ada 5 orang pekerja yang berhenti dari proyek. Berapa waktu tambahan yang diperlukan untuk menyelesaikan sisa pekerjaan dengan sisa pekerja yang ada?",
-    "pilihan": [
-      "8 hari",
-      "12 hari",
-      "24 hari",
-      "36 hari",
-      "40 hari"
-    ],
+    "pilihan": ["8 hari", "12 hari", "24 hari", "36 hari", "40 hari"],
     "jawaban": "A",
-    "pembahasan": "Soal ini menggunakan perbandingan berbalik nilai.\n\n1. Hitung sisa pekerjaan:\n   Waktu sisa rencana: $40 - 8 = 32$ hari (oleh 25 pekerja).\n   Pekerja sisa: $25 - 5 = 20$ orang.\n\n2. Hitung waktu total yang dibutuhkan 20 pekerja ($x$) untuk sisa pekerjaan:\n   $25 \\times 32 = 20 \\times x$\n   $x = \\frac{25 \\times 32}{20} = 5 \\times 8 = 40$ hari.\n\n3. Hitung waktu tambahan:\n   Waktu tambahan yang diperlukan adalah selisih waktu aktual sisa dengan waktu rencana sisa: $40 - 32 = \\mathbf{8}$ hari.\n\nKarena soal menanyakan 'waktu tambahan', maka jawaban yang benar adalah 8 hari."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Hitung Sisa Pekerjaan**\nWaktu sisa rencana: $40 - 8 = 32$ hari (oleh 25 pekerja)\nPekerja sisa: $25 - 5 = 20$ orang\n\n**2. Hitung Waktu Total yang Dibutuhkan 20 Pekerja (x)**\n$25 \\times 32 = 20 \\times x$\n$x = \\frac{25 \\times 32}{20} = 40\\ \\text{hari}$\n\n**3. Hitung Waktu Tambahan**\nWaktu tambahan = selisih waktu aktual sisa dengan waktu rencana sisa:\n$40 - 32 = 8\\ \\text{hari}$\n\n**Kesimpulan:**\nWaktu tambahan yang diperlukan adalah 8 hari (Pilihan A)."
   },
   {
     "id": 5,
     "kategori": "Mudah",
     "pertanyaan": "Dani dapat memotong rumput halaman rumahnya dalam waktu 30 menit. Jika Dani dibantu adiknya, mereka mampu memotong rumput halaman rumahnya dalam 20 menit. Berapa lama waktu yang dibutuhkan adiknya untuk memotong rumput halaman rumahnya sendirian?",
-    "pilihan": [
-      "$\\frac{1}{2}$ jam",
-      "$\\frac{3}{4}$ jam",
-      "1 jam",
-      "$\\frac{3}{2}$ jam",
-      "2 jam"
-    ],
+    "pilihan": ["$\\frac{1}{2}$ jam", "$\\frac{3}{4}$ jam", "1 jam", "$\\frac{3}{2}$ jam", "2 jam"],
     "jawaban": "C",
-    "pembahasan": "Soal ini diselesaikan menggunakan konsep laju kerja ($R = \\frac{1}{Waktu}$).\n\nLaju kerja gabungan = Laju kerja Dani + Laju kerja Adik\n$\\frac{1}{20} = \\frac{1}{30} + R_{\\text{Adik}}$\n\nIsolasi $R_{\\text{Adik}}$:\n$R_{\\text{Adik}} = \\frac{1}{20} - \\frac{1}{30} = \\frac{3}{60} - \\frac{2}{60} = \\frac{1}{60}$\n\nLaju kerja Adik adalah $1/60$ pekerjaan per menit. Jadi, waktu yang dibutuhkan Adik sendirian adalah 60 menit.\n\nKonversi ke jam:\n$60 \\text{ menit} = 1 \\text{ jam}$"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Laju Kerja Gabungan**\n$\\frac{1}{20} = \\frac{1}{30} + R_{\\text{Adik}}$\n\n**2. Isolasi R_Adik**\n$R_{\\text{Adik}} = \\frac{1}{20} - \\frac{1}{30}$\n$R_{\\text{Adik}} = \\frac{3}{60} - \\frac{2}{60} = \\frac{1}{60}$\n\n**3. Waktu Adik Sendirian**\n$t = \\frac{1}{1/60} = 60\\ \\text{menit} = 1\\ \\text{jam}$\n\n**Kesimpulan:**\nAdiknya membutuhkan waktu 1 jam (Pilihan C)."
   },
   {
     "id": 6,
     "pertanyaan": "Jika $f(x) = x^2 + 2x - 3$ dan $g(x) = 2x - 1$, maka $(f \\circ g)(1)$ adalah...",
-    "pilihan": [
-      "$-3$",
-      "$0$",
-      "$3$",
-      "$6$",
-      "$12$"
-    ],
+    "pilihan": ["$-3$", "$0$", "$3$", "$6$", "$12$"],
     "jawaban": "B",
-    "pembahasan": "Fungsi komposisi: $(f \\circ g)(1) = f(g(1))$.\n\n1. Hitung $g(1)$: $g(1) = 2(1) - 1 = 1$.\n2. Hitung $f(1)$: $f(1) = 1^2 + 2(1) - 3 = 1 + 2 - 3 = 0$.\n\nJadi, nilai dari $(f \\circ g)(1)$ adalah **$0$**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Hitung g(1)**\n$g(1) = 2(1) - 1 = 1$\n\n**2. Hitung f(g(1)) = f(1)**\n$f(1) = 1^2 + 2(1) - 3$\n$f(1) = 1 + 2 - 3 = 0$\n\n**Kesimpulan:**\nNilai $(f \\circ g)(1)$ adalah 0 (Pilihan B)."
   },
   {
     "id": 7,
     "pertanyaan": "Sebuah bola memiliki luas permukaan $616\\text{ cm}^2$. Jari-jari bola tersebut adalah... $(\\pi = \\frac{22}{7})$",
-    "pilihan": [
-      "$7\\text{ cm}$",
-      "$14\\text{ cm}$",
-      "$21\\text{ cm}$",
-      "$28\\text{ cm}$",
-      "$35\\text{ cm}$"
-    ],
+    "pilihan": ["$7\\text{ cm}$", "$14\\text{ cm}$", "$21\\text{ cm}$", "$28\\text{ cm}$", "$35\\text{ cm}$"],
     "jawaban": "A",
-    "pembahasan": "Rumus luas permukaan bola $L = 4\\pi r^2$.\n\n$616 = 4 \\times \\frac{22}{7} \\times r^2$\n$616 = \\frac{88}{7} \\times r^2$\n$r^2 = 616 \\times \\frac{7}{88} = 49$.\n$r = \\sqrt{49} = 7$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Rumus Luas Permukaan Bola**\n$L = 4\\pi r^2$\n\n**2. Substitusi Nilai**\n$616 = 4 \\times \\frac{22}{7} \\times r^2$\n$616 = \\frac{88}{7} r^2$\n$r^2 = 616 \\times \\frac{7}{88} = 49$\n$r = \\sqrt{49} = 7\\ \\text{cm}$\n\n**Kesimpulan:**\nJari-jari bola adalah 7 cm (Pilihan A)."
   },
   {
     "id": 8,
     "pertanyaan": "Seorang pedagang membeli sepeda motor bekas dan menjualnya kembali dengan harga $\\text{Rp}16.500.000$. Jika dari transaksi tersebut ia memperoleh keuntungan $10\\%$, berapa harga beli sepeda motor tersebut?",
-    "pilihan": [
-      "$\\text{Rp}14.000.000$",
-      "$\\text{Rp}14.500.000$",
-      "$\\text{Rp}15.000.000$",
-      "$\\text{Rp}15.500.000$",
-      "$\\text{Rp}16.000.000$"
-    ],
+    "pilihan": ["$\\text{Rp}14.000.000$", "$\\text{Rp}14.500.000$", "$\\text{Rp}15.000.000$", "$\\text{Rp}15.500.000$", "$\\text{Rp}16.000.000$"],
     "jawaban": "C",
-    "pembahasan": "Harga Jual = Harga Beli + Keuntungan.\nHarga Jual = $100\\%$ Harga Beli $+ 10\\%$ Harga Beli $= 110\\%$ Harga Beli.\n\nMisalkan Harga Beli $= H$.\n$16.500.000 = 1.1 \\times H$\n$H = \\frac{16.500.000}{1.1} = 15.000.000$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Persamaan Harga Jual**\nHarga Jual = $110\\%$ Harga Beli\n\n**2. Hitung Harga Beli (H)**\n$16.500.000 = 1{,}1 \\times H$\n$H = \\frac{16.500.000}{1{,}1} = 15.000.000$\n\n**Kesimpulan:**\nHarga beli sepeda motor adalah Rp15.000.000 (Pilihan C)."
   },
   {
     "id": 9,
     "pertanyaan": "Dalam sebuah kotak terdapat 4 bola merah dan 6 bola biru. Jika diambil 3 bola sekaligus, peluang terambilnya 2 merah dan 1 biru adalah...",
-    "pilihan": [
-      "$\\frac{1}{6}$",
-      "$\\frac{3}{10}$",
-      "$\\frac{1}{2}$",
-      "$\\frac{3}{5}$",
-      "$\\frac{5}{6}$"
-    ],
+    "pilihan": ["$\\frac{1}{6}$", "$\\frac{3}{10}$", "$\\frac{1}{2}$", "$\\frac{3}{5}$", "$\\frac{5}{6}$"],
     "jawaban": "B",
-    "pembahasan": "Total bola $4+6=10$.\n\nTotal semua kemungkinan $n(S) = C^{10}_3 = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$ cara.\n\nCara terambil 2 merah dan 1 biru $n(E) = C^4_2 \\times C^6_1 = 6 \\times 6 = 36$ cara.\n\nPeluang $= \\frac{n(E)}{n(S)} = \\frac{36}{120} = \\frac{3}{10}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Total Bola**\n$4 + 6 = 10$\n\n**2. Ruang Sampel**\n$n(S) = C(10,3) = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$\n\n**3. Kejadian 2 Merah dan 1 Biru**\n$n(E) = C(4,2) \\times C(6,1) = 6 \\times 6 = 36$\n\n**4. Peluang**\n$P = \\frac{36}{120} = \\frac{3}{10}$\n\n**Kesimpulan:**\nPeluang terambilnya 2 merah dan 1 biru adalah $\\frac{3}{10}$ (Pilihan B)."
   },
   {
     "id": 10,
     "pertanyaan": "Jika $x + 2y = 5$ dan $3x - y = 8$, maka nilai $x - y$ adalah...",
-    "pilihan": [
-      "$0$",
-      "$1$",
-      "$2$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$0$", "$1$", "$2$", "$3$", "$4$"],
     "jawaban": "C",
-    "pembahasan": "Sistem Persamaan Linear:\n(1) $x + 2y = 5$\n(2) $3x - y = 8$\n\nEliminasi $y$: $(1) + 2 \\times (2)$ $\\implies (x+2y) + 2(3x-y) = 5 + 2(8)$ $\\implies 7x = 21$ $\\implies x = 3$.\nSubstitusi $x=3$ ke (1): $3 + 2y = 5$ $\\implies 2y = 2$ $\\implies y = 1$.\n\nNilai $x - y = 3 - 1 = 2$."
-},
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Sistem Persamaan**\n(1) $x + 2y = 5$\n(2) $3x - y = 8$\n\n**2. Eliminasi y**\nKalikan (2) dengan 2: $6x - 2y = 16$\nJumlahkan dengan (1): $7x = 21 \\Rightarrow x = 3$\n\n**3. Substitusi x = 3 ke (1)**\n$3 + 2y = 5 \\Rightarrow 2y = 2 \\Rightarrow y = 1$\n\n**4. Hitung x - y**\n$x - y = 3 - 1 = 2$\n\n**Kesimpulan:**\nNilai $x - y$ adalah 2 (Pilihan C)."
+  },
   {
     "id": 11,
     "pertanyaan": "Sebuah taman berbentuk lingkaran dengan diameter 28 m. Di sekeliling taman akan dipasang lampu dengan jarak 4 m. Banyaknya lampu yang dibutuhkan adalah... $(\\pi = \\frac{22}{7})$",
-    "pilihan": [
-      "$14$",
-      "$18$",
-      "$22$",
-      "$28$",
-      "$32$"
-    ],
+    "pilihan": ["$14$", "$18$", "$22$", "$28$", "$32$"],
     "jawaban": "C",
-    "pembahasan": "Keliling taman ($K$) $= \\pi d = \\frac{22}{7} \\times 28 = 88$ meter.\n\nJumlah lampu = $\\frac{\\text{Keliling}}{\\text{Jarak antar lampu}} = \\frac{88}{4} = 22$ buah."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Keliling Taman**\n$K = \\pi d = \\frac{22}{7} \\times 28 = 88\\ \\text{m}$\n\n**2. Jumlah Lampu**\n$\\text{Jumlah} = \\frac{88}{4} = 22\\ \\text{lampu}$\n\n**Kesimpulan:**\nBanyaknya lampu yang dibutuhkan adalah 22 (Pilihan C)."
   },
   {
     "id": 12,
     "pertanyaan": "Diketahui $\\log_2 7 = a$ dan $\\log_2 5 = b$. Nilai dari $\\log_2 70$ adalah...",
-    "pilihan": [
-      "$a + b$",
-      "$a + b + 1$",
-      "$2a + b$",
-      "$a + 2b$",
-      "$a - b$"
-    ],
+    "pilihan": ["$a + b$", "$a + b + 1$", "$2a + b$", "$a + 2b$", "$a - b$"],
     "jawaban": "B",
-    "pembahasan": "Faktorkan $70$: $70 = 7 \\times 5 \\times 2$.\n\nDengan sifat logaritma:\n$\\log_2 70 = \\log_2 (7 \\times 5 \\times 2)$\n$\\log_2 70 = \\log_2 7 + \\log_2 5 + \\log_2 2$\n$\\log_2 70 = a + b + 1$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Faktorkan 70**\n$70 = 7 \\times 5 \\times 2$\n\n**2. Sifat Logaritma**\n$\\log_2 70 = \\log_2 (7 \\times 5 \\times 2)$\n$\\log_2 70 = \\log_2 7 + \\log_2 5 + \\log_2 2$\n$\\log_2 70 = a + b + 1$\n\n**Kesimpulan:**\nNilai $\\log_2 70$ adalah $a + b + 1$ (Pilihan B)."
   },
   {
     "id": 13,
     "pertanyaan": "Fungsi kuadrat $f(x) = x^2 - 6x + 8$ memotong sumbu-x di titik...",
-    "pilihan": [
-      "$(2,0)$ dan $(4,0)$",
-      "$(-2,0)$ dan $(-4,0)$",
-      "$(0,2)$ dan $(0,4)$",
-      "$(0,-2)$ dan $(0,-4)$",
-      "$(6,0)$ dan $(8,0)$"
-    ],
+    "pilihan": ["$(2,0)$ dan $(4,0)$", "$(-2,0)$ dan $(-4,0)$", "$(0,2)$ dan $(0,4)$", "$(0,-2)$ dan $(0,-4)$", "$(6,0)$ dan $(8,0)$"],
     "jawaban": "A",
-    "pembahasan": "Titik potong sumbu-x terjadi saat $f(x) = 0$.\n\n$x^2 - 6x + 8 = 0$\n$(x - 2)(x - 4) = 0$\n$x = 2$ atau $x = 4$.\n\nTitik potong: **$(2,0)$ dan $(4,0)$**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Titik Potong Sumbu-x saat f(x) = 0**\n$x^2 - 6x + 8 = 0$\n\n**2. Faktorkan**\n$(x - 2)(x - 4) = 0$\n$x = 2$ atau $x = 4$\n\n**Kesimpulan:**\nTitik potong: $(2,0)$ dan $(4,0)$ (Pilihan A)."
   },
   {
     "id": 14,
     "pertanyaan": "Sebuah toko elektronik memberikan diskon $15\\%$ untuk semua laptop. Jika seorang pembeli membayar $\\text{Rp}8.500.000$ untuk sebuah laptop setelah diskon, berapa harga normal laptop tersebut sebelum diskon?",
-    "pilihan": [
-      "$\\text{Rp}9.500.000$",
-      "$\\text{Rp}9.800.000$",
-      "$\\text{Rp}10.000.000$",
-      "$\\text{Rp}10.200.000$",
-      "$\\text{Rp}10.500.000$"
-    ],
+    "pilihan": ["$\\text{Rp}9.500.000$", "$\\text{Rp}9.800.000$", "$\\text{Rp}10.000.000$", "$\\text{Rp}10.200.000$", "$\\text{Rp}10.500.000$"],
     "jawaban": "C",
-    "pembahasan": "Harga setelah diskon adalah $100\\% - 15\\% = 85\\%$ dari Harga Normal ($P$).\n\n$8.500.000 = 0.85 \\times P$\n$P = \\frac{8.500.000}{0.85} = 10.000.000$.\n\nJadi, harga normalnya adalah **$\\text{Rp}10.000.000$**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Harga Setelah Diskon = 85% Harga Normal**\n$8.500.000 = 0{,}85 \\times P$\n\n**2. Hitung Harga Normal (P)**\n$P = \\frac{8.500.000}{0{,}85} = 10.000.000$\n\n**Kesimpulan:**\nHarga normal laptop adalah Rp10.000.000 (Pilihan C)."
   },
   {
     "id": 15,
     "pertanyaan": "Diketahui segitiga ABC siku-siku di A dengan AB = 9 cm dan AC = 12 cm. Panjang garis tinggi dari A ke sisi BC adalah...",
-    "pilihan": [
-      "$6\\text{ cm}$",
-      "$7,2\\text{ cm}$",
-      "$8\\text{ cm}$",
-      "$9,6\\text{ cm}$",
-      "$10,8\\text{ cm}$"
-    ],
+    "pilihan": ["$6\\text{ cm}$", "$7,2\\text{ cm}$", "$8\\text{ cm}$", "$9,6\\text{ cm}$", "$10,8\\text{ cm}$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1: Cari panjang sisi miring BC.\n$BC = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15$ cm.\n\nLangkah 2: Garis tinggi ($h$) dapat dihitung dari rumus luas.\nLuas $\\times 2 = AB \\times AC = BC \\times h$\n$h = \\frac{AB \\times AC}{BC} = \\frac{9 \\times 12}{15} = \\frac{108}{15} = 7.2\\text{ cm}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Cari Panjang Sisi Miring BC**\n$BC = \\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15\\ \\text{cm}$\n\n**2. Garis Tinggi (h) dari Rumus Luas**\n$AB \\times AC = BC \\times h$\n$h = \\frac{AB \\times AC}{BC} = \\frac{9 \\times 12}{15}$\n$h = \\frac{108}{15} = 7{,}2\\ \\text{cm}$\n\n**Kesimpulan:**\nPanjang garis tinggi adalah 7,2 cm (Pilihan B)."
   },
   {
     "id": 16,
     "pertanyaan": "Dua dadu dilempar bersama-sama. Peluang munculnya jumlah mata dadu 9 adalah...",
-    "pilihan": [
-      "$\\frac{1}{9}$",
-      "$\\frac{1}{6}$",
-      "$\\frac{2}{9}$",
-      "$\\frac{5}{36}$",
-      "$\\frac{1}{4}$"
-    ],
+    "pilihan": ["$\\frac{1}{9}$", "$\\frac{1}{6}$", "$\\frac{2}{9}$", "$\\frac{5}{36}$", "$\\frac{1}{4}$"],
     "jawaban": "A",
-    "pembahasan": "Total kemungkinan $n(S) = 6 \\times 6 = 36$.\nKejadian jumlah 9 $n(E)$: $E = \\{(3, 6), (4, 5), (5, 4), (6, 3)\\}$. $n(E) = 4$.\n\nPeluang $= \\frac{4}{36} = \\frac{1}{9}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Ruang Sampel**\n$n(S) = 6 \\times 6 = 36$\n\n**2. Kejadian Jumlah 9**\n$E = \\{(3,6), (4,5), (5,4), (6,3)\\}$\n$n(E) = 4$\n\n**3. Peluang**\n$P = \\frac{4}{36} = \\frac{1}{9}$\n\n**Kesimpulan:**\nPeluang munculnya jumlah mata dadu 9 adalah $\\frac{1}{9}$ (Pilihan A)."
   },
   {
     "id": 17,
     "pertanyaan": "Titik $(3, -2)$ dicerminkan terhadap garis $y = -x$, maka koordinat bayangannya adalah...",
-    "pilihan": [
-      "$(2, -3)$",
-      "$(-2, 3)$",
-      "$(2, 3)$",
-      "$(-3, 2)$",
-      "$(3, 2)$"
-    ],
+    "pilihan": ["$(2, -3)$", "$(-2, 3)$", "$(2, 3)$", "$(-3, 2)$", "$(3, 2)$"],
     "jawaban": "A",
-    "pembahasan": "Rumus refleksi terhadap garis $y=-x$ adalah $(x, y) \\to (-y, -x)$.\nBayangan dari $(3, -2)$ adalah $(-(-2), -(3)) = (2, -3)$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Rumus Refleksi terhadap y = -x**\n$(x, y) \\to (-y, -x)$\n\n**2. Substitusi (3, -2)**\n$(-(-2), -(3)) = (2, -3)$\n\n**Kesimpulan:**\nKoordinat bayangan adalah $(2, -3)$ (Pilihan A)."
   },
   {
     "id": 18,
     "pertanyaan": "Sebuah prisma segitiga memiliki alas berbentuk segitiga sama sisi dengan panjang sisi 6 cm. Jika tinggi prisma 10 cm, volume prisma tersebut adalah...",
-    "pilihan": [
-      "$90\\sqrt{3}\\text{ cm}^3$",
-      "$120\\sqrt{3}\\text{ cm}^3$",
-      "$150\\sqrt{3}\\text{ cm}^3$",
-      "$180\\sqrt{3}\\text{ cm}^3$",
-      "$200\\sqrt{3}\\text{ cm}^3$"
-    ],
+    "pilihan": ["$90\\sqrt{3}\\text{ cm}^3$", "$120\\sqrt{3}\\text{ cm}^3$", "$150\\sqrt{3}\\text{ cm}^3$", "$180\\sqrt{3}\\text{ cm}^3$", "$200\\sqrt{3}\\text{ cm}^3$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1: Hitung Luas alas ($L_{alas}$) segitiga sama sisi.\n$L_{alas} = \\frac{s^2\\sqrt{3}}{4} = \\frac{6^2\\sqrt{3}}{4} = 9\\sqrt{3}\\text{ cm}^2$.\n\nLangkah 2: Hitung Volume prisma ($V$).\n$V = L_{alas} \\times t = (9\\sqrt{3}) \\times 10 = 90\\sqrt{3}\\text{ cm}^3$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Luas Alas Segitiga Sama Sisi**\n$L_{\\text{alas}} = \\frac{s^2\\sqrt{3}}{4} = \\frac{6^2\\sqrt{3}}{4}$\n$L_{\\text{alas}} = \\frac{36\\sqrt{3}}{4} = 9\\sqrt{3}\\ \\text{cm}^2$\n\n**2. Volume Prisma**\n$V = L_{\\text{alas}} \\times t$\n$V = 9\\sqrt{3} \\times 10 = 90\\sqrt{3}\\ \\text{cm}^3$\n\n**Kesimpulan:**\nVolume prisma adalah $90\\sqrt{3}$ cm³ (Pilihan A)."
   },
   {
     "id": 19,
     "pertanyaan": "Diketahui vektor $\\vec{u} = (2, -3)$ dan $\\vec{v} = (-1, 4)$. Hasil dari $\\vec{u} + 2\\vec{v}$ adalah...",
-    "pilihan": [
-      "$(0, 5)$",
-      "$(1, -1)$",
-      "$(3, 1)$",
-      "$(4, -11)$",
-      "$(5, -2)$"
-    ],
+    "pilihan": ["$(0, 5)$", "$(1, -1)$", "$(3, 1)$", "$(4, -11)$", "$(5, -2)$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1: Hitung $2\\vec{v}$.\n$2\\vec{v} = 2(-1, 4) = (-2, 8)$.\n\nLangkah 2: Hitung $\\vec{u} + 2\\vec{v}$.\n$(2, -3) + (-2, 8) = (2 + (-2), -3 + 8) = (0, 5)$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Hitung 2v**\n$2\\vec{v} = 2(-1, 4) = (-2, 8)$\n\n**2. Hitung u + 2v**\n$(2, -3) + (-2, 8) = (2 + (-2), -3 + 8)$\n$= (0, 5)$\n\n**Kesimpulan:**\nHasil $\\vec{u} + 2\\vec{v}$ adalah $(0, 5)$ (Pilihan A)."
   },
   {
     "id": 20,
     "pertanyaan": "Dua siswa, P dan Q, mendaftar untuk mengikuti bimbingan belajar dengan biaya yang sama. Siswa P yang memiliki uang saku $\\text{Rp}600.000$ dikenakan potongan $8\\%$, sedangkan siswa Q dikenakan potongan $5\\%$. Berdasarkan informasi tersebut, berapa besar uang saku bulanan siswa Q?",
-    "pilihan": [
-      "$\\text{Rp}850.000$",
-      "$\\text{Rp}900.000$",
-      "$\\text{Rp}960.000$",
-      "$\\text{Rp}1.000.000$",
-      "$\\text{Rp}1.200.000$"
-    ],
+    "pilihan": ["$\\text{Rp}850.000$", "$\\text{Rp}900.000$", "$\\text{Rp}960.000$", "$\\text{Rp}1.000.000$", "$\\text{Rp}1.200.000$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1: Karena biaya bimbingan P dan Q sama, hitung biaya bimbingan P (yang merupakan $8\\%$ dari uang saku P).\nBiaya Bimbingan $= 8\\% \\times 600.000 = 48.000$.\n\nLangkah 2: Biaya bimbingan Q ($48.000$) adalah $5\\%$ dari Uang Saku Q ($S$).\n$5\\% \\times S = 48.000$\n$0.05 \\times S = 48.000$\n$S = \\frac{48.000}{0.05} = 960.000$.\n\nUang saku bulanan siswa Q adalah **$\\text{Rp}960.000$**."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Hitung Biaya Bimbingan P**\n$\\text{Biaya} = 8\\% \\times 600.000 = 48.000$\n\n**2. Biaya Q = 5% Uang Saku Q**\n$5\\% \\times S = 48.000$\n$0{,}05 \\times S = 48.000$\n$S = \\frac{48.000}{0{,}05} = 960.000$\n\n**Kesimpulan:**\nUang saku bulanan siswa Q adalah Rp960.000 (Pilihan C)."
   }
 ]
