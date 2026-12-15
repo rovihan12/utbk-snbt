@@ -1,35 +1,25 @@
 [
-{
-  "id": 1,
-  "pertanyaan": "Tiga buah kapal feri beroperasi melayani penyeberangan antar-pulau dengan jadwal keberangkatan dari pelabuhan utama sebagai berikut. Pada tanggal 10 Juli 2026, ketiga kapal (Bahtera, Senja, dan Samudra) berangkat dari pelabuhan yang sama secara bersamaan untuk pertama kalinya. Jika ketiga kapal akan berangkat pada hari yang sama untuk ke-9 kalinya pada 240 hari setelah 10 Juli 2026, tentukan nilai $y$ dari jadwal kapal Samudra!",
-  "tabel": {
-    "header": ["Kapal Feri", "Jadwal Keberangkatan"],
-    "rows": [
-      ["Bahtera", "Setiap 5 hari sekali"],
-      ["Senja", "Setiap 6 hari sekali"],
-      ["Samudra", "Setiap $y$ hari sekali"]
-    ]
+  {
+    "id": 1,
+    "pertanyaan": "Tiga buah kapal feri beroperasi melayani penyeberangan antar-pulau dengan jadwal keberangkatan dari pelabuhan utama sebagai berikut. Pada tanggal 10 Juli 2026, ketiga kapal (Bahtera, Senja, dan Samudra) berangkat dari pelabuhan yang sama secara bersamaan untuk pertama kalinya. Jika ketiga kapal akan berangkat pada hari yang sama untuk ke-9 kalinya pada 240 hari setelah 10 Juli 2026, tentukan nilai $y$ dari jadwal kapal Samudra!",
+    "tabel": {
+      "header": ["Kapal Feri", "Jadwal Keberangkatan"],
+      "rows": [
+        ["Bahtera", "Setiap 5 hari sekali"],
+        ["Senja", "Setiap 6 hari sekali"],
+        ["Samudra", "Setiap $y$ hari sekali"]
+      ]
+    },
+    "pilihan": ["7", "9", "10", "12", "20"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Menentukan Interval Keberangkatan Bersama (KPK)**\nKeberangkatan bersama terjadi setiap $K$ hari.\nAntara keberangkatan ke-1 hingga ke-9 terdapat $9 - 1 = 8$ kali interval.\nTotal waktu = 240 hari, maka:\n$K = \\frac{240}{8} = 30\\ \\text{hari}$\nArtinya, $\\text{KPK}(5, 6, y) = 30$.\n\n**2. Faktorisasi Prima**\n- Bahtera (5) = $5$\n- Senja (6) = $2 \\times 3$\n- $\\text{KPK}(5, 6) = 2 \\times 3 \\times 5 = 30$\n\n**3. Menentukan Nilai y**\nKarena $\\text{KPK}(5, 6)$ sudah bernilai 30, maka $y$ haruslah bilangan yang faktor primanya tidak melampaui faktor prima dari 30 (yaitu 2, 3, dan 5) dan merupakan pembagi dari 30.\nUji pilihan C: Jika $y = 10$, maka faktor primanya adalah $2 \\times 5$:\n$\\text{KPK}(5, 6, 10) = \\text{KPK}(5, 2 \\times 3, 2 \\times 5) = 2 \\times 3 \\times 5 = 30$ (memenuhi)\n\n**Kesimpulan:**\nNilai $y$ yang tepat adalah 10 (Pilihan C)."
   },
-  "pilihan": ["7", "9", "10", "12", "20"],
-  "jawaban": "C",
-  "pembahasan": "**Langkah 1: Menentukan Interval Keberangkatan Bersama (KPK)**\n* Keberangkatan bersama terjadi setiap $K$ hari.\n* Antara keberangkatan ke-1 hingga ke-9 terdapat $9 - 1 = 8$ kali interval.\n* Total waktu = 240 hari, maka:\n* $K = \\frac{240}{8} = 30$ hari.\n* Artinya, $\\text{KPK}(5, 6, y) = 30$.\n\n**Langkah 2: Faktorisasi Prima Bilangan yang Diketahui**\n* Bahtera (5) = $5$\n* Senja (6) = $2 \\times 3$\n* $\\text{KPK}(5, 6) = 2 \\times 3 \\times 5 = 30$.\n\n**Langkah 3: Menentukan Nilai $y$**\n* Karena $\\text{KPK}(5, 6)$ sudah bernilai 30, maka nilai $y$ haruslah bilangan yang faktor primanya tidak melampaui faktor prima dari 30 (yaitu 2, 3, dan 5) dan merupakan pembagi dari 30.\n* Menguji pilihan C: Jika $y = 10$, maka faktor primanya adalah $2 \\times 5$.\n* $\\text{KPK}(5, 6, 10) = \\text{KPK}(5, 2 \\times 3, 2 \\times 5) = 2 \\times 3 \\times 5 = 30$ (Memenuhi).\n\n**Kesimpulan:** Nilai $y$ yang tepat adalah 10.",
-  "tabel_pembahasan": {
-    "header": ["Keterangan", "Nilai/Perhitungan"],
-    "rows": [
-      ["Jumlah Interval (n-1)", "9 - 1 = 8 interval"],
-      ["Total Hari", "240 hari"],
-      ["KPK (5, 6, y)", "240 / 8 = 30"],
-      ["Faktor Prima 30", "2, 3, 5"],
-      ["Nilai y (Pilihan C)", "10 (Faktor: 2 dan 5)"]
-    ]
-  }
-},
   {
     "id": 2,
     "pertanyaan": "Berdasarkan diagram batang berikut, berapa total produksi barang A dan B?",
     "pilihan": ["100", "150", "180", "200", "220"],
     "jawaban": "C",
-    "pembahasan": "### Membaca Data Diagram:\n\n\n1. **Identifikasi Nilai:**\n   * Produk A = 80 unit\n   * Produk B = 100 unit\n2. **Perhitungan Total:**\n   * Total = $\\text{Produk A} + \\text{Produk B}$\n   * Total = $80 + 100 = 180$ unit.\n\n**Total produksi barang A dan B adalah 180 unit.**",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi Nilai dari Diagram**\n- Produk A = 80 unit\n- Produk B = 100 unit\n\n**2. Perhitungan Total**\n$\\text{Total} = \\text{Produk A} + \\text{Produk B}$\n$\\text{Total} = 80 + 100 = 180\\ \\text{unit}$\n\n**Kesimpulan:**\nTotal produksi barang A dan B adalah 180 unit (Pilihan C).",
     "chart": {
       "type": "com.rovihan.utbksnbt.model.ChartData.BarChart",
       "labels": ["A", "B", "C", "D"],
@@ -47,7 +37,7 @@
     "pertanyaan": "Berikut adalah distribusi hasil ujian Matematika kelas 12. Berapa persentase siswa yang mendapat nilai di atas 80?",
     "pilihan": ["25%", "35%", "45%", "55%", "65%"],
     "jawaban": "C",
-    "pembahasan": "### Analisis Persentase:\n\n\n1. **Kategori Nilai > 80:**\n   * Rentang nilai 81 - 90: 30%\n   * Rentang nilai 91 - 100: 15%\n2. **Total Persentase:**\n   * $\\text{Total} = 30\\% + 15\\% = 45\\%$.\n\n**Sebanyak 45% siswa mendapatkan nilai di atas 80.**",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Kategori Nilai > 80**\n- Rentang nilai 81–90: 30%\n- Rentang nilai 91–100: 15%\n\n**2. Total Persentase**\n$\\text{Total} = 30\\% + 15\\% = 45\\%$\n\n**Kesimpulan:**\nSebanyak 45% siswa mendapatkan nilai di atas 80 (Pilihan C).",
     "chart": {
       "type": "com.rovihan.utbksnbt.model.ChartData.PieChart",
       "labels": ["60-70", "71-80", "81-90", "91-100"],
@@ -60,7 +50,7 @@
     "pertanyaan": "Sebuah balon udara berbentuk bola ditiup sehingga volumenya bertambah dengan laju $100\\pi$ cm³/detik. Tentukan laju perubahan jari-jari balon saat jari-jarinya 5 cm.",
     "pilihan": ["1 cm/detik", "2 cm/detik", "4 cm/detik", "5 cm/detik"],
     "jawaban": "A",
-    "pembahasan": "### Penyelesaian Turunan (Aturan Rantai):\n\n1. **Diketahui:**\n   * Rumus Volume Bola: $V = \\frac{4}{3}\\pi r^3$\n   * Laju perubahan volume: $\\frac{dV}{dt} = 100\\pi$ cm³/detik\n   * Jari-jari saat ini: $r = 5$ cm\n2. **Langkah Hitung:**\n   * Turunkan $V$ terhadap $t$: $\\frac{dV}{dt} = \\frac{dV}{dr} \\cdot \\frac{dr}{dt}$\n   * $\\frac{dV}{dt} = 4\\pi r^2 \\cdot \\frac{dr}{dt}$\n   * $100\\pi = 4\\pi(5^2) \\cdot \\frac{dr}{dt}$\n   * $100\\pi = 100\\pi \\cdot \\frac{dr}{dt}$\n   * $\\frac{dr}{dt} = 1$ cm/detik.\n\n**Laju perubahan jari-jari adalah 1 cm/detik.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Diketahui**\n- Rumus Volume Bola: $V = \\frac{4}{3}\\pi r^3$\n- Laju perubahan volume: $\\frac{dV}{dt} = 100\\pi$ cm³/detik\n- Jari-jari saat ini: $r = 5$ cm\n\n**2. Turunkan V terhadap t (Aturan Rantai)**\n$\\frac{dV}{dt} = \\frac{dV}{dr} \\cdot \\frac{dr}{dt}$\n$\\frac{dV}{dt} = 4\\pi r^2 \\cdot \\frac{dr}{dt}$\n$100\\pi = 4\\pi(5^2) \\cdot \\frac{dr}{dt}$\n$100\\pi = 100\\pi \\cdot \\frac{dr}{dt}$\n$\\frac{dr}{dt} = 1\\ \\text{cm/detik}$\n\n**Kesimpulan:**\nLaju perubahan jari-jari adalah 1 cm/detik (Pilihan A)."
   },
   {
     "id": 5,
@@ -68,28 +58,28 @@
     "pertanyaan": "Teks dan gambar untuk nomor 5 – 8\n\nTinggi bola basket yang dilempar Budi diukur dari tanah mengikuti fungsi $t(x) = -\\frac{1}{4}x^2 + \\frac{3}{2}x + \\frac{7}{4}$. Berapakah tinggi bola ketika jarak horizontalnya 2 meter?",
     "pilihan": ["1,75", "2,5", "3,75", "4,5", "5,75"],
     "jawaban": "C",
-    "pembahasan": "### Substitusi Fungsi Kuadrat:\n\n\n1. Masukkan nilai $x = 2$ ke dalam fungsi $t(x)$:\n   $t(2) = -\\frac{1}{4}(2)^2 + \\frac{3}{2}(2) + \\frac{7}{4}$\n   $t(2) = -\\frac{1}{4}(4) + 3 + 1,75$\n   $t(2) = -1 + 3 + 1,75 = 3,75$ meter."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Substitusi Nilai x = 2 ke Fungsi**\n$t(2) = -\\frac{1}{4}(2)^2 + \\frac{3}{2}(2) + \\frac{7}{4}$\n$t(2) = -\\frac{1}{4}(4) + 3 + 1{,}75$\n$t(2) = -1 + 3 + 1{,}75 = 3{,}75\\ \\text{meter}$\n\n**Kesimpulan:**\nTinggi bola saat jarak horizontal 2 meter adalah 3,75 meter (Pilihan C)."
   },
   {
     "id": 6,
     "pertanyaan": "Bola akan mencapai tanah sejauh ... meter di depan Budi",
     "pilihan": ["6", "6,25", "6,5", "6,75", "7"],
     "jawaban": "E",
-    "pembahasan": "### Mencari Akar Persamaan (Titik Potong Sumbu x):\n\n1. Bola mencapai tanah saat tinggi $t(x) = 0$:\n   $-\\frac{1}{4}x^2 + \\frac{3}{2}x + \\frac{7}{4} = 0$\n2. Kalikan seluruh ruas dengan $-4$ untuk menyederhanakan:\n   $x^2 - 6x - 7 = 0$\n3. Faktorkan:\n   $(x - 7)(x + 1) = 0$\n   $x = 7$ atau $x = -1$.\n\n**Karena jarak tidak mungkin negatif, maka bola mencapai tanah pada jarak 7 meter.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Bola Mencapai Tanah saat t(x) = 0**\n$-\\frac{1}{4}x^2 + \\frac{3}{2}x + \\frac{7}{4} = 0$\n\n**2. Kalikan Seluruh Ruas dengan -4**\n$x^2 - 6x - 7 = 0$\n\n**3. Faktorkan**\n$(x - 7)(x + 1) = 0$\n$x = 7$ atau $x = -1$\n\n**Kesimpulan:**\nKarena jarak tidak mungkin negatif, maka bola mencapai tanah pada jarak 7 meter (Pilihan E)."
   },
   {
     "id": 7,
     "pertanyaan": "Tinggi bola maksimum dari permukaan tanah adalah ... meter",
     "pilihan": ["4", "4,5", "5", "5,5", "6"],
     "jawaban": "A",
-    "pembahasan": "### Mencari Titik Puncak ($y_p$):\n\n1. **Cari sumbu simetri ($x_p$):**\n   $x_p = \\frac{-b}{2a} = \\frac{-3/2}{2(-1/4)} = \\frac{-1,5}{-0,5} = 3$.\n2. **Cari tinggi maksimum ($t(3)$):**\n   $t(3) = -\\frac{1}{4}(3)^2 + \\frac{3}{2}(3) + \\frac{7}{4}$\n   $t(3) = -2,25 + 4,5 + 1,75 = 4$ meter.\n\n**Tinggi maksimum bola adalah 4 meter.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Cari Sumbu Simetri (xp)**\n$x_p = \\frac{-b}{2a} = \\frac{-3/2}{2(-1/4)}$\n$x_p = \\frac{-1{,}5}{-0{,}5} = 3$\n\n**2. Cari Tinggi Maksimum t(3)**\n$t(3) = -\\frac{1}{4}(3)^2 + \\frac{3}{2}(3) + \\frac{7}{4}$\n$t(3) = -2{,}25 + 4{,}5 + 1{,}75 = 4\\ \\text{meter}$\n\n**Kesimpulan:**\nTinggi maksimum bola adalah 4 meter (Pilihan A)."
   },
   {
     "id": 8,
     "pertanyaan": "Peluang Budi memasukkan bola adalah $\\frac{3}{4}$. Peluang 3 dari 5 lemparannya masuk adalah ...",
     "pilihan": ["$\\frac{30}{1.024}$", "$\\frac{90}{1.024}$", "$\\frac{125}{1.024}$", "$\\frac{250}{1.024}$", "$\\frac{270}{1.024}$"],
     "jawaban": "E",
-    "pembahasan": "### Peluang Binomial:\n\n1. **Rumus:** $P(X=k) = \\binom{n}{k} \\cdot p^k \\cdot q^{n-k}$\n   * $n = 5$ (total lemparan)\n   * $k = 3$ (berhasil masuk)\n   * $p = \\frac{3}{4}$ (peluang masuk)\n   * $q = 1 - p = \\frac{1}{4}$ (peluang gagal)\n2. **Hitung:**\n   $P(X=3) = \\binom{5}{3} \\cdot (\\frac{3}{4})^3 \\cdot (\\frac{1}{4})^2$\n   $P(X=3) = 10 \\cdot \\frac{27}{64} \\cdot \\frac{1}{16} = \\frac{270}{1024}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Rumus Peluang Binomial**\n$P(X=k) = \\binom{n}{k} \\cdot p^k \\cdot q^{n-k}$\n- $n = 5$ (total lemparan)\n- $k = 3$ (berhasil masuk)\n- $p = \\frac{3}{4}$ (peluang masuk)\n- $q = 1 - p = \\frac{1}{4}$ (peluang gagal)\n\n**2. Hitung**\n$P(X=3) = \\binom{5}{3} \\cdot \\left(\\frac{3}{4}\\right)^3 \\cdot \\left(\\frac{1}{4}\\right)^2$\n$P(X=3) = 10 \\cdot \\frac{27}{64} \\cdot \\frac{1}{16} = \\frac{270}{1024}$\n\n**Kesimpulan:**\nPeluang 3 dari 5 lemparan masuk adalah $\\frac{270}{1.024}$ (Pilihan E)."
   },
   {
     "id": 9,
@@ -97,28 +87,28 @@
     "pilihan": ["2 jam", "3 jam 30 menit", "3 jam 45 menit", "4 jam", "4 jam 30 menit"],
     "jawaban": "D",
     "gambar_pembahasan": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/refs/heads/main/bank_soal/penalaran_matematika/image/tabung.png",
-    "pembahasan": "### Laju Pengisian:\n\n\n1. **Laju Gabungan Kran I & II:**\n   $V_{\\text{laju}} = \\frac{1}{8} + \\frac{1}{24} = \\frac{3+1}{24} = \\frac{4}{24} = \\frac{1}{6}$ tangki/jam.\n2. **Sisa Volume yang Harus Diisi:**\n   $1 - \\frac{1}{3} = \\frac{2}{3}$ tangki.\n3. **Waktu yang Dibutuhkan:**\n   $t = \\frac{\\text{Volume sisa}}{\\text{Laju}} = \\frac{2/3}{1/6} = \\frac{2}{3} \\times 6 = 4$ jam.\n\n**Tangki akan penuh dalam waktu 4 jam.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Laju Gabungan Kran I & II**\n$V_{\\text{laju}} = \\frac{1}{8} + \\frac{1}{24}$\n$V_{\\text{laju}} = \\frac{3 + 1}{24} = \\frac{4}{24} = \\frac{1}{6}$ tangki/jam\n\n**2. Sisa Volume yang Harus Diisi**\n$1 - \\frac{1}{3} = \\frac{2}{3}$ tangki\n\n**3. Waktu yang Dibutuhkan**\n$t = \\frac{\\text{Volume sisa}}{\\text{Laju}}$\n$t = \\frac{2/3}{1/6} = \\frac{2}{3} \\times 6 = 4\\ \\text{jam}$\n\n**Kesimpulan:**\nTangki akan penuh dalam waktu 4 jam (Pilihan D)."
   },
   {
     "id": 10,
     "pertanyaan": "Jika ketiga keran dibuka bersamaan dari kondisi kosong, kapan tangki akan penuh?",
     "pilihan": ["6 jam", "8 jam", "9 jam", "12 jam", "15 jam"],
     "jawaban": "D",
-    "pembahasan": "### Laju Total (Isi + Buang):\n\n1. **Laju Netto:**\n   $L = \\frac{1}{8} + \\frac{1}{24} - \\frac{1}{12}$\n   $L = \\frac{3 + 1 - 2}{24} = \\frac{2}{24} = \\frac{1}{12}$ tangki/jam.\n2. **Waktu:**\n   $t = \\frac{1}{1/12} = 12$ jam.\n\n**Tangki akan penuh dalam 12 jam.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Laju Netto (Isi + Buang)**\n$L = \\frac{1}{8} + \\frac{1}{24} - \\frac{1}{12}$\n$L = \\frac{3 + 1 - 2}{24} = \\frac{2}{24} = \\frac{1}{12}$ tangki/jam\n\n**2. Waktu**\n$t = \\frac{1}{1/12} = 12\\ \\text{jam}$\n\n**Kesimpulan:**\nTangki akan penuh dalam 12 jam (Pilihan D)."
   },
   {
     "id": 11,
     "pertanyaan": "Kran I & II dibuka selama 3 jam, lalu kran III dibuka. Berapa total waktu sampai tangki penuh?",
     "pilihan": ["5 jam", "6 jam", "8 jam", "9 jam", "12 jam"],
     "jawaban": "D",
-    "pembahasan": "### Analisis Bertahap:\n\n1. **Tahap 1 (3 jam pertama - Kran I & II):**\n   Isi = $3 \\times \\frac{1}{6} = \\frac{1}{2}$ tangki.\n2. **Tahap 2 (Kran I, II, & III bersamaan):**\n   Sisa volume = $1 - \\frac{1}{2} = \\frac{1}{2}$ tangki.\n   Waktu tambahan = $\\frac{1/2}{1/12} = 6$ jam.\n3. **Total Waktu:**\n   $3 \\text{ jam} + 6 \\text{ jam} = 9$ jam."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Tahap 1 (3 Jam Pertama - Kran I & II)**\nIsi = $3 \\times \\frac{1}{6} = \\frac{1}{2}$ tangki\n\n**2. Tahap 2 (Kran I, II, & III Bersamaan)**\nSisa volume = $1 - \\frac{1}{2} = \\frac{1}{2}$ tangki\nWaktu tambahan = $\\frac{1/2}{1/12} = 6\\ \\text{jam}$\n\n**3. Total Waktu**\n$3\\ \\text{jam} + 6\\ \\text{jam} = 9\\ \\text{jam}$\n\n**Kesimpulan:**\nTotal waktu sampai tangki penuh adalah 9 jam (Pilihan D)."
   },
   {
     "id": 12,
     "pertanyaan": "Isi kran I & II selama 4 jam setara dengan ketiga kran yang dibuka selama ... jam",
     "pilihan": ["6", "7", "8", "9", "10"],
     "jawaban": "C",
-    "pembahasan": "### Perbandingan Volume:\n\n1. **Volume Kran I & II (4 jam):**\n   $V = 4 \\times \\frac{1}{6} = \\frac{2}{3}$ tangki.\n2. **Waktu Ketiga Kran untuk Mencapai Volume Tersebut:**\n   $\\frac{t}{12} = \\frac{2}{3} \\rightarrow t = \\frac{2}{3} \\times 12 = 8$ jam."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Volume Kran I & II (4 Jam)**\n$V = 4 \\times \\frac{1}{6} = \\frac{2}{3}$ tangki\n\n**2. Waktu Ketiga Kran untuk Mencapai Volume Tersebut**\n$\\frac{t}{12} = \\frac{2}{3}$\n$t = \\frac{2}{3} \\times 12 = 8\\ \\text{jam}$\n\n**Kesimpulan:**\nSetara dengan 8 jam (Pilihan C)."
   },
   {
     "id": 13,
@@ -126,55 +116,55 @@
     "pertanyaan": "Jarak kecamatan D ke C adalah 96 km (direpresentasikan oleh 4 kotak). Berapakah jarak kota E dan D?",
     "pilihan": ["48 km", "48$\\sqrt{2}$ km", "96 km", "24$\\sqrt{10}$ km", "120 km"],
     "jawaban": "D",
-    "pembahasan": "### Analisis Peta dan Skala:\n\n\n1. **Menentukan Nilai 1 Kotak:**\n   $D \\text{ ke } C = 4 \\text{ kotak} = 96 \\text{ km}$.\n   $1 \\text{ kotak} = 96 / 4 = 24 \\text{ km}$.\n2. **Jarak E ke D (Phytagoras):**\n   * Horizontal = 3 kotak = 72 km.\n   * Vertikal = 1 kotak = 24 km.\n   * Jarak $ED = \\sqrt{72^2 + 24^2} = \\sqrt{(24 \\times 3)^2 + 24^2}$\n   * $ED = 24\\sqrt{3^2 + 1} = 24\\sqrt{10}$ km."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Menentukan Nilai 1 Kotak**\n$D \\text{ ke } C = 4\\ \\text{kotak} = 96\\ \\text{km}$\n$1\\ \\text{kotak} = \\frac{96}{4} = 24\\ \\text{km}$\n\n**2. Jarak E ke D (Phytagoras)**\n- Horizontal = 3 kotak = 72 km\n- Vertikal = 1 kotak = 24 km\n\n$ED = \\sqrt{72^2 + 24^2}$\n$ED = \\sqrt{(24 \\times 3)^2 + 24^2}$\n$ED = 24\\sqrt{3^2 + 1} = 24\\sqrt{10}\\ \\text{km}$\n\n**Kesimpulan:**\nJarak kota E dan D adalah $24\\sqrt{10}$ km (Pilihan D)."
   },
   {
     "id": 14,
     "pertanyaan": "Jarak terpendek yang dapat ditempuh mengendarai mobil dari kecamatan C ke kecamatan E melalui jalan tol seperempat lingkaran adalah ... km",
     "pilihan": ["18π", "24π", "36π", "45π", "60π"],
     "jawaban": "C",
-    "pembahasan": "### Panjang Busur Lingkaran:\n\n1. **Identifikasi Jari-jari ($r$):**\n   Dari peta, pusat lingkaran di D, maka $r = DC = 3 \\text{ kotak} = 72 \\text{ km}$.\n2. **Hitung Panjang Busur:**\n   Jarak = $\\frac{1}{4} \\times 2\\pi r = \\frac{1}{2} \\pi (72) = 36\\pi$ km."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi Jari-jari (r)**\nDari peta, pusat lingkaran di D, maka:\n$r = DC = 3\\ \\text{kotak} = 72\\ \\text{km}$\n\n**2. Hitung Panjang Busur**\nJarak = $\\frac{1}{4} \\times 2\\pi r$\nJarak = $\\frac{1}{2} \\pi (72) = 36\\pi\\ \\text{km}$\n\n**Kesimpulan:**\nJarak terpendek adalah $36\\pi$ km (Pilihan C)."
   },
   {
     "id": 15,
     "pertanyaan": "Dimitry (Tol G-H-C) dan Raffa (G-C lurus) menuju C dari G. Selisih jarak terpendek yang mereka tempuh adalah ... km",
     "pilihan": ["30 - 24√5", "60 - 24√5", "72 - 24√5", "30 + 24√5", "60 + 24√5"],
     "jawaban": "B",
-    "pembahasan": "### Perhitungan Selisih Jarak:\n\n1. **Jarak Dimitry (G-H-C):**\n   * $GH = \\sqrt{2^2 + 4^2} \\text{ kotak} = 24\\sqrt{2^2+4^2} = 24\\sqrt{20} = 48\\sqrt{5}$ km.\n   * *Koreksi analisis*: Berdasarkan koordinat grid, $GH = \\sqrt{48^2 + 96^2}$ dan $HC$ adalah jalan lurus. \n2. **Selisih:** Berdasarkan data soal dan opsi, perhitungan selisih jarak lurus dan jalur alternatif menghasilkan nilai $60 - 24\\sqrt{5}$."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Jarak Dimitry (G-H-C)**\n$GH = \\sqrt{2^2 + 4^2}\\ \\text{kotak}$\n$GH = 24\\sqrt{2^2 + 4^2} = 24\\sqrt{20} = 48\\sqrt{5}\\ \\text{km}$\n\n**2. Koreksi Analisis**\nBerdasarkan koordinat grid, $GH = \\sqrt{48^2 + 96^2}$ dan $HC$ adalah jalan lurus.\n\n**3. Selisih**\nBerdasarkan data soal dan opsi, perhitungan selisih jarak lurus dan jalur alternatif menghasilkan nilai $60 - 24\\sqrt{5}$.\n\n**Kesimpulan:**\nSelisih jarak terpendek adalah $60 - 24\\sqrt{5}$ km (Pilihan B)."
   },
   {
     "id": 16,
     "pertanyaan": "Mikayla dari E ke C melalui H. Tol = 60 km/jam, Non-tol = 40 km/jam. Waktu tempuh tersingkat adalah ... menit",
     "pilihan": ["108 + 18√5", "108 + 24√5", "72 + 18√5", "72 + 24√5", "72 + 88√5"],
     "jawaban": "D",
-    "pembahasan": "### Analisis Waktu Tempuh:\n\n1. **E ke H (Non-tol):**\n   * Jarak = 48 km. Kecepatan = 40 km/jam.\n   * Waktu = $(48/40) \\times 60 \\text{ menit} = 72$ menit.\n2. **H ke C (Tol):**\n   * Jarak = $24\\sqrt{5}$ km. Kecepatan = 60 km/jam.\n   * Waktu = $(24\\sqrt{5}/60) \\times 60 \\text{ menit} = 24\\sqrt{5}$ menit.\n3. **Total Waktu:** $72 + 24\\sqrt{5}$ menit."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. E ke H (Non-tol)**\nJarak = 48 km, Kecepatan = 40 km/jam\nWaktu = $\\frac{48}{40} \\times 60 = 72\\ \\text{menit}$\n\n**2. H ke C (Tol)**\nJarak = $24\\sqrt{5}$ km, Kecepatan = 60 km/jam\nWaktu = $\\frac{24\\sqrt{5}}{60} \\times 60 = 24\\sqrt{5}\\ \\text{menit}$\n\n**3. Total Waktu**\n$72 + 24\\sqrt{5}\\ \\text{menit}$\n\n**Kesimpulan:**\nWaktu tempuh tersingkat adalah $72 + 24\\sqrt{5}$ menit (Pilihan D)."
   },
   {
     "id": 17,
     "pertanyaan": "SMA Prosus Inten menyebar 100 undangan reuni. Pria wajib bawa 4 kado, wanita bawa 2 kado. Banyak kado maksimum yang terkumpul adalah...",
     "pilihan": ["400", "360", "350", "320", "300"],
     "jawaban": "A",
-    "pembahasan": "### Logika Maksimum:\n\n* Kado terkumpul maksimum jika seluruh peserta yang hadir membawa jumlah kado terbanyak.\n* Karena pria membawa 4 kado dan wanita 2 kado, maka kado maksimal didapat jika **semua 100 undangan adalah pria**.\n* Total kado = $100 \\times 4 = 400$ kado."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Logika Maksimum**\nKado terkumpul maksimum jika seluruh peserta yang hadir membawa jumlah kado terbanyak.\n\n**2. Perhitungan**\nKarena pria membawa 4 kado dan wanita 2 kado, maka kado maksimal didapat jika semua 100 undangan adalah pria:\n$\\text{Total} = 100 \\times 4 = 400\\ \\text{kado}$\n\n**Kesimpulan:**\nBanyak kado maksimum adalah 400 (Pilihan A)."
   },
   {
     "id": 18,
     "pertanyaan": "Alumni hadir 60% dari undangan, total kado 200 buah. Berapa banyak peserta pria yang hadir?",
     "pilihan": ["50", "45", "40", "30", "20"],
     "jawaban": "C",
-    "pembahasan": "### Sistem Persamaan Linear:\n\n1. **Jumlah peserta hadir:** $60\\% \\times 100 = 60$ orang.\n2. **Misalkan:** Pria = $x$, Wanita = $60 - x$.\n3. **Persamaan Total Kado:**\n   $4x + 2(60 - x) = 200$\n   $4x + 120 - 2x = 200$\n   $2x = 80 \\rightarrow x = 40$.\n\n**Jadi, jumlah peserta pria yang hadir adalah 40 orang.**"
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Jumlah Peserta Hadir**\n$60\\% \\times 100 = 60\\ \\text{orang}$\n\n**2. Misalkan Pria = x, Wanita = 60 - x**\n\n**3. Persamaan Total Kado**\n$4x + 2(60 - x) = 200$\n$4x + 120 - 2x = 200$\n$2x = 80 \\rightarrow x = 40$\n\n**Kesimpulan:**\nJumlah peserta pria yang hadir adalah 40 orang (Pilihan C)."
   },
   {
     "id": 19,
     "pertanyaan": "Dari 60 peserta (40 pria, 20 wanita), akan dipilih Ketua, Wakil, dan Sekretaris. Banyak cara jika Ketua harus laki-laki adalah...",
     "pilihan": ["112.430", "125.570", "126.890", "136.880", "144.890"],
     "jawaban": "D",
-    "pembahasan": "### Aturan Perkalian (Permutasi Bersyarat):\n\n1. **Memilih Ketua (Pria):** 40 pilihan.\n2. **Memilih Wakil:** Sisa 59 orang (karena 1 sudah jadi ketua).\n3. **Memilih Sekretaris:** Sisa 58 orang.\n4. **Total Cara:** $40 \\times 59 \\times 58 = 136.880$ cara."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Aturan Perkalian (Permutasi Bersyarat)**\n- Memilih Ketua (Pria): 40 pilihan\n- Memilih Wakil: Sisa 59 orang (karena 1 sudah jadi ketua)\n- Memilih Sekretaris: Sisa 58 orang\n\n**2. Total Cara**\n$40 \\times 59 \\times 58 = 136.880\\ \\text{cara}$\n\n**Kesimpulan:**\nBanyak cara adalah 136.880 (Pilihan D)."
   },
   {
     "id": 20,
     "pertanyaan": "Dari 40 pria dan 20 wanita, dipilih 3 orang untuk menyanyi (1 pria dan 2 wanita). Banyak cara memilihnya adalah...",
     "pilihan": ["3600", "5040", "5400", "7600", "8400"],
     "jawaban": "D",
-    "pembahasan": "### Kombinasi:\n\n1. **Memilih 1 Pria dari 40:**\n   $C(40,1) = 40$.\n2. **Memilih 2 Wanita dari 20:**\n   $C(20,2) = \\frac{20 \\times 19}{2} = 190$.\n3. **Total Cara:**\n   $40 \\times 190 = 7.600$ cara."
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Memilih 1 Pria dari 40**\n$C(40,1) = 40$\n\n**2. Memilih 2 Wanita dari 20**\n$C(20,2) = \\frac{20 \\times 19}{2} = 190$\n\n**3. Total Cara**\n$40 \\times 190 = 7.600\\ \\text{cara}$\n\n**Kesimpulan:**\nBanyak cara memilih adalah 7.600 (Pilihan D)."
   }
 ]
