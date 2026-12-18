@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "kategori": "Mudah",
+    "pertanyaan": "Jika $f(x) = 3x - 2$, maka nilai $f(4)$ adalah...",
+    "pilihan": ["8", "10", "12", "14", "16"],
+    "jawaban": "B",
+    "pembahasan": "Substitusi $x = 4$ ke $f(x) = 3x - 2$:\n$f(4) = 3\\cdot 4 - 2 = 12 - 2 = 10$"
+  },
+    {
+    "id": 2,
+    "kategori": "Mudah",
+    "pertanyaan": "Kurva memiliki fungsi $y = ax^2 + c, a > 0$ maka pernyataan yang tepat mengenai kurva adalah....",
+    "pilihan": [
+      "Kurva terbuka ke atas dan memotong sumbu x di dua titik",
+      "Kurva terbuka ke atas dan memotong sumbu x di satu titik",
+      "Kurva terbuka ke atas dan memotong sumbu y di dua titik",
+      "Kurva terbuka ke atas dan memotong sumbu y di satu titik",
+      "Kurva tidak memotong di kedua sumbu"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Karena a > 0, kurva terbuka ke atas. Titik potong sumbu y terjadi saat x = 0, sehingga y = c (satu titik potong)."
+  },
+    {
+    "id": 3,
+    "kategori": "Sedang",
+    "pertanyaan": "Jika $f(x) = x^2 - 3x + 2$ dan $g(x) = x + 2$. Salah satu absis titik potong grafik fungsi f dan g adalah....",
+    "pilihan": ["3", "2", "4", "-1", "1"],
+    "jawaban": "C",
+    "pembahasan": "x^2 - 3x + 2 = x + 2 => x^2 - 4x = 0 => x(x - 4) = 0. Maka x = 0 atau x = 4."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Fungsi $f$ dan $g$ dengan variabel real didefinisikan sebagai $f(x) = 2x^2 + bx$ dan $g(x) = x^2 - d$ untuk bilangan asli $b$ dan $d$. Apakah terdapat bilangan real $r$ sehingga $f(r) = g(r)$? Putuskan apakah pernyataan \n\n(1) $b - 5d > 0$ dan \n\n(2) $b > d + 1$ \n\ncukup untuk menjawab pertanyaan tersebut.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi pernyataan (2) SAJA tidak cukup",
+      "Pernyataan (2) SAJA cukup, tetapi pernyataan (1) SAJA tidak cukup",
+      "DUA pernyataan BERSAMA-SAMA cukup, tetapi SATU pernyataan SAJA tidak cukup",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup",
+      "Pernyataan (1) dan pernyataan (2) tidak cukup untuk menjawab pertanyaan"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Syarat agar terdapat bilangan real $r$ sehingga $f(r)=g(r)$ adalah diskriminan ($D$) dari persamaan $r^2 + br + d = 0$ harus $D \\ge 0$, yaitu $b^2 - 4d \\ge 0$ atau $b^2 \\ge 4d$.\n(1) $b - 5d > 0 \\implies b > 5d$. Karena $b$ dan $d$ bilangan asli, maka $b^2 > (5d)^2 = 25d^2$. Karena $d \\ge 1$, maka $25d^2 > 4d$. Jadi $b^2 > 4d$. (1) CUKUP.\n(2) $b > d + 1$. Karena $b$ dan $d$ bilangan asli, maka $b \\ge d+2$. Kuadratkan: $b^2 \\ge (d+2)^2 = d^2 + 4d + 4$. Karena $d^2+4$ pasti positif, maka $b^2 > 4d$. (2) CUKUP.\nKedua pernyataan sendiri-sendiri sudah cukup."
+  },
+    {
+    "id": 5,
+    "kategori": "Sedang",
+    "pertanyaan": "Suatu parabola $y = x^2 + mx + n$ memiliki titik puncak $(3, -1)$ dan memotong sumbu $x$ di $(2, 0)$ maka $m + n = ...$",
+    "pilihan": ["1", "2", "3", "4", "5"],
+    "jawaban": "B",
+    "pembahasan": "Absis puncak $x_p = -m/2(1) = 3 \\Rightarrow m = -6$. Substitusi titik puncak $(3, -1)$ ke persamaan: $-1 = (3)^2 + (-6)(3) + n \\Rightarrow -1 = 9 - 18 + n \\Rightarrow n = 8$. Maka nilai $m + n = -6 + 8 = 2$."
+  },
+  {
+    "id": 6,
+    "kategori": "Sedang",
+    "pertanyaan": "Garis $k$ dan $l$ memiliki persamaan garis $y = ax + b$. Keduanya berturut-turut melewati titik $A(-1, 2)$ dan $B(2, -3)$. Maka nilai dari $a + b$ adalah....",
+    "pilihan": ["1", "2", "-4/3", "1 1/3", "3 1/3"],
+    "jawaban": "C",
+    "pembahasan": "Gradien $a = (-3 - 2) / (2 - (-1)) = -5/3$. Substitusi ke $A(-1, 2): 2 = (-5/3)(-1) + b \\rightarrow b = 1/3$. Maka $a + b = -5/3 + 1/3 = -4/3$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sedang",
+    "pertanyaan": "Persamaan garis yang melalui titik $(2,3)$ dan sejajar dengan garis $4x - 2y + 6 = 0$ adalah...",
+    "pilihan": ["$2x - y - 1 = 0$", "$4x - 2y + 2 = 0$", "$2x + y - 7 = 0$", "$4x + 2y - 14 = 0$", "$x - 2y + 4 = 0$"],
+    "jawaban": "A",
+    "pembahasan": "Gradien garis $4x-2y+6=0$: $y=2x+3$, gradien $m=2$. Garis sejajar: $y-3=2(x-2)$ → $y=2x-1$ → $2x-y-1=0$"
+  },
+  {
+    "id": 8,
+    "kategori": "Mudah",
+    "pertanyaan": "Fungsi $f$ dan $g$ didefinisikan dengan $f(x) = (x - 3)^2 + 5$ dan $g(x) = f(x + 2)$. Nilai $g(2) = \\dots$",
+    "pilihan": ["3", "4", "5", "6", "7"],
+    "jawaban": "D",
+    "pembahasan": "Langkah pertama, cari nilai g(2) dengan mensubstitusi x = 2 ke dalam fungsi g(x): g(2) = f(2 + 2) = f(4). Langkah kedua, substitusi x = 4 ke dalam fungsi f(x): f(4) = (4 - 3)^2 + 5 = 1^2 + 5 = 1 + 5 = 6. Jadi, nilai g(2) adalah 6."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Grafik fungsi $f(x) = 2x^2 - x - 1$ dan $g(x) = x^2 - 3x + 7$ berpotongan di dua titik berbeda, yaitu $K(a, b)$ dan $L(c, d)$. Garis $m$ melalui kedua titik tersebut. Gradien garis $m$ sama dengan...",
+    "pilihan": ["-5", "-1/5", "1", "1/5", "5"],
+    "jawaban": "A",
+    "pembahasan": "1. Cari titik potong: $f(x) = g(x)$ → $2x^2 - x - 1 = x^2 - 3x + 7$ → $x^2 + 2x - 8 = 0$. Faktorkan: $(x + 4)(x - 2) = 0$. Didapat $x_1 = -4$ dan $x_2 = 2$.\n2. Cari koordinat y:\n   Untuk $x_1 = -4$: $y_1 = g(-4) = (-4)^2 - 3(-4) + 7 = 16 + 12 + 7 = 35$. Titik $K(-4, 35)$.\n   Untuk $x_2 = 2$: $y_2 = g(2) = (2)^2 - 3(2) + 7 = 4 - 6 + 7 = 5$. Titik $L(2, 5)$.\n3. Hitung gradien (m):\n   $m = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{5 - 35}{2 - (-4)} = \\frac{-30}{6} = -5$."
+  },
+    {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Sistem persamaan linear dalam $d, e, dan f$, yaitu:\n\n$$\\begin{cases} 4d + 10e - f = -12 \\\\ 2d + 5e = -4 \\\\ 2d + 5e + 2f = 4 \\end{cases}$$\n\nmempunyai solusi $d = x, e = y, dan f = z$. Berdasarkan informasi yang diberikan, manakah hubungan antara kuantitas $P$ dan $Q$ berikut yang benar?",
+    "tabel": {
+      "header": ["P", "Q"],
+      "rows": [
+        ["$z^2 - (x^2 + y^2)$", "17"]
+      ]
+    },
+    "pilihan": [
+      "Kuantitas $P$ lebih dari $Q$",
+      "Kuantitas $P$ kurang dari $Q$",
+      "Kuantitas $P$ sama dengan $Q$",
+      "Tidak dapat ditentukan hubungan antara kuantitas $P$ dan $Q$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "### Langkah Penyelesaian:\n\n1. **Mencari nilai $z$ ($f$):**\n   Eliminasi persamaan (3) dan (2):\n   $(2d + 5e + 2f) - (2d + 5e) = 4 - (-4)$\n   $2f = 8 \\implies f = 4$.\n   Jadi, $z = 4$.\n\n2. **Mencari nilai $x$ ($d$) dan $y$ ($e$):**\n   Substitusi $f=4$ ke persamaan (1):\n   $4d + 10e - 4 = -12 \\implies 4d + 10e = -8 \\implies 2d + 5e = -4$.\n   Karena persamaan ini identik dengan persamaan (2), maka sistem memiliki solusi tak hingga untuk $x$ dan $y$ selama memenuhi $2d + 5e = -4$.\n\n3. **Analisis Kuantitas P:**\n   $P = z^2 - (x^2 + y^2) = 16 - (x^2 + y^2)$.\n   Karena nilai $x^2 + y^2$ bervariasi tergantung pada kombinasi solusi $d$ dan $e$, maka nilai $P$ tidak tetap dan hubungan spesifiknya terhadap $Q=17$ tidak dapat dipastikan.\n\n**Jadi, hubungan P dan Q tidak dapat ditentukan.**"
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui sistem persamaan:\n$x + y + z = 6$\n$2x + y + 2z = 10$\n$x + 2y + z = 8$\nNilai dari $x \\cdot y \\cdot z$ adalah...",
+    "pilihan": ["4", "6", "8", "10", "12"],
+    "jawaban": "B",
+    "pembahasan": "Kurangi persamaan kedua dengan pertama: $x+z=4$. Kurangi persamaan ketiga dengan pertama: $y=2$. Substitusi $y=2$ ke $x+z=4$, pilih $x=1$, $z=3$. Maka $x\\cdot y\\cdot z=1\\cdot 2\\cdot 3=6$"
+  },
+{
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Perhatikan Teks berikut untuk menjawab soal 12-14 \n\n Diketahui $f(x) = 2x^2 + 13x + 9$ dan $g(x) = x^2 - 33$ berpotongan di titik $P(a, b)$ dan $Q(c, d)$. Nilai $a$ adalah ....",
+    "pilihan": ["-7", "-6", "3", "16", "33"],
+    "jawaban": "A",
+    "pembahasan": "$2x^2 + 13x + 9 = x^2 - 33 \\Rightarrow x^2 + 13x + 42 = 0 \\Rightarrow (x+6)(x+7) = 0$. Nilai $x$ adalah $-6$ dan $-7$. Titik potong: $(-6, 3)$ dan $(-7, 16)$. Karena $b < d$ ($3 < 16$), maka $P(-6, 3)$ dan $Q(-7, 16)$. Nilai $a$ adalah $-6$ atau $-7$ (berdasarkan pilihan, yang tersedia adalah -7 atau -6, konteks soal meminta nilai x dari titik potong)."
+  },
+  {
+    "id": 13,
+    "kategori": "Gradien",
+    "pertanyaan": "Gradien garis $k$ adalah ....",
+    "pilihan": ["-13", "$-1/13$", "1", "1/13", "13"],
+    "jawaban": "A",
+    "pembahasan": "Garis $k$ melalui $P(-6, 3)$ dan $Q(-7, 16)$. $m = (16 - 3) / (-7 - (-6)) = 13 / -1 = -13$."
+  },
+  {
+    "id": 14,
+    "kategori": "Persamaan Garis",
+    "pertanyaan": "Persamaan garis yang sejajar dengan garis $k$ dan melalui titik $(-1, 3)$ adalah ....",
+    "pilihan": ["$13y - x - 40 = 0$", "$y - x - 4 = 0$", "$y + 13x + 10 = 0$", "$y - 13x - 16 = 0$", "$y + 13x - 2 = 0$"],
+    "jawaban": "C",
+    "pembahasan": "Sejajar berarti $m = -13$. Melalui $(-1, 3)$: $y - 3 = -13(x + 1) \\Rightarrow y - 3 = -13x - 13 \\Rightarrow y + 13x + 10 = 0$."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Jumlah semua nilai $x$ yang memenuhi $x^4 - 5x^2 + 4 = 0$ adalah...",
+    "pilihan": ["-5", "-4", "0", "4", "5"],
+    "jawaban": "C",
+    "pembahasan": "Substitusi $y=x^2$, $y^2-5y+4=0$ → $(y-1)(y-4)=0$, $x^2=1$ atau $4$ → $x=±1, ±2$, jumlah=0"
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $\\alpha$ dan $\\beta$ adalah akar $x^2-6x+5=0$, persamaan dengan akar $2\\alpha+1$ dan $2\\beta+1$ adalah...",
+    "pilihan": ["$x^2 - 14x + 33 = 0$", "$x^2 - 10x + 21 = 0$", "$x^2 - 8x + 15 = 0$", "$x^2 - 6x + 5 = 0$", "$x^2 - 4x + 3 = 0$"],
+    "jawaban": "A",
+    "pembahasan": "α+β=6, αβ=5. Akar baru: 2α+1+2β+1=14, (2α+1)(2β+1)=4*5+2*6+1=33 → $x^2-14x+33=0$"
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Nilai $\\lim_{x \\to 2} \\frac{x^2-4}{x-2}$ adalah...",
+    "pilihan": ["0", "2", "4", "6", "Tidak terdefinisi"],
+    "jawaban": "C",
+    "pembahasan": "Faktorkan: $(x-2)(x+2)/(x-2)=x+2$, substitusi $x=2$ → $4$"
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $f(x) = x^3 - 2x^2 + 5$, maka $f'(1)$ adalah...",
+    "pilihan": ["-1", "0", "1", "2", "3"],
+    "jawaban": "A",
+    "pembahasan": "Turunan: $f'(x)=3x^2-4x$, $f'(1)=3-4=-1$"
+  },
+   {
+  "id": 19,
+  "kategori": "Sulit",
+  "pertanyaan": "Sistem persamaan linear dalam $x, y, dan z$, yaitu:\n\n$$\\begin{cases} 3y - 4z = 7 \\\\ 2x - 3y + 4z = 13 \\\\ x + 6y - 8z = 24 \\end{cases}$$\n\nmempunyai solusi $x = a, y = b, dan z = c$. Berdasarkan informasi yang diberikan, manakah hubungan antara kuantitas $P$ dan $Q$ berikut yang benar?",
+  "tabel": {
+    "header": ["P", "Q"],
+    "rows": [
+      ["$2a - 9b + 12c$", "-1"]
+    ]
+  },
+  "pilihan": [
+    "Kuantitas $P$ lebih dari $Q$",
+    "Kuantitas $P$ kurang dari $Q$",
+    "Kuantitas $P$ sama dengan $Q$",
+    "Tidak dapat ditentukan hubungan antara kuantitas $P$ dan $Q$"
+  ],
+  "jawaban": "C",
+  "pembahasan": "### Langkah Penyelesaian:\n\n1. **Analisis Struktur Kuantitas P:**\n   Kita diminta mencari nilai $P = 2a - 9b + 12c$.\n\n2. **Mencari nilai $a$ ($x$):**\n   Gunakan metode eliminasi pada persamaan (1) dan (2):\n   $(3y - 4z) + (2x - 3y + 4z) = 7 + 13$\n   $2x = 20 \\implies x = 10$. Jadi, $a = 10$.\n\n3. **Manipulasi Persamaan (1):**\n   Dari persamaan (1) diketahui: $3b - 4c = 7$.\n   Untuk mendapatkan bentuk $-9b + 12c$, kalikan kedua ruas dengan $-3$:\n   $-3(3b - 4c) = -3(7) \\implies -9b + 12c = -21$.\n\n4. **Substitusi ke Kuantitas P:**\n   $P = 2a + (-9b + 12c)$\n   $P = 2(10) - 21$\n   $P = 20 - 21 = -1$.\n\n5. **Perbandingan dengan Q:**\n   Karena $P = -1$ dan $Q = -1$, maka $P = Q$.\n\n**Kesimpulan: Kuantitas P sama dengan Q.**"
+},
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Solusi pertidaksamaan $2x^2 + 3x \\leq 9$ yang bukan solusi pertidaksamaan $2x^2 - x \\leq 10$ adalah ....",
+    "pilihan": [
+      "$-3 \\leq x < -2$",
+      "$-3 \\leq x \\leq 1\\frac{1}{2}$",
+      "$1\\frac{1}{2} \\leq x < 2\\frac{1}{2}$",
+      "$-2 < x \\leq 1\\frac{1}{2}$",
+      "$x < -2 \\text{ atau } x \\geq 2\\frac{1}{2}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "1. Selesaikan $2x^2 + 3x - 9 \\leq 0 \\Rightarrow (2x - 3)(x + 3) \\leq 0$. Himpunan penyelesaian $A = \\{x \\mid -3 \\leq x \\leq 1.5\\}$. \n2. Selesaikan $2x^2 - x - 10 \\leq 0 \\Rightarrow (2x - 5)(x + 2) \\leq 0$. Himpunan penyelesaian $B = \\{x \\mid -2 \\leq x \\leq 2.5\\}$. \n3. Mencari nilai di A yang bukan merupakan nilai di B ($A - B$). Karena B mencakup area dari -2 sampai 2.5, maka bagian dari A yang tersisa adalah dari -3 sampai tepat sebelum -2. \n4. Hasilnya: $-3 \\leq x < -2$."
+  }
+]

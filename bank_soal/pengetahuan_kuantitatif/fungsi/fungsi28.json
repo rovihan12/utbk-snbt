@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah percetakan menawarkan paket A dengan biaya Rp20.000 ditambah Rp800 per lembar. Paket B Rp50.000 untuk 50 lembar pertama, lalu Rp500 per lembar tambahan. Berapa jumlah lembar bulat terkecil agar B lebih murah daripada A?",
+    "pilihan": [
+      "41",
+      "32",
+      "44",
+      "35",
+      "38"
+    ],
+    "jawaban": "E",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUntuk $1\\le n\\le50$, A berbiaya $20000+800n$ dan B Rp50.000. Syarat B lebih murah memberi $n>37,5$.\n\n**Langkah 2:**\n\nMaka lembar terkecil adalah 38, masih berada di cabang pertama. Cabang kedua tidak dapat menghasilkan $n$ yang lebih kecil.\n\n**Langkah 3:**\n\nCek $A(38)=50400$ dan $B(38)=50000$; jawaban 38.\n\n**Kesimpulan:** 38."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah toko menjual $n$ unit dengan harga per unit $(100-2n)$ ribu rupiah. Biaya produksi per unit Rp20.000 dan biaya tetap Rp200.000. Berapa laba maksimumnya dalam ribu rupiah untuk $n$ bulat nonnegatif dengan harga tidak negatif?",
+    "pilihan": [
+      "696",
+      "552",
+      "600",
+      "648",
+      "504"
+    ],
+    "jawaban": "C",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPendapatan $100n-2n^2$, biaya $20n+200$. Laba $-2n^2+80n-200$.\n\n**Langkah 2:**\n\nLengkapi kuadrat $-2(n-20)^2+600$.\n\n**Langkah 3:**\n\nJumlah $n=20$ memenuhi batas harga dan bilangan bulat. Laba maksimum 600 ribu.\n\n**Kesimpulan:** 600."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah kedai memiliki campuran 12 liter larutan berkadar gula 25%. Agar kadar menjadi 15%, sejumlah air (0% gula) ditambahkan. Setelah itu 4 liter campuran diambil. Berapa liter gula murni tersisa?",
+    "pilihan": [
+      "$\\frac{13}{5}$",
+      "$\\frac{12}{5}$",
+      "$\\frac{14}{5}$",
+      "$\\frac{11}{5}$",
+      "2"
+    ],
+    "jawaban": "B",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJumlah gula awal $12\\cdot0,25=3$ liter. Untuk kadar 15%, volume akhir sebelum pengambilan $3/0,15=20$.\n\n**Langkah 2:**\n\nPengambilan 4 liter homogen menyisakan 16 liter dengan kadar tetap 15%.\n\n**Langkah 3:**\n\nGula tersisa $16\\cdot0,15=2,4=12/5$ liter.\n\n**Kesimpulan:** $\\frac{12}{5}$."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah persegi panjang memiliki keliling 60 m. Luasnya minimal 216 meter persegi dan panjangnya tidak kurang dari lebarnya. Berapa selisih maksimum panjang dan lebar?",
+    "pilihan": [
+      "4",
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "jawaban": "C",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJika lebar $w$, panjang $30-w$ dengan $w\\le15$. Syarat luas $w(30-w)\\ge216$.\n\n**Langkah 2:**\n\nFaktorkan $(w-12)(w-18)\\le0$, sehingga $12\\le w\\le15$.\n\n**Langkah 3:**\n\nSelisih $30-2w$ paling besar saat $w=12$, yaitu 6 m.\n\n**Kesimpulan:** 6."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Pabrik memiliki 60 kg bahan X dan 48 kg bahan Y. Produk A memerlukan 3 kg X dan 1 kg Y; B memerlukan 2 kg X dan 3 kg Y. Laba A Rp40 ribu dan B Rp50 ribu. Berapa laba maksimum dalam ribu rupiah untuk jumlah barang bulat nonnegatif?",
+    "pilihan": [
+      "994",
+      "1080",
+      "908",
+      "1166",
+      "1252"
+    ],
+    "jawaban": "B",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBatas $3a+2b\\le60$ dan $a+3b\\le48$. Titik potong real $a=12,b=12$.\n\n**Langkah 2:**\n\nTitik sudut lainnya $(0,0),(20,0),(0,16)$. Nilai laba di empat sudut adalah 0,800,1080,800.\n\n**Langkah 3:**\n\nTitik $(12,12)$ bulat dan sah, maka maksimum 1080.\n\n**Kesimpulan:** 1080."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah tangki kosong diisi dengan debit 12 liter per menit. Setelah 5 menit, kebocoran menyebabkan kehilangan 4 liter per menit. Jika kapasitas tangki 200 liter, berapa menit sejak awal hingga tangki penuh?",
+    "pilihan": [
+      "$\\frac{37}{2}$",
+      "$\\frac{41}{2}$",
+      "$\\frac{49}{2}$",
+      "$\\frac{53}{2}$",
+      "$\\frac{45}{2}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPada 5 menit pertama, volume $12\\cdot5=60$ liter.\n\n**Langkah 2:**\n\nSisa kapasitas 140 liter; debit bersih setelah bocor adalah $12-4=8$ liter/menit.\n\n**Langkah 3:**\n\nWaktu tambahan $140/8=17,5$ menit, total 22,5 menit.\n\n**Kesimpulan:** $\\frac{45}{2}$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Paket les A memberi diskon 10% dari harga awal, sedangkan paket B memberi diskon 20% setelah biaya administrasi Rp25.000 ditambahkan. Harga awal kedua paket sama. Jika harga akhir keduanya sama, tentukan harga awal dalam ribu rupiah.",
+    "pilihan": [
+      "168",
+      "216",
+      "232",
+      "200",
+      "184"
+    ],
+    "jawaban": "D",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan harga awal $p$ ribu. A berbiaya $0,9p$, B $0,8(p+25)$.\n\n**Langkah 2:**\n\nSamakan: $0,9p=0,8p+20$.\n\n**Langkah 3:**\n\nMaka $p=200$ ribu rupiah.\n\n**Kesimpulan:** 200."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Tiga kelompok mengikuti ujian. Kelompok pertama 12 siswa, rata-rata 75; kelompok kedua 18 siswa, rata-rata 80. Rata-rata kelompok ketiga 90 dan rata-rata gabungan 82. Berapa siswa kelompok ketiga?",
+    "pilihan": [
+      "16",
+      "15",
+      "13",
+      "17",
+      "14"
+    ],
+    "jawaban": "B",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan jumlah kelompok ketiga $n$. Total nilai $12(75)+18(80)+90n=2340+90n$.\n\n**Langkah 2:**\n\nRata-rata gabungan memberi $2340+90n=82(30+n)$.\n\n**Langkah 3:**\n\nDiperoleh $8n=120$, jadi $n=15$.\n\n**Kesimpulan:** 15."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah jembatan lengkung berbentuk parabola simetris. Tinggi pada bagian tengah 12 m, sedangkan pada jarak horizontal 4 m dari tengah tingginya 8 m. Berapa lebar jembatan pada ketinggian 3 m?",
+    "pilihan": [
+      "13",
+      "14",
+      "12",
+      "10",
+      "11"
+    ],
+    "jawaban": "C",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nAmbil pusat horizontal sebagai $x=0$. Model $y=12-ax^2$.\n\n**Langkah 2:**\n\nData $8=12-16a$ memberi $a=1/4$. Saat $y=3$, $x^2=36$.\n\n**Langkah 3:**\n\nPosisi tepi pada $x=-6$ dan 6. Lebarnya 12 m.\n\n**Kesimpulan:** 12."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Rombongan menyewa bus Rp1.500.000. Jika 5 peserta batal, biaya per peserta naik Rp10.000. Berapa jumlah peserta semula?",
+    "pilihan": [
+      "30",
+      "26",
+      "34",
+      "32",
+      "28"
+    ],
+    "jawaban": "A",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan $n>5$ peserta. Dalam ribuan, $1500/(n-5)-1500/n=10$.\n\n**Langkah 2:**\n\nGabungkan: $7500/[n(n-5)]=10$, jadi $n^2-5n-750=0$.\n\n**Langkah 3:**\n\nFaktorkan $(n-30)(n+25)=0$. Karena $n>5$, maka $n=30$.\n\n**Kesimpulan:** 30."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Koleksi koin terdiri dari pecahan Rp500 dan Rp1.000 dengan nilai total Rp25.000. Jika lima koin Rp500 diganti dengan lima koin Rp1.000, jumlah koin Rp1.000 menjadi dua kali jumlah koin Rp500. Berapa koin Rp1.000 semula?",
+    "pilihan": [
+      "17",
+      "18",
+      "19",
+      "15",
+      "16"
+    ],
+    "jawaban": "A",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan jumlah koin Rp500 adalah $a$ dan Rp1.000 adalah $b$. Dalam ribuan rupiah, $0,5a+b=25$.\n\n**Langkah 2:**\n\nSetelah pergantian, $b+5=2(a-5)$, sehingga $b=2a-15$.\n\n**Langkah 3:**\n\nSubstitusi menghasilkan $2,5a=40$, jadi $a=16$ dan $b=17$.\n\n**Kesimpulan:** 17."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Seorang pelari menempuh 12 km. Pada setengah jarak pertama kecepatannya $v$ km/jam, pada sisanya $v+2$. Total waktu 150 menit. Berapa nilai $v(v+2)$?",
+    "pilihan": [
+      "22",
+      "20",
+      "28",
+      "26",
+      "24"
+    ],
+    "jawaban": "E",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nWaktu dalam jam $5/2$. Persamaan $6/v+6/(v+2)=5/2$.\n\n**Langkah 2:**\n\nKalikan dengan $2v(v+2)$: $24(v+1)=5v(v+2)$. Susun $(v-4)(5v+6)=0$.\n\n**Langkah 3:**\n\nKecepatan positif memberi $v=4$, maka $v(v+2)=24$.\n\n**Kesimpulan:** 24."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Tangga darurat memiliki panjang 13 m dan bersandar pada tembok. Kaki tangga digeser 2 m mendekati tembok sehingga tinggi ujungnya berubah dari 5 m. Berapa kuadrat tinggi ujung tangga setelah pergeseran?",
+    "pilihan": [
+      "81",
+      "75",
+      "57",
+      "63",
+      "69"
+    ],
+    "jawaban": "E",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nAwalnya jarak kaki ke tembok $\\sqrt{13^2-5^2}=12$ m.\n\n**Langkah 2:**\n\nSesudah digeser, jarak menjadi 10 m. Gunakan Pythagoras.\n\n**Langkah 3:**\n\nKuadrat tinggi baru $13^2-10^2=69$.\n\n**Kesimpulan:** 69."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah perusahaan mengenakan biaya kirim Rp12.000 untuk berat paling banyak 2 kg, lalu Rp4.000 per kg tambahan (diperhitungkan proporsional untuk pecahan kg). Pesaing Rp5.000 per kg. Berat positif berapa kg ketika kedua biaya tepat sama pada cabang lebih dari 2 kg?",
+    "pilihan": [
+      "2",
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "jawaban": "D",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUntuk berat $w>2$, layanan pertama berbiaya $12+4(w-2)=4w+4$ ribu.\n\n**Langkah 2:**\n\nPesaing berbiaya $5w$ ribu. Samakan $4w+4=5w$.\n\n**Langkah 3:**\n\nDiperoleh $w=4$, memenuhi cabang.\n\n**Kesimpulan:** 4."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah penjual menaikkan harga 25% dari harga modal. Karena tidak laku, harga jual itu diberi diskon $d$ persen. Agar laba akhir 10% dari modal, tentukan $d$.",
+    "pilihan": [
+      "13",
+      "12",
+      "10",
+      "11",
+      "14"
+    ],
+    "jawaban": "B",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan modal $M>0$. Harga sebelum diskon $1,25M$.\n\n**Langkah 2:**\n\nHarga akhir $1,25M(1-d/100)=1,10M$. Bagi dengan $1,25M$, diperoleh $1-d/100=0,88$.\n\n**Langkah 3:**\n\nJadi $d=12$.\n\n**Kesimpulan:** 12."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah kelas mengerjakan tes 40 soal dengan aturan benar +4, salah -2, kosong 0. Peserta menjawab sekurang-kurangnya 30 soal dan mendapat skor 92. Berapa jumlah maksimum jawaban salah?",
+    "pilihan": [
+      "11",
+      "12",
+      "8",
+      "10",
+      "9"
+    ],
+    "jawaban": "D",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan benar $b$, salah $s$. Skor memberi $4b-2s=92$, sehingga $s=2b-46$.\n\n**Langkah 2:**\n\nBanyak dijawab $b+s=3b-46$ berada pada $[30,40]$, maka $26\\le b\\le28$.\n\n**Langkah 3:**\n\nMaksimum salah saat $b=28$, yaitu 10.\n\n**Kesimpulan:** 10."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah drone bergerak vertikal. Ketinggian setelah $t$ detik adalah $h(t)=-t^2+14t$ meter untuk $0\\le t\\le14$. Selama berapa detik drone berada pada ketinggian minimal 40 meter?",
+    "pilihan": [
+      "6",
+      "4",
+      "8",
+      "5",
+      "7"
+    ],
+    "jawaban": "A",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSyarat $-t^2+14t\\ge40$ setara $t^2-14t+40\\le0$.\n\n**Langkah 2:**\n\nFaktorkan $(t-4)(t-10)\\le0$, maka $4\\le t\\le10$.\n\n**Langkah 3:**\n\nDurasi adalah $10-4=6$ detik.\n\n**Kesimpulan:** 6."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah taman memiliki total pagar 44 m untuk tiga sisi persegi panjang, karena sisi keempat menempel tembok. Jika luas maksimum dicapai, berapa panjang sisi sejajar tembok?",
+    "pilihan": [
+      "22",
+      "24",
+      "26",
+      "18",
+      "20"
+    ],
+    "jawaban": "A",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan dua sisi tegak lurus tembok masing-masing $w$. Sisi sejajar $44-2w$.\n\n**Langkah 2:**\n\nLuas $A=w(44-2w)=-2(w-11)^2+242$.\n\n**Langkah 3:**\n\nMaksimum pada $w=11$, sehingga sisi sejajar $44-22=22$ m.\n\n**Kesimpulan:** 22."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah toko membeli 36 barang, sebagian seharga Rp18 ribu dan sisanya Rp24 ribu. Total biaya Rp756 ribu. Jika barang murah dijual Rp25 ribu dan barang mahal Rp30 ribu, berapa laba total dalam ribu rupiah?",
+    "pilihan": [
+      "196",
+      "215",
+      "234",
+      "253",
+      "272"
+    ],
+    "jawaban": "C",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan barang murah $x$, lainnya $36-x$. Biaya $18x+24(36-x)=756$.\n\n**Langkah 2:**\n\nDiperoleh $864-6x=756$, maka $x=18$ dan barang mahal juga 18.\n\n**Langkah 3:**\n\nLaba $18(25-18)+18(30-24)=234$ ribu.\n\n**Kesimpulan:** 234."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Dua keran mengisi sebuah kolam: sendiri A perlu 8 jam dan B 12 jam. Keduanya dibuka bersamaan, tetapi B ditutup setelah 2 jam. Berapa total waktu yang diperlukan agar kolam penuh?",
+    "pilihan": [
+      "$\\frac{22}{3}$",
+      "$\\frac{16}{3}$",
+      "6",
+      "$\\frac{20}{3}$",
+      "8"
+    ],
+    "jawaban": "D",
+    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nLaju A $1/8$ dan B $1/12$ kolam per jam. Dalam 2 jam, terisi $2(1/8+1/12)=5/12$.\n\n**Langkah 2:**\n\nSisa $7/12$ diisi oleh A, perlu $(7/12)/(1/8)=14/3$ jam.\n\n**Langkah 3:**\n\nTotal $2+14/3=20/3$ jam.\n\n**Kesimpulan:** $\\frac{20}{3}$."
+  }
+]
