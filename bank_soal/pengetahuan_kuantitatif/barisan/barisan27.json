@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Dalam pengiriman, kapasitas kendaraan bertambah 10 paket tiap hari, mulai 40 paket. Setiap hari, 10% kapasitas dialihkan untuk pelanggan prioritas. Berapa kapasitas reguler total selama 11 hari?",
+    "pilihan": [
+      "$880$",
+      "$792$",
+      "$900$",
+      "$891$",
+      "$990$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Jumlah kapasitas $11(40+140)/2=990$. Pelanggan reguler menerima 90% dari jumlah itu. Setiap kapasitas harian kelipatan 10, sehingga jumlah paket bulat.\n\nJadi, hasilnya adalah $891$."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah gedung memiliki baris kursi berturut-turut 20,24,28,... . Pada pementasan, setiap baris genap terisi 75% sedangkan baris ganjil penuh. Jika jumlah baris 14, berapa kursi terisi?",
+    "pilihan": [
+      "$628$",
+      "$560$",
+      "$594$",
+      "$526$",
+      "$492$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Tujuh baris ganjil memiliki kursi 20,28,...,68; tujuh genap 24,32,...,72. Jumlah keduanya dikalikan tingkat keterisian masing-masing.\n\nJadi, hasilnya adalah $560$."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah tim menyelesaikan 5 modul pada hari pertama, lalu setiap hari menambah jumlah penyelesaian 4 modul. Pada hari ke-4 dan ke-8 tidak bekerja, tetapi target hari lain tetap menurut jadwal semula. Berapa indeks hari pertama saat total aktual mencapai 200 modul?",
+    "pilihan": [
+      "$11$",
+      "$12$",
+      "$10$",
+      "$9$",
+      "$13$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Jumlah teoritis setelah $n$ hari $n(2n+3)$. Untuk $n\\ge8$, kurangi 17 dan 33. Pada hari 10 total 180; hari 11 total 225. Hari pertama mencapai target 11.\n\nJadi, hasilnya adalah $11$."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah perpustakaan membeli 30 buku minggu pertama, kemudian menambah pembelian 6 buku per minggu. Dalam empat minggu terakhir dari siklus 12 minggu, jumlah buku yang rusak meningkat dari 3 sebanyak 2 per minggu. Berapa total penambahan buku bersih selama siklus?",
+    "pilihan": [
+      "$644$",
+      "$732$",
+      "$776$",
+      "$820$",
+      "$688$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Jumlah pembelian $12(30+96)/2=756$. Kerusakan empat minggu 3,5,7,9, total 24. Selisihnya penambahan bersih.\n\nJadi, hasilnya adalah $732$."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah usaha menjual 16 unit hari pertama. Setiap hari jumlah terjual 50% lebih tinggi dari hari sebelumnya selama empat hari. Jika laba per unit tetap Rp2.000, berapa laba total dalam ribu rupiah?",
+    "pilihan": [
+      "$292$",
+      "$276$",
+      "$244$",
+      "$228$",
+      "$260$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Penjualan berturut-turut 16,24,36,54 unit, total 130. Kalikan dengan laba 2 ribu per unit.\n\nJadi, hasilnya adalah $260$."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah stok tercatat 500 unit. Setiap bulan selama 10 bulan, pemasukan adalah 60,70,80,... unit, sedangkan pengeluaran 90 unit tetap. Di akhir bulan keberapa stok pertama kali kembali setidaknya 500 setelah sebelumnya berkurang?",
+    "pilihan": [
+      "$7$",
+      "$4$",
+      "$6$",
+      "$8$",
+      "$5$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Perubahan tiap bulan $-30,-20,-10,0,10,20,30,\\ldots$. Jumlah perubahan setelah $n$ bulan $n(5n-35)$, negatif untuk indeks 1–6 dan nol pada bulan 7.\n\nJadi, hasilnya adalah $7$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah ruang belajar memuat 10 meja pada lantai pertama, 14 pada lantai kedua, dan seterusnya. Gedung terdiri dari 9 lantai dengan total kapasitas 702 siswa dan jumlah siswa per meja sama. Dua lantai teratas dikosongkan. Berapa meja tambahan minimum yang harus ditempatkan di lantai tersisa agar kapasitas gedung melampaui kapasitas awal sedikitnya 76 siswa?",
+    "pilihan": [
+      "$104$",
+      "$105$",
+      "$107$",
+      "$80$",
+      "$106$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Jumlah meja awal $9(10+42)/2=234$. Kapasitas 702 berarti 3 siswa per meja. Dua lantai atas memuat 38 dan 42 meja, sehingga perlu mengganti 80 meja dahulu. Untuk melebihi kapasitas awal sedikitnya 76 siswa, perlu $\\lceil76/3\\rceil=26$ meja lagi; total 106.\n\nJadi, hasilnya adalah $106$."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Jarak lari harian seorang peserta selama 10 hari membentuk aritmetika naik. Total jarak 55 km dan hari ke-10 ia berlari 4 kali jarak hari pertama. Berapa total jarak tiga hari terakhir?",
+    "pilihan": [
+      "$25$",
+      "$27$",
+      "$22$",
+      "$\\frac{121}{5}$",
+      "$\\frac{99}{5}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Rata-rata 5,5, sehingga $a+4a=11$, $a=11/5$. Beda $(4a-a)/9=11/15$. Tiga hari terakhir berpusat pada hari ke-9 dengan jarak $a+8d=121/15$. Total 121/5.\n\nJadi, hasilnya adalah $\\frac{121}{5}$."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah pabrik memiliki tiga lini dengan produksi awal 20,30,40 unit. Produksi harian setiap lini bertambah 4 unit. Lini kedua berhenti setelah hari ke-5, dua lainnya bekerja hingga hari ke-10. Berapa total produksi seluruh lini?",
+    "pilihan": [
+      "$1150$",
+      "$1012$",
+      "$1288$",
+      "$1081$",
+      "$1219$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Lini pertama dan ketiga bersama-sama menghasilkan $60+8i$ untuk $i=0,\\ldots,9$. Lini kedua hanya lima hari menghasilkan $30+4i$. Jumlahkan.\n\nJadi, hasilnya adalah $1150$."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah kolam kehilangan 20% volume air setiap hari akibat penguapan. Awalnya terdapat 625 liter, lalu tepat setelah penguapan hari kedua ditambah 100 liter. Berapa volume setelah penguapan hari keempat?",
+    "pilihan": [
+      "$300$",
+      "$320$",
+      "$336$",
+      "$400$",
+      "$256$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Dua hari pertama menyisakan $625(4/5)^2=400$. Tambah 100 menjadi 500, lalu dua hari penguapan berikutnya menyisakan $500(4/5)^2=320$.\n\nJadi, hasilnya adalah $320$."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah perusahaan menguji 486 komponen pada hari pertama. Setiap hari jumlah pengujian menjadi sepertiga sebelumnya, sampai tahap terakhir sebelum jumlah berikutnya menjadi bukan bilangan bulat. Berapa total komponen yang diuji?",
+    "pilihan": [
+      "$640$",
+      "$684$",
+      "$728$",
+      "$772$",
+      "$816$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Pembagian 3 menghasilkan 486,162,54,18,6,2. Tahap selanjutnya $2/3$ bukan bilangan bulat, sehingga berhenti. Jumlahkan keenam suku.\n\nJadi, hasilnya adalah $728$."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah tabungan bertambah 25 ribu rupiah pada minggu pertama, 35 ribu minggu kedua, dan seterusnya beda 10 ribu. Setelah minggu keenam, penabung mengambil 40% dari tabungan. Berapa saldo setelah 10 minggu (dalam ribu rupiah)?",
+    "pilihan": [
+      "$700$",
+      "$580$",
+      "$480$",
+      "$520$",
+      "$600$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Jumlah enam minggu awal $6(25+75)/2=300$; tersisa 180. Empat minggu berikutnya 85,95,105,115, total 400. Saldo 580.\n\nJadi, hasilnya adalah $580$."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah aula menerima sumbangan 5 lampu pada hari pertama dan setiap hari menerima 2 lampu lebih banyak. Setiap hari ketiga, 4 lampu dibuang dari penerimaan hari tersebut karena rusak. Berapa total lampu baik setelah 15 hari?",
+    "pilihan": [
+      "$297$",
+      "$281$",
+      "$233$",
+      "$265$",
+      "$249$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Jumlah seluruh lampu $15(5+33)/2=285$. Ada 5 hari kelipatan 3, sehingga lampu rusak 20.\n\nJadi, hasilnya adalah $265$."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu festival menetapkan harga tiket harian 50 ribu rupiah pada hari awal lalu naik 5 ribu setiap hari. Pengunjung tetap 20 orang per hari, kecuali hari ke-5 sebanyak 40 orang. Berapa pendapatan total lima hari dalam ribu rupiah?",
+    "pilihan": [
+      "$6512$",
+      "$6956$",
+      "$7400$",
+      "$7844$",
+      "$8288$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Pendapatan dasar 20 kali jumlah harga lima hari, ditambah pendapatan ekstra 20 tiket pada harga hari ke-5 sebesar 70 ribu.\n\nJadi, hasilnya adalah $7400$."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah lembar origami dilipat dua sehingga jumlah lapisan berlipat ganda. Setelah 8 lipatan, lapisan dibagi merata ke empat tumpukan. Masing-masing tumpukan dilipat dua lagi dua kali. Berapa jumlah lapisan satu tumpukan?",
+    "pilihan": [
+      "$271$",
+      "$226$",
+      "$256$",
+      "$241$",
+      "$286$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Setelah 8 lipatan ada $2^8=256$ lapisan. Satu tumpukan mempunyai 64 lapisan. Dua lipatan melipatgandakan 4 kali, menjadi 256.\n\nJadi, hasilnya adalah $256$."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Pada rantai produksi robot, satu robot membuat 2 robot baru per periode. Semua robot baru aktif mulai periode berikutnya, dan robot lama tetap aktif. Dimulai dengan 1 robot aktif. Berapa banyak robot baru yang dibuat khusus pada periode kelima?",
+    "pilihan": [
+      "$486$",
+      "$160$",
+      "$81$",
+      "$162$",
+      "$243$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Total robot aktif meningkat tiga kali per periode. Pada awal periode 5 ada $3^4=81$ robot aktif, masing-masing menghasilkan 2 robot baru.\n\nJadi, hasilnya adalah $162$."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah jalan dihias lampu dengan jarak dari pangkal berturut-turut 8,14,20,... meter. Jalan panjangnya 150 m. Lampu pada posisi kelipatan 5 meter saja diberi warna merah. Berapa banyak lampu merah?",
+    "pilihan": [
+      "$5$",
+      "$3$",
+      "$4$",
+      "$6$",
+      "$7$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Syarat $8+6i$ kelipatan 5 memberi $i\\equiv2$ modulo 5. Dengan $8+6i\\le150$, $i\\le23$. Indeks mulai nol yang memenuhi 2,7,12,17,22.\n\nJadi, hasilnya adalah $5$."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah pompa bekerja selama 12 menit. Debit menit ganjil berturut-turut 20,24,28,... liter per menit, sedangkan debit menit genap selalu 10 liter per menit. Berapa debit rata-rata selama 12 menit?",
+    "pilihan": [
+      "$22$",
+      "$18$",
+      "$20$",
+      "$21$",
+      "$19$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Total menit ganjil adalah $6(20+40)/2=180$, menit genap 60. Total 240, rata-rata 20.\n\nJadi, hasilnya adalah $20$."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah wadah berisi 256 kelereng. Pada setiap giliran, separuh kelereng dipindahkan ke kotak A; setelah empat giliran, sisa wadah dibagi sama rata ke kotak B dan C. Berapa selisih jumlah kelereng di kotak A dan B?",
+    "pilihan": [
+      "$256$",
+      "$248$",
+      "$224$",
+      "$240$",
+      "$232$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Sisa setelah empat giliran $256/16=16$. Kotak A mendapat $256-16=240$, sedangkan B mendapat 8. Selisih 232.\n\nJadi, hasilnya adalah $232$."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah koperasi membagikan voucher pada 8 kelompok; jumlah voucher tiap kelompok membentuk geometri dengan rasio 2. Kelompok terakhir menerima 128 voucher. Jika masing-masing kelompok ke-2 hingga ke-8 membagikan separuh vouchernya kepada siswa baru, berapa total voucher bagi siswa baru?",
+    "pilihan": [
+      "$143$",
+      "$111$",
+      "$135$",
+      "$119$",
+      "$127$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Suku pertama 1 karena $128/2^7=1$. Jumlah kelompok 2–8 adalah $2+4+\\cdots+128=254$, separuhnya 127.\n\nJadi, hasilnya adalah $127$."
+  }
+]

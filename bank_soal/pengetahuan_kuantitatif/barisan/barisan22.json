@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu barisan geometri positif berasio 3. Rata-rata tiga suku awal adalah 26. Berapa jumlah kebalikan dua suku terakhir dari tiga suku tersebut?",
+    "pilihan": [
+      "$\\frac{1}{18}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{54}$",
+      "$\\frac{2}{27}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Jumlah tiga awal 78, sehingga $a(1+3+9)=78$, $a=6$. Dua suku terakhir 18 dan 54. Jumlah kebalikan dihitung langsung.\n\nJadi, hasilnya adalah $\\frac{2}{27}$."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret geometri positif berasio 2 memiliki 12 suku. Jika empat suku pertama dan empat suku terakhir dihapus, berapa bagian jumlah total asli yang dimiliki empat suku tengah?",
+    "pilihan": [
+      "$\\frac{2}{39}$",
+      "$\\frac{17}{273}$",
+      "$\\frac{16}{273}$",
+      "$\\frac{6}{91}$",
+      "$\\frac{5}{91}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Jumlah total $a(2^{12}-1)$. Blok indeks 5–8 berjumlah $a(2^8-2^4)$. Bagi keduanya.\n\nJadi, hasilnya adalah $\\frac{16}{273}$."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Suku ke-3 dan ke-7 suatu barisan geometri positif naik mempunyai jumlah 68, dan suku ke-5 adalah 16. Berapa suku ke-9?",
+    "pilihan": [
+      "$512$",
+      "$64$",
+      "$1024$",
+      "$128$",
+      "$256$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Produk kedua suku ujung $16^2=256$, sehingga keduanya akar $t^2-68t+256=0$, yaitu 4 dan 64. Karena naik $r^4=16$, jadi $r=2$. Suku ke-9 adalah $64\\cdot4$.\n\nJadi, hasilnya adalah $256$."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Barisan geometri positif dengan rasio 2 mempunyai jumlah $S_6=189$. Jika setiap suku berindeks ganjil dikalikan 2 dan setiap suku genap dibagi 2, berapa jumlah yang baru?",
+    "pilihan": [
+      "$200$",
+      "$189$",
+      "$211$",
+      "$167$",
+      "$178$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Suku awal $189/(2^6-1)=3$. Enam suku asli 3,6,12,24,48,96. Suku setelah perubahan 6,3,24,12,96,48.\n\nJadi, hasilnya adalah $189$."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Diberikan barisan geometri real dengan $U_2=-6$ dan $U_4=-54$. Berapa jumlah seluruh nilai yang mungkin bagi $U_1+U_3+U_5$?",
+    "pilihan": [
+      "$-78$",
+      "$0$",
+      "$26$",
+      "$78$",
+      "$-26$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Karena $r^2=9$, $r=3$ atau -3. Untuk kedua rasio suku ganjil berlawanan tanda tetapi sama besar, jadi kedua nilai jumlah saling menghapus.\n\nJadi, hasilnya adalah $0$."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Pada deret geometri dengan rasio positif $r$, diketahui $S_6-S_3=27(S_3-S_0)$, dengan $S_0=0$. Jika $S_2=24$, berapa jumlah suku ke-4 dan ke-5?",
+    "pilihan": [
+      "$1296$",
+      "$648$",
+      "$1944$",
+      "$432$",
+      "$216$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Rasio jumlah dua blok tiga suku adalah $r^3=27$, jadi $r=3$. Karena $S_2=a(1+3)=24$, $a=6$. Jumlah suku ke-4 dan ke-5 sama dengan $r^3 S_2$.\n\nJadi, hasilnya adalah $648$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $U_n=3\\cdot2^{n-1}$, berapa nilai terbesar bilangan bulat $m$ sehingga $U_1U_2\\cdots U_m$ habis dibagi $2^{30}$ tetapi tidak oleh $2^{40}$?",
+    "pilihan": [
+      "$7$",
+      "$6$",
+      "$8$",
+      "$9$",
+      "$10$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Eksponen 2 pada hasil kali adalah $m(m-1)/2$. Syarat $30\\le m(m-1)/2<40$. Untuk $m=9$ eksponennya 36, sedangkan $m=10$ menghasilkan 45.\n\nJadi, hasilnya adalah $9$."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Empat suku berturut-turut dari suatu geometri naik berjumlah 150. Jika suku terakhir delapan kali suku pertama, berapa jumlah kuadrat dua suku tengah?",
+    "pilihan": [
+      "$2500$",
+      "$1000$",
+      "$3000$",
+      "$2000$",
+      "$1600$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Karena $r^3=8$, rasionya 2. Suku awal empat suku tersebut adalah $150/15=10$. Dua tengah 20 dan 40, jumlah kuadrat 2000.\n\nJadi, hasilnya adalah $2000$."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Pada barisan $U_n=5^{n-1}$, tetapkan $V_n$ sebagai sisa pembagian $U_n$ oleh 16. Berapa jumlah $V_1+\\cdots+V_{25}$?",
+    "pilihan": [
+      "$169$",
+      "$196$",
+      "$180$",
+      "$162$",
+      "$150$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Sisa pangkat 5 modulo 16 berulang $1,5,9,13$ karena $5^4\\equiv1$. Satu siklus berjumlah 28. Ada enam siklus penuh dan satu suku tambahan 1.\n\nJadi, hasilnya adalah $169$."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $G_n$ merupakan jumlah $n$ suku awal geometri berasio 4, dan $G_5=341$, berapa $G_3$ dikali suku ke-5?",
+    "pilihan": [
+      "$5699$",
+      "$4730$",
+      "$5376$",
+      "$6022$",
+      "$5053$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Suku awal $341/(1+4+16+64+256)=1$. Maka $G_3=21$ dan $U_5=256$.\n\nJadi, hasilnya adalah $5376$."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu barisan geometri positif mempunyai $U_1U_2U_3=64$ dan $U_4U_5U_6=64^4$. Tentukan $r$.",
+    "pilihan": [
+      "$2$",
+      "$3$",
+      "$8$",
+      "$6$",
+      "$4$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Hasil kali blok kedua adalah $r^9$ kali blok pertama, sehingga $r^9=64^3=2^{18}$ dan $r=4$.\n\nJadi, hasilnya adalah $4$."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah deret geometri berhingga dengan rasio -2 memiliki jumlah -255. Jika suku pertamanya 3, berapa jumlah semua suku positifnya?",
+    "pilihan": [
+      "$255$",
+      "$225$",
+      "$270$",
+      "$240$",
+      "$285$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Jumlah $S_n=1-(-2)^n=-255$, maka $n=8$. Suku positif 3,12,48,192. Jumlahkan.\n\nJadi, hasilnya adalah $255$."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret geometri positif dengan suku pertama 5 dan rasio $r>1$ memenuhi $S_4+5=5r^4$. Berapa rasionya?",
+    "pilihan": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$\\frac{5}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Setelah membagi 5, $2+r+r^2+r^3=r^4$. Faktorkan $r^4-r^3-r^2-r-2=(r-2)(r^3+r^2+r+1)$. Karena faktor kedua positif, $r=2$.\n\nJadi, hasilnya adalah $2$."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $U_1=9$ dan rasio geometri $1/3$. Berapa banyak dari 20 suku pertama yang kebalikannya adalah bilangan bulat lebih besar dari 100?",
+    "pilihan": [
+      "$13$",
+      "$12$",
+      "$15$",
+      "$11$",
+      "$14$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Kebalikan $U_n$ adalah $3^{n-3}$. Agar melebihi 100 diperlukan $n-3\\ge5$ (243), berarti $n\\ge8$. Indeks 8 sampai 20 ada 13.\n\nJadi, hasilnya adalah $13$."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Pada suatu deret geometri positif dengan rasio 2, jumlah semua suku hingga $U_n$ adalah 508 dan suku pertama 4. Jika hanya suku yang nilainya kuadrat sempurna diambil, berapa jumlahnya?",
+    "pilihan": [
+      "$124$",
+      "$260$",
+      "$340$",
+      "$84$",
+      "$508$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Karena $4(2^n-1)=508$, maka $n=7$. Suku $4\\cdot2^i=2^{i+2}$ adalah kuadrat sempurna jika eksponennya genap, yakni $i=0,2,4,6$.\n\nJadi, hasilnya adalah $340$."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $a,b,c,d$ berturut-turut merupakan empat suku geometri positif dan $a+d=65, b+c=20$, berapa nilai $(a+d)/(b+c)$ dikalikan rasio $r$ jika $r>1$?",
+    "pilihan": [
+      "$15$",
+      "$11$",
+      "$14$",
+      "$13$",
+      "$12$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Karena $(a+d)/(b+c)=(1+r^3)/(r+r^2)=(r^2-r+1)/r=r+1/r-1$, maka $r+1/r=17/4$. Persamaan memberi $r=4$ atau $1/4$. Dengan $r>1$, hasil $65(4)/20=13$.\n\nJadi, hasilnya adalah $13$."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu barisan geometri positif dengan rasio 3 memiliki $U_5=81$. Berapa jumlah bilangan di antara $U_2$ dan $U_6$ yang sekaligus merupakan kuadrat sempurna dan suku barisan tersebut?",
+    "pilihan": [
+      "$80$",
+      "$100$",
+      "$95$",
+      "$85$",
+      "$90$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Suku pertama 1; $U_2=3$ dan $U_6=243$. Suku interior 9,27,81, yang merupakan kuadrat sempurna adalah 9 dan 81.\n\nJadi, hasilnya adalah $90$."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $U_n=2^{2n-1}$, tentukan $m$ bulat positif sehingga jumlah $U_1+U_3+\\cdots+U_{2m-1}$ sama dengan $273$ kali $U_1$.",
+    "pilihan": [
+      "$3$",
+      "$2$",
+      "$5$",
+      "$4$",
+      "$1$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Subsekuens ganjil berasio $4^2=16$. Jumlah relatif terhadap $U_1$ adalah $(16^m-1)/15$. Jika sama dengan 273, maka $16^m=4096=16^3$.\n\nJadi, hasilnya adalah $3$."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu barisan geometri positif berasio $r$ memiliki $U_3=12$ dan $U_6=96$. Jika suatu bilangan $x$ memenuhi $U_2,x,U_6$ membentuk aritmetika, berapa selisih $x-U_4$?",
+    "pilihan": [
+      "$29$",
+      "$27$",
+      "$31$",
+      "$23$",
+      "$25$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Dari $r^3=8$, $r=2$. Suku ke-2 adalah 6 dan ke-4 adalah 24. Rata-rata 6 dan 96 ialah 51; selisih 27.\n\nJadi, hasilnya adalah $27$."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah deret geometri positif yang memuat 6 suku memiliki $S_6=126$. Jika jumlah suku indeks ganjil 42 lebih kecil dari jumlah suku indeks genap, berapa hasil kali suku pertama dan terakhir?",
+    "pilihan": [
+      "$144$",
+      "$136$",
+      "$120$",
+      "$128$",
+      "$112$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Misalkan jumlah ganjil $x$, genap $x+42$. Maka $2x+42=126$, jadi $x=42$, genap 84, dan rasio 2. Suku pertama $42/(1+4+16)=2$ dan suku terakhir 64. Hasil kali 128.\n\nJadi, hasilnya adalah $128$."
+  }
+]
