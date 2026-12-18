@@ -1,3 +1,399 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sedang",
+    "pertanyaan": "ABCD adalah belah ketupat. Tentukan benar atau salah untuk setiap pernyataan yang selalu berlaku.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "(1) Sudut berhadapan sama besar. Benar.\n(2) Keempat sisi sama panjang. Benar.\n(3) Diagonal sama panjang hanya pada kasus persegi, sehingga tidak selalu berlaku. Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "ABCD mempunyai dua pasang sudut berhadapan sama besar."
+        },
+        {
+          "label": "ABCD mempunyai dua pasang sisi sama panjang."
+        },
+        {
+          "label": "Kedua diagonal ABCD selalu sama panjang."
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": 2,
+    "kategori": "Sedang",
+    "pertanyaan": "Persentase siswa perempuan di SMP 1 dan SMP 2 adalah 60%, sedangkan di SMP 3, SMP 4, dan SMP 5 adalah 40%. Perhatikan tabel dan tentukan kebenaran setiap pernyataan.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "(1) Perempuan berkacamata: (60-24)+(60-18)=78. Benar.\n(2) 18:30=3:5. Benar.\n(3) (60+84+90)/3=78, bukan 77. Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Jumlah siswa perempuan berkacamata di SMP 1 dan SMP 2 adalah 78 orang"
+        },
+        {
+          "label": "Rasio siswa laki-laki berkacamata di SMP 2 dan SMP 4 adalah 3 : 5"
+        },
+        {
+          "label": "Rata-rata jumlah siswa laki-laki di SMP 3, SMP 4 dan SMP 5 adalah 77 orang"
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "tabel": {
+      "header": [
+        "Sekolah",
+        "Jumlah Siswa",
+        "Siswa Berkacamata : Jumlah Siswa",
+        "Laki-Laki Berkacamata"
+      ],
+      "rows": [
+        [
+          "SMP 1",
+          "90",
+          "2 : 3",
+          "24"
+        ],
+        [
+          "SMP 2",
+          "120",
+          "1 : 2",
+          "18"
+        ],
+        [
+          "SMP 3",
+          "100",
+          "7 : 10",
+          "42"
+        ],
+        [
+          "SMP 4",
+          "140",
+          "3 : 7",
+          "30"
+        ],
+        [
+          "SMP 5",
+          "150",
+          "8 : 15",
+          "56"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Persentase siswa perempuan di SMP 1 dan SMP 2 adalah 60%, sedangkan di SMP 3, SMP 4, dan SMP 5 adalah 40%. Sekolah dengan selisih jumlah siswa laki-laki dan perempuan tak berkacamata kurang dari 10 orang adalah .... (1) SMP 1, (2) SMP 2, (3) SMP 3, (4) SMP 4",
+    "pilihan": [
+      "1, 2, dan 3",
+      "1 dan 3",
+      "2 dan 4",
+      "4",
+      "Semuanya benar"
+    ],
+    "jawaban": "A",
+    "pembahasan": "SMP 1: |12-18|=6.\nSMP 2: |30-30|=0.\nSMP 3: |18-12|=6.\nSMP 4: |54-26|=28.\nJadi (1), (2), dan (3).",
+    "tabel": {
+      "header": [
+        "Sekolah",
+        "Jumlah Siswa",
+        "Siswa Berkacamata : Jumlah Siswa",
+        "Laki-Laki Berkacamata"
+      ],
+      "rows": [
+        [
+          "SMP 1",
+          "90",
+          "2 : 3",
+          "24"
+        ],
+        [
+          "SMP 2",
+          "120",
+          "1 : 2",
+          "18"
+        ],
+        [
+          "SMP 3",
+          "100",
+          "7 : 10",
+          "42"
+        ],
+        [
+          "SMP 4",
+          "140",
+          "3 : 7",
+          "30"
+        ],
+        [
+          "SMP 5",
+          "150",
+          "8 : 15",
+          "56"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "kategori": "Sedang",
+    "pertanyaan": "Berdasarkan tabel, selisih jumlah siswa laki-laki dan perempuan yang berkacamata di kelima sekolah adalah ... orang.",
+    "pilihan": [
+      "0",
+      "6",
+      "10",
+      "12",
+      "14"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Laki-laki berkacamata = 24+18+42+30+56=170.\nPerempuan berkacamata = 36+42+28+30+24=160.\nSelisih = 10.",
+    "tabel": {
+      "header": [
+        "Sekolah",
+        "Jumlah Siswa",
+        "Siswa Berkacamata : Jumlah Siswa",
+        "Laki-Laki Berkacamata"
+      ],
+      "rows": [
+        [
+          "SMP 1",
+          "90",
+          "2 : 3",
+          "24"
+        ],
+        [
+          "SMP 2",
+          "120",
+          "1 : 2",
+          "18"
+        ],
+        [
+          "SMP 3",
+          "100",
+          "7 : 10",
+          "42"
+        ],
+        [
+          "SMP 4",
+          "140",
+          "3 : 7",
+          "30"
+        ],
+        [
+          "SMP 5",
+          "150",
+          "8 : 15",
+          "56"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "kategori": "Mudah",
+    "pertanyaan": "Jika $\\sin x=\\frac{8}{17}$ dan $x$ lancip, nilai $\\cos x$ adalah ...",
+    "pilihan": [
+      "$\\frac{8}{15}$",
+      "$\\frac{15}{17}$",
+      "$\\frac{17}{15}$",
+      "$\\frac{9}{17}$",
+      "$\\frac{8}{17}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1:** Gunakan $\\sin^2x+\\cos^2x=1$.\n**Langkah 2:** $\\cos x=\\sqrt{1-64/289}=15/17$ karena sudut lancip."
+  },
+  {
+    "id": 6,
+    "kategori": "Mudah",
+    "pertanyaan": "Nilai $2\\cos 60^\\circ+\\sin 30^\\circ$ adalah ...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$1/2$",
+      "$3/2$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "$\\cos60^\\circ=\\sin30^\\circ=1/2$. Maka $2(1/2)+1/2=3/2$."
+  },
+  {
+    "id": 7,
+    "kategori": "Mudah",
+    "pertanyaan": "Sudut $225^\\circ$ setara dengan ... radian.",
+    "pilihan": [
+      "$3\\pi/4$",
+      "$7\\pi/4$",
+      "$5\\pi/4$",
+      "$4\\pi/5$",
+      "$\\pi/4$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Kalikan derajat dengan $\\pi/180$: $225\\pi/180=5\\pi/4$."
+  },
+  {
+    "id": 8,
+    "kategori": "Sedang",
+    "pertanyaan": "Jika $\\tan x=-\\frac{5}{12}$ dan $90^\\circ<x<180^\\circ$, nilai $\\sin x$ adalah ...",
+    "pilihan": [
+      "$5/13$",
+      "$-5/13$",
+      "$12/13$",
+      "$-12/13$",
+      "$5/12$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Kuadran II memiliki sinus positif dan kosinus negatif. Sisi miring $=\\sqrt{5^2+12^2}=13$. Jadi $\\sin x=5/13$."
+  },
+  {
+    "id": 9,
+    "kategori": "Sedang",
+    "pertanyaan": "Nilai $\\sin 75^\\circ$ adalah ...",
+    "pilihan": [
+      "$(\\sqrt6-\\sqrt2)/4$",
+      "$\\sqrt3/2$",
+      "$\\sqrt2/2$",
+      "$(\\sqrt6+\\sqrt2)/4$",
+      "$1/2$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Gunakan $\\sin(45^\\circ+30^\\circ)=\\sin45^\\circ\\cos30^\\circ+\\cos45^\\circ\\sin30^\\circ=(\\sqrt6+\\sqrt2)/4$."
+  },
+  {
+    "id": 10,
+    "kategori": "Mudah",
+    "pertanyaan": "Sebuah tangga sepanjang 10 m membentuk sudut $60^\\circ$ terhadap tanah datar. Tinggi ujung atas tangga dari tanah adalah ... m.",
+    "pilihan": [
+      "$5$",
+      "$5\\sqrt2$",
+      "$5\\sqrt3$",
+      "$10$",
+      "$10\\sqrt3$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Tinggi merupakan sisi depan sudut. $h=10\\sin60^\\circ=5\\sqrt3$."
+  },
+  {
+    "id": 11,
+    "kategori": "Sedang",
+    "pertanyaan": "Jika $\\cos x=3/5$ dan $x$ lancip, nilai $\\cos 2x$ adalah ...",
+    "pilihan": [
+      "$7/25$",
+      "$-7/25$",
+      "$9/25$",
+      "$16/25$",
+      "$24/25$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Gunakan $\\cos2x=2\\cos^2x-1=2(9/25)-1=-7/25$."
+  },
+  {
+    "id": 12,
+    "kategori": "Sedang",
+    "pertanyaan": "Nilai minimum fungsi $f(x)=4-3\\cos x$ untuk semua $x$ real adalah ...",
+    "pilihan": [
+      "$-3$",
+      "$-1$",
+      "$0$",
+      "$7$",
+      "$1$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Karena $-1\\leq\\cos x\\leq1$, nilai minimum terjadi saat $\\cos x=1$, sehingga $f(x)=4-3=1$."
+  },
+  {
+    "id": 13,
+    "kategori": "Sedang",
+    "pertanyaan": "Jumlah semua solusi $\\cos x=-1/2$ pada interval $0^\\circ\\leq x<360^\\circ$ adalah ...",
+    "pilihan": [
+      "$360^\\circ$",
+      "$180^\\circ$",
+      "$240^\\circ$",
+      "$300^\\circ$",
+      "$420^\\circ$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Sudut acuan $60^\\circ$. Kosinus negatif di kuadran II dan III, sehingga $x=120^\\circ$ atau $240^\\circ$. Jumlahnya $360^\\circ$."
+  },
+  {
+    "id": 14,
+    "kategori": "Sedang",
+    "pertanyaan": "Dua sisi segitiga panjangnya 7 cm dan 9 cm dengan sudut apit $60^\\circ$. Luasnya adalah ... cm$^2$.",
+    "pilihan": [
+      "$63\\sqrt3/2$",
+      "$63/4$",
+      "$16\\sqrt3$",
+      "$63\\sqrt3/4$",
+      "$63/2$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Rumus luas dengan dua sisi dan sudut apit: $L=\\frac12 ab\\sin C=\\frac12(7)(9)(\\sqrt3/2)=63\\sqrt3/4$."
+  },
+  {
+    "id": 15,
+    "kategori": "Sedang",
+    "pertanyaan": "Diketahui $x=150^\\circ$. Tentukan kebenaran pernyataan berikut.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "Sudut acuan $30^\\circ$ di kuadran II. Sinus positif $1/2$, kosinus negatif $-\\sqrt3/2$, tangen negatif $-\\sqrt3/3$.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "$\\sin x=1/2$"
+        },
+        {
+          "label": "$\\cos x=\\sqrt3/2$"
+        },
+        {
+          "label": "$\\tan x=-\\sqrt3/3$"
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Salah",
+      "Benar"
+    ]
+  },
+  {
+    "id": 16,
+    "kategori": "Sedang",
+    "pertanyaan": "Diketahui $P=\\sin^2 35^\\circ+\\cos^2 35^\\circ$ dan $Q=2\\sin30^\\circ$. Hubungan P dan Q adalah ...",
+    "pilihan": [
+      "P > Q",
+      "P < Q",
+      "P = Q",
+      "P = 2Q",
+      "Hubungan tidak dapat ditentukan"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Identitas dasar memberikan $P=1$. Karena $\\sin30^\\circ=1/2$, diperoleh $Q=1$. Jadi P=Q."
+  },
+  {
+    "id": 17,
+    "kategori": "Sedang",
     "pertanyaan": "Periode positif terkecil fungsi $y=\\sin(3x)$, dengan $x$ dalam radian, adalah ...",
     "pilihan": [
       "$\\pi/3$",
