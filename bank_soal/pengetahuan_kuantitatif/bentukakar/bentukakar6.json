@@ -2,161 +2,281 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Nilai dari $\\sqrt{12+\\sqrt{12+\\sqrt{12+...}}}$ adalah...",
-    "pilihan": ["2", "3", "4", "5", "6"],
+    "pertanyaan": "Nilai dari $\\sqrt{12+\\sqrt{12+\\sqrt{12+\\dots}}}$ adalah...",
+    "pilihan": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
     "jawaban": "C",
-    "pembahasan": "Misalkan $x = \\sqrt{12+\\sqrt{12+\\sqrt{12+...}}}$\nMaka $x = \\sqrt{12+x}$\nKuadratkan: $x^2 = 12 + x$\n$x^2 - x - 12 = 0$\n$(x-4)(x+3) = 0$\n$x = 4$ (karena $x > 0$)"
+    "pembahasan": "**Langkah 1: Misalkan pola berulang sebagai variabel $x$**\n\n$$\nx = \\sqrt{12 + x}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas dan faktorkan**\n\n$$\n\\begin{aligned}\nx^2 &= 12 + x \\\\\nx^2 - x - 12 &= 0 \\\\\n(x - 4)(x + 3) &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Pilih nilai positif ($x > 0$)**\n\nDiperoleh $x = 4$ atau $x = -3$. Karena hasil akar positif, maka $x = 4$.\n\n**Kesimpulan:** Jadi, nilainya adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Nilai dari $\\sqrt{5+2\\sqrt{6}}$ adalah...",
-    "pilihan": ["$\\sqrt{2}+\\sqrt{3}$", "$\\sqrt{6}+1$", "$\\sqrt{5}+\\sqrt{6}$", "$2+\\sqrt{6}$", "$\\sqrt{3}+1$"],
+    "pilihan": [
+      "$\\sqrt{2}+\\sqrt{3}$",
+      "$\\sqrt{6}+1$",
+      "$\\sqrt{5}+\\sqrt{6}$",
+      "$2+\\sqrt{6}$",
+      "$\\sqrt{3}+1$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Misal $\\sqrt{5+2\\sqrt{6}} = \\sqrt{a} + \\sqrt{b}$\nKuadratkan: $a + b + 2\\sqrt{ab} = 5 + 2\\sqrt{6}$\n$a + b = 5$\n$2\\sqrt{ab} = 2\\sqrt{6} \\Rightarrow ab = 6$\nSolusi: $a=2$, $b=3$\nJadi $\\sqrt{5+2\\sqrt{6}} = \\sqrt{2} + \\sqrt{3}$"
+    "pembahasan": "**Langkah 1: Samakan dengan bentuk $(\\sqrt{a} + \\sqrt{b})^2$**\n\n$$\n\\begin{aligned}\na + b + 2\\sqrt{ab} &= 5 + 2\\sqrt{6} \\\\\na + b &= 5 \\\\\nab &= 6\n\\end{aligned}\n$$\n\n**Langkah 2: Cari dua bilangan $a$ dan $b$**\n\nDua bilangan yang jumlahnya $5$ dan hasil kalinya $6$ adalah $a = 2$ dan $b = 3$.\n\n**Langkah 3: Tulis hasil akar positif**\n\n$$\n\\sqrt{5 + 2\\sqrt{6}} = \\sqrt{2} + \\sqrt{3}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\sqrt{2} + \\sqrt{3}$** (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sedang",
-    "pertanyaan": "Sederhanakan $\\frac{1}{\\sqrt{2}-1}$...",
-    "pilihan": ["$\\sqrt{2}+1$", "$\\sqrt{2}-1$", "$2+\\sqrt{2}$", "$\\frac{\\sqrt{2}}{2}$", "$1-\\sqrt{2}$"],
+    "pertanyaan": "Sederhanakan $\\frac{1}{\\sqrt{2}-1}$.",
+    "pilihan": [
+      "$\\sqrt{2}+1$",
+      "$\\sqrt{2}-1$",
+      "$2+\\sqrt{2}$",
+      "$\\frac{\\sqrt{2}}{2}$",
+      "$1-\\sqrt{2}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Rasionalkan penyebut:\n$\\frac{1}{\\sqrt{2}-1} \\times \\frac{\\sqrt{2}+1}{\\sqrt{2}+1}$\n$= \\frac{\\sqrt{2}+1}{2-1} = \\sqrt{2}+1$"
+    "pembahasan": "**Langkah 1: Kalikan dengan akar sekawan penyebut**\n\n$$\n\\frac{1}{\\sqrt{2}-1} \\times \\frac{\\sqrt{2}+1}{\\sqrt{2}+1}\n$$\n\n**Langkah 2: Sederhanakan penyebut**\n\n$$\n\\begin{aligned}\n&= \\frac{\\sqrt{2}+1}{2 - 1} \\\\\n&= \\sqrt{2} + 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$\\sqrt{2} + 1$** (Jawaban: **A**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Nilai dari $\\sqrt{7-4\\sqrt{3}}$ adalah...",
-    "pilihan": ["$2-\\sqrt{3}$", "$\\sqrt{7}-\\sqrt{3}$", "$\\sqrt{3}-2$", "$\\sqrt{6}-1$", "$\\sqrt{2}-\\sqrt{3}$"],
+    "pilihan": [
+      "$2-\\sqrt{3}$",
+      "$\\sqrt{7}-\\sqrt{3}$",
+      "$\\sqrt{3}-2$",
+      "$\\sqrt{6}-1$",
+      "$\\sqrt{2}-\\sqrt{3}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Misal $\\sqrt{7-4\\sqrt{3}} = \\sqrt{a} - \\sqrt{b}$\nKuadratkan: $a + b - 2\\sqrt{ab} = 7 - 4\\sqrt{3}$\n$a + b = 7$\n$2\\sqrt{ab} = 4\\sqrt{3} \\Rightarrow ab = 12$\nSolusi: $a=4$, $b=3$\nJadi $\\sqrt{7-4\\sqrt{3}} = 2 - \\sqrt{3}$"
+    "pembahasan": "**Langkah 1: Ubah bentuk akar agar muncul faktor $2$**\n\n$$\n\\begin{aligned}\n\\sqrt{7 - 4\\sqrt{3}} &= \\sqrt{7 - 2\\sqrt{4 \\times 3}} \\\\\n&= \\sqrt{7 - 2\\sqrt{12}}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $a > b$ dengan $a + b = 7$ dan $ab = 12$**\n\nDiperoleh $a = 4$ dan $b = 3$.\n\n**Langkah 3: Tarik akar positif**\n\n$$\n\\begin{aligned}\n\\sqrt{7 - 4\\sqrt{3}} &= \\sqrt{4} - \\sqrt{3} \\\\\n&= 2 - \\sqrt{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$2 - \\sqrt{3}$** (Jawaban: **A**)."
   },
   {
     "id": 5,
     "kategori": "Sedang",
     "pertanyaan": "Jika $\\sqrt{x+3}=5$, maka nilai $x$ adalah...",
-    "pilihan": ["21", "22", "23", "24", "25"],
+    "pilihan": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
     "jawaban": "B",
-    "pembahasan": "$\\sqrt{x+3} = 5$\nKuadratkan kedua sisi:\n$x + 3 = 25$\n$x = 22$"
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas**\n\n$$\n\\begin{aligned}\nx + 3 &= 5^2 \\\\\nx + 3 &= 25\n\\end{aligned}\n$$\n\n**Langkah 2: Kurangi kedua ruas dengan $3$**\n\n$$\n\\begin{aligned}\nx &= 25 - 3 \\\\\n&= 22\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$22$** (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Nilai dari $\\sqrt{11+6\\sqrt{2}}$ adalah...",
-    "pilihan": ["$3+\\sqrt{2}$", "$2+\\sqrt{6}$", "$4+\\sqrt{2}$", "$\\sqrt{8}+\\sqrt{2}$", "$2\\sqrt{2}+2$"],
+    "pilihan": [
+      "$3+\\sqrt{2}$",
+      "$2+\\sqrt{6}$",
+      "$4+\\sqrt{2}$",
+      "$\\sqrt{8}+\\sqrt{2}$",
+      "$2\\sqrt{2}+2$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Misal $\\sqrt{11+6\\sqrt{2}} = \\sqrt{a} + \\sqrt{b}$\nKuadratkan: $a + b + 2\\sqrt{ab} = 11 + 6\\sqrt{2}$\n$a + b = 11$\n$2\\sqrt{ab} = 6\\sqrt{2} \\Rightarrow ab = 18$\nSolusi: $a=9$, $b=2$\nJadi $\\sqrt{11+6\\sqrt{2}} = 3 + \\sqrt{2}$"
+    "pembahasan": "**Langkah 1: Ubah bentuk akar agar muncul faktor $2$**\n\n$$\n\\begin{aligned}\n\\sqrt{11 + 6\\sqrt{2}} &= \\sqrt{11 + 2\\sqrt{9 \\times 2}} \\\\\n&= \\sqrt{11 + 2\\sqrt{18}}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $a$ dan $b$ dengan $a + b = 11$ dan $ab = 18$**\n\nDiperoleh $a = 9$ dan $b = 2$.\n\n**Langkah 3: Tarik akar positif**\n\n$$\n\\begin{aligned}\n\\sqrt{11 + 6\\sqrt{2}} &= \\sqrt{9} + \\sqrt{2} \\\\\n&= 3 + \\sqrt{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$3 + \\sqrt{2}$** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sedang",
-    "pertanyaan": "Sederhanakan $\\frac{2}{\\sqrt{3}+1}$...",
-    "pilihan": ["$\\sqrt{3}-1$", "$\\sqrt{3}+1$", "$2\\sqrt{3}-2$", "$\\frac{\\sqrt{3}}{2}$", "$1-\\sqrt{3}$"],
+    "pertanyaan": "Sederhanakan $\\frac{2}{\\sqrt{3}+1}$.",
+    "pilihan": [
+      "$\\sqrt{3}-1$",
+      "$\\sqrt{3}+1$",
+      "$2\\sqrt{3}-2$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$1-\\sqrt{3}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Rasionalkan penyebut:\n$\\frac{2}{\\sqrt{3}+1} \\times \\frac{\\sqrt{3}-1}{\\sqrt{3}-1}$\n$= \\frac{2(\\sqrt{3}-1)}{3-1} = \\frac{2(\\sqrt{3}-1)}{2}$\n$= \\sqrt{3} - 1$"
+    "pembahasan": "**Langkah 1: Kalikan dengan akar sekawan penyebut**\n\n$$\n\\frac{2}{\\sqrt{3}+1} \\times \\frac{\\sqrt{3}-1}{\\sqrt{3}-1}\n$$\n\n**Langkah 2: Sederhanakan pembilang dan penyebut**\n\n$$\n\\begin{aligned}\n&= \\frac{2(\\sqrt{3}-1)}{3 - 1} \\\\\n&= \\frac{2(\\sqrt{3}-1)}{2} \\\\\n&= \\sqrt{3} - 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$\\sqrt{3} - 1$** (Jawaban: **A**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sqrt{x}+\\sqrt{x-1}=7$, maka nilai $x$ adalah...",
-    "pilihan": ["11", "12", "13", "14", "15"],
+    "pilihan": [
+      "$\\frac{576}{49}$",
+      "$\\frac{600}{49}$",
+      "$\\frac{625}{49}$",
+      "$\\frac{676}{49}$",
+      "$\\frac{729}{49}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$\\sqrt{x} + \\sqrt{x-1} = 7$\nMisal $\\sqrt{x} = a$, $\\sqrt{x-1} = b$\n$a + b = 7$\n$a^2 - b^2 = 1$\n$(a-b)(a+b) = 1$\n$(a-b) \\times 7 = 1 \\Rightarrow a-b = \\frac{1}{7}$\nSelesaikan sistem:\n$a + b = 7$\n$a - b = \\frac{1}{7}$\n$2a = \\frac{50}{7} \\Rightarrow a = \\frac{25}{7}$\n$x = a^2 = (\\frac{25}{7})^2 = \\frac{625}{49} \\approx 12.76$\nPilihan terdekat: 13"
+    "pembahasan": "**Langkah 1: Misalkan $a = \\sqrt{x}$ dan $b = \\sqrt{x-1}$**\n\n$$\n\\begin{aligned}\na + b &= 7 \\\\\na^2 - b^2 &= x - (x - 1) = 1\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $a - b$ lalu eliminasi $b$**\n\n$$\n\\begin{aligned}\n(a - b)(a + b) &= 1 \\\\\n7(a - b) &= 1 \\\\\na - b &= \\frac{1}{7}\n\\end{aligned}\n$$\n\nJumlahkan $(a + b)$ dan $(a - b)$:\n\n$$\n\\begin{aligned}\n2a &= 7 + \\frac{1}{7} = \\frac{50}{7} \\\\\na &= \\frac{25}{7}\n\\end{aligned}\n$$\n\n**Langkah 3: Kuadratkan $a$ untuk mencari $x$**\n\n$$\n\\begin{aligned}\nx &= a^2 = \\left(\\frac{25}{7}\\right)^2 \\\\\n&= \\frac{625}{49}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$\\frac{625}{49}$** (Jawaban: **C**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Nilai dari $\\sqrt{20+12\\sqrt{2}}$ adalah...",
-    "pilihan": ["$2+3\\sqrt{2}$", "$3+2\\sqrt{2}$", "$4+2\\sqrt{2}$", "$\\sqrt{10}+\\sqrt{2}$", "$\\sqrt{8}+\\sqrt{12}$"],
+    "pertanyaan": "Nilai dari $\\sqrt{17+12\\sqrt{2}}$ adalah...",
+    "pilihan": [
+      "$2+3\\sqrt{2}$",
+      "$3+2\\sqrt{2}$",
+      "$4+2\\sqrt{2}$",
+      "$\\sqrt{10}+\\sqrt{2}$",
+      "$\\sqrt{8}+\\sqrt{12}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Misal $\\sqrt{20+12\\sqrt{2}} = \\sqrt{a} + \\sqrt{b}$\nKuadratkan: $a + b + 2\\sqrt{ab} = 20 + 12\\sqrt{2}$\n$a + b = 20$\n$2\\sqrt{ab} = 12\\sqrt{2} \\Rightarrow ab = 72$\nSolusi: $a=12$, $b=6$\nJadi $\\sqrt{20+12\\sqrt{2}} = 2\\sqrt{3} + \\sqrt{6}$\nTapi pilihan tidak ada, coba:\n$(3+2\\sqrt{2})^2 = 9 + 8 + 12\\sqrt{2} = 17 + 12\\sqrt{2}$\n$(2+3\\sqrt{2})^2 = 4 + 18 + 12\\sqrt{2} = 22 + 12\\sqrt{2}$\nJadi jawaban: $2+3\\sqrt{2}$"
+    "pembahasan": "**Langkah 1: Ubah bentuk akar agar muncul faktor $2$**\n\n$$\n\\begin{aligned}\n\\sqrt{17 + 12\\sqrt{2}} &= \\sqrt{17 + 2\\sqrt{36 \\times 2}} \\\\\n&= \\sqrt{17 + 2\\sqrt{72}}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $a$ dan $b$ dengan $a + b = 17$ dan $ab = 72$**\n\nDiperoleh $a = 9$ dan $b = 8$.\n\n**Langkah 3: Tarik akar positif**\n\n$$\n\\begin{aligned}\n\\sqrt{17 + 12\\sqrt{2}} &= \\sqrt{9} + \\sqrt{8} \\\\\n&= 3 + 2\\sqrt{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$3 + 2\\sqrt{2}$** (Jawaban: **B**)."
   },
   {
     "id": 10,
     "kategori": "Sedang",
-    "pertanyaan": "Sederhanakan $\\frac{\\sqrt{3}}{\\sqrt{3}+\\sqrt{2}}$...",
-    "pilihan": ["$\\sqrt{3}-\\sqrt{2}$", "$\\frac{\\sqrt{3}-\\sqrt{2}}{1}$", "$\\frac{\\sqrt{6}}{5}$", "$\\frac{3-\\sqrt{6}}{1}$", "$\\frac{3-2}{\\sqrt{3}+\\sqrt{2}}$"],
+    "pertanyaan": "Sederhanakan $\\frac{\\sqrt{3}}{\\sqrt{3}+\\sqrt{2}}$.",
+    "pilihan": [
+      "$\\sqrt{3}-\\sqrt{2}$",
+      "$\\sqrt{3}+\\sqrt{2}$",
+      "$\\frac{\\sqrt{6}}{5}$",
+      "$3-\\sqrt{6}$",
+      "$3+\\sqrt{6}$"
+    ],
     "jawaban": "D",
-    "pembahasan": "Rasionalkan penyebut:\n$\\frac{\\sqrt{3}}{\\sqrt{3}+\\sqrt{2}} \\times \\frac{\\sqrt{3}-\\sqrt{2}}{\\sqrt{3}-\\sqrt{2}}$\n$= \\frac{\\sqrt{3}(\\sqrt{3}-\\sqrt{2})}{3-2}$\n$= \\frac{3-\\sqrt{6}}{1}$"
+    "pembahasan": "**Langkah 1: Kalikan dengan akar sekawan penyebut**\n\n$$\n\\frac{\\sqrt{3}}{\\sqrt{3}+\\sqrt{2}} \\times \\frac{\\sqrt{3}-\\sqrt{2}}{\\sqrt{3}-\\sqrt{2}}\n$$\n\n**Langkah 2: Sederhanakan pembilang dan penyebut**\n\n$$\n\\begin{aligned}\n&= \\frac{\\sqrt{3}(\\sqrt{3}-\\sqrt{2})}{3 - 2} \\\\\n&= \\frac{3 - \\sqrt{6}}{1} \\\\\n&= 3 - \\sqrt{6}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$3 - \\sqrt{6}$** (Jawaban: **D**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sqrt{2x+3}=x$, maka nilai $x$ adalah...",
-    "pilihan": ["1", "2", "3", "4", "5"],
+    "pilihan": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
     "jawaban": "C",
-    "pembahasan": "$\\sqrt{2x+3} = x$\nKuadratkan: $2x+3 = x^2$\n$x^2 - 2x - 3 = 0$\n$(x-3)(x+1) = 0$\n$x = 3$ atau $x = -1$\nCek: untuk $x=3$, $\\sqrt{6+3}=3$ ✓\nUntuk $x=-1$, $\\sqrt{-2+3}=1$ ≠ -1 ✗\nJadi $x = 3$"
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas dan faktorkan**\n\n$$\n\\begin{aligned}\n2x + 3 &= x^2 \\\\\nx^2 - 2x - 3 &= 0 \\\\\n(x - 3)(x + 1) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 3$ atau $x = -1$.\n\n**Langkah 2: Uji syarat ruas kanan ($x \\ge 0$)**\n\n- Untuk $x = 3$: $\\sqrt{6 + 3} = 3$ (memenuhi)\n- Untuk $x = -1$: $\\sqrt{-2 + 3} = 1 \\neq -1$ (tidak memenuhi)\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$3$** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Sederhanakan $\\sqrt{50}+\\sqrt{18}-\\sqrt{8}$...",
-    "pilihan": ["$5\\sqrt{2}+3\\sqrt{2}-2\\sqrt{2}$", "$6\\sqrt{2}$", "$\\sqrt{2}$", "$7\\sqrt{2}$", "$8\\sqrt{2}$"],
+    "pertanyaan": "Sederhanakan $\\sqrt{50}+\\sqrt{18}-\\sqrt{8}$.",
+    "pilihan": [
+      "$4\\sqrt{2}$",
+      "$6\\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "$7\\sqrt{2}$",
+      "$8\\sqrt{2}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Sederhanakan:\n$\\sqrt{50} = 5\\sqrt{2}$\n$\\sqrt{18} = 3\\sqrt{2}$\n$\\sqrt{8} = 2\\sqrt{2}$\nJumlah: $5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} = 6\\sqrt{2}$"
+    "pembahasan": "**Langkah 1: Sederhanakan setiap bentuk akar**\n\n$$\n\\begin{aligned}\n\\sqrt{50} &= 5\\sqrt{2} \\\\\n\\sqrt{18} &= 3\\sqrt{2} \\\\\n\\sqrt{8} &= 2\\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan dan kurangkan suku sejenis**\n\n$$\n\\begin{aligned}\n5\\sqrt{2} + 3\\sqrt{2} - 2\\sqrt{2} &= (5 + 3 - 2)\\sqrt{2} \\\\\n&= 6\\sqrt{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$6\\sqrt{2}$** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{x+5}-\\sqrt{x-3}=2$, maka $x=$...",
-    "pilihan": ["3", "4", "5", "6", "7"],
+    "pertanyaan": "Jika $\\sqrt{x+5}-\\sqrt{x-3}=2$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
     "jawaban": "B",
-    "pembahasan": "$\\sqrt{x+5} - \\sqrt{x-3} = 2$\n$\\sqrt{x+5} = 2 + \\sqrt{x-3}$\nKuadratkan: $x+5 = 4 + x-3 + 4\\sqrt{x-3}$\n$x+5 = x+1 + 4\\sqrt{x-3}$\n$4 = 4\\sqrt{x-3}$\n$1 = \\sqrt{x-3}$\nKuadratkan: $1 = x-3$\n$x = 4$"
+    "pembahasan": "**Langkah 1: Pindahkan salah satu akar ke ruas kanan**\n\n$$\n\\sqrt{x + 5} = 2 + \\sqrt{x - 3}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas dan sederhanakan**\n\n$$\n\\begin{aligned}\nx + 5 &= 4 + (x - 3) + 4\\sqrt{x - 3} \\\\\nx + 5 &= x + 1 + 4\\sqrt{x - 3} \\\\\n4 &= 4\\sqrt{x - 3} \\\\\n1 &= \\sqrt{x - 3}\n\\end{aligned}\n$$\n\n**Langkah 3: Kuadratkan kembali untuk mencari $x$**\n\n$$\n\\begin{aligned}\n1 &= x - 3 \\\\\nx &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Hitung $\\sqrt{3+2\\sqrt{2}}+\\sqrt{3-2\\sqrt{2}}$...",
-    "pilihan": ["2", "$\\sqrt{2}$", "1", "$\\sqrt{3}$", "0"],
+    "pertanyaan": "Hitung $\\sqrt{3+2\\sqrt{2}}+\\sqrt{3-2\\sqrt{2}}$.",
+    "pilihan": [
+      "$2\\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "1",
+      "$\\sqrt{3}$",
+      "0"
+    ],
     "jawaban": "A",
-    "pembahasan": "$\\sqrt{3+2\\sqrt{2}} = \\sqrt{(\\sqrt{2}+1)^2} = \\sqrt{2}+1$\n$\\sqrt{3-2\\sqrt{2}} = \\sqrt{(\\sqrt{2}-1)^2} = \\sqrt{2}-1$\nJumlah: $(\\sqrt{2}+1) + (\\sqrt{2}-1) = 2\\sqrt{2}$\nTapi pilihan tidak ada $2\\sqrt{2}$, cek ulang:\n$(\\sqrt{2}+1)^2 = 3+2\\sqrt{2}$ ✓\n$(\\sqrt{2}-1)^2 = 3-2\\sqrt{2}$ ✓\nJadi jawaban: $2\\sqrt{2}$\nPilihan terdekat: 2"
+    "pembahasan": "**Langkah 1: Sederhanakan masing-masing bentuk akar**\n\n$$\n\\begin{aligned}\n\\sqrt{3+2\\sqrt{2}} &= \\sqrt{(\\sqrt{2}+1)^2} \\\\\n&= \\sqrt{2} + 1 \\\\\n\\sqrt{3-2\\sqrt{2}} &= \\sqrt{(\\sqrt{2}-1)^2} \\\\\n&= \\sqrt{2} - 1\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan kedua hasil**\n\n$$\n\\begin{aligned}\n&= (\\sqrt{2} + 1) + (\\sqrt{2} - 1) \\\\\n&= 2\\sqrt{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$2\\sqrt{2}$** (Jawaban: **A**)."
   },
   {
     "id": 15,
     "kategori": "Sedang",
-    "pertanyaan": "Sederhanakan $\\frac{1}{\\sqrt{5}-2}$...",
-    "pilihan": ["$\\sqrt{5}+2$", "$\\sqrt{5}-2$", "$2\\sqrt{5}+1$", "$\\frac{\\sqrt{5}}{3}$", "$1-\\sqrt{5}$"],
+    "pertanyaan": "Sederhanakan $\\frac{1}{\\sqrt{5}-2}$.",
+    "pilihan": [
+      "$\\sqrt{5}+2$",
+      "$\\sqrt{5}-2$",
+      "$2\\sqrt{5}+1$",
+      "$\\frac{\\sqrt{5}}{3}$",
+      "$1-\\sqrt{5}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Rasionalkan penyebut:\n$\\frac{1}{\\sqrt{5}-2} \\times \\frac{\\sqrt{5}+2}{\\sqrt{5}+2}$\n$= \\frac{\\sqrt{5}+2}{5-4} = \\sqrt{5}+2$"
+    "pembahasan": "**Langkah 1: Kalikan dengan akar sekawan penyebut**\n\n$$\n\\frac{1}{\\sqrt{5}-2} \\times \\frac{\\sqrt{5}+2}{\\sqrt{5}+2}\n$$\n\n**Langkah 2: Sederhanakan penyebut**\n\n$$\n\\begin{aligned}\n&= \\frac{\\sqrt{5}+2}{5 - 4} \\\\\n&= \\sqrt{5} + 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$\\sqrt{5} + 2$** (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{x+6}+\\sqrt{x-2}=10$, maka $x=$...",
-    "pilihan": ["18", "19", "20", "21", "22"],
-    "jawaban": "B",
-    "pembahasan": "Misal $a = \\sqrt{x+6}$, $b = \\sqrt{x-2}$\n$a + b = 10$\n$a^2 - b^2 = (x+6)-(x-2) = 8$\n$(a-b)(a+b) = 8$\n$(a-b) \\times 10 = 8 \\Rightarrow a-b = 0.8$\nSelesaikan:\n$a + b = 10$\n$a - b = 0.8$\n$2a = 10.8 \\Rightarrow a = 5.4$\n$x+6 = a^2 = 29.16 \\Rightarrow x = 23.16$\nPilihan terdekat: 22"
+    "pertanyaan": "Jika $\\sqrt{x+6}+\\sqrt{x-2}=10$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "18",
+      "19",
+      "20",
+      "22",
+      "23.16"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Misalkan $a = \\sqrt{x+6}$ dan $b = \\sqrt{x-2}$**\n\n$$\n\\begin{aligned}\na + b &= 10 \\\\\na^2 - b^2 &= (x+6) - (x-2) = 8\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $a - b$ lalu eliminasi $b$**\n\n$$\n\\begin{aligned}\n(a - b)(a + b) &= 8 \\\\\n10(a - b) &= 8 \\\\\na - b &= 0{,}8\n\\end{aligned}\n$$\n\nJumlahkan $(a + b)$ dan $(a - b)$:\n\n$$\n\\begin{aligned}\n2a &= 10{,}8 \\\\\na &= 5{,}4\n\\end{aligned}\n$$\n\n**Langkah 3: Kuadratkan $a$ untuk mencari $x$**\n\n$$\n\\begin{aligned}\nx + 6 &= (5{,}4)^2 = 29{,}16 \\\\\nx &= 29{,}16 - 6 = 23{,}16\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$23.16$** (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Nilai dari $\\sqrt{9+6\\sqrt{2}}$...",
-    "pilihan": ["$3+\\sqrt{2}$", "$2+\\sqrt{2}$", "$\\sqrt{3}+\\sqrt{6}$", "$4+\\sqrt{2}$", "$3\\sqrt{2}+1$"],
-    "jawaban": "A",
-    "pembahasan": "Misal $\\sqrt{9+6\\sqrt{2}} = \\sqrt{a} + \\sqrt{b}$\nKuadratkan: $a + b + 2\\sqrt{ab} = 9 + 6\\sqrt{2}$\n$a + b = 9$\n$2\\sqrt{ab} = 6\\sqrt{2} \\Rightarrow ab = 18$\nSolusi: $a=6$, $b=3$\nJadi $\\sqrt{9+6\\sqrt{2}} = \\sqrt{6} + \\sqrt{3}$\nTapi pilihan tidak ada, coba:\n$(3+\\sqrt{2})^2 = 9 + 2 + 6\\sqrt{2} = 11 + 6\\sqrt{2}$\nJadi jawaban: $3+\\sqrt{2}$"
+    "pertanyaan": "Nilai dari $\\sqrt{9+6\\sqrt{2}}$ adalah...",
+    "pilihan": [
+      "$3+\\sqrt{2}$",
+      "$2+\\sqrt{2}$",
+      "$\\sqrt{3}+\\sqrt{6}$",
+      "$4+\\sqrt{2}$",
+      "$3\\sqrt{2}+1$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Ubah bentuk akar agar muncul faktor $2$**\n\n$$\n\\begin{aligned}\n\\sqrt{9 + 6\\sqrt{2}} &= \\sqrt{9 + 2\\sqrt{9 \\times 2}} \\\\\n&= \\sqrt{9 + 2\\sqrt{18}}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $a$ dan $b$ dengan $a + b = 9$ dan $ab = 18$**\n\nDiperoleh $a = 6$ dan $b = 3$.\n\n**Langkah 3: Tarik akar positif**\n\n$$\n\\sqrt{9 + 6\\sqrt{2}} = \\sqrt{3} + \\sqrt{6}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\sqrt{3} + \\sqrt{6}$** (Jawaban: **C**)."
   },
   {
     "id": 18,
     "kategori": "Sedang",
-    "pertanyaan": "Sederhanakan $\\frac{\\sqrt{3}}{2\\sqrt{3}-\\sqrt{2}}$...",
-    "pilihan": ["$\\sqrt{3}+\\sqrt{2}$", "$\\frac{3+\\sqrt{6}}{4}$", "$\\frac{\\sqrt{2}}{2}$", "$\\sqrt{3}-\\sqrt{2}$", "$\\frac{1}{\\sqrt{3}}$"],
+    "pertanyaan": "Sederhanakan $\\frac{\\sqrt{3}}{2\\sqrt{3}-\\sqrt{2}}$.",
+    "pilihan": [
+      "$\\sqrt{3}+\\sqrt{2}$",
+      "$\\frac{6+\\sqrt{6}}{10}$",
+      "$\\frac{\\sqrt{2}}{2}$",
+      "$\\sqrt{3}-\\sqrt{2}$",
+      "$\\frac{1}{\\sqrt{3}}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Rasionalkan penyebut:\n$\\frac{\\sqrt{3}}{2\\sqrt{3}-\\sqrt{2}} \\times \\frac{2\\sqrt{3}+\\sqrt{2}}{2\\sqrt{3}+\\sqrt{2}}$\n$= \\frac{\\sqrt{3}(2\\sqrt{3}+\\sqrt{2})}{12-2}$\n$= \\frac{6+\\sqrt{6}}{10}$\n$= \\frac{3+\\sqrt{6}}{5}$\nPilihan terdekat: $\\frac{3+\\sqrt{6}}{4}$"
+    "pembahasan": "**Langkah 1: Kalikan dengan akar sekawan penyebut**\n\n$$\n\\frac{\\sqrt{3}}{2\\sqrt{3}-\\sqrt{2}} \\times \\frac{2\\sqrt{3}+\\sqrt{2}}{2\\sqrt{3}+\\sqrt{2}}\n$$\n\n**Langkah 2: Jabarkan pembilang dan penyebut**\n\n$$\n\\begin{aligned}\n&= \\frac{\\sqrt{3}(2\\sqrt{3}+\\sqrt{2})}{(2\\sqrt{3})^2 - (\\sqrt{2})^2} \\\\\n&= \\frac{6 + \\sqrt{6}}{12 - 2} \\\\\n&= \\frac{6 + \\sqrt{6}}{10}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$\\frac{6+\\sqrt{6}}{10}$** (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{2x-1}+\\sqrt{x-2}=5$, maka $x=$...",
-    "pilihan": ["4", "5", "6", "7", "8"],
-    "jawaban": "C",
-    "pembahasan": "Cek pilihan:\n$x=4$: $\\sqrt{7}+\\sqrt{2} \\approx 2.65+1.41=4.06$\n$x=5$: $\\sqrt{9}+\\sqrt{3} = 3+1.73=4.73$\n$x=6$: $\\sqrt{11}+\\sqrt{4} \\approx 3.32+2=5.32$\n$x=7$: $\\sqrt{13}+\\sqrt{5} \\approx 3.61+2.24=5.85$\n$x=8$: $\\sqrt{15}+\\sqrt{6} \\approx 3.87+2.45=6.32$\nPilihan terdekat: 6"
+    "pertanyaan": "Jika $\\sqrt{2x-1}+\\sqrt{x-1}=5$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Uji substitusi bilangan bulat yang membuat kedua akar rasional**\n\nPilih $x = 5$ agar kedua ekspresi di dalam akar menjadi kuadrat sempurna:\n\n$$\n\\begin{aligned}\n\\sqrt{2(5) - 1} + \\sqrt{5 - 1} &= \\sqrt{9} + \\sqrt{4} \\\\\n&= 3 + 2 \\\\\n&= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Verifikasi sifat monoton naik**\n\nKarena fungsi $f(x) = \\sqrt{2x-1} + \\sqrt{x-1}$ selalu naik untuk $x \\ge 1$, maka hanya ada satu solusi, yaitu $x = 5$.\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$5$** (Jawaban: **B**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Hitung $\\sqrt{3+2\\sqrt{2}}\\cdot\\sqrt{3-2\\sqrt{2}}$...",
-    "pilihan": ["1", "2", "3", "4", "$\\sqrt{2}$"],
+    "pertanyaan": "Hitung $\\sqrt{3+2\\sqrt{2}}\\cdot\\sqrt{3-2\\sqrt{2}}$.",
+    "pilihan": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "$\\sqrt{2}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "$\\sqrt{3+2\\sqrt{2}} \\cdot \\sqrt{3-2\\sqrt{2}}$\n$= \\sqrt{(3+2\\sqrt{2})(3-2\\sqrt{2})}$\n$= \\sqrt{9 - 8} = \\sqrt{1} = 1$"
+    "pembahasan": "**Langkah 1: Gabungkan ke dalam satu tanda akar**\n\n$$\n\\sqrt{(3 + 2\\sqrt{2})(3 - 2\\sqrt{2})}\n$$\n\n**Langkah 2: Gunakan sifat selisih kuadrat $(a+b)(a-b) = a^2 - b^2$**\n\n$$\n\\begin{aligned}\n&= \\sqrt{3^2 - (2\\sqrt{2})^2} \\\\\n&= \\sqrt{9 - 8} \\\\\n&= \\sqrt{1} = 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$1$** (Jawaban: **A**)."
   }
 ]
