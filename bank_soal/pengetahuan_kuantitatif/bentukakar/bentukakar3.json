@@ -2,161 +2,281 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{x + \\sqrt{x + \\sqrt{x + ...}}} = 4$, maka nilai $x$ adalah...",
-    "pilihan": ["12", "16", "20", "4", "24"],
+    "pertanyaan": "Jika $\\sqrt{x + \\sqrt{x + \\sqrt{x + \\dots}}} = 4$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "12",
+      "16",
+      "20",
+      "4",
+      "24"
+    ],
     "jawaban": "A",
-    "pembahasan": "Misalkan $y = \\sqrt{x + \\sqrt{x + \\sqrt{x + ...}}}$\nKarena pola berulang, maka $y = \\sqrt{x + y}$\nSubstitusi $y = 4$:\n$4 = \\sqrt{x + 4}$\nKuadratkan kedua sisi:\n$16 = x + 4$\n$x = 12$"
+    "pembahasan": "**Langkah 1: Misalkan pola berulang sebagai variabel $y$**\n\n$$\n\\begin{aligned}\ny &= \\sqrt{x + \\sqrt{x + \\sqrt{x + \\dots}}} \\\\\ny &= \\sqrt{x + y}\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan nilai $y = 4$**\n\n$$\n4 = \\sqrt{x + 4}\n$$\n\n**Langkah 3: Kuadratkan kedua ruas dan cari $x$**\n\n$$\n\\begin{aligned}\n4^2 &= x + 4 \\\\\n16 &= x + 4 \\\\\nx &= 16 - 4 = 12\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$12$** (Jawaban: **A**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{7 - \\sqrt{48}} = \\sqrt{a} - \\sqrt{b}$ dengan $a > b$, maka nilai dari $a+b$ adalah...",
-    "pilihan": ["7", "13", "1", "12", "6"],
+    "pertanyaan": "Jika $\\sqrt{7 - \\sqrt{48}} = \\sqrt{a} - \\sqrt{b}$ dengan $a > b$, maka nilai dari $a + b$ adalah...",
+    "pilihan": [
+      "7",
+      "13",
+      "1",
+      "12",
+      "6"
+    ],
     "jawaban": "A",
-    "pembahasan": "$\\sqrt{7 - \\sqrt{48}} = \\sqrt{7 - 4\\sqrt{3}}$\nMisal $\\sqrt{a} - \\sqrt{b} = \\sqrt{7 - 4\\sqrt{3}}$\nKuadratkan kedua sisi:\n$a + b - 2\\sqrt{ab} = 7 - 4\\sqrt{3}$\nDari sini diperoleh:\n$a + b = 7$\n$2\\sqrt{ab} = 4\\sqrt{3} \\Rightarrow ab = 12$\nSolusi: $a = 4$, $b = 3$\n$a + b = 7$"
+    "pembahasan": "**Langkah 1: Ubah bentuk $\\sqrt{48}$ agar muncul faktor $2$ di depan akar**\n\n$$\n\\begin{aligned}\n\\sqrt{7 - \\sqrt{48}} &= \\sqrt{7 - \\sqrt{4 \\times 12}} \\\\\n&= \\sqrt{7 - 2\\sqrt{12}}\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas persamaan**\n\n$$\n\\begin{aligned}\n(\\sqrt{a} - \\sqrt{b})^2 &= 7 - 2\\sqrt{12} \\\\\na + b - 2\\sqrt{ab} &= 7 - 2\\sqrt{12}\n\\end{aligned}\n$$\n\n**Langkah 3: Samakan bagian rasional dan irasional**\n\n$$\n\\begin{aligned}\na + b &= 7 \\\\\nab &= 12\n\\end{aligned}\n$$\n\nDiperoleh $a = 4$ dan $b = 3$ (karena $a > b$).\n\n**Kesimpulan:** Jadi, nilai $a + b$ adalah **$7$** (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sedang",
     "pertanyaan": "Nilai dari $(\\sqrt{27} + \\sqrt{12} - \\sqrt{3})^2$ adalah...",
-    "pilihan": ["48", "75", "64", "36", "27"],
+    "pilihan": [
+      "48",
+      "75",
+      "64",
+      "36",
+      "27"
+    ],
     "jawaban": "A",
-    "pembahasan": "Sederhanakan setiap akar:\n$\\sqrt{27} = 3\\sqrt{3}$\n$\\sqrt{12} = 2\\sqrt{3}$\n$\\sqrt{3} = \\sqrt{3}$\nJadi: $(3\\sqrt{3} + 2\\sqrt{3} - \\sqrt{3})^2 = (4\\sqrt{3})^2$\n$= 16 \\times 3 = 48$"
+    "pembahasan": "**Langkah 1: Sederhanakan setiap bentuk akar**\n\n$$\n\\begin{aligned}\n\\sqrt{27} &= \\sqrt{9 \\times 3} = 3\\sqrt{3} \\\\\n\\sqrt{12} &= \\sqrt{4 \\times 3} = 2\\sqrt{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Operasikan suku-suku di dalam kurung**\n\n$$\n\\begin{aligned}\n(3\\sqrt{3} + 2\\sqrt{3} - \\sqrt{3})^2 &= (4\\sqrt{3})^2\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung hasil kuadrat**\n\n$$\n\\begin{aligned}\n(4\\sqrt{3})^2 &= 16 \\times 3 \\\\\n&= 48\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$48$** (Jawaban: **A**)."
   },
   {
     "id": 4,
     "kategori": "Sedang",
     "pertanyaan": "Bentuk sederhana dari $\\frac{4}{\\sqrt{5} - \\sqrt{3}}$ adalah...",
-    "pilihan": ["$2(\\sqrt{5} + \\sqrt{3})$", "$2(\\sqrt{5} - \\sqrt{3})$", "$\\sqrt{5} + \\sqrt{3}$", "$\\frac{\\sqrt{5} + \\sqrt{3}}{2}$", "$\\frac{\\sqrt{5} - \\sqrt{3}}{2}$"],
+    "pilihan": [
+      "$2(\\sqrt{5} + \\sqrt{3})$",
+      "$2(\\sqrt{5} - \\sqrt{3})$",
+      "$\\sqrt{5} + \\sqrt{3}$",
+      "$\\frac{\\sqrt{5} + \\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{5} - \\sqrt{3}}{2}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Rasionalkan penyebut:\n$\\frac{4}{\\sqrt{5}-\\sqrt{3}} \\times \\frac{\\sqrt{5}+\\sqrt{3}}{\\sqrt{5}+\\sqrt{3}}$\n$= \\frac{4(\\sqrt{5}+\\sqrt{3})}{5-3}$\n$= \\frac{4(\\sqrt{5}+\\sqrt{3})}{2}$\n$= 2(\\sqrt{5}+\\sqrt{3})$"
+    "pembahasan": "**Langkah 1: Kalikan dengan akar sekawan penyebut**\n\n$$\n\\frac{4}{\\sqrt{5} - \\sqrt{3}} \\times \\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} + \\sqrt{3}}\n$$\n\n**Langkah 2: Sederhanakan penyebut dan bagi dengan pembilang**\n\n$$\n\\begin{aligned}\n&= \\frac{4(\\sqrt{5} + \\sqrt{3})}{5 - 3} \\\\\n&= \\frac{4(\\sqrt{5} + \\sqrt{3})}{2} \\\\\n&= 2(\\sqrt{5} + \\sqrt{3})\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$2(\\sqrt{5} + \\sqrt{3})$** (Jawaban: **A**)."
   },
   {
     "id": 5,
     "kategori": "Sedang",
     "pertanyaan": "Tentukan nilai dari $\\frac{\\sqrt{8} + \\sqrt{2}}{\\sqrt{18} - \\sqrt{2}}$",
-    "pilihan": ["1", "2", "$\\sqrt{2}$", "$\\frac{3}{2}$", "$\\frac{1}{2}$"],
+    "pilihan": [
+      "1",
+      "2",
+      "$\\sqrt{2}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$"
+    ],
     "jawaban": "D",
-    "pembahasan": "Sederhanakan setiap suku:\n$\\sqrt{8} = 2\\sqrt{2}$\n$\\sqrt{18} = 3\\sqrt{2}$\nMaka:\n$\\frac{2\\sqrt{2} + \\sqrt{2}}{3\\sqrt{2} - \\sqrt{2}} = \\frac{3\\sqrt{2}}{2\\sqrt{2}}$\n$= \\frac{3}{2}$"
+    "pembahasan": "**Langkah 1: Sederhanakan bentuk akar**\n\n$$\n\\begin{aligned}\n\\sqrt{8} &= \\sqrt{4 \\times 2} = 2\\sqrt{2} \\\\\n\\sqrt{18} &= \\sqrt{9 \\times 2} = 3\\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan lalu sederhanakan pecahan**\n\n$$\n\\begin{aligned}\n\\frac{2\\sqrt{2} + \\sqrt{2}}{3\\sqrt{2} - \\sqrt{2}} &= \\frac{3\\sqrt{2}}{2\\sqrt{2}} \\\\\n&= \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{3}{2}$** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Jika $x = 2 + \\sqrt{3}$, maka nilai dari $x^2 - 4x + 5$ adalah...",
-    "pilihan": ["1", "2", "4", "$\\sqrt{3}$", "$2\\sqrt{3}$"],
+    "pilihan": [
+      "1",
+      "2",
+      "4",
+      "$\\sqrt{3}$",
+      "$2\\sqrt{3}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$x = 2 + \\sqrt{3}$\n$x - 2 = \\sqrt{3}$\n$(x - 2)^2 = 3$\n$x^2 - 4x + 4 = 3$\n$x^2 - 4x + 5 = 4$"
+    "pembahasan": "**Langkah 1: Isolasi bentuk akar**\n\n$$\n\\begin{aligned}\nx &= 2 + \\sqrt{3} \\\\\nx - 2 &= \\sqrt{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas**\n\n$$\n\\begin{aligned}\n(x - 2)^2 &= (\\sqrt{3})^2 \\\\\nx^2 - 4x + 4 &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Tambahkan $1$ ke kedua ruas**\n\n$$\n\\begin{aligned}\nx^2 - 4x + 4 + 1 &= 3 + 1 \\\\\nx^2 - 4x + 5 &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x^2 - 4x + 5$ adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sedang",
-    "pertanyaan": "Tentukan nilai dari $\\sqrt{6 + \\sqrt{6 + \\sqrt{6 + ...}}}$, , y > 0",
-    "pilihan": ["2", "3", "4", "6", "$\\sqrt{6}$"],
+    "pertanyaan": "Tentukan nilai dari $y = \\sqrt{6 + \\sqrt{6 + \\sqrt{6 + \\dots}}}$ untuk $y > 0$.",
+    "pilihan": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "$\\sqrt{6}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Misal $y = \\sqrt{6 + \\sqrt{6 + \\sqrt{6 + ...}}}$\nMaka $y = \\sqrt{6 + y}$\nKuadratkan: $y^2 = 6 + y$\n$y^2 - y - 6 = 0$\n$(y - 3)(y + 2) = 0$\nKarena $y > 0$, maka $y = 3$"
+    "pembahasan": "**Langkah 1: Ubah pola berulang ke dalam bentuk persamaan**\n\n$$\ny = \\sqrt{6 + y}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas dan faktorkan**\n\n$$\n\\begin{aligned}\ny^2 &= 6 + y \\\\\ny^2 - y - 6 &= 0 \\\\\n(y - 3)(y + 2) &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Pilih nilai yang memenuhi syarat $y > 0$**\n\nDiperoleh $y = 3$ atau $y = -2$. Karena disyaratkan $y > 0$, maka yang diambil adalah $y = 3$.\n\n**Kesimpulan:** Jadi, nilai $y$ adalah **$3$** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Mudah",
     "pertanyaan": "Bentuk sederhana dari $(\\sqrt{8} + \\sqrt{18})(\\sqrt{2})$ adalah...",
-    "pilihan": ["10", "12", "8", "20", "$\\sqrt{160}$"],
+    "pilihan": [
+      "10",
+      "12",
+      "8",
+      "20",
+      "$\\sqrt{160}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "$\\sqrt{8} + \\sqrt{18} = 2\\sqrt{2} + 3\\sqrt{2}$\n$= 5\\sqrt{2}$\nKalikan dengan $\\sqrt{2}$:\n$5\\sqrt{2} \\times \\sqrt{2} = 5 \\times 2 = 10$"
+    "pembahasan": "**Langkah 1: Sederhanakan penjumlahan di dalam kurung**\n\n$$\n\\begin{aligned}\n\\sqrt{8} + \\sqrt{18} &= 2\\sqrt{2} + 3\\sqrt{2} \\\\\n&= 5\\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Kalikan dengan $\\sqrt{2}$**\n\n$$\n\\begin{aligned}\n5\\sqrt{2} \\times \\sqrt{2} &= 5 \\times 2 \\\\\n&= 10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$10$** (Jawaban: **A**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x^2 = 9 + 4\\sqrt{5}$, maka nilai dari $x$ adalah...",
-    "pilihan": ["$2 + \\sqrt{5}$", "$3 + \\sqrt{5}$", "$\\sqrt{5} + 1$", "$3 + 2\\sqrt{5}$", "$4 + \\sqrt{5}$"],
+    "pertanyaan": "Jika $x^2 = 9 + 4\\sqrt{5}$ dengan $x > 0$, maka nilai dari $x$ adalah...",
+    "pilihan": [
+      "$2 + \\sqrt{5}$",
+      "$3 + \\sqrt{5}$",
+      "$\\sqrt{5} + 1$",
+      "$3 + 2\\sqrt{5}$",
+      "$4 + \\sqrt{5}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "$x^2 = 9 + 4\\sqrt{5} = 9 + 2\\sqrt{20}$\nCari $a$ dan $b$ sehingga:\n$a + b = 9$ dan $ab = 20$\nSolusi: $a = 4$, $b = 5$\nJadi $x = \\sqrt{4} + \\sqrt{5} = 2 + \\sqrt{5}$"
+    "pembahasan": "**Langkah 1: Ubah ke bentuk $a + b + 2\\sqrt{ab}$**\n\n$$\n\\begin{aligned}\nx^2 &= 9 + 4\\sqrt{5} \\\\\n&= 9 + 2\\sqrt{4 \\times 5} \\\\\n&= 9 + 2\\sqrt{20}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari dua bilangan $a$ dan $b$**\n\n$$\n\\begin{aligned}\na + b &= 9 \\\\\nab &= 20\n\\end{aligned}\n$$\n\nDiperoleh $a = 4$ dan $b = 5$.\n\n**Langkah 3: Tarik akar positif**\n\n$$\n\\begin{aligned}\nx &= \\sqrt{4} + \\sqrt{5} \\\\\n&= 2 + \\sqrt{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$2 + \\sqrt{5}$** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sedang",
     "pertanyaan": "Hasil dari $\\sqrt{50} - 2\\sqrt{8} + \\sqrt{18}$ adalah...",
-    "pilihan": ["$2\\sqrt{2}$", "$3\\sqrt{2}$", "$\\sqrt{2}$", "$4\\sqrt{2}$", "$5\\sqrt{2}$"],
+    "pilihan": [
+      "$2\\sqrt{2}$",
+      "$3\\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "$4\\sqrt{2}$",
+      "$5\\sqrt{2}$"
+    ],
     "jawaban": "D",
-    "pembahasan": "Sederhanakan:\n$\\sqrt{50} = 5\\sqrt{2}$\n$2\\sqrt{8} = 4\\sqrt{2}$\n$\\sqrt{18} = 3\\sqrt{2}$\nMaka:\n$5\\sqrt{2} - 4\\sqrt{2} + 3\\sqrt{2} = 4\\sqrt{2}$"
+    "pembahasan": "**Langkah 1: Sederhanakan setiap suku**\n\n$$\n\\begin{aligned}\n\\sqrt{50} &= 5\\sqrt{2} \\\\\n2\\sqrt{8} &= 2(2\\sqrt{2}) = 4\\sqrt{2} \\\\\n\\sqrt{18} &= 3\\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung hasil penjumlahan dan pengurangan**\n\n$$\n\\begin{aligned}\n5\\sqrt{2} - 4\\sqrt{2} + 3\\sqrt{2} &= (5 - 4 + 3)\\sqrt{2} \\\\\n&= 4\\sqrt{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$4\\sqrt{2}$** (Jawaban: **D**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{3+2\\sqrt{2}} - \\sqrt{3-2\\sqrt{2}} = n$, maka nilai $n$ adalah...",
-    "pilihan": ["$2\\sqrt{2}$", "2", "4", "1", "$\\sqrt{2}$"],
+    "pertanyaan": "Jika $\\sqrt{3 + 2\\sqrt{2}} - \\sqrt{3 - 2\\sqrt{2}} = n$, maka nilai $n$ adalah...",
+    "pilihan": [
+      "$2\\sqrt{2}$",
+      "2",
+      "4",
+      "1",
+      "$\\sqrt{2}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$\\sqrt{3+2\\sqrt{2}} = \\sqrt{(\\sqrt{2}+1)^2} = \\sqrt{2}+1$\n$\\sqrt{3-2\\sqrt{2}} = \\sqrt{(\\sqrt{2}-1)^2} = \\sqrt{2}-1$\nMaka:\n$n = (\\sqrt{2}+1) - (\\sqrt{2}-1) = 2$"
+    "pembahasan": "**Langkah 1: Sederhanakan bentuk akar pertama**\n\n$$\n\\begin{aligned}\n\\sqrt{3 + 2\\sqrt{2}} &= \\sqrt{(\\sqrt{2} + 1)^2} \\\\\n&= \\sqrt{2} + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan bentuk akar kedua**\n\n$$\n\\begin{aligned}\n\\sqrt{3 - 2\\sqrt{2}} &= \\sqrt{(\\sqrt{2} - 1)^2} \\\\\n&= \\sqrt{2} - 1\n\\end{aligned}\n$$\n\n**Langkah 3: Kurangkan kedua hasil**\n\n$$\n\\begin{aligned}\nn &= (\\sqrt{2} + 1) - (\\sqrt{2} - 1) \\\\\n&= \\sqrt{2} + 1 - \\sqrt{2} + 1 \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $n$ adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sedang",
-    "pertanyaan": "Jika $x = \\frac{1}{2+\\sqrt{3}}$, maka nilai dari $x + \\frac{1}{x}$ adalah...",
-    "pilihan": ["4", "2", "$\\frac{1}{2}$", "$\\sqrt{3}$", "$2\\sqrt{3}$"],
+    "pertanyaan": "Jika $x = \\frac{1}{2 + \\sqrt{3}}$, maka nilai dari $x + \\frac{1}{x}$ adalah...",
+    "pilihan": [
+      "4",
+      "2",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{3}$",
+      "$2\\sqrt{3}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Rasionalkan $x$:\n$x = \\frac{1}{2+\\sqrt{3}} \\times \\frac{2-\\sqrt{3}}{2-\\sqrt{3}}$\n$= \\frac{2-\\sqrt{3}}{4-3} = 2-\\sqrt{3}$\n$\\frac{1}{x} = 2+\\sqrt{3}$\n$x + \\frac{1}{x} = (2-\\sqrt{3}) + (2+\\sqrt{3}) = 4$"
+    "pembahasan": "**Langkah 1: Rasionalkan nilai $x$**\n\n$$\n\\begin{aligned}\nx &= \\frac{1}{2 + \\sqrt{3}} \\times \\frac{2 - \\sqrt{3}}{2 - \\sqrt{3}} \\\\\n&= \\frac{2 - \\sqrt{3}}{4 - 3} \\\\\n&= 2 - \\sqrt{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan nilai $\\frac{1}{x}$**\n\n$$\n\\frac{1}{x} = 2 + \\sqrt{3}\n$$\n\n**Langkah 3: Jumlahkan $x$ dan $\\frac{1}{x}$**\n\n$$\n\\begin{aligned}\nx + \\frac{1}{x} &= (2 - \\sqrt{3}) + (2 + \\sqrt{3}) \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$4$** (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Jika $3^x = \\sqrt{27}$, maka nilai $x$ adalah...",
-    "pilihan": ["$\\frac{1}{2}$", "$\\frac{3}{2}$", "$\\frac{1}{3}$", "$\\frac{2}{3}$", "3"],
+    "pilihan": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "3"
+    ],
     "jawaban": "B",
-    "pembahasan": "$\\sqrt{27} = 27^{1/2} = (3^3)^{1/2}$\n$= 3^{3/2}$\nJadi $3^x = 3^{3/2}$\n$x = \\frac{3}{2}$"
+    "pembahasan": "**Langkah 1: Ubah $\\sqrt{27}$ ke dalam bentuk pangkat berbasis $3$**\n\n$$\n\\begin{aligned}\n\\sqrt{27} &= 27^{1/2} \\\\\n&= (3^3)^{1/2} \\\\\n&= 3^{3/2}\n\\end{aligned}\n$$\n\n**Langkah 2: Samakan pangkat kedua ruas**\n\n$$\n\\begin{aligned}\n3^x &= 3^{3/2} \\\\\nx &= \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$\\frac{3}{2}$** (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sedang",
     "pertanyaan": "Bentuk sederhana dari $\\sqrt[3]{64}$ adalah...",
-    "pilihan": ["2", "4", "8", "16", "$\\frac{1}{4}$"],
+    "pilihan": [
+      "2",
+      "4",
+      "8",
+      "16",
+      "$\\frac{1}{4}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$4^3 = 4 \\times 4 \\times 4 = 64$\nJadi $\\sqrt[3]{64} = 4$"
+    "pembahasan": "**Langkah 1: Ubah $64$ ke dalam bentuk bilangan berpangkat $3$**\n\n$$\n\\begin{aligned}\n64 &= 4 \\times 4 \\times 4 \\\\\n&= 4^3\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung akar pangkat tiga**\n\n$$\n\\sqrt[3]{4^3} = 4\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Jika $2^x = \\sqrt{2}$, maka nilai dari $4^x$ adalah...",
-    "pilihan": ["2", "$\\sqrt{2}$", "4", "1", "$\\frac{1}{2}$"],
+    "pilihan": [
+      "2",
+      "$\\sqrt{2}$",
+      "4",
+      "1",
+      "$\\frac{1}{2}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "$2^x = \\sqrt{2} = 2^{1/2}$\nJadi $x = \\frac{1}{2}$\n$4^x = (2^2)^x = 2^{2x}$\n$= 2^{2 \\times \\frac{1}{2}} = 2^1 = 2$"
+    "pembahasan": "**Langkah 1: Cari nilai $x$ dari persamaan pertama**\n\n$$\n\\begin{aligned}\n2^x &= \\sqrt{2} \\\\\n2^x &= 2^{1/2} \\\\\nx &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung nilai $4^x$**\n\n$$\n\\begin{aligned}\n4^x &= (2^2)^x = 2^{2x} \\\\\n&= 2^{2 \\times \\frac{1}{2}} \\\\\n&= 2^1 = 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $4^x$ adalah **$2$** (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Sedang",
     "pertanyaan": "Bentuk sederhana dari $(\\sqrt{5} - \\sqrt{3})^2$ adalah...",
-    "pilihan": ["$2 - 2\\sqrt{15}$", "$8 - 2\\sqrt{15}$", "2", "$8 - 2\\sqrt{15}$", "$2\\sqrt{2}$"],
+    "pilihan": [
+      "$2 - 2\\sqrt{15}$",
+      "$8 - 2\\sqrt{15}$",
+      "2",
+      "$8 + 2\\sqrt{15}$",
+      "$2\\sqrt{2}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$(\\sqrt{5} - \\sqrt{3})^2 = (\\sqrt{5})^2 - 2\\sqrt{5}\\sqrt{3} + (\\sqrt{3})^2$\n$= 5 - 2\\sqrt{15} + 3$\n$= 8 - 2\\sqrt{15}$"
+    "pembahasan": "**Langkah 1: Gunakan identitas $(a - b)^2 = a^2 - 2ab + b^2$**\n\n$$\n\\begin{aligned}\n(\\sqrt{5} - \\sqrt{3})^2 &= (\\sqrt{5})^2 - 2\\sqrt{5}\\sqrt{3} + (\\sqrt{3})^2\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan setiap suku**\n\n$$\n\\begin{aligned}\n&= 5 - 2\\sqrt{15} + 3 \\\\\n&= 8 - 2\\sqrt{15}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$8 - 2\\sqrt{15}$** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Hasil dari $\\frac{1}{1+\\sqrt{2}} + \\frac{1}{\\sqrt{2}+\\sqrt{3}} + \\frac{1}{\\sqrt{3}+\\sqrt{4}}$ adalah...",
-    "pilihan": ["1", "2", "3", "$\\sqrt{2}$", "$\\sqrt{4}$"],
+    "pilihan": [
+      "1",
+      "2",
+      "3",
+      "$\\sqrt{2}$",
+      "$\\sqrt{4}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Rasionalkan setiap suku:\n$\\frac{1}{1+\\sqrt{2}} = \\sqrt{2}-1$\n$\\frac{1}{\\sqrt{2}+\\sqrt{3}} = \\sqrt{3}-\\sqrt{2}$\n$\\frac{1}{\\sqrt{3}+\\sqrt{4}} = 2-\\sqrt{3}$\nJumlahkan:\n$(\\sqrt{2}-1) + (\\sqrt{3}-\\sqrt{2}) + (2-\\sqrt{3}) = 1$"
+    "pembahasan": "**Langkah 1: Rasionalkan setiap suku pecahan**\n\n$$\n\\begin{aligned}\n\\frac{1}{1 + \\sqrt{2}} &= \\sqrt{2} - 1 \\\\\n\\frac{1}{\\sqrt{2} + \\sqrt{3}} &= \\sqrt{3} - \\sqrt{2} \\\\\n\\frac{1}{\\sqrt{3} + \\sqrt{4}} &= 2 - \\sqrt{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan semua suku (teleskopik)**\n\n$$\n\\begin{aligned}\n&= (\\sqrt{2} - 1) + (\\sqrt{3} - \\sqrt{2}) \\\\\n&\\quad + (2 - \\sqrt{3}) \\\\\n&= 2 - 1 = 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$1$** (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sedang",
     "pertanyaan": "Jika $2\\sqrt{x} = 6$, maka nilai $x$ adalah...",
-    "pilihan": ["3", "6", "9", "12", "36"],
+    "pilihan": [
+      "3",
+      "6",
+      "9",
+      "12",
+      "36"
+    ],
     "jawaban": "C",
-    "pembahasan": "$2\\sqrt{x} = 6$\nBagi kedua sisi dengan 2:\n$\\sqrt{x} = 3$\nKuadratkan kedua sisi:\n$x = 9$"
+    "pembahasan": "**Langkah 1: Bagi kedua ruas dengan $2$**\n\n$$\n\\begin{aligned}\n2\\sqrt{x} &= 6 \\\\\n\\sqrt{x} &= \\frac{6}{2} = 3\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas**\n\n$$\n\\begin{aligned}\n(\\sqrt{x})^2 &= 3^2 \\\\\nx &= 9\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$9$** (Jawaban: **C**)."
   },
   {
     "id": 19,
     "kategori": "Sedang",
     "pertanyaan": "Bentuk sederhana dari $\\sqrt{48} + 2\\sqrt{3}$ adalah...",
-    "pilihan": ["$\\sqrt{51}$", "$6\\sqrt{3}$", "$4\\sqrt{3}$", "$\\sqrt{75}$", "$5\\sqrt{3}$"],
+    "pilihan": [
+      "$\\sqrt{51}$",
+      "$6\\sqrt{3}$",
+      "$4\\sqrt{3}$",
+      "$\\sqrt{75}$",
+      "$5\\sqrt{3}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$\\sqrt{48} = \\sqrt{16 \\times 3} = 4\\sqrt{3}$\nJadi:\n$4\\sqrt{3} + 2\\sqrt{3} = 6\\sqrt{3}$"
+    "pembahasan": "**Langkah 1: Sederhanakan $\\sqrt{48}$**\n\n$$\n\\begin{aligned}\n\\sqrt{48} &= \\sqrt{16 \\times 3} \\\\\n&= 4\\sqrt{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan suku sejenis**\n\n$$\n\\begin{aligned}\n4\\sqrt{3} + 2\\sqrt{3} &= (4 + 2)\\sqrt{3} \\\\\n&= 6\\sqrt{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$6\\sqrt{3}$** (Jawaban: **B**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\frac{\\sqrt{20}}{\\sqrt{50} - \\sqrt{18}} = a$, maka nilai $a$ adalah...",
-    "pilihan": ["1", "2", "$\\sqrt{5}$", "$\\frac{5}{2}$", "$\\sqrt{2}$"],
-    "jawaban": "Tidak ada jawaban benar",
-    "pembahasan": "Sederhanakan:\n$\\sqrt{20} = 2\\sqrt{5}$\n$\\sqrt{50} = 5\\sqrt{2}$\n$\\sqrt{18} = 3\\sqrt{2}$\nJadi:\n$a = \\frac{2\\sqrt{5}}{5\\sqrt{2} - 3\\sqrt{2}} = \\frac{2\\sqrt{5}}{2\\sqrt{2}}$\n$= \\frac{\\sqrt{5}}{\\sqrt{2}} = \\frac{\\sqrt{10}}{2}$\nTidak ada pilihan yang sesuai"
+    "pilihan": [
+      "1",
+      "2",
+      "$\\sqrt{5}$",
+      "$\\frac{\\sqrt{10}}{2}$",
+      "$\\sqrt{2}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Sederhanakan setiap bentuk akar**\n\n$$\n\\begin{aligned}\n\\sqrt{20} &= \\sqrt{4 \\times 5} = 2\\sqrt{5} \\\\\n\\sqrt{50} &= \\sqrt{25 \\times 2} = 5\\sqrt{2} \\\\\n\\sqrt{18} &= \\sqrt{9 \\times 2} = 3\\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan lalu sederhanakan**\n\n$$\n\\begin{aligned}\na &= \\frac{2\\sqrt{5}}{5\\sqrt{2} - 3\\sqrt{2}} \\\\\n&= \\frac{2\\sqrt{5}}{2\\sqrt{2}} = \\frac{\\sqrt{5}}{\\sqrt{2}}\n\\end{aligned}\n$$\n\n**Langkah 3: Rasionalkan penyebut**\n\n$$\n\\begin{aligned}\na &= \\frac{\\sqrt{5}}{\\sqrt{2}} \\times \\frac{\\sqrt{2}}{\\sqrt{2}} \\\\\n&= \\frac{\\sqrt{10}}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $a$ adalah **$\\frac{\\sqrt{10}}{2}$** (Jawaban: **D**)."
   }
 ]
