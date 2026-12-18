@@ -3,160 +3,280 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Jika $x = \\sqrt{7 + \\sqrt{48}}$, maka nilai dari $x + \\frac{1}{x}$ adalah...",
-    "pilihan": ["$2\\sqrt{3}$", "$4$", "$2\\sqrt{7}$", "$2\\sqrt{48}$", "$2$"],
+    "pilihan": [
+      "$2\\sqrt{3}$",
+      "$4$",
+      "$2\\sqrt{7}$",
+      "$2\\sqrt{48}$",
+      "$2$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Sederhanakan $x$:\n$\\sqrt{48} = 4\\sqrt{3}$\n$x = \\sqrt{7 + 4\\sqrt{3}}$\nMisal $x = \\sqrt{a} + \\sqrt{b}$\nKuadratkan: $a + b + 2\\sqrt{ab} = 7 + 4\\sqrt{3}$\n$a + b = 7$, $ab = 12$\nSolusi: $a=4$, $b=3$\n$x = 2 + \\sqrt{3}$\n$\\frac{1}{x} = 2 - \\sqrt{3}$\n$x + \\frac{1}{x} = 4$"
+    "pembahasan": "**Langkah 1: Sederhanakan nilai $x$**\n\n$$\n\\begin{aligned}\nx &= \\sqrt{7 + \\sqrt{48}} \\\\\n&= \\sqrt{7 + 2\\sqrt{12}}\n\\end{aligned}\n$$\n\nCari $a$ dan $b$ dengan $a + b = 7$ dan $ab = 12$, diperoleh $a = 4$ dan $b = 3$:\n\n$$\nx = \\sqrt{4} + \\sqrt{3} = 2 + \\sqrt{3}\n$$\n\n**Langkah 2: Rasionalkan nilai $\\frac{1}{x}$**\n\n$$\n\\begin{aligned}\n\\frac{1}{x} &= \\frac{1}{2 + \\sqrt{3}} \\times \\frac{2 - \\sqrt{3}}{2 - \\sqrt{3}} \\\\\n&= \\frac{2 - \\sqrt{3}}{4 - 3} = 2 - \\sqrt{3}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung nilai $x + \\frac{1}{x}$**\n\n$$\n\\begin{aligned}\nx + \\frac{1}{x} &= (2 + \\sqrt{3}) + (2 - \\sqrt{3}) \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x + \\frac{1}{x}$ adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Nilai dari $\\sqrt{2019\\times 2021 + 1}$ adalah...",
-    "pilihan": ["$2019$", "$2020$", "$2021$", "$2022$", "$2023$"],
+    "pilihan": [
+      "$2019$",
+      "$2020$",
+      "$2021$",
+      "$2022$",
+      "$2023$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Misal $n = 2020$\n$2019 = n-1$, $2021 = n+1$\n$(n-1)(n+1) + 1 = n^2 - 1 + 1 = n^2$\n$\\sqrt{n^2} = n = 2020$"
+    "pembahasan": "**Langkah 1: Gunakan pemisalan $n = 2020$**\n\n$$\n\\begin{aligned}\n2019 &= n - 1 \\\\\n2021 &= n + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan sifat selisih kuadrat**\n\n$$\n\\begin{aligned}\n(n - 1)(n + 1) + 1 &= (n^2 - 1) + 1 \\\\\n&= n^2\n\\end{aligned}\n$$\n\n**Langkah 3: Tarik akar kuadrat**\n\n$$\n\\sqrt{n^2} = n = 2020\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$2020$** (Jawaban: **B**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Jika $x = 1 + \\sqrt{2}$, nilai dari $x^4 - 4x^3 + 4x^2 - 1$ adalah...",
-    "pilihan": ["$1$", "$2$", "$-1$", "$0$", "$-2$"],
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$-1$",
+      "$0$",
+      "$-2$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$x = 1 + \\sqrt{2}$\n$x - 1 = \\sqrt{2}$\n$(x-1)^2 = 2$\n$x^2 - 2x - 1 = 0$\n$x^2 - 2x = 1$\nEkspresi: $(x^2 - 2x)^2 - 1 = 1^2 - 1 = 0$"
+    "pembahasan": "**Langkah 1: Cari hubungan kuadrat dari $x = 1 + \\sqrt{2}$**\n\n$$\n\\begin{aligned}\nx - 1 &= \\sqrt{2} \\\\\n(x - 1)^2 &= 2 \\\\\nx^2 - 2x + 1 &= 2 \\\\\nx^2 - 2x &= 1\n\\end{aligned}\n$$\n\n**Langkah 2: Faktorkan bentuk yang ditanyakan**\n\n$$\n\\begin{aligned}\nx^4 - 4x^3 + 4x^2 - 1 &= (x^2 - 2x)^2 - 1 \\\\\n&= 1^2 - 1 \\\\\n&= 0\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$0$** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $a, b, c$ adalah bilangan real positif, maka $\\sqrt{\\frac{a}{b c}} \\times \\sqrt{\\frac{b}{a c}} \\times \\sqrt{\\frac{c}{a b}}$ sama dengan...",
-    "pilihan": ["$\\frac{1}{abc}$", "$\\frac{1}{a+b+c}$", "$1$", "$\\frac{1}{a+b+c}$", "$\\frac{1}{\\sqrt{abc}}$"],
+    "pertanyaan": "Jika $a, b, c$ adalah bilangan real positif, maka $\\sqrt{\\frac{a}{bc}} \\times \\sqrt{\\frac{b}{ac}} \\times \\sqrt{\\frac{c}{ab}}$ sama dengan...",
+    "pilihan": [
+      "$\\frac{1}{abc}$",
+      "$\\frac{1}{a+b+c}$",
+      "$1$",
+      "$\\sqrt{abc}$",
+      "$\\frac{1}{\\sqrt{abc}}$"
+    ],
     "jawaban": "E",
-    "pembahasan": "Gabungkan semua akar:\n$\\sqrt{\\frac{a}{bc} \\cdot \\frac{b}{ac} \\cdot \\frac{c}{ab}}$\n$= \\sqrt{\\frac{abc}{a^2b^2c^2}}$\n$= \\sqrt{\\frac{1}{abc}}$\n$= \\frac{1}{\\sqrt{abc}}$"
+    "pembahasan": "**Langkah 1: Gabungkan ketiga bentuk akar menjadi satu**\n\n$$\n\\sqrt{\\frac{a}{bc} \\cdot \\frac{b}{ac} \\cdot \\frac{c}{ab}} = \\sqrt{\\frac{abc}{a^2 b^2 c^2}}\n$$\n\n**Langkah 2: Sederhanakan pecahan di dalam akar**\n\n$$\n\\begin{aligned}\n&= \\sqrt{\\frac{1}{abc}} \\\\\n&= \\frac{1}{\\sqrt{abc}}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{1}{\\sqrt{abc}}$** (Jawaban: **E**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\frac{\\sqrt{10} + \\sqrt{5}}{\\sqrt{10} - \\sqrt{5}} = a + b\\sqrt{2}$, maka nilai dari $a+b$ adalah...",
-    "pilihan": ["$1$", "$2$", "$3$", "$5$", "$6$"],
+    "pertanyaan": "Jika $\\frac{\\sqrt{10} + \\sqrt{5}}{\\sqrt{10} - \\sqrt{5}} = a + b\\sqrt{2}$, maka nilai dari $a + b$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$"
+    ],
     "jawaban": "D",
-    "pembahasan": "Rasionalkan penyebut:\n$\\frac{\\sqrt{10}+\\sqrt{5}}{\\sqrt{10}-\\sqrt{5}} \\times \\frac{\\sqrt{10}+\\sqrt{5}}{\\sqrt{10}+\\sqrt{5}}$\n$= \\frac{(\\sqrt{10}+\\sqrt{5})^2}{10-5}$\n$= \\frac{10+5+2\\sqrt{50}}{5}$\n$= \\frac{15+10\\sqrt{2}}{5}$\n$= 3 + 2\\sqrt{2}$\n$a=3$, $b=2$\n$a+b=5$"
+    "pembahasan": "**Langkah 1: Rasionalkan penyebut**\n\n$$\n\\begin{aligned}\n\\frac{\\sqrt{10}+\\sqrt{5}}{\\sqrt{10}-\\sqrt{5}} &\\times \\frac{\\sqrt{10}+\\sqrt{5}}{\\sqrt{10}+\\sqrt{5}} \\\\\n&= \\frac{(\\sqrt{10}+\\sqrt{5})^2}{10 - 5}\n\\end{aligned}\n$$\n\n**Langkah 2: Jabarkan pembilang dan bagi dengan $5$**\n\n$$\n\\begin{aligned}\n&= \\frac{10 + 2\\sqrt{50} + 5}{5} \\\\\n&= \\frac{15 + 10\\sqrt{2}}{5} \\\\\n&= 3 + 2\\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung nilai $a + b$**\n\nDiperoleh $a = 3$ dan $b = 2$, sehingga:\n\n$$\na + b = 3 + 2 = 5\n$$\n\n**Kesimpulan:** Jadi, nilai $a + b$ adalah **$5$** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Berapakah nilai dari $\\sqrt[3]{5\\sqrt{2} + 7} - \\sqrt[3]{5\\sqrt{2} - 7}$?",
-    "pilihan": ["$1$", "$2$", "$3$", "$4$", "$0$"],
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$0$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Misal $x = \\sqrt[3]{5\\sqrt{2}+7} - \\sqrt[3]{5\\sqrt{2}-7}$\n$x^3 = (5\\sqrt{2}+7) - (5\\sqrt{2}-7) - 3x$\n$x^3 = 14 - 3x$\n$x^3 + 3x - 14 = 0$\nCoba $x=2$: $8 + 6 - 14 = 0$\nJadi $x=2$"
+    "pembahasan": "**Langkah 1: Misalkan $A = \\sqrt[3]{5\\sqrt{2}+7}$ dan $B = \\sqrt[3]{5\\sqrt{2}-7}$**\n\n$$\n\\begin{aligned}\nx &= A - B \\\\\nA^3 - B^3 &= (5\\sqrt{2}+7) - (5\\sqrt{2}-7) = 14 \\\\\nAB &= \\sqrt[3]{(5\\sqrt{2})^2 - 7^2} = \\sqrt[3]{50 - 49} = 1\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan identitas $(A - B)^3 = A^3 - B^3 - 3AB(A - B)$**\n\n$$\n\\begin{aligned}\nx^3 &= 14 - 3(1)x \\\\\nx^3 + 3x - 14 &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Faktorkan persamaan kubik**\n\nUji $x = 2$: $2^3 + 3(2) - 14 = 8 + 6 - 14 = 0$.\nSehingga $(x - 2)(x^2 + 2x + 7) = 0$. Karena $x^2 + 2x + 7 > 0$, satu-satunya solusi real adalah $x = 2$.\n\n**Kesimpulan:** Jadi, nilainya adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Nilai dari $\\sqrt{20 + \\sqrt{20 + \\sqrt{20 + ...}}}$ adalah...",
-    "pilihan": ["$4$", "$5$", "$6$", "$7$", "$10$"],
+    "pertanyaan": "Nilai dari $\\sqrt{20 + \\sqrt{20 + \\sqrt{20 + \\dots}}}$ adalah...",
+    "pilihan": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$",
+      "$10$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Misal $x = \\sqrt{20 + \\sqrt{20 + \\sqrt{20 + ...}}}$\n$x = \\sqrt{20 + x}$\nKuadratkan: $x^2 = 20 + x$\n$x^2 - x - 20 = 0$\n$(x-5)(x+4) = 0$\n$x = 5$ (positif)"
+    "pembahasan": "**Langkah 1: Misalkan pola berulang sebagai variabel $x$**\n\n$$\nx = \\sqrt{20 + x}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas dan faktorkan**\n\n$$\n\\begin{aligned}\nx^2 &= 20 + x \\\\\nx^2 - x - 20 &= 0 \\\\\n(x - 5)(x + 4) &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Ambil nilai positif ($x > 0$)**\n\nDiperoleh $x = 5$ atau $x = -4$. Karena hasil akar positif, maka $x = 5$.\n\n**Kesimpulan:** Jadi, nilainya adalah **$5$** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x, y$ adalah bilangan real positif, dan $x^2y = 12$ serta $xy^2=18$, maka nilai dari $x+y$ adalah...",
-    "pilihan": ["$5$", "$6$", "$7$", "$8$", "$9$"],
+    "pertanyaan": "Jika $x, y$ adalah bilangan real positif, dan $x^2y = 12$ serta $xy^2 = 18$, maka nilai dari $x + y$ adalah...",
+    "pilihan": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
     "jawaban": "A",
-    "pembahasan": "$x^2y = 12$\n$xy^2 = 18$\nKalikan: $x^3y^3 = 216$\n$xy = 6$\nDari $x^2y = 12$: $x(xy) = 12$\n$x \\times 6 = 12 \\Rightarrow x=2$\n$y = \\frac{6}{2} = 3$\n$x+y = 5$"
+    "pembahasan": "**Langkah 1: Kalikan kedua persamaan untuk mencari $xy$**\n\n$$\n\\begin{aligned}\n(x^2 y)(x y^2) &= 12 \\times 18 \\\\\nx^3 y^3 &= 216 \\\\\n(xy)^3 &= 6^3 \\\\\nxy &= 6\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan $xy = 6$ untuk mencari $x$ dan $y$**\n\n$$\n\\begin{aligned}\nx(xy) &= 12 \\Rightarrow 6x = 12 \\Rightarrow x = 2 \\\\\ny &= \\frac{6}{x} = \\frac{6}{2} = 3\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan $x$ dan $y$**\n\n$$\nx + y = 2 + 3 = 5\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y$ adalah **$5$** (Jawaban: **A**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a = \\sqrt{3} + \\sqrt{2}$, nilai dari $a^2 - \\frac{1}{a^2}$ adalah...",
-    "pilihan": ["$4\\sqrt{6}$", "$2\\sqrt{6}$", "$8$", "$10$", "$6\\sqrt{3}$"],
+    "pilihan": [
+      "$4\\sqrt{6}$",
+      "$2\\sqrt{6}$",
+      "$8$",
+      "$10$",
+      "$6\\sqrt{3}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "$a = \\sqrt{3} + \\sqrt{2}$\n$a^2 = 3 + 2 + 2\\sqrt{6} = 5 + 2\\sqrt{6}$\n$\\frac{1}{a} = \\sqrt{3} - \\sqrt{2}$\n$\\frac{1}{a^2} = 5 - 2\\sqrt{6}$\n$a^2 - \\frac{1}{a^2} = 4\\sqrt{6}$"
+    "pembahasan": "**Langkah 1: Hitung $a^2$**\n\n$$\n\\begin{aligned}\na^2 &= (\\sqrt{3} + \\sqrt{2})^2 \\\\\n&= 3 + 2\\sqrt{6} + 2 \\\\\n&= 5 + 2\\sqrt{6}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $\\frac{1}{a}$ lalu hitung $\\frac{1}{a^2}$**\n\n$$\n\\begin{aligned}\n\\frac{1}{a} &= \\frac{1}{\\sqrt{3} + \\sqrt{2}} = \\sqrt{3} - \\sqrt{2} \\\\\n\\frac{1}{a^2} &= (\\sqrt{3} - \\sqrt{2})^2 = 5 - 2\\sqrt{6}\n\\end{aligned}\n$$\n\n**Langkah 3: Kurangkan $a^2$ dan $\\frac{1}{a^2}$**\n\n$$\n\\begin{aligned}\na^2 - \\frac{1}{a^2} &= (5 + 2\\sqrt{6}) - (5 - 2\\sqrt{6}) \\\\\n&= 4\\sqrt{6}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$4\\sqrt{6}$** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Hasil dari $(\\sqrt{2+\\sqrt{3}} - \\sqrt{2-\\sqrt{3}})^2$ adalah...",
-    "pilihan": ["$1$", "$2$", "$3$", "$4$", "$5$"],
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Misal $A = \\sqrt{2+\\sqrt{3}} - \\sqrt{2-\\sqrt{3}}$\n$A^2 = (2+\\sqrt{3}) + (2-\\sqrt{3}) - 2\\sqrt{(2+\\sqrt{3})(2-\\sqrt{3})}$\n$A^2 = 4 - 2\\sqrt{4-3}$\n$A^2 = 4 - 2 = 2$"
+    "pembahasan": "**Langkah 1: Jabarkan menggunakan identitas $(p - q)^2 = p^2 + q^2 - 2pq$**\n\n$$\n\\begin{aligned}\n&= (2 + \\sqrt{3}) + (2 - \\sqrt{3}) \\\\\n&\\quad - 2\\sqrt{(2 + \\sqrt{3})(2 - \\sqrt{3})}\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan hasil**\n\n$$\n\\begin{aligned}\n&= 4 - 2\\sqrt{4 - 3} \\\\\n&= 4 - 2(1) \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $2\\sqrt{x} + \\sqrt{y} = 7$ dan $3\\sqrt{x} - 2\\sqrt{y} = 7$, maka nilai dari $x+y$ adalah...",
-    "pilihan": ["$10$", "$13$", "$18$", "$20$", "$25$"],
+    "pertanyaan": "Jika $2\\sqrt{x} + \\sqrt{y} = 7$ dan $3\\sqrt{x} - 2\\sqrt{y} = 7$, maka nilai dari $x + y$ adalah...",
+    "pilihan": [
+      "$10$",
+      "$13$",
+      "$18$",
+      "$20$",
+      "$25$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Misal $a = \\sqrt{x}$, $b = \\sqrt{y}$\n$2a + b = 7$\n$3a - 2b = 7$\nKalikan persamaan 1 dengan 2:\n$4a + 2b = 14$\nJumlah dengan persamaan 2:\n$7a = 21 \\Rightarrow a=3$\n$b = 7 - 2(3) = 1$\n$x = 9$, $y = 1$\n$x+y = 10$"
+    "pembahasan": "**Langkah 1: Misalkan $a = \\sqrt{x}$ dan $b = \\sqrt{y}$**\n\n$$\n\\begin{aligned}\n2a + b &= 7 \\\\\n3a - 2b &= 7\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi $b$ (kalikan persamaan 1 dengan $2$, lalu jumlahkan)**\n\n$$\n\\begin{aligned}\n4a + 2b &= 14 \\\\\n3a - 2b &= 7 \\quad (+) \\\\\n\\hline\n7a &= 21 \\\\\na &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Cari nilai $b$, lalu hitung $x + y$**\n\n$$\n\\begin{aligned}\n2(3) + b &= 7 \\Rightarrow b = 1 \\\\\nx &= a^2 = 9, \\quad y = b^2 = 1 \\\\\nx + y &= 9 + 1 = 10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y$ adalah **$10$** (Jawaban: **A**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{x\\sqrt{x\\sqrt{x...}}} = 2$, maka nilai dari $x$ adalah...",
-    "pilihan": ["$\\sqrt{2}$", "$2$", "$4$", "$1$", "$\\frac{1}{2}$"],
+    "pertanyaan": "Jika $\\sqrt{x\\sqrt{x\\sqrt{x\\dots}}} = 2$, maka nilai dari $x$ adalah...",
+    "pilihan": [
+      "$\\sqrt{2}$",
+      "$2$",
+      "$4$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Misal $y = \\sqrt{x\\sqrt{x\\sqrt{x...}}}$\n$y = \\sqrt{x \\cdot y}$\n$y=2$: $2 = \\sqrt{2x}$\n$4 = 2x \\Rightarrow x=2$"
+    "pembahasan": "**Langkah 1: Misalkan pola berulang sebagai variabel $y$**\n\n$$\ny = \\sqrt{x \\cdot y}\n$$\n\n**Langkah 2: Substitusikan $y = 2$ lalu kuadratkan**\n\n$$\n\\begin{aligned}\n2 &= \\sqrt{2x} \\\\\n4 &= 2x \\\\\nx &= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sqrt{25 - x^2} = x - 1$, maka nilai dari $x$ adalah...",
-    "pilihan": ["$5$", "$4$", "$\\frac{13}{5}$", "$3$", "$2$"],
+    "pilihan": [
+      "$5$",
+      "$4$",
+      "$\\frac{13}{5}$",
+      "$3$",
+      "$2$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Kuadratkan: $25 - x^2 = (x-1)^2$\n$25 - x^2 = x^2 - 2x + 1$\n$2x^2 - 2x - 24 = 0$\n$x^2 - x - 12 = 0$\n$(x-4)(x+3) = 0$\n$x=4$ (memenuhi)"
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas**\n\n$$\n\\begin{aligned}\n25 - x^2 &= (x - 1)^2 \\\\\n25 - x^2 &= x^2 - 2x + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Pindahkan ke satu ruas dan faktorkan**\n\n$$\n\\begin{aligned}\n2x^2 - 2x - 24 &= 0 \\\\\nx^2 - x - 12 &= 0 \\\\\n(x - 4)(x + 3) &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Uji syarat ruas kanan ($x - 1 \\ge 0 \\Rightarrow x \\ge 1$)**\n\nDiperoleh $x = 4$ atau $x = -3$. Hanya $x = 4$ yang memenuhi syarat.\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Nilai dari $\\sqrt{3 + \\sqrt{5}} + \\sqrt{3 - \\sqrt{5}}$ adalah...",
-    "pilihan": ["$2\\sqrt{3}$", "$2\\sqrt{5}$", "$\\sqrt{10}$", "$\\sqrt{6}$", "$\\sqrt{12}$"],
+    "pilihan": [
+      "$2\\sqrt{3}$",
+      "$2\\sqrt{5}$",
+      "$\\sqrt{10}$",
+      "$\\sqrt{6}$",
+      "$\\sqrt{12}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "Misal $x = \\sqrt{3+\\sqrt{5}} + \\sqrt{3-\\sqrt{5}}$\n$x^2 = (3+\\sqrt{5}) + (3-\\sqrt{5}) + 2\\sqrt{(3+\\sqrt{5})(3-\\sqrt{5})}$\n$x^2 = 6 + 2\\sqrt{9-5}$\n$x^2 = 6 + 2\\sqrt{4} = 10$\n$x = \\sqrt{10}$"
+    "pembahasan": "**Langkah 1: Misalkan sebagai $x$ lalu kuadratkan**\n\n$$\n\\begin{aligned}\nx^2 &= (3 + \\sqrt{5}) + (3 - \\sqrt{5}) \\\\\n&\\quad + 2\\sqrt{(3 + \\sqrt{5})(3 - \\sqrt{5})}\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan hasil kuadrat**\n\n$$\n\\begin{aligned}\nx^2 &= 6 + 2\\sqrt{9 - 5} \\\\\n&= 6 + 2\\sqrt{4} \\\\\n&= 6 + 4 = 10\n\\end{aligned}\n$$\n\n**Langkah 3: Tarik akar positif**\n\n$$\nx = \\sqrt{10}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\sqrt{10}$** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $a+b = 1$ dan $a^2+b^2=2$, maka nilai dari $a^4+b^4$ adalah...",
-    "pilihan": ["$4$", "$5$", "$6$", "$\\frac{7}{2}$", "$-\\frac{7}{2}$"],
+    "pertanyaan": "Jika $a + b = 1$ dan $a^2 + b^2 = 2$, maka nilai dari $a^4 + b^4$ adalah...",
+    "pilihan": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$\\frac{7}{2}$",
+      "$-\\frac{7}{2}$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$(a+b)^2 = a^2 + b^2 + 2ab$\n$1 = 2 + 2ab \\Rightarrow ab = -\\frac{1}{2}$\n$(a^2+b^2)^2 = a^4 + b^4 + 2a^2b^2$\n$4 = a^4+b^4 + 2(\\frac{1}{4})$\n$a^4+b^4 = 4 - \\frac{1}{2} = \\frac{7}{2}$"
+    "pembahasan": "**Langkah 1: Cari nilai $ab$ dari $(a + b)^2$**\n\n$$\n\\begin{aligned}\n(a + b)^2 &= a^2 + b^2 + 2ab \\\\\n1^2 &= 2 + 2ab \\\\\n2ab &= -1 \\\\\nab &= -\\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan $a^2 + b^2$ untuk mencari $a^4 + b^4$**\n\n$$\n\\begin{aligned}\n(a^2 + b^2)^2 &= a^4 + b^4 + 2(ab)^2 \\\\\n2^2 &= a^4 + b^4 + 2\\left(-\\frac{1}{2}\\right)^2 \\\\\n4 &= a^4 + b^4 + \\frac{1}{2} \\\\\na^4 + b^4 &= 4 - \\frac{1}{2} = \\frac{7}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $a^4 + b^4$ adalah **$\\frac{7}{2}$** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x,y$ adalah bilangan real dan $x^2 + y^2 = 1$, maka nilai maksimum dari $x+y$ adalah...",
-    "pilihan": ["$1$", "$\\sqrt{2}$", "$2$", "$0$", "$-1$"],
+    "pertanyaan": "Jika $x, y$ adalah bilangan real dan $x^2 + y^2 = 1$, maka nilai maksimum dari $x + y$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$0$",
+      "$-1$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Gunakan ketaksamaan:\n$(x+y)^2 \\le 2(x^2+y^2)$\n$(x+y)^2 \\le 2$\n$-\\sqrt{2} \\le x+y \\le \\sqrt{2}$\nNilai maksimum: $\\sqrt{2}$"
+    "pembahasan": "**Langkah 1: Gunakan ketaksamaan Cauchy-Schwarz / AM-QM**\n\n$$\n\\begin{aligned}\n(x + y)^2 &\\le 2(x^2 + y^2) \\\\\n(x + y)^2 &\\le 2(1) \\\\\n(x + y)^2 &\\le 2\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan batas nilai $x + y$**\n\n$$\n-\\sqrt{2} \\le x + y \\le \\sqrt{2}\n$$\n\nNilai maksimum tercapai saat $x = y = \\frac{1}{\\sqrt{2}}$.\n\n**Kesimpulan:** Jadi, nilai maksimum dari $x + y$ adalah **$\\sqrt{2}$** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x = \\sqrt[3]{2 + \\sqrt{3}} + \\sqrt[3]{2 - \\sqrt{3}}$, maka nilai dari $x^3-3x$ adalah...",
-    "pilihan": ["$1$", "$2$", "$3$", "$4$", "$0$"],
+    "pertanyaan": "Jika $x = \\sqrt[3]{2 + \\sqrt{3}} + \\sqrt[3]{2 - \\sqrt{3}}$, maka nilai dari $x^3 - 3x$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$0$"
+    ],
     "jawaban": "D",
-    "pembahasan": "Misal $A = \\sqrt[3]{2+\\sqrt{3}}$, $B = \\sqrt[3]{2-\\sqrt{3}}$\n$x = A + B$\n$A^3 + B^3 = 4$\n$AB = 1$\n$x^3 = A^3 + B^3 + 3AB(A+B) = 4 + 3x$\n$x^3 - 3x = 4$"
+    "pembahasan": "**Langkah 1: Misalkan $A = \\sqrt[3]{2+\\sqrt{3}}$ dan $B = \\sqrt[3]{2-\\sqrt{3}}$**\n\n$$\n\\begin{aligned}\nx &= A + B \\\\\nA^3 + B^3 &= (2+\\sqrt{3}) + (2-\\sqrt{3}) = 4 \\\\\nAB &= \\sqrt[3]{2^2 - (\\sqrt{3})^2} = \\sqrt[3]{4 - 3} = 1\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan identitas $(A + B)^3 = A^3 + B^3 + 3AB(A + B)$**\n\n$$\n\\begin{aligned}\nx^3 &= 4 + 3(1)x \\\\\nx^3 &= 4 + 3x \\\\\nx^3 - 3x &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x^3 - 3x$ adalah **$4$** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x, y$ adalah bilangan real dan $\\sqrt{x^2-4x+4} + \\sqrt{y^2+6y+9} = 0$, maka nilai dari $x+y$ adalah...",
-    "pilihan": ["$1$", "$-1$", "$5$", "$-5$", "$0$"],
+    "pertanyaan": "Jika $x, y$ adalah bilangan real dan $\\sqrt{x^2-4x+4} + \\sqrt{y^2+6y+9} = 0$, maka nilai dari $x + y$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$-1$",
+      "$5$",
+      "$-5$",
+      "$0$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Sederhanakan:\n$\\sqrt{(x-2)^2} + \\sqrt{(y+3)^2} = 0$\n$|x-2| + |y+3| = 0$\n$x-2=0$ dan $y+3=0$\n$x=2$, $y=-3$\n$x+y=-1$"
+    "pembahasan": "**Langkah 1: Ubah isi akar menjadi bentuk kuadrat sempurna**\n\n$$\n\\begin{aligned}\n\\sqrt{(x - 2)^2} + \\sqrt{(y + 3)^2} &= 0 \\\\\n|x - 2| + |y + 3| &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Karena nilai mutlak tidak pernah negatif**\n\nJumlah dua bilangan tidak negatif bernilai $0$ hanya jika keduanya sama dengan $0$:\n\n$$\n\\begin{aligned}\nx - 2 = 0 &\\Rightarrow x = 2 \\\\\ny + 3 = 0 &\\Rightarrow y = -3\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 2 + (-3) = -1\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y$ adalah **$-1$** (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sqrt{x^2} = -x$, maka...",
-    "pilihan": ["$x > 0$", "$x \\ge 0$", "$x < 0$", "$x \\le 0$", "$x$ adalah bilangan real"],
+    "pilihan": [
+      "$x > 0$",
+      "$x \\ge 0$",
+      "$x < 0$",
+      "$x \\le 0$",
+      "$x$ adalah bilangan real"
+    ],
     "jawaban": "D",
-    "pembahasan": "$\\sqrt{x^2} = |x|$\n$|x| = -x$\nIni benar ketika $x \\le 0$"
+    "pembahasan": "**Langkah 1: Gunakan definisi $\\sqrt{x^2} = |x|$**\n\n$$\n|x| = -x\n$$\n\n**Langkah 2: Tentukan syarat dari nilai mutlak**\n\nBerdasarkan definisi nilai mutlak:\n\n$$\n|x| = \\begin{cases} x, & x \\ge 0 \\\\ -x, & x < 0 \\end{cases}\n$$\n\nUntuk $x = 0$, berlaku juga $-0 = 0$. Jadi $|x| = -x$ benar untuk $x \\le 0$.\n\n**Kesimpulan:** Jadi, syarat yang tepat adalah **$x \\le 0$** (Jawaban: **D**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $a, b, c$ adalah bilangan bulat positif yang memenuhi $\\sqrt{a + \\sqrt{b + \\sqrt{c}}} = 2$, maka nilai dari $a+b+c$ adalah...",
-    "pilihan": ["$5$", "$6$", "$7$", "$8$", "$9$"],
+    "pertanyaan": "Jika $a, b, c$ adalah bilangan bulat positif yang memenuhi $\\sqrt{a + \\sqrt{b + \\sqrt{c}}} = 2$, maka salah satu nilai $a + b + c$ yang mungkin adalah...",
+    "pilihan": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$\\sqrt{a + \\sqrt{b + \\sqrt{c}}} = 2$\nKuadratkan: $a + \\sqrt{b + \\sqrt{c}} = 4$\n$\\sqrt{b + \\sqrt{c}} = 4-a$\nKarena bilangan bulat positif, $a=2$\n$\\sqrt{b + \\sqrt{c}} = 2$\nKuadratkan: $b + \\sqrt{c} = 4$\n$b=3$, $\\sqrt{c}=1 \\Rightarrow c=1$\n$a+b+c=6$"
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas persamaan**\n\n$$\n\\begin{aligned}\na + \\sqrt{b + \\sqrt{c}} &= 4 \\\\\n\\sqrt{b + \\sqrt{c}} &= 4 - a\n\\end{aligned}\n$$\n\n**Langkah 2: Uji nilai $a$ bulat positif**\n\nKarena $b, c \\ge 1$, maka $\\sqrt{b + \\sqrt{c}} \\ge \\sqrt{2} > 1$, sehingga $4 - a \\ge 2 \\Rightarrow a \\le 2$.\nUntuk $a = 2$:\n\n$$\n\\begin{aligned}\n\\sqrt{b + \\sqrt{c}} &= 2 \\\\\nb + \\sqrt{c} &= 4\n\\end{aligned}\n$$\n\nDengan memilih $c = 1$ (kuadrat sempurna), diperoleh $b = 4 - 1 = 3$.\n\n**Langkah 3: Hitung $a + b + c$**\n\n$$\na + b + c = 2 + 3 + 1 = 6\n$$\n\n**Kesimpulan:** Jadi, nilai $a + b + c$ yang sesuai pilihan adalah **$6$** (Jawaban: **B**)."
   }
 ]
