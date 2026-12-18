@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Matriks dengan dua baris sebanding diberikan oleh $A=\\begin{pmatrix}4 & 12\\\\1 & 3\\end{pmatrix}$.\n\nJika $C=A^{5}-A$, tentukan jumlah elemen diagonal utama $C$.",
+    "pilihan": [
+      "$14000$",
+      "$16800$",
+      "$19600$",
+      "$33600$",
+      "$-16800$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nA memiliki baris sebanding. Perkalian menunjukkan $A^2=7A$.\n\nLangkah 2\nDengan mengulang, $A^k=7^{k-1}A$. Kurangi A untuk memperoleh $C=\\begin{pmatrix}9600 & 28800\\\\2400 & 7200\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $16800$.\n\nJawaban: B — $16800$."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}0 & -5\\\\1 & 0\\end{pmatrix}$.\n\nJika $C=A^{10}$, tentukan jumlah seluruh elemen $C$.",
+    "pilihan": [
+      "$-12500$",
+      "$-6250$",
+      "$-7291$",
+      "$-5209$",
+      "$6250$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nKuadrat matriks $A^2=\\begin{pmatrix}-5 & 0\\\\0 & -5\\end{pmatrix}$.\n\nLangkah 2\nKarena $A^2=-5I$, kelompokkan pangkat menjadi pasangan; sisa satu A bila pangkat ganjil. $C=\\begin{pmatrix}-3125 & 0\\\\0 & -3125\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $-6250$.\n\nJawaban: B — $-6250$."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Matriks X memenuhi $\\begin{pmatrix}2 & 4\\end{pmatrix}X=\\begin{pmatrix}0 & 6\\end{pmatrix}$ dan $\\begin{pmatrix}2 & 5\\end{pmatrix}X=\\begin{pmatrix}-1 & 6\\end{pmatrix}$. Tentukan jumlah elemen diagonal utama $X$.",
+    "pilihan": [
+      "$1$",
+      "$-2$",
+      "$3$",
+      "$4$",
+      "$2$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\nGabungkan vektor baris menjadi $U=\\begin{pmatrix}2 & 4\\\\2 & 5\\end{pmatrix}$ dan $V=\\begin{pmatrix}0 & 6\\\\-1 & 6\\end{pmatrix}$.\n\nLangkah 2\nDari $UX=V$ diperoleh $X=U^{-1}V$, yaitu $X=\\begin{pmatrix}2 & 3\\\\-1 & 0\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $2$.\n\nJawaban: E — $2$."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Dua gudang menerima tiga jenis produk. Matriks $A=\\begin{pmatrix}4 & 3 & 6\\\\5 & 4 & 7\\end{pmatrix}$ dan $B=\\begin{pmatrix}3 & 4 & 5\\\\6 & 6 & 3\\end{pmatrix}$ menyatakan pola pengiriman (baris gudang, kolom produk). Selama tiga hari, pola A digunakan dua kali dan pola B sekali. Tentukan total semua produk yang dikirim.",
+    "pilihan": [
+      "$99$",
+      "$71$",
+      "$85$",
+      "$170$",
+      "$113$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nTotal tiga hari adalah $C=2A+B$.\n\nLangkah 2\nKalikan tiap elemen A dengan 2 lalu tambahkan elemen B yang bersesuaian, sehingga $C=\\begin{pmatrix}11 & 10 & 17\\\\16 & 14 & 17\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $85$.\n\nJawaban: C — $85$."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Dua jenis paket campuran memuat dua bahan. Matriks $\\begin{pmatrix}5 & 2\\\\1 & 7\\end{pmatrix}$ (baris = bahan; kolom = paket) menyatakan isi per paket. Total kebutuhan awal $\\begin{pmatrix}40\\\\41\\end{pmatrix}$. Tentukan jumlah bahan pertama bila paket kedua ditambah 3.",
+    "pilihan": [
+      "$46$",
+      "$92$",
+      "$39$",
+      "$53$",
+      "$60$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nMisalkan x dan y banyak paket pertama dan kedua. Sistem matriks $\\begin{pmatrix}5 & 2\\\\1 & 7\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}40\\\\41\\end{pmatrix}$.\n\nLangkah 2\nMatriks koefisien invertibel, sehingga jumlah paket $\\begin{pmatrix}6\\\\5\\end{pmatrix}$. Untuk perubahan, sesuaikan jumlah atau kebutuhan dengan instruksi.\n\nLangkah 3\nHasil yang diminta adalah $46$.\n\nJawaban: A — $46$."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Matriks $A=\\begin{pmatrix}a & b & c\\\\d & e & f\\\\g & h & i\\end{pmatrix}$ memiliki determinan 5. Jika $C=\\begin{pmatrix}b + 5 h & a + 5 g & 2 c + 10 i\\\\e & d & 2 f\\\\7 h & 7 g & 14 i\\end{pmatrix}$, hitung determinan C.",
+    "pilihan": [
+      "$-81$",
+      "$70$",
+      "$-140$",
+      "$-59$",
+      "$-70$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\nTransformasi bisa ditulis $C=LAR$ dengan $L=\\begin{pmatrix}1 & 0 & 5\\\\0 & 1 & 0\\\\0 & 0 & 7\\end{pmatrix}$ dan $R=\\begin{pmatrix}0 & 1 & 0\\\\1 & 0 & 0\\\\0 & 0 & 2\\end{pmatrix}$.\n\nLangkah 2\nDeterminan C adalah hasil kali ketiga determinan. $\\det(L)=7$ dan $\\det(R)=-2$.\n\nLangkah 3\nHasil yang diminta adalah $-70$.\n\nJawaban: E — $-70$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}4 & 2\\\\-1 & 2\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}5 & -3\\\\-3 & 4\\end{pmatrix}$.\n\nDiketahui $(X-B)A=\\begin{pmatrix}-30 & -10\\\\6 & -2\\end{pmatrix}$. Tentukan determinan $X$.",
+    "pilihan": [
+      "$-7$",
+      "$-5$",
+      "$-6$",
+      "$-12$",
+      "$6$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nKalikan kanan dengan invers A: $X-B=\\begin{pmatrix}-7 & 2\\\\1 & -2\\end{pmatrix}$.\n\nLangkah 2\nTambahkan B: $X=\\begin{pmatrix}-2 & -1\\\\-2 & 2\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $-6$.\n\nJawaban: C — $-6$."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\begin{pmatrix}6 & 1\\\\1 & 8\\end{pmatrix}\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}39\\\\30\\end{pmatrix}$. Jika solusi tersebut menjadi koordinat suatu titik, tentukan $x-y$.",
+    "pilihan": [
+      "$4$",
+      "$-3$",
+      "$6$",
+      "$2$",
+      "$3$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\nPersamaan pertama dan kedua $6x+y=39$ serta $x+8y=30$.\n\nLangkah 2\nEliminasi salah satu variabel atau kalikan invers U, hasil $x=6$ dan $y=3$.\n\nLangkah 3\nHasil yang diminta adalah $3$.\n\nJawaban: E — $3$."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}-1 & -2\\\\-1 & 4\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}-3 & -2\\\\0 & 2\\end{pmatrix}$.\n\nJika $C=(AB)^T-(BA)^T$, tentukan selisih elemen $C_{12}-C_{21}$.",
+    "pilihan": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$-5$",
+      "$10$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nTranspose membalik urutan: $(AB)^T=B^TA^T$.\n\nLangkah 2\nHitung kedua produk transpose, lalu kurangkan: $C=\\begin{pmatrix}-2 & 5\\\\0 & 2\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $5$.\n\nJawaban: C — $5$."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}-2 & 3 & 5\\\\1 & -2 & 3\\\\5 & -1 & 0\\end{pmatrix}$. Tentukan $\\operatorname{adj}(A)$.",
+    "pilihan": [
+      "$\\begin{pmatrix}6 & -10 & 38\\\\30 & -50 & 22\\\\18 & 26 & 2\\end{pmatrix}$",
+      "$\\begin{pmatrix}3 & -5 & 19\\\\15 & -25 & 11\\\\9 & 13 & 1\\end{pmatrix}$",
+      "$\\begin{pmatrix}19 & -5 & 3\\\\11 & -25 & 15\\\\1 & 13 & 9\\end{pmatrix}$",
+      "$\\begin{pmatrix}-3 & 5 & -19\\\\-15 & 25 & -11\\\\-9 & -13 & -1\\end{pmatrix}$",
+      "$\\begin{pmatrix}3 & 15 & 9\\\\-5 & -25 & 13\\\\19 & 11 & 1\\end{pmatrix}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nEkspansi kofaktor memberi $\\det(A)=84$. Adjoin merupakan transpose matriks kofaktor.\n\nLangkah 2\nHasil adjoin $\\begin{pmatrix}3 & -5 & 19\\\\15 & -25 & 11\\\\9 & 13 & 1\\end{pmatrix}$. Invers adalah adjoin dibagi determinan; gunakan target yang diminta.\n\nLangkah 3\nHasil yang diminta adalah $\\begin{pmatrix}3 & -5 & 19\\\\15 & -25 & 11\\\\9 & 13 & 1\\end{pmatrix}$.\n\nJawaban: B — $\\begin{pmatrix}3 & -5 & 19\\\\15 & -25 & 11\\\\9 & 13 & 1\\end{pmatrix}$."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}-2 & 2\\\\1 & -3\\\\-3 & -2\\end{pmatrix}$.\n\nJika $C=A^TA$, tentukan determinan $C$.",
+    "pilihan": [
+      "$237$",
+      "$276$",
+      "$-237$",
+      "$198$",
+      "$474$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nKolom A membentuk pasangan hasil kali titik: $A^T=\\begin{pmatrix}-2 & 1 & -3\\\\2 & -3 & -2\\end{pmatrix}$.\n\nLangkah 2\nElemen diagonal adalah jumlah kuadrat kolom, elemen luar diagonal adalah hasil kali titik antarkolom. $C=\\begin{pmatrix}14 & -1\\\\-1 & 17\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $237$.\n\nJawaban: A — $237$."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}5 & 4\\\\2 & 1\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}2 & 0\\\\0 & 2\\end{pmatrix}$.\n\nDiketahui $AX+XB=\\begin{pmatrix}30 & -1\\\\16 & -4\\end{pmatrix}$. Tentukan matriks $X$.",
+    "pilihan": [
+      "$\\begin{pmatrix}4 & 2\\\\8 & -4\\end{pmatrix}$",
+      "$\\begin{pmatrix}1 & 2\\\\-2 & 4\\end{pmatrix}$",
+      "$\\begin{pmatrix}-2 & -1\\\\-4 & 2\\end{pmatrix}$",
+      "$\\begin{pmatrix}2 & 1\\\\4 & -2\\end{pmatrix}$",
+      "$\\begin{pmatrix}2 & 4\\\\1 & -2\\end{pmatrix}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\nB adalah skalar kali identitas, sehingga $XB=2X$. Faktorkan $(A+2I)X=C$.\n\nLangkah 2\nKoefisien $A+2I=\\begin{pmatrix}7 & 4\\\\2 & 3\\end{pmatrix}$ invertibel. Kalikan invers dari kiri, sehingga $X=\\begin{pmatrix}2 & 1\\\\4 & -2\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $\\begin{pmatrix}2 & 1\\\\4 & -2\\end{pmatrix}$.\n\nJawaban: D — $\\begin{pmatrix}2 & 1\\\\4 & -2\\end{pmatrix}$."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Matriks $C=\\begin{pmatrix}x - 3 & 2 x - 12\\\\x - 3 & 3 x - 19\\end{pmatrix}$ singular untuk dua nilai real x. Tentukan hasil kali kedua nilai x.",
+    "pilihan": [
+      "$21$",
+      "$-21$",
+      "$18$",
+      "$42$",
+      "$24$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nOperasi baris: kurangi baris kedua dengan baris pertama untuk memperoleh bentuk yang lebih sederhana, atau faktorkan $L=\\begin{pmatrix}1 & 2\\\\1 & 3\\end{pmatrix}$ dan $P=\\begin{pmatrix}x - 3 & 2\\\\0 & x - 7\\end{pmatrix}$.\n\nLangkah 2\nKarena determinan L=1, $\\det(C)=\\left(x - 7\\right) \\left(x - 3\\right)$; samakan nol. Nilai x $3$ dan $7$.\n\nLangkah 3\nHasil yang diminta adalah $21$.\n\nJawaban: A — $21$."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}5 & 2\\\\-3 & 1\\end{pmatrix}$.\n\nDiketahui $X^{-1}+A=\\begin{pmatrix}\\frac{26}{5} & \\frac{11}{5}\\\\-3 & \\frac{2}{3}\\end{pmatrix}$. Tentukan jumlah seluruh elemen $X$.",
+    "pilihan": [
+      "$5$",
+      "$10$",
+      "$6$",
+      "$-5$",
+      "$4$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nPindahkan A: $X^{-1}=\\begin{pmatrix}\\frac{1}{5} & \\frac{1}{5}\\\\0 & - \\frac{1}{3}\\end{pmatrix}$.\n\nLangkah 2\nBalik matriks hasil tersebut untuk memperoleh $X=\\begin{pmatrix}5 & 3\\\\0 & -3\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $5$.\n\nJawaban: A — $5$."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Matriks $Q=\\begin{pmatrix}3 & 5\\\\5 & 3\\end{pmatrix}$ menyatakan jumlah dua jenis produk terjual selama dua hari (baris = hari; kolom = produk). Harga per unit dalam ribuan rupiah adalah $\\begin{pmatrix}4\\\\6\\end{pmatrix}$ sesuai urutan produk. Tentukan selisih pendapatan hari pertama terhadap hari kedua (dalam ribuan rupiah).",
+    "pilihan": [
+      "$6$",
+      "$5$",
+      "$4$",
+      "$8$",
+      "$3$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nVektor pendapatan adalah hasil kali matriks jumlah dan vektor harga: $QP=\\begin{pmatrix}42\\\\38\\end{pmatrix}$.\n\nLangkah 2\nPendapatan hari pertama $42$ dan hari kedua $38$. Untuk perubahan harga, gunakan harga baru pada produk yang berubah.\n\nLangkah 3\nHasil yang diminta adalah $4$.\n\nJawaban: C — $4$."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "A,B matriks 2×2. Apakah AB=BA?\n\n(1) $\\det(A)=1$.\n\n(2) $\\det(B)=1$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\n(1) hanya menetapkan determinan A.\n\nLangkah 2\n(2) hanya menetapkan determinan B.\n\nLangkah 3\nGabungan mengizinkan A=B=I, tetapi juga dua matriks geser atas dan bawah berdeterminan 1 yang tidak komutatif.\n\nKesimpulan: jawaban E."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}-2 & 4\\\\4 & 2\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}2 & 4\\\\5 & -2\\end{pmatrix}$. Tentukan $\\det(2(A^T)^{-1}B^{-2})$.",
+    "pilihan": [
+      "$- \\frac{1}{1440}$",
+      "$- \\frac{2881}{2880}$",
+      "$\\frac{1}{2880}$",
+      "$- \\frac{1}{2880}$",
+      "$\\frac{2879}{2880}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\nHitung determinan masing-masing: $\\det(A)=-20$, $\\det(B)=-24$.\n\nLangkah 2\nGunakan $\\det(A^{-1})=1/\\det(A)$, determinan transpose tetap, skalar k pada matriks 2×2 memberi faktor $k^2$. Kalikan faktor sesuai ekspresi.\n\nLangkah 3\nHasil yang diminta adalah $- \\frac{1}{2880}$.\n\nJawaban: D — $- \\frac{1}{2880}$."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $A=\\begin{pmatrix}1 & 2\\\\0 & 1\\end{pmatrix}$.\n\nI adalah matriks identitas ordo 2. Jika $C=I+A+A^2+\\cdots+A^{4}$, tentukan matriks $C$.",
+    "pilihan": [
+      "$\\begin{pmatrix}20 & 5\\\\5 & 0\\end{pmatrix}$",
+      "$\\begin{pmatrix}-5 & -20\\\\0 & -5\\end{pmatrix}$",
+      "$\\begin{pmatrix}5 & 0\\\\20 & 5\\end{pmatrix}$",
+      "$\\begin{pmatrix}5 & 20\\\\0 & 5\\end{pmatrix}$",
+      "$\\begin{pmatrix}10 & 40\\\\0 & 10\\end{pmatrix}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\nKarena $(A-I)^2=O$, diperoleh $A^k=I+k(A-I)$.\n\nLangkah 2\nJumlahkan $5I$ dan jumlah koefisien $10$ kali $(A-I)$: $C=\\begin{pmatrix}5 & 20\\\\0 & 5\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $\\begin{pmatrix}5 & 20\\\\0 & 5\\end{pmatrix}$.\n\nJawaban: D — $\\begin{pmatrix}5 & 20\\\\0 & 5\\end{pmatrix}$."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-7\\le x\\le12$, matriks $C=\\begin{pmatrix}x + 4 & x - 6\\\\x + 4 & 2 x - 15\\end{pmatrix}$ memiliki determinan positif. Tentukan nilai x terbesar.",
+    "pilihan": [
+      "$-12$",
+      "$12$",
+      "$14$",
+      "$24$",
+      "$10$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nFaktorkan matriks C menjadi LA, dengan $L=\\begin{pmatrix}1 & 1\\\\1 & 2\\end{pmatrix}$ dan $A=\\begin{pmatrix}x + 4 & 3\\\\0 & x - 9\\end{pmatrix}$.\n\nLangkah 2\nDeterminan L=1, maka $\\left(x - 9\\right) \\left(x + 4\\right)>0$. Solusi di luar kedua akar; bilangan sah -7, -6, -5, 10, 11, 12.\n\nLangkah 3\nHasil yang diminta adalah $12$.\n\nJawaban: B — $12$."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "X matriks 2×2. Apakah X simetris?\n\n(1) $X=X^T$.\n\n(2) $X-X^T=O$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\n(1) adalah definisi matriks simetris.\n\nLangkah 2\n(2) ekuivalen dengan (1).\n\nLangkah 3\nMasing-masing cukup.\n\nKesimpulan: jawaban D."
+  }
+]
