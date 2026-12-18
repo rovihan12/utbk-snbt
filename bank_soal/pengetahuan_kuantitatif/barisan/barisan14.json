@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret geometri positif tak hingga memiliki jumlah 54. Jumlah ekor mulai suku keempat adalah 16. Berapa rasio deret?",
+    "pilihan": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Jumlah ekor adalah $r^3 S_\\infty$. Maka $r^3=16/54=8/27$, sehingga $r=2/3$.\n\nJadi, hasilnya adalah $\\frac{2}{3}$."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret geometri tak hingga memiliki $a=12$ dan $r=-1/3$. Berapa selisih jumlah mutlak seluruh suku dan jumlah bertanda?",
+    "pilihan": [
+      "$6$",
+      "$12$",
+      "$15$",
+      "$9$",
+      "$18$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Jumlah mutlak menggunakan rasio positif $1/3$, sedangkan jumlah bertanda menggunakan rasio $-1/3$. Kurangi dua hasil rumus jumlah tak hingga.\n\nJadi, hasilnya adalah $9$."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Deret $1+1/2+1/4+\\cdots$ dihentikan pada suku ke-$n$. Berapa indeks minimum agar galat terhadap jumlah tak hingga kurang dari $1/1000$?",
+    "pilihan": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$12$",
+      "$13$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Galat ekor adalah $2(1/2)^n=2^{1-n}$. Syarat $2^{n-1}>1000$. Karena $2^{10}=1024$, indeks terkecil 11.\n\nJadi, hasilnya adalah $11$."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Awalnya terdapat persegi luas 256. Pada setiap langkah dibuat persegi baru dengan sisi setengah sisi persegi sebelumnya. Berapa bagian dari jumlah luas semua persegi (termasuk awal) yang berasal dari persegi bernomor genap, dengan persegi awal bernomor 1?",
+    "pilihan": [
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{5}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Luas berasio $1/4$, sehingga total $256/(1-1/4)$. Luas bernomor genap memiliki suku awal 64 dan rasio $1/16$, jumlah $64/(1-1/16)$. Perbandingan kedua hasil adalah $1/5$.\n\nJadi, hasilnya adalah $\\frac{1}{5}$."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah pola terdiri dari lingkaran berjari-jari 12,6,3,... cm. Berapa jumlah keliling semua lingkaran dibagi jumlah luasnya, dalam satuan $\\mathrm{cm}^{-1}$?",
+    "pilihan": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{2}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Keliling total $2\\pi(12/(1-1/2))=48\\pi$. Luas total $\\pi(144/(1-1/4))=192\\pi$. Rasio kedua total adalah $48/192$.\n\nJadi, hasilnya adalah $\\frac{1}{4}$."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret geometri positif tak hingga memiliki jumlah 40. Jika setiap suku dikalikan dengan nomor indeksnya, jumlah deret baru adalah 100. Berapa jumlah deret yang diperoleh bila setiap suku asli dikuadratkan?",
+    "pilihan": [
+      "$352$",
+      "$376$",
+      "$400$",
+      "$424$",
+      "$448$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Untuk jumlah berbobot $T=\\sum nU_n$, pengurangan $T-rT$ memberi $S_\\infty$. Maka $1-r=40/100=2/5$, sehingga $r=3/5$ dan $a=16$. Jumlah kuadrat $a^2/(1-r^2)=256/(16/25)$.\n\nJadi, hasilnya adalah $400$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebatang tali dipotong bertahap. Pada tiap tahap, sepertiga panjang yang masih tersisa dibuang. Bila total awal 90 m, berapa panjang total yang dibuang pada tahap bernomor kelipatan 3?",
+    "pilihan": [
+      "$\\frac{360}{19}$",
+      "$\\frac{296}{19}$",
+      "$\\frac{328}{19}$",
+      "$\\frac{392}{19}$",
+      "$\\frac{424}{19}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Potongan tahap ke-$n$ ialah $30(2/3)^{n-1}$. Pilih tahap 3,6,9,..., membentuk deret dengan rasio $(2/3)^3$.\n\nJadi, hasilnya adalah $\\frac{360}{19}$."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui deret tak hingga $x+x^2+x^3+\\cdots$ bernilai 3 untuk $0<x<1$. Berapa jumlah deret $x^2+x^4+x^6+\\cdots$?",
+    "pilihan": [
+      "$\\frac{9}{7}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{9}{4}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Persamaan $x/(1-x)=3$ memberi $x=3/4$. Deret kedua berasio $x^2=9/16$ dengan suku pertama sama.\n\nJadi, hasilnya adalah $\\frac{9}{7}$."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret geometri tak hingga dengan rasio negatif memiliki jumlah 20 dan suku pertama 30. Berapa jumlah seluruh suku negatif?",
+    "pilihan": [
+      "$-20$",
+      "$-22$",
+      "$-21$",
+      "$-19$",
+      "$-18$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Dari $30/(1-r)=20$ diperoleh $r=-1/2$. Suku negatif pertama -15 dan rasio antar suku negatif $1/4$. Jumlahnya $-15/(1-1/4)=-20$.\n\nJadi, hasilnya adalah $-20$."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Bilangan desimal $0,\\overline{273}$ ditulis sebagai pecahan paling sederhana $p/q$. Berapa $p+q$?",
+    "pilihan": [
+      "$374$",
+      "$424$",
+      "$399$",
+      "$449$",
+      "$474$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Bilangan tersebut adalah $273/1000+273/1000^2+\\cdots=273/999=91/333$.\n\nJadi, hasilnya adalah $424$."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah robot bergerak ke timur 10 m, lalu ke barat 6 m, lalu ke timur 3,6 m, dan seterusnya dengan arah berganti dan panjang dikali 0,6. Berapa jarak dari titik awal setelah tak hingga langkah?",
+    "pilihan": [
+      "$4$",
+      "$\\frac{25}{4}$",
+      "$10$",
+      "$16$",
+      "$25$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Gunakan perpindahan bertanda: timur positif, barat negatif. Deret berawal 10 dan rasio $-0,6$, sehingga perpindahan akhirnya $10/(1+0,6)$.\n\nJadi, hasilnya adalah $\\frac{25}{4}$."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret tak hingga adalah $8+2+8/4+2/4+8/16+2/16+\\cdots$. Tentukan jumlah dari deret baru yang diperoleh dengan mengurangi setiap suku berindeks genap sebesar setengah suku ganjil tepat sebelumnya.",
+    "pilihan": [
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$",
+      "$10$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Setiap pasangan awal adalah $(8,2)$, $(2,1/2)$, dan seterusnya. Setelah perubahan pasangan pertama menjadi $(8,-2)$ dengan jumlah 6. Jumlah setiap pasangan berikutnya seperempat sebelumnya.\n\nJadi, hasilnya adalah $8$."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Pada deret geometri $a+ar+\\cdots$ dengan $0<r<1$, jumlah ekor setelah 2 suku adalah seperempat jumlah total. Berapa bagian jumlah total yang dimiliki suku ke-3 sampai ke-4?",
+    "pilihan": [
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{16}$",
+      "$\\frac{3}{8}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Ekor setelah 2 suku adalah $r^2S$, sehingga $r^2=1/4$. Blok suku 3–4 adalah ekor setelah 2 dikurangi ekor setelah 4, yaitu $(r^2-r^4)S$.\n\nJadi, hasilnya adalah $\\frac{3}{16}$."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah tangki berisi 120 liter larutan. Tiap proses mengeluarkan seperempat isi lalu menambah air murni hingga volume kembali 120 liter. Awalnya zat terlarut 64 gram. Berapa total massa zat yang keluar pada 3 proses pertama?",
+    "pilihan": [
+      "$33$",
+      "$35$",
+      "$39$",
+      "$41$",
+      "$37$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Setelah setiap proses zat yang tersisa menjadi $3/4$ kali sebelumnya. Setelah tiga proses tersisa $64(3/4)^3$, sehingga keluaran kumulatif adalah selisih dari 64.\n\nJadi, hasilnya adalah $37$."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah pola persegi berulang dimulai dengan 1 persegi luas 81. Setiap persegi menghasilkan 3 persegi generasi selanjutnya yang masing-masing luasnya 1/9 induknya. Berapa jumlah luas seluruh generasi termasuk awal?",
+    "pilihan": [
+      "$81$",
+      "$108$",
+      "$135$",
+      "$\\frac{243}{2}$",
+      "$162$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Total luas generasi berikutnya adalah $3/9=1/3$ kali sebelumnya. Jumlah semua generasi adalah deret geometri dengan suku awal 81.\n\nJadi, hasilnya adalah $\\frac{243}{2}$."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Dua deret tak hingga mempunyai suku pertama sama, 6, dan rasio $r$ serta $-r$. Jumlah keduanya adalah 16. Berapa $r^2$?",
+    "pilihan": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$1$",
+      "$\\frac{1}{4}$",
+      "$\\frac{5}{4}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Jumlah keduanya $6/(1-r)+6/(1+r)=12/(1-r^2)=16$. Jadi $1-r^2=3/4$.\n\nJadi, hasilnya adalah $\\frac{1}{4}$."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Dari deret $1+1/3+1/9+\\cdots$, hapus semua suku dengan indeks yang bersisa 1 jika dibagi 3. Berapa jumlah yang tersisa?",
+    "pilihan": [
+      "$\\frac{4}{13}$",
+      "$\\frac{5}{13}$",
+      "$\\frac{7}{13}$",
+      "$\\frac{8}{13}$",
+      "$\\frac{6}{13}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Jumlah semula $3/2$. Suku yang dihapus berindeks 1,4,7,... dengan suku awal 1 dan rasio $1/27$. Kurangi jumlah deret yang dihapus.\n\nJadi, hasilnya adalah $\\frac{6}{13}$."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Nilai $0,2\\overline{45}$ merupakan desimal berulang, yaitu 0,2454545... . Berapa nilainya sebagai pecahan?",
+    "pilihan": [
+      "$\\frac{23}{110}$",
+      "$\\frac{5}{22}$",
+      "$\\frac{29}{110}$",
+      "$\\frac{31}{110}$",
+      "$\\frac{27}{110}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Pisahkan $0,2$ dan $0,0454545\\ldots$. Bagian berulang adalah $45/1000$ dengan rasio $1/100$, sehingga total $1/5+45/990$.\n\nJadi, hasilnya adalah $\\frac{27}{110}$."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Suatu deret geometri mempunyai $S_\\infty=32$ dan $S_5=31$, dengan rasio positif. Berapa suku pertama yang nilainya kurang dari $1/10$? Jawab nomor indeksnya.",
+    "pilihan": [
+      "$7$",
+      "$8$",
+      "$10$",
+      "$11$",
+      "$9$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Ekor setelah 5 suku adalah 1, jadi $32r^5=1$ atau $r=1/2$. Suku pertama 16. $U_8=16/128=1/8$ masih lebih dari 1/10, sedangkan $U_9=16/256=1/16$ lebih kecil.\n\nJadi, hasilnya adalah $9$."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Dalam deret geometri konvergen positif, $U_1=20$ dan $r=1/5$. Berapa jumlah dari $U_1+2U_2+3U_3+\\cdots$?",
+    "pilihan": [
+      "$\\frac{103}{4}$",
+      "$\\frac{125}{4}$",
+      "$\\frac{57}{2}$",
+      "$34$",
+      "$\\frac{147}{4}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Misalkan $T=U_1+2U_2+\\cdots$. Kurangi $rT$ sehingga $(1-r)T=U_1+U_2+\\cdots=20/(1-r)$. Jadi $T=20/(1-r)^2$.\n\nJadi, hasilnya adalah $\\frac{125}{4}$."
+  }
+]

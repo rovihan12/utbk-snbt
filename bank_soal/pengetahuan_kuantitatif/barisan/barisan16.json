@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $T_m=\\sum_{n=1}^{m}1/[n(n+1)]$, berapa nilai $m$ bulat positif yang memenuhi $T_{2m}-T_m=3/28$?",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$4$",
+      "$3$",
+      "$6$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Dengan teleskopik $T_m=1-1/(m+1)$. Selisihnya $m/[(m+1)(2m+1)]=3/28$. Kalikan silang: $6m^2-19m+3=0=(m-3)(6m-1)$. Akar bulat positif adalah 3.\n\nJadi, hasilnya adalah $3$."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sum_{n=1}^{20}2/[n(n+2)]$.",
+    "pilihan": [
+      "$\\frac{89}{77}$",
+      "$\\frac{296}{231}$",
+      "$\\frac{118}{77}$",
+      "$\\frac{383}{231}$",
+      "$\\frac{325}{231}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Uraikan menjadi $1/n-1/(n+2)$. Semua suku interior hilang; tersisa $1+1/2-1/21-1/22$.\n\nJadi, hasilnya adalah $\\frac{325}{231}$."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $T_m=\\sum_{n=1}^{m}1/[(2n-1)(2n+1)]$, tentukan nilai $1/(1-2T_{10})+1/(1-2T_{15})$.",
+    "pilihan": [
+      "$46$",
+      "$52$",
+      "$49$",
+      "$55$",
+      "$58$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Uraikan pecahan menjadi $\\frac12(1/(2n-1)-1/(2n+1))$. Maka $T_m=(1-1/(2m+1))/2$ dan $1/(1-2T_m)=2m+1$. Jumlah untuk 10 dan 15 adalah 21+31.\n\nJadi, hasilnya adalah $52$."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Tentukan nilai $\\sum_{n=4}^{15}(\\sqrt{n+1}-\\sqrt n)$ dibagi $\\sum_{n=1}^{3}(\\sqrt{n+1}-\\sqrt n)$.",
+    "pilihan": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Kedua jumlah berteleskop. Pembilang $\\sqrt{16}-\\sqrt4=2$; penyebut $\\sqrt4-\\sqrt1=1$.\n\nJadi, hasilnya adalah $2$."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Tentukan hasil kali $\\prod_{n=2}^{12}(1-1/n^2)$.",
+    "pilihan": [
+      "$\\frac{1}{12}$",
+      "$\\frac{11}{24}$",
+      "$\\frac{13}{24}$",
+      "$\\frac{12}{13}$",
+      "$\\frac{13}{12}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Faktorkan menjadi $(n-1)/n$ kali $(n+1)/n$. Hasil kali pertama $1/12$, kedua $13/2$.\n\nJadi, hasilnya adalah $\\frac{13}{24}$."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sum_{n=1}^{9}\\log_2((n+1)/n)$. Jika hasilnya $\\log_2 k$, tentukan $k$.",
+    "pilihan": [
+      "$8$",
+      "$9$",
+      "$11$",
+      "$12$",
+      "$10$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Sifat logaritma mengubah jumlah menjadi logaritma hasil kali $(2/1)(3/2)\\cdots(10/9)=10$.\n\nJadi, hasilnya adalah $10$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $T_n=\\sum_{k=1}^{n}1/[k(k+1)]$, berapakah indeks minimum dengan $T_n>0,98$?",
+    "pilihan": [
+      "$48$",
+      "$50$",
+      "$49$",
+      "$51$",
+      "$52$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Jumlah berteleskop $T_n=1-1/(n+1)$. Ketaksamaan memberi $n+1>50$, sehingga $n\\ge50$.\n\nJadi, hasilnya adalah $50$."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sum_{k=1}^{20}k(k+1)-\\sum_{k=1}^{17}(k+2)(k+3)$.",
+    "pilihan": [
+      "$376$",
+      "$428$",
+      "$402$",
+      "$454$",
+      "$480$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Jumlah pertama memuat indeks 1 sampai 20, sedangkan jumlah kedua memuat indeks 3 sampai 19. Setelah dikurangi, tersisa suku indeks 1, 2, dan 20.\n\nJadi, hasilnya adalah $428$."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $P_m=\\prod_{k=1}^{m}(2k+2)/(2k)$, berapa $m$ bulat positif yang memenuhi $P_{2m}-P_m^2=-49$?",
+    "pilihan": [
+      "$7$",
+      "$5$",
+      "$6$",
+      "$8$",
+      "$9$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Faktor menyederhana menjadi $(k+1)/k$, maka $P_m=m+1$. Persamaan $(2m+1)-(m+1)^2=-m^2=-49$, sehingga $m=7$.\n\nJadi, hasilnya adalah $7$."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk $T_m=\\sum_{k=1}^{m}1/(\\sqrt{k+1}+\\sqrt k)$, berapa $m$ sehingga $T_m=4$?",
+    "pilihan": [
+      "$22$",
+      "$24$",
+      "$23$",
+      "$25$",
+      "$26$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Rasionalkan penyebut; suku menjadi $\\sqrt{k+1}-\\sqrt k$. Jumlahnya $\\sqrt{m+1}-1=4$. Jadi $m+1=25$.\n\nJadi, hasilnya adalah $24$."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sum_{n=1}^{10}(n^2-(n-1)^2)$ dikurangi jumlah 10 bilangan genap positif pertama.",
+    "pilihan": [
+      "$-12$",
+      "$-11$",
+      "$-10$",
+      "$-9$",
+      "$-8$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Selisih kuadrat berteleskop menjadi $10^2$. Jumlah 10 genap pertama $10(11)=110$.\n\nJadi, hasilnya adalah $-10$."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Tentukan $\\sum_{n=1}^{8}1/[n(n+1)(n+2)]$.",
+    "pilihan": [
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{4}{15}$",
+      "$\\frac{11}{45}$",
+      "$\\frac{13}{45}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Uraikan menjadi $\\frac12(1/[n(n+1)]-1/[(n+1)(n+2)])$. Sisa ujung $\\frac12(1/2-1/90)$.\n\nJadi, hasilnya adalah $\\frac{11}{45}$."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sum_{k=1}^{6} (3^k-3^{k-1})/(3^k\\cdot3^{k-1})$.",
+    "pilihan": [
+      "$\\frac{596}{729}$",
+      "$\\frac{662}{729}$",
+      "$\\frac{794}{729}$",
+      "$\\frac{860}{729}$",
+      "$\\frac{728}{729}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Pecahan sama dengan $1/3^{k-1}-1/3^k$. Jumlah saling menghapus kecuali $1-1/3^6$.\n\nJadi, hasilnya adalah $\\frac{728}{729}$."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Diberikan $s_n=n/(n+3)$. Berapa hasil $\\sum_{n=1}^{12}(s_{n+1}-s_n)$?",
+    "pilihan": [
+      "$\\frac{7}{16}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{11}{16}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Jumlah beda berurutan hanya menyisakan $s_{13}-s_1=13/16-1/4$.\n\nJadi, hasilnya adalah $\\frac{9}{16}$."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sum_{n=1}^{8} n\\cdot n!$, dengan $n!=1\\cdot2\\cdots n$.",
+    "pilihan": [
+      "$362879$",
+      "$40319$",
+      "$40320$",
+      "$362880$",
+      "$362881$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Gunakan $n\\cdot n!=(n+1)!-n!$. Jumlah berteleskop menjadi $9!-1$.\n\nJadi, hasilnya adalah $362879$."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sum_{n=1}^{20} (1/2^n-1/2^{n+2})$ dalam bentuk $a(1-1/2^{20})$. Berapa $a$?",
+    "pilihan": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{5}{4}$",
+      "$\\frac{3}{4}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Faktorkan setiap suku menjadi $(1-1/4)/2^n$. Jumlah deret $\\sum_{n=1}^{20}1/2^n=1-1/2^{20}$, sehingga koefisiennya $3/4$.\n\nJadi, hasilnya adalah $\\frac{3}{4}$."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Tentukan $\\sum_{n=2}^{12} 1/(n^2-1)$.",
+    "pilihan": [
+      "$\\frac{57}{104}$",
+      "$\\frac{95}{156}$",
+      "$\\frac{19}{26}$",
+      "$\\frac{209}{312}$",
+      "$\\frac{19}{24}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Pecahan sama dengan $\\frac12(1/(n-1)-1/(n+1))$. Setelah penghapusan, tersisa dua suku dari awal dan dua suku dari akhir.\n\nJadi, hasilnya adalah $\\frac{209}{312}$."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah deret memenuhi $a_n=\\frac1{n+1}-\\frac1{n+3}$. Tentukan jumlah semua suku dengan indeks ganjil.",
+    "pilihan": [
+      "$1$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$\\frac{5}{2}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Untuk indeks ganjil $n=2k-1$, suku menjadi $1/(2k)-1/(2k+2)$. Jumlah parsial $1/2-1/(2k+2)$ mendekati $1/2$.\n\nJadi, hasilnya adalah $\\frac{1}{2}$."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Tentukan hasil kali $\\prod_{k=1}^{7}(4^{k+1}-1)/(4^k-1)$.",
+    "pilihan": [
+      "$19223$",
+      "$20534$",
+      "$21845$",
+      "$23156$",
+      "$24467$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Pembilang tiap faktor menghapus penyebut faktor berikutnya, sehingga tinggal $(4^8-1)/(4-1)$.\n\nJadi, hasilnya adalah $21845$."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $a_n=1/n-2/(n+1)+1/(n+2)$, hitung $\\sum_{n=1}^{30} a_n$.",
+    "pilihan": [
+      "$\\frac{495}{992}$",
+      "$\\frac{405}{992}$",
+      "$\\frac{225}{496}$",
+      "$\\frac{135}{248}$",
+      "$\\frac{585}{992}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Kelompokkan $a_n=(1/n-1/(n+1))-(1/(n+1)-1/(n+2))$. Jumlahnya $(1-1/31)-(1/2-1/32)$.\n\nJadi, hasilnya adalah $\\frac{495}{992}$."
+  }
+]
