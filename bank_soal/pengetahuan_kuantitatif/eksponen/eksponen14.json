@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk real $x$, berapakah $2^{2x}$?\n\n(1) $2^x+2^{-x}=5$.\n\n(2) $x>0$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nDari (1), misalkan $t=2^x$. Persamaan $t^2-5t+1=0$ memiliki dua akar positif berbeda. Kuadratnya berbeda.\n\nLangkah 2\nDari (2), $t>1$ tetapi banyak nilai mungkin.\n\nLangkah 3\nBersama-sama, (2) memilih satu akar yang lebih dari 1. Jadi cukup.\n\nKesimpulan: pilihan C."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah algoritma membagi daftar berisi 32 data menjadi dua bagian sama besar hingga setiap bagian berisi satu data. Berapa tahap pembagian?",
+    "pilihan": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$3$",
+      "$4$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nPerubahan jumlah per tingkat dapat ditulis sebagai pangkat basis 2.\n\nLangkah 2\nPada langkah $n$, faktor perubahan $2^{n}$ (atau kebalikannya untuk pembagian).\n\nLangkah 3\nBanyak tahap sama dengan eksponen pada faktorisasi ukuran awal. Hasil $5$.\n\nJawaban: A — $5$."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Dalam rentang bulat $-3\\le x\\le9$, fungsi $f(x)=\\sqrt{{}^{2}\\log (x-1)-2}$ terdefinisi. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$3$",
+      "$5$",
+      "$7$",
+      "$6$",
+      "$4$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nEkspresi dalam akar harus tidak negatif: ${}^{2}\\log (x-1)\\ge2$.\n\nLangkah 2\nBasis meningkat, jadi $x-1\\ge4$; numerus otomatis positif. Bilangan bulat yang memenuhi: 5, 6, 7, 8, 9.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $5$.\n\nJawaban: B — $5$."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Persamaan $2^{2x} - 12 \\cdot 2^{x} + 32=0$ mempunyai dua akar real. Tentukan hasil kali kedua nilai $2^{x}$.",
+    "pilihan": [
+      "$24$",
+      "$32$",
+      "$28$",
+      "$36$",
+      "$40$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nSubstitusi $t=2^{x}$ sehingga persamaan kuadrat memiliki akar $4$ dan $8$.\n\nLangkah 2\nKeduanya positif, jadi keduanya merupakan nilai $2^{x}$ yang sah.\n\nLangkah 3\nHitung besaran yang diminta dari dua nilai ini: $32$.\n\nJawaban: B — $32$."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Persamaan $2^{x}+2^{-x}=\\frac{65}{8}$ berlaku. Tentukan jumlah seluruh nilai $x$.",
+    "pilihan": [
+      "$-2$",
+      "$2$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\nTetapkan $t=2^{x}>0$. Kalikan persamaan dengan $t$ menjadi $t^2-\\frac{65}{8}t+1=0$.\n\nLangkah 2\nPemfaktoran memberi $\\frac{\\left(t - 8\\right) \\left(8 t - 1\\right)}{8}=0$. Jadi $x=3$ atau $x=-3$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $0$.\n\nJawaban: D — $0$."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $a=8$ dan $b=32$, tentukan ${}^{ab}\\log 2^{2}$.",
+    "pilihan": [
+      "$\\frac{3}{4}$",
+      "$- \\frac{1}{4}$",
+      "$\\frac{1}{4}$",
+      "$0$",
+      "$\\frac{1}{2}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nTuliskan kedua bilangan sebagai pangkat basis bersama 2 yaitu $a=2^{3}$, $b=2^{5}$.\n\nLangkah 2\nGunakan identitas ${}^{2^{p}}\\log 2^{q}=q/p$ apabila $p\\ne0$.\n\nLangkah 3\nSesuaikan eksponen basis dan numerus pada soal. Hasil tepatnya $\\frac{1}{4}$.\n\nJawaban: C — $\\frac{1}{4}$."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Unduhan sebuah aplikasi meningkat 10% per hari terhadap jumlah hari sebelumnya. Mula-mula 2000 unduhan per hari. Berapa unduhan per hari setelah 2 hari jika model berlaku tepat?",
+    "pilihan": [
+      "$2722$",
+      "$3024$",
+      "$1816$",
+      "$2420$",
+      "$2118$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\nFaktor perubahan per periode ialah $\\frac{11}{10}$.\n\nLangkah 2\nSetelah 2 periode, faktor kumulatif $(\\frac{11}{10})^{2}$ = $\\frac{121}{100}$.\n\nLangkah 3\nSubstitusi memberikan $2420$.\n\nJawaban: D — $2420$."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk $0\\le x\\le12$ bulat, berlaku ${}^{2}\\log (x-0)-{}^{2}\\log (x-3)<2$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$10$",
+      "$6$",
+      "$9$",
+      "$7$",
+      "$8$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\nDomain $x>3$. Gabungkan sebagai log rasio.\n\nLangkah 2\nRasio $\\frac{x-0}{x-3}<4$. Penyebut positif, jadi kalikan tanpa membalik tanda. Bilangan bulat yang memenuhi: 5, 6, 7, 8, 9, 10, 11, 12.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $8$.\n\nJawaban: E — $8$."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $x$, berlaku $\\frac{2^{x}-16}{2^{x}-4}\\le0$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$4$",
+      "$3$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\nPenyebut tidak boleh nol. Misalkan $t=2^{x}>0$.\n\nLangkah 2\nDari uji tanda pecahan, $4<t\\le16$. Karena basis meningkat, $2<x\\le4$. Bilangan bulat yang memenuhi: 3, 4.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $2$.\n\nJawaban: E — $2$."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $2^{2x} - 48 \\cdot 2^{x} + 512=0$ dan $x<5$. Berapa $x^2-1$?",
+    "pilihan": [
+      "$15$",
+      "$16$",
+      "$17$",
+      "$13$",
+      "$14$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nSubstitusi $t=2^{x}$. Faktor persamaan $\\left(t - 32\\right) \\left(t - 16\\right)=0$.\n\nLangkah 2\nAkar $t=16$ atau $t=32$, sehingga $x=4$ atau $x=5$. Batas mengeluarkan akar yang lebih besar.\n\nLangkah 3\nSubstitusi $x=4$ menghasilkan $15$.\n\nJawaban: A — $15$."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Persamaan ${}^{x-1}\\log (2 x + 1)=2$ memiliki akar real. Berapa $x$ untuk akar yang sah?",
+    "pilihan": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$6$",
+      "$5$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nTetapkan $t=x-1$, dengan $t>0,\\ t\\ne1$.\n\nLangkah 2\nUbah log menjadi $t^2=2t+3$. Faktor $\\left(t - 3\\right) \\left(t + 1\\right)=0$. Akar negatif ditolak, sehingga $t=3$.\n\nLangkah 3\nMaka $x=4$, hasil target $4$.\n\nJawaban: C — $4$."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika ${}^{2}\\log (x-3)-{}^{2}\\log (x-4)=1$, tentukan $x$.",
+    "pilihan": [
+      "$5$",
+      "$4$",
+      "$3$",
+      "$6$",
+      "$7$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nDomain mensyaratkan $x>4$. Gabungkan selisih log sebagai log rasio.\n\nLangkah 2\nDiperoleh $\\frac{x-3}{x-4}=2$. Kalikan silang, lalu selesaikan persamaan linear. Akar $x=5$ sah.\n\nLangkah 3\nSubstitusi ke bentuk yang ditanyakan, hasil $5$.\n\nJawaban: A — $5$."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika ${}^{2}\\log (x^{2} - 7 x + 12)=1$, tentukan jumlah seluruh nilai $x$.",
+    "pilihan": [
+      "$8$",
+      "$9$",
+      "$6$",
+      "$7$",
+      "$5$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\nArgumen log harus positif. Ubah persamaan menjadi $x^{2} - 7 x + 12=2$.\n\nLangkah 2\nKurangi $2$ dan faktorkan $\\left(x - 5\\right) \\left(x - 2\\right)=0$. Akar $2$, $5$, keduanya membuat argumen $2$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $7$.\n\nJawaban: D — $7$."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk $a>0$, $a\\ne1$, apakah $a^x>1$?\n\n(1) $a>1$.\n\n(2) $x>0$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "C",
+    "pembahasan": "Langkah 1\nPernyataan (1) belum menentukan tanda $x$.\n\nLangkah 2\nPernyataan (2) belum menentukan apakah basis naik atau turun.\n\nLangkah 3\nGabungan menentukan $a>1$ dan $x>0$, sehingga jawabannya ya.\n\nKesimpulan: pilihan C."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung nilai ${}^{2}\\log 3^{4}\\cdot {}^{3}\\log 2^{2}$ tanpa kalkulator.",
+    "pilihan": [
+      "$9$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$10$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "Langkah 1\nGunakan ${}^{a}\\log b\\cdot {}^{b}\\log c={}^{a}\\log c$ dan aturan log pangkat.\n\nLangkah 2\nFaktor bilangan pada pangkat dapat dikeluarkan; log dengan basis dan numerus yang sama bernilai 1.\n\nLangkah 3\nSederhanakan hasil kali atau rasio sesuai ekspresi, diperoleh $8$.\n\nJawaban: D — $8$."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Tentukan nilai minimum x pada himpunan $2^{x^{2} - 4 x + 5}\\le2^{2x}$.",
+    "pilihan": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$3$",
+      "$4$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nBasis lebih dari 1, sehingga cukup membandingkan eksponen.\n\nLangkah 2\nSederhanakan menjadi $\\left(x - 5\\right) \\left(x - 1\\right)\\le0$, jadi $1\\le x\\le5$.\n\nLangkah 3\nDari interval itu diperoleh $1$.\n\nJawaban: B — $1$."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Fungsi $g(x)={}^{2}\\log (x-1)+2$ dengan domain $x>1$. Tentukan $g(9)$.",
+    "pilihan": [
+      "$4$",
+      "$6$",
+      "$7$",
+      "$3$",
+      "$5$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\nUntuk menghitung fungsi, masukkan $x$ dan ubah argumen menjadi pangkat 2.\n\nLangkah 2\nUntuk invers, persamaan $y={}^{2}\\log (x-1)+2$ memberi $x=1+2^{y-2}$.\n\nLangkah 3\nTerapkan aturan yang diperlukan; hasilnya $5$.\n\nJawaban: E — $5$."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $x,y$, diketahui $2^{2x+y}\\cdot 3^{x-y}=2^{4}\\cdot 3^{5}$. Berapa $x-y$?",
+    "pilihan": [
+      "$5$",
+      "$3$",
+      "$7$",
+      "$4$",
+      "$6$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "Langkah 1\nKarena $2,3$ prima berbeda, faktorisasi prima suatu bilangan rasional positif bersifat unik, termasuk pangkat negatif.\n\nLangkah 2\nMaka $2x+y=4$ dan $x-y=5$. Jumlahkan keduanya: $3x=9$, lalu $x=3,\\ y=-2$.\n\nLangkah 3\nNilai $x-y$ sama dengan $5$.\n\nJawaban: A — $5$."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Fungsi $f(x)={}^{2}\\log \\left(\\frac{x}{16}\\right)$ pada $4\\le x\\le16$. Tentukan nilai minimum.",
+    "pilihan": [
+      "$-1$",
+      "$-3$",
+      "$-4$",
+      "$0$",
+      "$-2$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "Langkah 1\nArgumen positif dan meningkat pada interval; basis lebih dari 1, jadi fungsi juga meningkat.\n\nLangkah 2\nBatas bawah: $f(4)=-2$. Batas atas: $f(16)=0$.\n\nLangkah 3\nGunakan kedua nilai batas. Hasilnya $-2$.\n\nJawaban: E — $-2$."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $f(x)=2^{2x} - 16 \\cdot 2^{x} + 71$ untuk seluruh real $x$. Tentukan nilai minimum fungsi.",
+    "pilihan": [
+      "$5$",
+      "$7$",
+      "$6$",
+      "$8$",
+      "$9$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "Langkah 1\nMisalkan $t=2^{x}>0$. Lengkapi kuadrat: $f(x)=\\left(t - 8\\right)^{2} + 7$.\n\nLangkah 2\nMinimum terjadi saat $t=8$ karena kuadrat nol, sehingga $x=3$ dan $f(3)=7$.\n\nLangkah 3\nGunakan titik minimum atau masukan yang diminta. Hasilnya $7$.\n\nJawaban: B — $7$."
+  }
+]
