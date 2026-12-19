@@ -3,43 +3,25 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $x,y$, diketahui $2^{2x+y}\\cdot 5^{x-y}=2^{2}\\cdot 5^{-5}$. Berapa $x+y$?",
-    "pilihan": [
-      "$2$",
-      "$1$",
-      "$5$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$2$", "$1$", "$5$", "$3$", "$4$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nKarena $2,5$ prima berbeda, faktorisasi prima suatu bilangan rasional positif bersifat unik, termasuk pangkat negatif.\n\nLangkah 2\nMaka $2x+y=2$ dan $x-y=-5$. Jumlahkan keduanya: $3x=-3$, lalu $x=-1,\\ y=4$.\n\nLangkah 3\nNilai $x+y$ sama dengan $3$.\n\nJawaban: D — $3$."
+    "pembahasan": "**Langkah 1: Bandingkan eksponen prima yang bersesuaian**\n\nKarena $2$ dan $5$ prima berbeda, eksponen masing-masing harus sama:\n\n- Untuk basis $2$: $2x + y = 2$\n- Untuk basis $5$: $x - y = -5$\n\n**Langkah 2: Eliminasi**\n\nJumlahkan kedua persamaan:\n\n$$\n\\begin{aligned}\n(2x + y) + (x - y) &= 2 + (-5) \\\\\n3x &= -3 \\\\\nx &= -1\n\\end{aligned}\n$$\n\nSubstitusi ke $x - y = -5$: $-1 - y = -5 \\Rightarrow y = 4$.\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = -1 + 4 = 3\n$$\n\n**Kesimpulan:** Jadi, $x + y = \\mathbf{3}$ (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $3^{{}^{3}\\log 9-1}$.",
-    "pilihan": [
-      "$5$",
-      "$2$",
-      "$4$",
-      "$1$",
-      "$3$"
-    ],
+    "pilihan": ["$5$", "$2$", "$4$", "$1$", "$3$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nUbah semua bilangan menjadi pangkat dari basis 3.\n\nLangkah 2\nGunakan aturan ${}^{3}\\log 3^{z}=z$ dan aturan akar/pangkat untuk menyederhanakan.\n\nLangkah 3\nHasilnya $3$.\n\nJawaban: E — $3$."
+    "pembahasan": "**Langkah 1: Hitung ${}^{3}\\log 9$**\n\n$$\n{}^{3}\\log 9 = 2 \\quad (\\text{karena } 3^2 = 9)\n$$\n\n**Langkah 2: Hitung eksponen**\n\n$$\n{}^{3}\\log 9 - 1 = 2 - 1 = 1\n$$\n\n**Langkah 3: Hitung $3^1$**\n\n$$\n3^1 = 3\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$3$** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $3^{2x} - 270 \\cdot 3^{x} + 6561=0$ dan $x<5$. Berapa $3^{x-1}$?",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$10$",
-      "$11$",
-      "$7$"
-    ],
+    "pilihan": ["$8$", "$9$", "$10$", "$11$", "$7$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nSubstitusi $t=3^{x}$. Faktor persamaan $\\left(t - 243\\right) \\left(t - 27\\right)=0$.\n\nLangkah 2\nAkar $t=27$ atau $t=243$, sehingga $x=3$ atau $x=5$. Batas mengeluarkan akar yang lebih besar.\n\nLangkah 3\nSubstitusi $x=3$ menghasilkan $9$.\n\nJawaban: B — $9$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^x$**\n\n$$\nt^2 - 270t + 6561 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 27)(t - 243) = 0 \\Rightarrow t = 27 \\text{ atau } t = 243\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 27 \\Rightarrow 3^x = 3^3 \\Rightarrow x = 3$\n- $t = 243 \\Rightarrow 3^x = 3^5 \\Rightarrow x = 5$\n\nDengan syarat $x < 5$, ambil $x = 3$.\n\n**Langkah 4: Hitung $3^{x-1}$**\n\n$$\n3^{3-1} = 3^2 = 9\n$$\n\n**Kesimpulan:** Jadi, $3^{x-1} = \\mathbf{9}$ (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -53,147 +35,87 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nMisalkan log $a$ dan $b$ berturut-turut $p,q$. (1) memberi $p+q=5$.\n\nLangkah 2\n(2) memberi $p-q=1$. Masing-masing hanya satu persamaan dengan dua peubah.\n\nLangkah 3\nGabungan memberi $2p=6$, sehingga $p=3$.\n\nKesimpulan: pilihan C."
+    "pembahasan": "**Langkah 1: Misalkan $p = {}^{3}\\log a$ dan $q = {}^{3}\\log b$**\n\nPernyataan (1): $p + q = 5$. **TIDAK CUKUP** (satu persamaan, dua variabel).\n\n**Langkah 2: Uji pernyataan (2)**\n\nPernyataan (2): $p - q = 1$. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan kedua pernyataan**\n\n$$\n\\begin{cases}\np + q = 5 \\\\\np - q = 1\n\\end{cases}\n$$\n\nJumlahkan: $2p = 6 \\Rightarrow p = 3$.\n\n**CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama cukup (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $-6\\le x\\le8$, fungsi $f(x)={}^{3}\\log ({}^{3}\\log \\frac{x+2}{x-3})$ terdefinisi jika kedua numerus positif. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$36$",
-      "$30$",
-      "$24$",
-      "$33$",
-      "$27$"
-    ],
+    "pilihan": ["$36$", "$30$", "$24$", "$33$", "$27$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nSyarat penyebut bukan nol dan rasio positif. Log luar memerlukan log dalam positif, sehingga (basis meningkat) rasio harus lebih dari 1.\n\nLangkah 2\nPertidaksamaan $\\frac{x+2}{x-3}>1$ berarti $\\frac{5}{x-3}>0$. Pembilang positif sehingga $x>3$. Bilangan bulat yang memenuhi: 4, 5, 6, 7, 8.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $30$.\n\nJawaban: B — $30$."
+    "pembahasan": "**Langkah 1: Syarat logaritma dalam**\n\nNumerus $\\frac{x + 2}{x - 3}$ harus positif dan penyebut tidak nol ($x \\ne 3$):\n\n$$\n\\frac{x + 2}{x - 3} > 0\n$$\n\nAkar: $x = -2$ dan $x = 3$. Solusi: $x < -2$ atau $x > 3$.\n\n**Langkah 2: Syarat logaritma luar**\n\n${}^{3}\\log\\left(\\frac{x + 2}{x - 3}\\right)$ harus positif (karena menjadi numerus log luar):\n\n$$\n\\frac{x + 2}{x - 3} > 1\n$$\n\n$$\n\\begin{aligned}\n\\frac{x + 2}{x - 3} - 1 &> 0 \\\\\n\\frac{x + 2 - (x - 3)}{x - 3} &> 0 \\\\\n\\frac{5}{x - 3} &> 0\n\\end{aligned}\n$$\n\nKarena pembilang $5 > 0$, maka $x - 3 > 0 \\Rightarrow x > 3$.\n\n**Langkah 3: Iriskan dengan rentang $-6 \\le x \\le 8$**\n\n$$\n3 < x \\le 8\n$$\n\nBilangan bulat yang memenuhi: $x = 4, 5, 6, 7, 8$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n4 + 5 + 6 + 7 + 8 = 30\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$30$** (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $a=3$ dan $c=9$. Berapa $3^{{}^{a}\\log c}$?",
-    "pilihan": [
-      "$8$",
-      "$7$",
-      "$10$",
-      "$9$",
-      "$11$"
-    ],
+    "pilihan": ["$8$", "$7$", "$10$", "$9$", "$11$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nNyatakan $a=3^{1}$, $c=3^{2}$.\n\nLangkah 2\nSetiap log dengan basis pangkat dari 3 dapat dihitung dari rasio eksponen.\n\nLangkah 3\nTerapkan aturan pangkat dan hasilnya $9$.\n\nJawaban: D — $9$."
+    "pembahasan": "**Langkah 1: Hitung ${}^{a}\\log c$**\n\n$$\n{}^{3}\\log 9 = 2\n$$\n\n**Langkah 2: Hitung $3^{{}^{a}\\log c}$**\n\n$$\n3^{{}^{3}\\log 9} = 3^2 = 9\n$$\n\n**Kesimpulan:** Jadi, $3^{{}^{a}\\log c} = \\mathbf{9}$ (Jawaban: **D**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan $3^{2x} - 84 \\cdot 3^{x} + 243=0$ mempunyai dua akar real. Tentukan rata-rata kedua nilai $3^{x}$.",
-    "pilihan": [
-      "$42$",
-      "$32$",
-      "$37$",
-      "$52$",
-      "$47$"
-    ],
+    "pilihan": ["$42$", "$32$", "$37$", "$52$", "$47$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nSubstitusi $t=3^{x}$ sehingga persamaan kuadrat memiliki akar $3$ dan $81$.\n\nLangkah 2\nKeduanya positif, jadi keduanya merupakan nilai $3^{x}$ yang sah.\n\nLangkah 3\nHitung besaran yang diminta dari dua nilai ini: $42$.\n\nJawaban: A — $42$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^x$**\n\n$$\nt^2 - 84t + 243 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 3)(t - 81) = 0 \\Rightarrow t = 3 \\text{ atau } t = 81\n$$\n\n**Langkah 3: Hitung rata-rata**\n\n$$\n\\frac{3 + 81}{2} = \\frac{84}{2} = 42\n$$\n\n**Kesimpulan:** Jadi, rata-rata kedua nilai $3^x$ adalah **$42$** (Jawaban: **A**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui ${}^{a}\\log b=p$ dan ${}^{b}\\log c=q$, dengan $a,b,c>1$. Tentukan ${}^{ab}\\log c$ dalam $p,q$.",
-    "pilihan": [
-      "$\\frac{2 p q}{p + 1}$",
-      "$\\frac{p q}{2 \\left(p + 1\\right)}$",
-      "$\\frac{p q + p + 1}{p + 1}$",
-      "$\\frac{p q - p - 1}{p + 1}$",
-      "$\\frac{p q}{p + 1}$"
-    ],
+    "pilihan": ["$\\frac{2 p q}{p + 1}$", "$\\frac{p q}{2 \\left(p + 1\\right)}$", "$\\frac{p q + p + 1}{p + 1}$", "$\\frac{p q - p - 1}{p + 1}$", "$\\frac{p q}{p + 1}$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nDari rantai perubahan basis, ${}^{a}\\log c=pq$.\n\nLangkah 2\nNyatakan seluruh log dari argumen dan basis yang diminta dalam basis $a$; gunakan perkalian, pangkat, dan pembagian.\n\nLangkah 3\nRasionya memberi $\\frac{p q}{p + 1}$.\n\nJawaban: E — $\\frac{p q}{p + 1}$."
+    "pembahasan": "**Langkah 1: Nyatakan ${}^{a}\\log c$**\n\n$$\n{}^{a}\\log c = {}^{a}\\log b \\cdot {}^{b}\\log c = pq\n$$\n\n**Langkah 2: Gunakan perubahan basis**\n\n$$\n{}^{ab}\\log c = \\frac{{}^{a}\\log c}{{}^{a}\\log(ab)} = \\frac{{}^{a}\\log c}{{}^{a}\\log a + {}^{a}\\log b}\n$$\n\n$$\n= \\frac{pq}{1 + p}\n$$\n\n**Kesimpulan:** Jadi, ${}^{ab}\\log c = \\mathbf{\\frac{pq}{p + 1}}$ (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)={}^{\\frac{1}{3}}\\log (\\left(x - 1\\right)^{2} + 9)$ untuk seluruh real $x$. Tentukan absis titik maksimum.",
-    "pilihan": [
-      "$0$",
-      "$2$",
-      "$-1$",
-      "$1$",
-      "$3$"
-    ],
+    "pilihan": ["$0$", "$2$", "$-1$", "$1$", "$3$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nNumerus selalu positif, minimum $9$ ketika $x=1$.\n\nLangkah 2\nBasis kurang dari 1, sehingga log justru maksimum ketika argumennya minimum. Nilai maksimum ${}^{\\frac{1}{3}}\\log 9=-2$.\n\nLangkah 3\nBesaran yang diminta $1$.\n\nJawaban: D — $1$."
+    "pembahasan": "**Langkah 1: Analisis numerus**\n\nNumerus $(x - 1)^2 + 9$ selalu positif dan minimum saat $x = 1$, yaitu $9$.\n\n**Langkah 2: Analisis basis**\n\nBasis $\\frac{1}{3} < 1$, fungsi log **menurun**. Nilai maksimum tercapai saat numerus **minimum**:\n\n$$\nf(1) = {}^{1/3}\\log 9 = {}^{1/3}\\log 3^2 = -2\n$$\n\n**Kesimpulan:** Jadi, absis titik maksimum adalah **$1$** (Jawaban: **D**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah struktur bercabang tiga memiliki 243 simpul daun pada kedalaman terakhir. Berapa daun pada dua tingkat sebelum kedalaman terakhir?",
-    "pilihan": [
-      "$24$",
-      "$27$",
-      "$21$",
-      "$33$",
-      "$30$"
-    ],
+    "pilihan": ["$24$", "$27$", "$21$", "$33$", "$30$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nPerubahan jumlah per tingkat dapat ditulis sebagai pangkat basis 3.\n\nLangkah 2\nPada langkah $n$, faktor perubahan $3^{n}$ (atau kebalikannya untuk pembagian).\n\nLangkah 3\nJumlah daun dua tingkat sebelumnya adalah ukuran akhir dibagi 9. Hasil $27$.\n\nJawaban: B — $27$."
+    "pembahasan": "**Langkah 1: Pahami struktur bercabang tiga**\n\nSetiap tingkat naik, jumlah simpul dikali 3. Dari tingkat $n-2$ ke tingkat $n$ (dua tingkat), faktor pengali $3^2 = 9$.\n\n**Langkah 2: Hitung daun dua tingkat sebelumnya**\n\n$$\n\\frac{243}{9} = 27\n$$\n\n**Kesimpulan:** Jadi, banyak daun dua tingkat sebelum kedalaman terakhir adalah **$27$** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $x$, berlaku $\\frac{3^{x}-27}{3^{x}-3}\\le0$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$5$",
-      "$4$",
-      "$7$",
-      "$6$",
-      "$3$"
-    ],
+    "pilihan": ["$5$", "$4$", "$7$", "$6$", "$3$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nPenyebut tidak boleh nol. Misalkan $t=3^{x}>0$.\n\nLangkah 2\nDari uji tanda pecahan, $3<t\\le27$. Karena basis meningkat, $1<x\\le3$. Bilangan bulat yang memenuhi: 2, 3.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $5$.\n\nJawaban: A — $5$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\n\\frac{t - 27}{t - 3} \\le 0\n$$\n\n**Langkah 2: Uji tanda**\n\nTitik kritis: $t = 27$ dan $t = 3$ (penyebut tidak boleh nol).\n\n- $t < 3$: $(−)/(−) = (+)$ → tidak memenuhi\n- $3 < t \\le 27$: $(−)/(+) = (−)$ → **memenuhi** ✓\n- $t > 27$: $(+)/(+) = (+)$ → tidak memenuhi\n\nSolusi: $3 < t \\le 27$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n3 < 3^x \\le 27 \\Rightarrow 1 < x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 2, 3$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n2 + 3 = 5\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$5$** (Jawaban: **A**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Kapasitas layanan model meningkat 20% tiap bulan. Jika pada awalnya 5000 permintaan dapat ditangani, berapa penambahan kapasitas setelah 3 bulan?",
-    "pilihan": [
-      "$4095$",
-      "$3640$",
-      "$4550$",
-      "$2730$",
-      "$3185$"
-    ],
+    "pilihan": ["$4095$", "$3640$", "$4550$", "$2730$", "$3185$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nFaktor perubahan per periode ialah $\\frac{6}{5}$.\n\nLangkah 2\nSetelah 3 periode, faktor kumulatif $(\\frac{6}{5})^{3}$ = $\\frac{216}{125}$.\n\nLangkah 3\nKurangkan kapasitas awal dari kapasitas akhir: $3640$.\n\nJawaban: B — $3640$."
+    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(t) = 5000 \\cdot (1{,}2)^t\n$$\n\n**Langkah 2: Hitung kapasitas setelah 3 bulan**\n\n$$\n\\begin{aligned}\nN(3) &= 5000 \\cdot (1{,}2)^3 \\\\\n&= 5000 \\cdot 1{,}728 \\\\\n&= 8640\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung penambahan**\n\n$$\n8640 - 5000 = 3640\n$$\n\n**Kesimpulan:** Jadi, penambahan kapasitas setelah 3 bulan adalah **$3640$** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai maksimum x pada himpunan $3^{x^{2} - 5 x + 10}\\le3^{2x}$.",
-    "pilihan": [
-      "$5$",
-      "$3$",
-      "$6$",
-      "$7$",
-      "$4$"
-    ],
+    "pilihan": ["$5$", "$3$", "$6$", "$7$", "$4$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nBasis lebih dari 1, sehingga cukup membandingkan eksponen.\n\nLangkah 2\nSederhanakan menjadi $\\left(x - 5\\right) \\left(x - 2\\right)\\le0$, jadi $2\\le x\\le5$.\n\nLangkah 3\nDari interval itu diperoleh $5$.\n\nJawaban: A — $5$."
+    "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $3 > 1$, tanda tetap:\n\n$$\nx^2 - 5x + 10 \\le 2x\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\nx^2 - 7x + 10 &\\le 0 \\\\\n(x - 5)(x - 2) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $2 \\le x \\le 5$.\n\n**Langkah 3: Nilai maksimum $x$**\n\nNilai maksimum $x$ dalam interval tersebut adalah $5$.\n\n**Kesimpulan:** Jadi, nilai maksimum $x$ adalah **$5$** (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{3}\\log (x-4)+{}^{3}\\log (x+2)=3$, tentukan $x^2$.",
-    "pilihan": [
-      "$61$",
-      "$55$",
-      "$49$",
-      "$43$",
-      "$37$"
-    ],
+    "pilihan": ["$61$", "$55$", "$49$", "$43$", "$37$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nSyarat kedua numerus positif. Karena $x>4$ memastikan keduanya positif, titik ini menjadi batas domain.\n\nLangkah 2\nGabungkan logaritma: $(x-4)(x+2)=27$. Letakkan $t=x-4$; akar $3$ atau $-9$.\n\nLangkah 3\nHanya akar positif sah. Jadi $x=7$ dan target bernilai $49$.\n\nJawaban: C — $49$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 4 > 0 \\Rightarrow x > 4\n$$\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\nSyarat irisan: $x > 4$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{3}\\log((x - 4)(x + 2)) = 3\n$$\n\n$$\n(x - 4)(x + 2) = 3^3 = 27\n$$\n\n**Langkah 3: Selesaikan**\n\n$$\n\\begin{aligned}\nx^2 - 2x - 8 &= 27 \\\\\nx^2 - 2x - 35 &= 0 \\\\\n(x - 7)(x + 5) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 7$ atau $x = -5$.\n\n**Langkah 4: Cek syarat $x > 4$**\n\n- $x = 7$: memenuhi ✓\n- $x = -5$: tidak memenuhi ✗\n\n**Langkah 5: Hitung $x^2$**\n\n$$\nx^2 = 7^2 = 49\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{49}$ (Jawaban: **C**)."
   },
   {
     "id": 15,
@@ -207,76 +129,46 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nPernyataan (1) menetapkan nilai awal, tetapi tidak menentukan basis.\n\nLangkah 2\nPernyataan (2) memberi satu persamaan $N_0a^2=90$ dengan dua parameter.\n\nLangkah 3\nGabungan memberi $a^2=9$ sehingga $a=3$.\n\nKesimpulan: pilihan C."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$N(0) = N_0 = 10$. Belum menentukan $a$. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$N(2) = N_0 a^2 = 90$. Satu persamaan, dua parameter. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\nDengan $N_0 = 10$: $10a^2 = 90 \\Rightarrow a^2 = 9$. Karena $a > 1$, maka $a = 3$.\n\n**CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama cukup (Jawaban: **C**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan ${}^{3}\\log (x^{2} - 12)={}^{3}\\log x$ terpenuhi. Tentukan $x^2$.",
-    "pilihan": [
-      "$12$",
-      "$20$",
-      "$14$",
-      "$18$",
-      "$16$"
-    ],
+    "pilihan": ["$12$", "$20$", "$14$", "$18$", "$16$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nSyarat dari ruas kanan $x>0$. Karena basis sama, samakan kedua argumen.\n\nLangkah 2\nDidapat $\\left(x - 4\\right) \\left(x + 3\\right)=0$, sehingga akar $4$, $-3$. Hanya $4$ positif, dan argumen kedua ruas sama positif.\n\nLangkah 3\nNilai $x^2$ adalah $16$.\n\nJawaban: E — $16$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\nx^2 - 12 > 0 \\Rightarrow x^2 > 12 \\Rightarrow x > 2\\sqrt{3} \\approx 3{,}46\n$$\n\n**Langkah 2: Samakan argumen**\n\n$$\n\\begin{aligned}\nx^2 - 12 &= x \\\\\nx^2 - x - 12 &= 0 \\\\\n(x - 4)(x + 3) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 4$ atau $x = -3$.\n\n**Langkah 3: Cek syarat**\n\n- $x = 4$: memenuhi $x > 3{,}46$ ✓\n- $x = -3$: tidak memenuhi ✗\n\n**Langkah 4: Hitung $x^2$**\n\n$$\nx^2 = 4^2 = 16\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{16}$ (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui ${}^{9}\\log (x-2)=1$. Tentukan $x-2$.",
-    "pilihan": [
-      "$11$",
-      "$10$",
-      "$8$",
-      "$9$",
-      "$7$"
-    ],
+    "pilihan": ["$11$", "$10$", "$8$", "$9$", "$7$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nKarena basis $9$ adalah $3^{2}$, perubahan basis memberikan setengah dari log berbasis 3.\n\nLangkah 2\nMaka ${}^{3}\\log (x-2)=2$, sehingga $x-2=9$ dan $x=11$.\n\nLangkah 3\nNilai yang ditanya $9$.\n\nJawaban: D — $9$."
+    "pembahasan": "**Langkah 1: Gunakan definisi logaritma**\n\n$$\n{}^{9}\\log(x - 2) = 1 \\Rightarrow x - 2 = 9^1 = 9\n$$\n\n**Langkah 2: Verifikasi**\n\n${}^{9}\\log 9 = 1$ ✓\n\n**Kesimpulan:** Jadi, $x - 2 = \\mathbf{9}$ (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $f(x)=3^{2x} - 18 \\cdot 3^{x} + 92$ untuk seluruh real $x$. Tentukan nilai x ketika fungsi minimum.",
-    "pilihan": [
-      "$3$",
-      "$1$",
-      "$4$",
-      "$0$",
-      "$2$"
-    ],
+    "pilihan": ["$3$", "$1$", "$4$", "$0$", "$2$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nMisalkan $t=3^{x}>0$. Lengkapi kuadrat: $f(x)=\\left(t - 9\\right)^{2} + 11$.\n\nLangkah 2\nMinimum terjadi saat $t=9$ karena kuadrat nol, sehingga $x=2$ dan $f(2)=11$.\n\nLangkah 3\nGunakan titik minimum atau masukan yang diminta. Hasilnya $2$.\n\nJawaban: E — $2$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\nf(x) = t^2 - 18t + 92 = (t - 9)^2 + 11\n$$\n\n**Langkah 2: Tentukan nilai minimum**\n\nMinimum tercapai saat $t = 9$, yaitu:\n\n$$\n3^x = 9 \\Rightarrow x = 2\n$$\n\nNilai minimum: $f(2) = 11$.\n\n**Kesimpulan:** Jadi, nilai $x$ ketika fungsi minimum adalah **$2$** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan $3^{x}+3^{-x}=\\frac{82}{9}$ berlaku. Berapa hasil kali seluruh nilai $x$?",
-    "pilihan": [
-      "$-4$",
-      "$-2$",
-      "$-3$",
-      "$-6$",
-      "$-5$"
-    ],
+    "pilihan": ["$-4$", "$-2$", "$-3$", "$-6$", "$-5$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nTetapkan $t=3^{x}>0$. Kalikan persamaan dengan $t$ menjadi $t^2-\\frac{82}{9}t+1=0$.\n\nLangkah 2\nPemfaktoran memberi $\\frac{\\left(t - 9\\right) \\left(9 t - 1\\right)}{9}=0$. Jadi $x=2$ atau $x=-2$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $-4$.\n\nJawaban: A — $-4$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\nt + \\frac{1}{t} = \\frac{82}{9}\n$$\n\n$$\n9t^2 - 82t + 9 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 9)(9t - 1) = 0 \\Rightarrow t = 9 \\text{ atau } t = \\frac{1}{9}\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 9 \\Rightarrow 3^x = 3^2 \\Rightarrow x = 2$\n- $t = 1/9 \\Rightarrow 3^x = 3^{-2} \\Rightarrow x = -2$\n\n**Langkah 4: Hasil kali**\n\n$$\n2 \\cdot (-2) = -4\n$$\n\n**Kesimpulan:** Jadi, hasil kali seluruh nilai $x$ adalah **$-4$** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{3}\\log (x^{2} - x - 3)=1$ dan $x>\\frac{1}{2}$, tentukan $x^2$.",
-    "pilihan": [
-      "$10$",
-      "$7$",
-      "$9$",
-      "$11$",
-      "$8$"
-    ],
+    "pilihan": ["$10$", "$7$", "$9$", "$11$", "$8$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nUbah dari logaritma ke eksponensial, sehingga $x^{2} - x - 3=3$.\n\nLangkah 2\nFaktorkan $\\left(x - 3\\right) \\left(x + 2\\right)=0$. Akar $-2$, $3$. Syarat tambahan hanya mengizinkan $3$.\n\nLangkah 3\nHasil substitusi ke target adalah $9$.\n\nJawaban: C — $9$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx^2 - x - 3 = 3^1 = 3\n$$\n\n**Langkah 2: Selesaikan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - x - 6 &= 0 \\\\\n(x - 3)(x + 2) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 3$ atau $x = -2$.\n\n**Langkah 3: Cek syarat $x > 1/2$**\n\n- $x = 3$: memenuhi ✓\n- $x = -2$: tidak memenuhi ✗\n\n**Langkah 4: Hitung $x^2$**\n\n$$\nx^2 = 3^2 = 9\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{9}$ (Jawaban: **C**)."
   }
 ]
