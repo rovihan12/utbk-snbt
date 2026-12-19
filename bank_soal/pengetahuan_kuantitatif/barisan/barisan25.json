@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=4$ dan $a_{n+1}=3a_n+2$. Tentukan $n$ bulat positif jika $a_n=404$.",
-    "pilihan": [
-      "$6$",
-      "$5$",
-      "$7$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$6$", "$5$", "$7$", "$3$", "$4$"],
     "jawaban": "B",
-    "pembahasan": "Pindahkan titik tetap -1: $a_{n+1}+1=3(a_n+1)$. Maka $a_n+1=5\\cdot3^{n-1}$. Persamaan $405=5\\cdot81$ memberi $n=5$.\n\nJadi, hasilnya adalah $5$."
+    "pembahasan": "**Langkah 1: Cari titik tetap barisan**\n\nMisalkan $L = 3L + 2 \\Rightarrow -2L = 2 \\Rightarrow L = -1$.\n\nDefinisikan $b_n = a_n + 1$:\n\n$$\n\\begin{aligned}\nb_{n+1} &= a_{n+1} + 1 \\\\\n&= (3a_n + 2) + 1 \\\\\n&= 3a_n + 3 \\\\\n&= 3(a_n + 1) \\\\\n&= 3b_n\n\\end{aligned}\n$$\n\nMaka $b_n$ geometri dengan rasio 3 dan $b_1 = a_1 + 1 = 5$.\n\n**Langkah 2: Tulis bentuk tertutup**\n\n$$\nb_n = 5 \\cdot 3^{n-1} \\Rightarrow a_n = 5 \\cdot 3^{n-1} - 1\n$$\n\n**Langkah 3: Selesaikan $a_n = 404$**\n\n$$\n\\begin{aligned}\n5 \\cdot 3^{n-1} - 1 &= 404 \\\\\n5 \\cdot 3^{n-1} &= 405 \\\\\n3^{n-1} &= 81 = 3^4 \\\\\nn - 1 &= 4 \\\\\nn &= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $n$ adalah **5** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=2,a_2=5$ dan $a_{n+2}=a_n+3$ untuk semua $n$. Berapa jumlah 18 suku awal?",
-    "pilihan": [
-      "$279$",
-      "$313$",
-      "$262$",
-      "$296$",
-      "$245$"
-    ],
+    "pilihan": ["$279$", "$313$", "$262$", "$296$", "$245$"],
     "jawaban": "A",
-    "pembahasan": "Suku ganjil membentuk aritmetika 2,5,8,... dan genap 5,8,11,... . Masing-masing memuat 9 suku. Jumlahkan dua deret.\n\nJadi, hasilnya adalah $279$."
+    "pembahasan": "**Langkah 1: Pisahkan suku ganjil dan genap**\n\nDari $a_{n+2} = a_n + 3$:\n\n- Suku ganjil: $a_1, a_3, a_5, \\dots$ membentuk aritmetika dengan $a = 2$, $d = 3$.\n- Suku genap: $a_2, a_4, a_6, \\dots$ membentuk aritmetika dengan $a = 5$, $d = 3$.\n\nDari 18 suku, masing-masing kelompok berisi 9 suku.\n\n**Langkah 2: Jumlahkan suku ganjil**\n\n$$\n\\begin{aligned}\nS_{\\text{ganjil}} &= \\frac{9}{2}\\bigl(2(2) + 8(3)\\bigr) \\\\\n&= \\frac{9}{2}(4 + 24) \\\\\n&= \\frac{9}{2} \\times 28 \\\\\n&= 126\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan suku genap**\n\n$$\n\\begin{aligned}\nS_{\\text{genap}} &= \\frac{9}{2}\\bigl(2(5) + 8(3)\\bigr) \\\\\n&= \\frac{9}{2}(10 + 24) \\\\\n&= \\frac{9}{2} \\times 34 \\\\\n&= 153\n\\end{aligned}\n$$\n\n**Langkah 4: Total**\n\n$$\n126 + 153 = 279\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **279** (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $u_1=5$ dan $u_{n+1}=u_n+2n+3$. Berapa banyak suku awal yang tidak melebihi 100?",
-    "pilihan": [
-      "$9$",
-      "$10$",
-      "$7$",
-      "$6$",
-      "$8$"
-    ],
+    "pilihan": ["$9$", "$10$", "$7$", "$6$", "$8$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah perubahan hingga suku ke-$n$ adalah $(n-1)n+3(n-1)$, sehingga $u_n=n^2+2n+2$. Syarat $n^2+2n+2\\le100$ setara $(n+1)^2\\le99$. Maka $n\\le8$.\n\nJadi, hasilnya adalah $8$."
+    "pembahasan": "**Langkah 1: Cari rumus $u_n$**\n\nJumlahkan perubahan dari $k=1$ sampai $n-1$:\n\n$$\n\\begin{aligned}\nu_n &= 5 + \\sum_{k=1}^{n-1} (2k + 3) \\\\\n&= 5 + 2 \\cdot \\frac{(n-1)n}{2} + 3(n-1) \\\\\n&= 5 + (n-1)n + 3n - 3 \\\\\n&= n^2 + 2n + 2\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan syarat $u_n \\le 100$**\n\n$$\n\\begin{aligned}\nn^2 + 2n + 2 &\\le 100 \\\\\n(n + 1)^2 - 1 + 2 &\\le 100 \\\\\n(n + 1)^2 &\\le 99\n\\end{aligned}\n$$\n\nKarena $9^2 = 81 \\le 99$ dan $10^2 = 100 > 99$, maka $n + 1 \\le 9 \\Rightarrow n \\le 8$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **8** (Jawaban: **E**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=2,a_2=3$ dan $a_{n+2}=2a_{n+1}+a_n$. Berapa nilai $a_7-2a_6$?",
-    "pilihan": [
-      "$65$",
-      "$27$",
-      "$19$",
-      "$111$",
-      "$46$"
-    ],
+    "pilihan": ["$65$", "$27$", "$19$", "$111$", "$46$"],
     "jawaban": "E",
-    "pembahasan": "Dari rekurensi, $a_7-2a_6=a_5$. Hitung $a_3=8,a_4=19,a_5=46$.\n\nJadi, hasilnya adalah $46$."
+    "pembahasan": "**Langkah 1: Gunakan rekurensi**\n\nDari $a_{n+2} = 2a_{n+1} + a_n$, untuk $n = 5$:\n\n$$\na_7 = 2a_6 + a_5 \\Rightarrow a_7 - 2a_6 = a_5\n$$\n\n**Langkah 2: Hitung suku-suku hingga $a_5$**\n\n$$\n\\begin{aligned}\na_3 &= 2a_2 + a_1 = 2(3) + 2 = 8 \\\\\na_4 &= 2a_3 + a_2 = 2(8) + 3 = 19 \\\\\na_5 &= 2a_4 + a_3 = 2(19) + 8 = 46\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_7 - 2a_6 = a_5 = \\mathbf{46}$ (Jawaban: **E**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $x_1=5$ dan $x_{n+1}=2-x_n$ untuk setiap $n$. Jika $P_n=\\prod_{k=1}^{n} x_k$, berapa $P_8$?",
-    "pilihan": [
-      "$759375$",
-      "$3375$",
-      "$-50625$",
-      "$50625$",
-      "$225$"
-    ],
+    "pilihan": ["$759375$", "$3375$", "$-50625$", "$50625$", "$225$"],
     "jawaban": "D",
-    "pembahasan": "Barisan berulang 5,-3. Hasil kali tiap pasangan -15. Delapan suku berarti empat pasangan, sehingga $(-15)^4$.\n\nJadi, hasilnya adalah $50625$."
+    "pembahasan": "**Langkah 1: Identifikasi pola barisan**\n\n$$\n\\begin{aligned}\nx_1 &= 5 \\\\\nx_2 &= 2 - 5 = -3 \\\\\nx_3 &= 2 - (-3) = 5 \\\\\nx_4 &= 2 - 5 = -3\n\\end{aligned}\n$$\n\nBarisan berulang: $5, -3, 5, -3, \\dots$\n\n**Langkah 2: Hitung hasil kali per pasangan**\n\nHasil kali tiap pasangan: $5 \\times (-3) = -15$.\n\nUntuk 8 suku: 4 pasangan.\n\n**Langkah 3: Hitung $P_8$**\n\n$$\nP_8 = (-15)^4 = 50625\n$$\n\n**Kesimpulan:** Jadi, $P_8$ adalah **50625** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $u_1=7$, $u_{n+1}=u_n+(-1)^n(2n+1)$. Tentukan $u_{40}$.",
-    "pilihan": [
-      "$-38$",
-      "$-36$",
-      "$-34$",
-      "$-30$",
-      "$-32$"
-    ],
+    "pilihan": ["$-38$", "$-36$", "$-34$", "$-30$", "$-32$"],
     "jawaban": "C",
-    "pembahasan": "Pasangkan perubahan indeks 1–38: $-3+5=2$, dan setiap pasangan lain juga 2. Ada 19 pasangan. Perubahan indeks 39 adalah -79, sehingga $7+38-79=-34$.\n\nJadi, hasilnya adalah $-34$."
+    "pembahasan": "**Langkah 1: Tulis perubahan tiap langkah**\n\nPerubahan dari $u_n$ ke $u_{n+1}$: $(-1)^n(2n+1)$.\n\nUntuk $n = 1$: $-3$; $n = 2$: $+5$; $n = 3$: $-7$; $n = 4$: $+9$; ...\n\n**Langkah 2: Jumlahkan berpasangan**\n\nPasangan $(n=1,2)$: $-3 + 5 = 2$.\n\nPasangan $(n=3,4)$: $-7 + 9 = 2$.\n\nSetiap pasangan bernilai 2. Dari $n = 1$ sampai $n = 38$ ada 19 pasangan, jumlah $= 38$.\n\n**Langkah 3: Tambahkan perubahan $n = 39$**\n\n$n = 39$ (ganjil): $(-1)^{39}(2(39)+1) = -79$.\n\n$$\n\\begin{aligned}\nu_{40} &= u_1 + 38 + (-79) \\\\\n&= 7 + 38 - 79 \\\\\n&= -34\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $u_{40}$ adalah **-34** (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Untuk barisan positif $a_1=2$ dan $a_{n+1}=\\frac{a_n}{2+a_n}$, tentukan $1/a_6$.",
-    "pilihan": [
-      "$63$",
-      "$47$",
-      "$31$",
-      "$23$",
-      "$48$"
-    ],
+    "pilihan": ["$63$", "$47$", "$31$", "$23$", "$48$"],
     "jawaban": "B",
-    "pembahasan": "Tetapkan $b_n=1/a_n$. Maka $b_{n+1}=2b_n+1$, sehingga $b_{n+1}+1=2(b_n+1)$. Dengan $b_1=1/2$, $b_6+1=32(3/2)=48$.\n\nJadi, hasilnya adalah $47$."
+    "pembahasan": "**Langkah 1: Balik persamaan rekursif**\n\nMisalkan $b_n = \\frac{1}{a_n}$:\n\n$$\n\\begin{aligned}\nb_{n+1} &= \\frac{1}{a_{n+1}} \\\\\n&= \\frac{2 + a_n}{a_n} \\\\\n&= \\frac{2}{a_n} + 1 \\\\\n&= 2b_n + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Cari bentuk tertutup**\n\nTambahkan 1: $b_{n+1} + 1 = 2(b_n + 1)$.\n\nDengan $b_1 = \\frac{1}{2}$:\n\n$$\n\\begin{aligned}\nb_n + 1 &= (b_1 + 1) \\cdot 2^{n-1} \\\\\n&= \\frac{3}{2} \\cdot 2^{n-1} \\\\\nb_n &= \\frac{3}{2} \\cdot 2^{n-1} - 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $b_6$**\n\n$$\n\\begin{aligned}\nb_6 &= \\frac{3}{2} \\cdot 2^5 - 1 \\\\\n&= \\frac{3}{2} \\cdot 32 - 1 \\\\\n&= 48 - 1 \\\\\n&= 47\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $1/a_6 = b_6 = \\mathbf{47}$ (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=9$ dan $a_{n+1}=a_n/2$ bila $a_n$ genap, sedangkan $a_{n+1}=a_n+3$ bila ganjil. Berapa jumlah 101 suku awal?",
-    "pilihan": [
-      "$496$",
-      "$524$",
-      "$412$",
-      "$440$",
-      "$468$"
-    ],
+    "pilihan": ["$496$", "$524$", "$412$", "$440$", "$468$"],
     "jawaban": "E",
-    "pembahasan": "Suku awal 9,12,6,3,6,3,... . Setelah dua suku pertama, 99 suku berikutnya memiliki pola 6,3. Terdapat 49 pasangan dan satu tambahan 6. Total $9+12+49(9)+6$.\n\nJadi, hasilnya adalah $468$."
+    "pembahasan": "**Langkah 1: Hitung beberapa suku awal**\n\n$$\n\\begin{aligned}\na_1 &= 9 \\text{ (ganjil)} \\\\\na_2 &= 9 + 3 = 12 \\text{ (genap)} \\\\\na_3 &= 12/2 = 6 \\text{ (genap)} \\\\\na_4 &= 6/2 = 3 \\text{ (ganjil)} \\\\\na_5 &= 3 + 3 = 6 \\text{ (genap)} \\\\\na_6 &= 6/2 = 3\n\\end{aligned}\n$$\n\nSetelah $a_2 = 12$, pola berulang: $6, 3, 6, 3, \\dots$\n\n**Langkah 2: Hitung jumlah 101 suku**\n\nDua suku pertama: $9 + 12 = 21$.\n\nSisa 99 suku: pola $6, 3$ berulang. Ada 49 pasangan (98 suku) + 1 suku tambahan (6).\n\n$$\n\\begin{aligned}\nS_{101} &= 21 + 49(6 + 3) + 6 \\\\\n&= 21 + 49(9) + 6 \\\\\n&= 21 + 441 + 6 \\\\\n&= 468\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **468** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $a_1=2$ dan $a_{n+1}=a_n+\\frac1{n(n+1)}$. Berapa indeks minimum sehingga $a_n>2,95$?",
-    "pilihan": [
-      "$19$",
-      "$20$",
-      "$21$",
-      "$23$",
-      "$22$"
-    ],
+    "pilihan": ["$19$", "$20$", "$21$", "$23$", "$22$"],
     "jawaban": "C",
-    "pembahasan": "Jumlah kenaikan berteleskop: $a_n=2+1-1/n=3-1/n$. Syarat $1/n<0,05$ berarti $n>20$.\n\nJadi, hasilnya adalah $21$."
+    "pembahasan": "**Langkah 1: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\na_n &= 2 + \\sum_{k=1}^{n-1} \\frac{1}{k(k+1)} \\\\\n&= 2 + \\sum_{k=1}^{n-1} \\left(\\frac{1}{k} - \\frac{1}{k+1}\\right) \\\\\n&= 2 + \\left(1 - \\frac{1}{n}\\right) \\\\\n&= 3 - \\frac{1}{n}\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan syarat**\n\n$$\n\\begin{aligned}\n3 - \\frac{1}{n} &> 2{,}95 \\\\\n\\frac{1}{n} &< 0{,}05 \\\\\nn &> 20\n\\end{aligned}\n$$\n\nIndeks minimum: $n = 21$.\n\n**Kesimpulan:** Jadi, indeks minimumnya adalah **21** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $x_1=2$ dan $x_{n+1}=x_n+4$ untuk indeks $n$ ganjil, serta $x_{n+1}=2x_n$ untuk $n$ genap. Tentukan $x_{11}$.",
-    "pilihan": [
-      "$320$",
-      "$312$",
-      "$152$",
-      "$632$",
-      "$304$"
-    ],
+    "pilihan": ["$320$", "$312$", "$152$", "$632$", "$304$"],
     "jawaban": "B",
-    "pembahasan": "Jika $y_k=x_{2k-1}$, maka $y_{k+1}=2(y_k+4)=2y_k+8$. Sehingga $y_{k+1}+8=2(y_k+8)$. Karena $y_1=2$, $x_{11}=y_6=10\\cdot2^5-8$.\n\nJadi, hasilnya adalah $312$."
+    "pembahasan": "**Langkah 1: Definisikan $y_k = x_{2k-1}$ (suku indeks ganjil)**\n\nDari $x_{2k-1}$ ke $x_{2k}$ ($n$ ganjil): $x_{2k} = x_{2k-1} + 4$.\n\nDari $x_{2k}$ ke $x_{2k+1}$ ($n$ genap): $x_{2k+1} = 2x_{2k}$.\n\nMaka:\n\n$$\n\\begin{aligned}\ny_{k+1} &= 2(y_k + 4) \\\\\n&= 2y_k + 8\n\\end{aligned}\n$$\n\n**Langkah 2: Cari bentuk tertutup**\n\nTambahkan 8: $y_{k+1} + 8 = 2(y_k + 8)$.\n\nDengan $y_1 = x_1 = 2$:\n\n$$\n\\begin{aligned}\ny_k + 8 &= (2 + 8) \\cdot 2^{k-1} \\\\\n&= 10 \\cdot 2^{k-1} \\\\\ny_k &= 10 \\cdot 2^{k-1} - 8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x_{11} = y_6$**\n\n$$\n\\begin{aligned}\nx_{11} &= 10 \\cdot 2^5 - 8 \\\\\n&= 10 \\cdot 32 - 8 \\\\\n&= 320 - 8 \\\\\n&= 312\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x_{11}$ adalah **312** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=1,a_2=2$ dan $a_{n+2}=a_n-a_{n+1}$. Berapa $a_8+a_7$?",
-    "pilihan": [
-      "$-18$",
-      "$11$",
-      "$18$",
-      "$7$",
-      "$-11$"
-    ],
+    "pilihan": ["$-18$", "$11$", "$18$", "$7$", "$-11$"],
     "jawaban": "D",
-    "pembahasan": "Suku berurutan 1,2,-1,3,-4,7,-11,18. Jumlah dua terakhir 7.\n\nJadi, hasilnya adalah $7$."
+    "pembahasan": "**Langkah 1: Hitung suku demi suku**\n\n$$\n\\begin{aligned}\na_1 &= 1 \\\\\na_2 &= 2 \\\\\na_3 &= a_1 - a_2 = 1 - 2 = -1 \\\\\na_4 &= a_2 - a_3 = 2 - (-1) = 3 \\\\\na_5 &= a_3 - a_4 = -1 - 3 = -4 \\\\\na_6 &= a_4 - a_5 = 3 - (-4) = 7 \\\\\na_7 &= a_5 - a_6 = -4 - 7 = -11 \\\\\na_8 &= a_6 - a_7 = 7 - (-11) = 18\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $a_8 + a_7$**\n\n$$\na_8 + a_7 = 18 + (-11) = 7\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **7** (Jawaban: **D**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan memenuhi $u_1=3$ dan $u_{n+1}=u_n(n+1)/n$. Tentukan $\\sum_{n=2}^{10} 1/(u_nu_{n-1})$.",
-    "pilihan": [
-      "$\\frac{1}{10}$",
-      "$\\frac{1}{2}$",
-      "$\\frac{1}{5}$",
-      "$\\frac{3}{10}$",
-      "$\\frac{2}{5}$"
-    ],
+    "pilihan": ["$\\frac{1}{10}$", "$\\frac{1}{2}$", "$\\frac{1}{5}$", "$\\frac{3}{10}$", "$\\frac{2}{5}$"],
     "jawaban": "A",
-    "pembahasan": "Rekurensi memberi $u_{n+1}/(n+1)=u_n/n=3$, maka $u_n=3n$. Jumlah pecahan $\\frac19\\sum_{n=2}^{10}[1/(n-1)-1/n]=\\frac19(1-1/10)$.\n\nJadi, hasilnya adalah $\\frac{1}{10}$."
+    "pembahasan": "**Langkah 1: Cari rumus $u_n$**\n\nDari $u_{n+1} = u_n \\cdot \\frac{n+1}{n}$:\n\n$$\n\\frac{u_{n+1}}{n+1} = \\frac{u_n}{n}\n$$\n\nNilai ini konstan. Untuk $n = 1$: $\\frac{u_1}{1} = 3$. Maka $u_n = 3n$.\n\n**Langkah 2: Sederhanakan suku jumlah**\n\n$$\n\\frac{1}{u_n u_{n-1}} = \\frac{1}{(3n)(3(n-1))} = \\frac{1}{9} \\cdot \\frac{1}{n(n-1)}\n$$\n\n$$\n\\frac{1}{n(n-1)} = \\frac{1}{n-1} - \\frac{1}{n}\n$$\n\n**Langkah 3: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=2}^{10} \\frac{1}{u_n u_{n-1}} &= \\frac{1}{9} \\sum_{n=2}^{10} \\left(\\frac{1}{n-1} - \\frac{1}{n}\\right) \\\\\n&= \\frac{1}{9} \\left(1 - \\frac{1}{10}\\right) \\\\\n&= \\frac{1}{9} \\cdot \\frac{9}{10} \\\\\n&= \\frac{1}{10}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{1}{10}$** (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_1=4$ dan $a_{n+1}=a_n^2$ untuk setiap $n$, berapa eksponen $k$ dalam $a_6=2^k$?",
-    "pilihan": [
-      "$64$",
-      "$36$",
-      "$32$",
-      "$128$",
-      "$12$"
-    ],
+    "pilihan": ["$64$", "$36$", "$32$", "$128$", "$12$"],
     "jawaban": "A",
-    "pembahasan": "Karena $a_1=2^2$, penguadratan menggandakan eksponen setiap langkah. Eksponen ke-6 $2\\cdot2^5=64$.\n\nJadi, hasilnya adalah $64$."
+    "pembahasan": "**Langkah 1: Tulis $a_1$ dalam basis 2**\n\n$$\na_1 = 4 = 2^2\n$$\n\n**Langkah 2: Analisis efek penguadratan**\n\nSetiap langkah menggandakan eksponen:\n\n$$\n\\begin{aligned}\na_2 &= (2^2)^2 = 2^4 \\\\\na_3 &= (2^4)^2 = 2^8 \\\\\na_4 &= 2^{16} \\\\\na_5 &= 2^{32} \\\\\na_6 &= 2^{64}\n\\end{aligned}\n$$\n\nSecara umum: eksponen $a_n = 2 \\cdot 2^{n-1} = 2^n$. Untuk $n = 6$: $2^6 = 64$.\n\n**Kesimpulan:** Jadi, eksponennya adalah **64** (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=12,a_2=9$ dan $a_{n+2}=a_{n+1}+2(a_{n+1}-a_n)$. Berapa $a_8$?",
-    "pilihan": [
-      "$-325$",
-      "$-347$",
-      "$-369$",
-      "$-413$",
-      "$-391$"
-    ],
+    "pilihan": ["$-325$", "$-347$", "$-369$", "$-413$", "$-391$"],
     "jawaban": "C",
-    "pembahasan": "Beda pertama -3, beda selanjutnya dikalikan 2. Jadi $a_8=a_1-3(1+2+\\cdots+2^6)=12-3(127)$.\n\nJadi, hasilnya adalah $-369$."
+    "pembahasan": "**Langkah 1: Analisis beda barisan**\n\nMisalkan $b_n = a_{n+1} - a_n$. Dari rekurensi:\n\n$$\n\\begin{aligned}\na_{n+2} - a_{n+1} &= 2(a_{n+1} - a_n) \\\\\nb_{n+1} &= 2b_n\n\\end{aligned}\n$$\n\nJadi $b_n$ geometri dengan rasio 2 dan $b_1 = a_2 - a_1 = 9 - 12 = -3$.\n\n**Langkah 2: Hitung $a_8$**\n\n$$\n\\begin{aligned}\na_8 &= a_1 + \\sum_{k=1}^{7} b_k \\\\\n&= 12 + \\sum_{k=1}^{7} (-3) \\cdot 2^{k-1} \\\\\n&= 12 - 3(1 + 2 + 4 + 8 + 16 + 32 + 64) \\\\\n&= 12 - 3(127) \\\\\n&= 12 - 381 \\\\\n&= -369\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_8$ adalah **-369** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $x_1=1$ dan $x_{n+1}=x_n+3^n$. Tentukan $2x_{10}-3^{10}$.",
-    "pilihan": [
-      "$1$",
-      "$-2$",
-      "$0$",
-      "$-3$",
-      "$-1$"
-    ],
+    "pilihan": ["$1$", "$-2$", "$0$", "$-3$", "$-1$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah kenaikan $3+3^2+\\cdots+3^{n-1}=(3^n-3)/2$. Maka $2x_n=3^n-1$; kurangkan $3^n$.\n\nJadi, hasilnya adalah $-1$."
+    "pembahasan": "**Langkah 1: Cari rumus $x_n$**\n\n$$\n\\begin{aligned}\nx_n &= 1 + \\sum_{k=1}^{n-1} 3^k \\\\\n&= 1 + \\frac{3(3^{n-1} - 1)}{3 - 1} \\\\\n&= 1 + \\frac{3^n - 3}{2} \\\\\n&= \\frac{2 + 3^n - 3}{2} \\\\\n&= \\frac{3^n - 1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $2x_{10} - 3^{10}$**\n\n$$\n\\begin{aligned}\n2x_{10} &= 3^{10} - 1 \\\\\n2x_{10} - 3^{10} &= (3^{10} - 1) - 3^{10} \\\\\n&= -1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **-1** (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $x_1=1,x_2=1$ dan $x_{n+2}=x_{n+1}+x_n$. Tentukan $\\sum_{j=1}^{5} x_{2j}$.",
-    "pilihan": [
-      "$88$",
-      "$89$",
-      "$76$",
-      "$144$",
-      "$55$"
-    ],
+    "pilihan": ["$88$", "$89$", "$76$", "$144$", "$55$"],
     "jawaban": "A",
-    "pembahasan": "Dari rekurensi $x_{2j}=x_{2j+1}-x_{2j-1}$. Jumlah berteleskop menjadi $x_{11}-x_1$. Suku ke-11 89, sehingga 88.\n\nJadi, hasilnya adalah $88$."
+    "pembahasan": "**Langkah 1: Gunakan sifat teleskopik**\n\nDari $x_{n+2} = x_{n+1} + x_n$, diperoleh $x_n = x_{n+2} - x_{n+1}$.\n\nUntuk suku genap: $x_{2j} = x_{2j+1} - x_{2j-1}$.\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\n\\sum_{j=1}^{5} x_{2j} &= \\sum_{j=1}^{5} (x_{2j+1} - x_{2j-1}) \\\\\n&= x_{11} - x_1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku-suku hingga $x_{11}$**\n\n$$\n\\begin{aligned}\nx_1 &= 1 \\\\\nx_2 &= 1 \\\\\nx_3 &= 2 \\\\\nx_4 &= 3 \\\\\nx_5 &= 5 \\\\\nx_6 &= 8 \\\\\nx_7 &= 13 \\\\\nx_8 &= 21 \\\\\nx_9 &= 34 \\\\\nx_{10} &= 55 \\\\\nx_{11} &= 89\n\\end{aligned}\n$$\n\n$$\n\\sum_{j=1}^{5} x_{2j} = 89 - 1 = 88\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **88** (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $a_1=10$ dan $a_{n+1}=\\frac{a_n+2n}{2}$. Tentukan $a_5-2(5)+4$.",
-    "pilihan": [
-      "$\\frac{5}{4}$",
-      "$\\frac{1}{2}$",
-      "$\\frac{3}{4}$",
-      "$1$",
-      "$\\frac{1}{4}$"
-    ],
+    "pilihan": ["$\\frac{5}{4}$", "$\\frac{1}{2}$", "$\\frac{3}{4}$", "$1$", "$\\frac{1}{4}$"],
     "jawaban": "C",
-    "pembahasan": "Definisikan $b_n=a_n-2n+4$. Persamaan menghasilkan $b_{n+1}=b_n/2$. Karena $b_1=12$, $b_5=12/16$.\n\nJadi, hasilnya adalah $\\frac{3}{4}$."
+    "pembahasan": "**Langkah 1: Definisikan barisan baru $b_n = a_n - 2n + 4$**\n\nPeriksa relasi untuk $b_{n+1}$:\n\n$$\n\\begin{aligned}\nb_{n+1} &= a_{n+1} - 2(n+1) + 4 \\\\\n&= \\frac{a_n + 2n}{2} - 2n - 2 + 4 \\\\\n&= \\frac{a_n}{2} + n - 2n + 2 \\\\\n&= \\frac{a_n}{2} - n + 2 \\\\\n&= \\frac{a_n - 2n + 4}{2} \\\\\n&= \\frac{b_n}{2}\n\\end{aligned}\n$$\n\nJadi $b_n$ geometri dengan rasio $\\frac{1}{2}$.\n\n**Langkah 2: Cari $b_1$**\n\n$$\nb_1 = a_1 - 2(1) + 4 = 10 - 2 + 4 = 12\n$$\n\n**Langkah 3: Hitung $b_5 = a_5 - 2(5) + 4$**\n\n$$\n\\begin{aligned}\nb_5 &= b_1 \\cdot \\left(\\frac{1}{2}\\right)^4 \\\\\n&= 12 \\cdot \\frac{1}{16} \\\\\n&= \\frac{12}{16} \\\\\n&= \\frac{3}{4}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{3}{4}$** (Jawaban: **C**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=17$ dan $a_{n+1}=a_n-2$ jika $n$ kelipatan 3; selain itu $a_{n+1}=a_n+5$. Berapakah $a_{31}$?",
-    "pilihan": [
-      "$85$",
-      "$97$",
-      "$91$",
-      "$109$",
-      "$103$"
-    ],
+    "pilihan": ["$85$", "$97$", "$91$", "$109$", "$103$"],
     "jawaban": "B",
-    "pembahasan": "Setiap tiga perubahan berurutan adalah +5,+5,-2 dengan total +8. Dari indeks 1 ke 31 terdapat 10 blok perubahan, sehingga $17+80$.\n\nJadi, hasilnya adalah $97$."
+    "pembahasan": "**Langkah 1: Analisis pola perubahan per blok 3**\n\nUntuk $n = 1, 2, 3$ (bukan kelipatan 3, bukan kelipatan 3, kelipatan 3):\n\n$$\n+5, +5, -2\n$$\n\nTotal per blok 3 langkah: $5 + 5 - 2 = 8$.\n\n**Langkah 2: Hitung dari indeks 1 ke 31**\n\nDari $a_1$ ke $a_{31}$ ada 30 langkah perubahan $= 10$ blok penuh.\n\n$$\n\\begin{aligned}\na_{31} &= a_1 + 10(8) \\\\\n&= 17 + 80 \\\\\n&= 97\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_{31}$ adalah **97** (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $x_1=3,x_2=5$ dan $x_{n+2}=x_n$. Tentukan rasio antara jumlah kuadrat 101 suku awal dan jumlah hasil kali dua suku bersebelahan dari 101 suku tersebut.",
-    "pilihan": [
-      "$\\frac{131}{125}$",
-      "$\\frac{287}{300}$",
-      "$\\frac{661}{500}$",
-      "$\\frac{1709}{1500}$",
-      "$\\frac{923}{750}$"
-    ],
+    "pilihan": ["$\\frac{131}{125}$", "$\\frac{287}{300}$", "$\\frac{661}{500}$", "$\\frac{1709}{1500}$", "$\\frac{923}{750}$"],
     "jawaban": "D",
-    "pembahasan": "Ada 51 suku bernilai 3 dan 50 suku bernilai 5, sehingga pembilang $51(9)+50(25)$. Setiap hasil kali pasangan bersebelahan 15; terdapat 100 pasangan, penyebut 1500.\n\nJadi, hasilnya adalah $\\frac{1709}{1500}$."
+    "pembahasan": "**Langkah 1: Identifikasi pola barisan**\n\nDari $x_{n+2} = x_n$: barisan berulang $3, 5, 3, 5, \\dots$\n\nDari 101 suku: 51 suku bernilai 3 (indeks ganjil) dan 50 suku bernilai 5 (indeks genap).\n\n**Langkah 2: Hitung jumlah kuadrat**\n\n$$\n\\begin{aligned}\n\\sum x_n^2 &= 51(3^2) + 50(5^2) \\\\\n&= 51(9) + 50(25) \\\\\n&= 459 + 1250 \\\\\n&= 1709\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah hasil kali bersebelahan**\n\nSetiap pasangan bersebelahan: $3 \\times 5 = 15$. Ada 100 pasangan (dari 101 suku).\n\n$$\n\\sum x_n x_{n+1} = 100 \\times 15 = 1500\n$$\n\n**Langkah 4: Hitung rasio**\n\n$$\n\\frac{1709}{1500}\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$\\frac{1709}{1500}$** (Jawaban: **D**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_1=1$ dan $a_{n+1}=a_n+4n^3$, tentukan $a_{11}$.",
-    "pilihan": [
-      "$12827$",
-      "$10649$",
-      "$11375$",
-      "$12101$",
-      "$13553$"
-    ],
+    "pilihan": ["$12827$", "$10649$", "$11375$", "$12101$", "$13553$"],
     "jawaban": "D",
-    "pembahasan": "Perubahan adalah $4n^3$. Karena $\\sum_{n=1}^{10}n^3=(1+\\cdots+10)^2=55^2$, hasilnya $1+4(55^2)$.\n\nJadi, hasilnya adalah $12101$."
+    "pembahasan": "**Langkah 1: Jumlahkan perubahan**\n\n$$\n\\begin{aligned}\na_{11} &= a_1 + \\sum_{n=1}^{10} 4n^3 \\\\\n&= 1 + 4 \\sum_{n=1}^{10} n^3\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus jumlah kubik**\n\n$$\n\\sum_{n=1}^{10} n^3 = \\left(\\frac{10 \\times 11}{2}\\right)^2 = 55^2 = 3025\n$$\n\n**Langkah 3: Hitung $a_{11}$**\n\n$$\n\\begin{aligned}\na_{11} &= 1 + 4(3025) \\\\\n&= 1 + 12100 \\\\\n&= 12101\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_{11}$ adalah **12101** (Jawaban: **D**)."
   }
 ]
