@@ -11,7 +11,7 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nDari (1), urutan x dan y tidak diketahui.\n\nLangkah 2\nDari (2), $x>y$. Karena basis 5 meningkat, urutan log sama.\n\nLangkah 3\nHanya (2) cukup.\n\nKesimpulan: pilihan B."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$x + y = 10$ tidak menentukan apakah $x > y$ atau $x < y$. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x - y > 0 \\Rightarrow x > y$. Karena basis $5 > 1$, fungsi log meningkat, sehingga ${}^{5}\\log x > {}^{5}\\log y$. **CUKUP** (menjawab \"ya\").\n\n**Kesimpulan:** Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup (Jawaban: **B**)."
   },
   {
     "id": 2,
@@ -25,258 +25,150 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nDari (1), basis dapat kurang dari 1 atau di antara 1 dan 3; keputusan berbeda.\n\nLangkah 2\nDari (2), basis dapat 2 atau 4; keputusan berbeda.\n\nLangkah 3\nGabungan memberi $1<x<3$. Karena $x^2<9$, log lebih dari 2.\n\nKesimpulan: pilihan C."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$x < 3$: bisa $x = 2$ (${}^{2}\\log 9 \\approx 3{,}17 > 2$, ya) atau $x = 1/2$ (${}^{1/2}\\log 9 = -2\\sqrt{?}$ tidak, ${}^{1/2}\\log 9 = -{}^{2}\\log 9 < 2$, tidak). **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x > 1$: bisa $x = 2$ (ya) atau $x = 4$ (${}^{4}\\log 9 \\approx 1{,}58 < 2$, tidak). **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\n$1 < x < 3$. Maka $x^2 < 9$. Karena basis $x > 1$, ${}^{x}\\log 9 > {}^{x}\\log x^2 = 2$. **CUKUP** (menjawab \"ya\").\n\n**Kesimpulan:** Kedua pernyataan bersama-sama cukup (Jawaban: **C**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $a=5$ dan $c=125$. Berapa ${}^{5}\\log a^{{}^{5}\\log c}$?",
-    "pilihan": [
-      "$5$",
-      "$4$",
-      "$1$",
-      "$3$",
-      "$2$"
-    ],
+    "pilihan": ["$5$", "$4$", "$1$", "$3$", "$2$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nNyatakan $a=5^{1}$, $c=5^{3}$.\n\nLangkah 2\nSetiap log dengan basis pangkat dari 5 dapat dihitung dari rasio eksponen.\n\nLangkah 3\nTerapkan aturan pangkat dan hasilnya $3$.\n\nJawaban: D — $3$."
+    "pembahasan": "**Langkah 1: Hitung ${}^{5}\\log c$**\n\n$$\n{}^{5}\\log 125 = 3 \\quad (\\text{karena } 5^3 = 125)\n$$\n\n**Langkah 2: Hitung $a^{{}^{5}\\log c}$**\n\n$$\na^{{}^{5}\\log c} = 5^3 = 125\n$$\n\n**Langkah 3: Hitung ${}^{5}\\log 125$**\n\n$$\n{}^{5}\\log 125 = 3\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$3$** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Suatu sampel menyisakan seperlima massa setiap 3 hari. Setelah 6 hari massanya 50 gram. Berapa massa mula-mula dalam gram?",
-    "pilihan": [
-      "$1250$",
-      "$1094$",
-      "$1406$",
-      "$938$",
-      "$1562$"
-    ],
+    "pilihan": ["$1250$", "$1094$", "$1406$", "$938$", "$1562$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nGunakan model $M(t)=M_0(\\frac{1}{5})^{t/3}$.\n\nLangkah 2\nPada 2 periode, rasio akhir terhadap awal $\\frac{1}{25}$.\n\nLangkah 3\nMassa semula 50 dikali 25, yaitu 1250 gram.\n\nJawaban: A — $1250$."
+    "pembahasan": "**Langkah 1: Model peluruhan**\n\n$$\nM(t) = M_0 \\cdot \\left(\\frac{1}{5}\\right)^{t/3}\n$$\n\n**Langkah 2: Substitusi $t = 6$ dan $M(6) = 50$**\n\n$$\n\\begin{aligned}\n50 &= M_0 \\cdot \\left(\\frac{1}{5}\\right)^{6/3} \\\\\n50 &= M_0 \\cdot \\left(\\frac{1}{5}\\right)^2 \\\\\n50 &= M_0 \\cdot \\frac{1}{25} \\\\\nM_0 &= 50 \\cdot 25 = 1250\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, massa mula-mula adalah **$1250$ gram** (Jawaban: **A**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui ${}^{a}\\log b=p$ dan ${}^{b}\\log c=q$, dengan $a,b,c>1$. Tentukan ${}^{c}\\log a^3$ dalam $p,q$.",
-    "pilihan": [
-      "$\\frac{3}{p q}$",
-      "$-1 + \\frac{3}{p q}$",
-      "$\\frac{3}{2 p q}$",
-      "$1 + \\frac{3}{p q}$",
-      "$\\frac{6}{p q}$"
-    ],
+    "pilihan": ["$\\frac{3}{p q}$", "$-1 + \\frac{3}{p q}$", "$\\frac{3}{2 p q}$", "$1 + \\frac{3}{p q}$", "$\\frac{6}{p q}$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nDari rantai perubahan basis, ${}^{a}\\log c=pq$.\n\nLangkah 2\nNyatakan seluruh log dari argumen dan basis yang diminta dalam basis $a$; gunakan perkalian, pangkat, dan pembagian.\n\nLangkah 3\nRasionya memberi $\\frac{3}{p q}$.\n\nJawaban: A — $\\frac{3}{p q}$."
+    "pembahasan": "**Langkah 1: Nyatakan ${}^{a}\\log c$**\n\n$$\n{}^{a}\\log c = {}^{a}\\log b \\cdot {}^{b}\\log c = pq\n$$\n\n**Langkah 2: Gunakan perubahan basis**\n\n$$\n{}^{c}\\log a^3 = \\frac{{}^{a}\\log a^3}{{}^{a}\\log c} = \\frac{3 \\cdot {}^{a}\\log a}{pq} = \\frac{3}{pq}\n$$\n\n**Kesimpulan:** Jadi, ${}^{c}\\log a^3 = \\mathbf{\\frac{3}{pq}}$ (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Kapasitas awal 1000 unit berlipat dua tiap 3 jam selama 6 jam, kemudian turun menjadi seperempat. Berapa kapasitas akhir?",
-    "pilihan": [
-      "$1125$",
-      "$750$",
-      "$1000$",
-      "$875$",
-      "$1250$"
-    ],
+    "pilihan": ["$1125$", "$750$", "$1000$", "$875$", "$1250$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nNyatakan setiap fase dengan faktor perkalian. Faktor total adalah hasil kali faktor per fase.\n\nLangkah 2\nJika fase memiliki faktor sama atau kebalikannya, jumlahkan eksponen dengan memperhatikan tanda.\n\nLangkah 3\nBagi kapasitas setelah pertumbuhan dengan 4. Hasil $1000$.\n\nJawaban: C — $1000$."
+    "pembahasan": "**Langkah 1: Hitung pertumbuhan selama 6 jam**\n\n$$\n\\frac{6}{3} = 2 \\text{ periode}\n$$\n\n$$\nN_{6} = 1000 \\cdot 2^2 = 4000\n$$\n\n**Langkah 2: Hitung setelah turun menjadi seperempat**\n\n$$\nN_{akhir} = \\frac{4000}{4} = 1000\n$$\n\n**Kesimpulan:** Jadi, kapasitas akhirnya adalah **$1000$** (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan ${}^{5}\\log (x^{2} + 3 x - 8)={}^{5}\\log x$ terpenuhi. Tentukan $x+2$.",
-    "pilihan": [
-      "$6$",
-      "$2$",
-      "$3$",
-      "$5$",
-      "$4$"
-    ],
+    "pilihan": ["$6$", "$2$", "$3$", "$5$", "$4$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nSyarat dari ruas kanan $x>0$. Karena basis sama, samakan kedua argumen.\n\nLangkah 2\nDidapat $\\left(x - 2\\right) \\left(x + 4\\right)=0$, sehingga akar $2$, $-4$. Hanya $2$ positif, dan argumen kedua ruas sama positif.\n\nLangkah 3\nNilai $x+2$ adalah $4$.\n\nJawaban: E — $4$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\nx^2 + 3x - 8 > 0\n$$\n\n**Langkah 2: Samakan argumen**\n\n$$\n\\begin{aligned}\nx^2 + 3x - 8 &= x \\\\\nx^2 + 2x - 8 &= 0 \\\\\n(x + 4)(x - 2) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 2$ atau $x = -4$.\n\n**Langkah 3: Cek syarat**\n\n- $x = 2$: memenuhi $x > 0$ ✓\n- $x = -4$: tidak memenuhi $x > 0$ ✗\n\n**Langkah 4: Hitung $x + 2$**\n\n$$\nx + 2 = 2 + 2 = 4\n$$\n\n**Kesimpulan:** Jadi, $x + 2 = \\mathbf{4}$ (Jawaban: **E**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{5}\\log (x-5)+{}^{5}\\log (x+115)=4$, tentukan $x-1$.",
-    "pilihan": [
-      "$7$",
-      "$9$",
-      "$10$",
-      "$8$",
-      "$11$"
-    ],
+    "pilihan": ["$7$", "$9$", "$10$", "$8$", "$11$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nSyarat kedua numerus positif. Karena $x>5$ memastikan keduanya positif, titik ini menjadi batas domain.\n\nLangkah 2\nGabungkan logaritma: $(x-5)(x+115)=625$. Letakkan $t=x-5$; akar $5$ atau $-125$.\n\nLangkah 3\nHanya akar positif sah. Jadi $x=10$ dan target bernilai $9$.\n\nJawaban: B — $9$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 5 > 0 \\Rightarrow x > 5\n$$\n\n$$\nx + 115 > 0 \\Rightarrow x > -115\n$$\n\nSyarat irisan: $x > 5$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{5}\\log((x - 5)(x + 115)) = 4\n$$\n\n$$\n(x - 5)(x + 115) = 5^4 = 625\n$$\n\n**Langkah 3: Selesaikan**\n\n$$\n\\begin{aligned}\nx^2 + 110x - 575 &= 625 \\\\\nx^2 + 110x - 1200 &= 0 \\\\\n(x - 10)(x + 120) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 10$ atau $x = -120$.\n\n**Langkah 4: Cek syarat $x > 5$**\n\n- $x = 10$: memenuhi ✓\n- $x = -120$: tidak memenuhi ✗\n\n**Langkah 5: Hitung $x - 1$**\n\n$$\nx - 1 = 10 - 1 = 9\n$$\n\n**Kesimpulan:** Jadi, $x - 1 = \\mathbf{9}$ (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui ${}^{25}\\log (x+1)=\\frac{1}{2}$. Tentukan $x^2$.",
-    "pilihan": [
-      "$14$",
-      "$20$",
-      "$12$",
-      "$18$",
-      "$16$"
-    ],
+    "pilihan": ["$14$", "$20$", "$12$", "$18$", "$16$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nKarena basis $25$ adalah $5^{2}$, perubahan basis memberikan setengah dari log berbasis 5.\n\nLangkah 2\nMaka ${}^{5}\\log (x+1)=1$, sehingga $x+1=5$ dan $x=4$.\n\nLangkah 3\nNilai yang ditanya $16$.\n\nJawaban: E — $16$."
+    "pembahasan": "**Langkah 1: Gunakan definisi logaritma**\n\n$$\n{}^{25}\\log(x + 1) = \\frac{1}{2} \\Rightarrow x + 1 = 25^{1/2} = 5\n$$\n\n**Langkah 2: Tentukan $x$**\n\n$$\nx = 5 - 1 = 4\n$$\n\n**Langkah 3: Hitung $x^2$**\n\n$$\nx^2 = 4^2 = 16\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{16}$ (Jawaban: **E**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{5}\\log (x^{2} - 5 x + 9)=1$ dan $x>\\frac{5}{2}$, tentukan $x-1$.",
-    "pilihan": [
-      "$2$",
-      "$5$",
-      "$3$",
-      "$4$",
-      "$1$"
-    ],
+    "pilihan": ["$2$", "$5$", "$3$", "$4$", "$1$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nUbah dari logaritma ke eksponensial, sehingga $x^{2} - 5 x + 9=5$.\n\nLangkah 2\nFaktorkan $\\left(x - 4\\right) \\left(x - 1\\right)=0$. Akar $1$, $4$. Syarat tambahan hanya mengizinkan $4$.\n\nLangkah 3\nHasil substitusi ke target adalah $3$.\n\nJawaban: C — $3$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx^2 - 5x + 9 = 5^1 = 5\n$$\n\n**Langkah 2: Selesaikan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - 5x + 4 &= 0 \\\\\n(x - 4)(x - 1) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 4$ atau $x = 1$.\n\n**Langkah 3: Cek syarat $x > 5/2 = 2{,}5$**\n\n- $x = 4$: memenuhi ✓\n- $x = 1$: tidak memenuhi ✗\n\n**Langkah 4: Hitung $x - 1$**\n\n$$\nx - 1 = 4 - 1 = 3\n$$\n\n**Kesimpulan:** Jadi, $x - 1 = \\mathbf{3}$ (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sqrt[4]{5^{4x}}=25$, tentukan $x^2-x$.",
-    "pilihan": [
-      "$0$",
-      "$2$",
-      "$1$",
-      "$4$",
-      "$3$"
-    ],
+    "pilihan": ["$0$", "$2$", "$1$", "$4$", "$3$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nUntuk basis positif, akar pangkat $4$ dapat ditulis sebagai pangkat $\\frac{1}{4}$.\n\nLangkah 2\nRuas kiri menyederhana menjadi $5^{x}$, sehingga $5^{x}=5^{2}$.\n\nLangkah 3\nMaka $x=2$, dan nilai yang diminta $2$.\n\nJawaban: B — $2$."
+    "pembahasan": "**Langkah 1: Sederhanakan ruas kiri**\n\n$$\n\\sqrt[4]{5^{4x}} = 5^{4x/4} = 5^x\n$$\n\n**Langkah 2: Ubah 25 menjadi pangkat 5**\n\n$$\n5^x = 25 = 5^2\n$$\n\n**Langkah 3: Samakan eksponen**\n\n$$\nx = 2\n$$\n\n**Langkah 4: Hitung $x^2 - x$**\n\n$$\nx^2 - x = 2^2 - 2 = 4 - 2 = 2\n$$\n\n**Kesimpulan:** Jadi, $x^2 - x = \\mathbf{2}$ (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)={}^{\\frac{1}{5}}\\log (\\left(x + 1\\right)^{2} + 5)$ untuk seluruh real $x$. Tentukan nilai f pada absis maksimum dikurangi 1.",
-    "pilihan": [
-      "$-4$",
-      "$-1$",
-      "$-3$",
-      "$-2$",
-      "$0$"
-    ],
+    "pilihan": ["$-4$", "$-1$", "$-3$", "$-2$", "$0$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nNumerus selalu positif, minimum $5$ ketika $x=-1$.\n\nLangkah 2\nBasis kurang dari 1, sehingga log justru maksimum ketika argumennya minimum. Nilai maksimum ${}^{\\frac{1}{5}}\\log 5=-1$.\n\nLangkah 3\nBesaran yang diminta $-2$.\n\nJawaban: D — $-2$."
+    "pembahasan": "**Langkah 1: Analisis numerus**\n\nNumerus $(x + 1)^2 + 5$ selalu positif dan minimum saat $x = -1$, yaitu $5$.\n\n**Langkah 2: Analisis basis**\n\nBasis $\\frac{1}{5} < 1$, fungsi log **menurun**. Nilai maksimum tercapai saat numerus **minimum**:\n\n$$\nf(-1) = {}^{1/5}\\log 5 = -1\n$$\n\n**Langkah 3: Hitung nilai maksimum dikurangi 1**\n\n$$\n-1 - 1 = -2\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-2$** (Jawaban: **D**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan bulat $x$ memenuhi $(\\frac{1}{5})^{5}<(\\frac{1}{5})^{x}\\le(\\frac{1}{5})^{1}$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$6$",
-      "$3$",
-      "$2$",
-      "$4$",
-      "$5$"
-    ],
+    "pilihan": ["$6$", "$3$", "$2$", "$4$", "$5$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nBasis $\\frac{1}{5}$ berada di antara 0 dan 1, sehingga fungsi menurun.\n\nLangkah 2\nTanda pertidaksamaan berbalik: $1\\le x<5$. Bilangan bulat yang memenuhi: 1, 2, 3, 4.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $4$.\n\nJawaban: D — $4$."
+    "pembahasan": "**Langkah 1: Analisis basis**\n\nBasis $\\frac{1}{5} < 1$, fungsi menurun, tanda pertidaksamaan **berbalik**:\n\n$$\n1 \\le x < 5\n$$\n\n**Langkah 2: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = 1, 2, 3, 4$.\n\n**Langkah 3: Nilai terbesar**\n\nNilai terbesar adalah $4$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$4$** (Jawaban: **D**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai ${}^{5}\\log \\frac{5^{1}}{5^{2}}$.",
-    "pilihan": [
-      "$-1$",
-      "$0$",
-      "$1$",
-      "$-2$",
-      "$-3$"
-    ],
+    "pilihan": ["$-1$", "$0$", "$1$", "$-2$", "$-3$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nUbah semua bilangan menjadi pangkat dari basis 5.\n\nLangkah 2\nGunakan aturan ${}^{5}\\log 5^{z}=z$ dan aturan akar/pangkat untuk menyederhanakan.\n\nLangkah 3\nHasilnya $-1$.\n\nJawaban: A — $-1$."
+    "pembahasan": "**Langkah 1: Sederhanakan numerus**\n\n$$\n\\frac{5^1}{5^2} = 5^{1-2} = 5^{-1}\n$$\n\n**Langkah 2: Gunakan sifat ${}^{5}\\log 5^z = z$**\n\n$$\n{}^{5}\\log 5^{-1} = -1\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$-1$** (Jawaban: **A**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $-6\\le x\\le4$ bulat, memenuhi $(\\frac{1}{2})^{|x+1|}<(\\frac{1}{2})^{3}$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$6$",
-      "$4$",
-      "$3$",
-      "$2$",
-      "$5$"
-    ],
+    "pilihan": ["$6$", "$4$", "$3$", "$2$", "$5$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nBasis pecahan menurun, sehingga tanda berbalik: $|x+1|>3$.\n\nLangkah 2\nMaka $x<-4\\text{ atau }x>2$. Bilangan bulat yang memenuhi: -6, -5, 3, 4.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $4$.\n\nJawaban: B — $4$."
+    "pembahasan": "**Langkah 1: Analisis basis**\n\nBasis $\\frac{1}{2} < 1$, fungsi menurun, tanda pertidaksamaan **berbalik**:\n\n$$\n|x + 1| > 3\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\nx + 1 < -3 \\quad \\text{atau} \\quad x + 1 > 3\n$$\n\n$$\nx < -4 \\quad \\text{atau} \\quad x > 2\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-6 \\le x \\le 4$**\n\n$x < -4$: $x = -6, -5$.\n\n$x > 2$: $x = 3, 4$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $4$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $-3\\le x\\le10$, fungsi $f(x)={}^{5}\\log ({}^{5}\\log \\frac{x-0}{x-5})$ terdefinisi jika kedua numerus positif. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$10$",
-      "$8$",
-      "$11$",
-      "$12$",
-      "$9$"
-    ],
+    "pilihan": ["$10$", "$8$", "$11$", "$12$", "$9$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nSyarat penyebut bukan nol dan rasio positif. Log luar memerlukan log dalam positif, sehingga (basis meningkat) rasio harus lebih dari 1.\n\nLangkah 2\nPertidaksamaan $\\frac{x-0}{x-5}>1$ berarti $\\frac{5}{x-5}>0$. Pembilang positif sehingga $x>5$. Bilangan bulat yang memenuhi: 6, 7, 8, 9, 10.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $10$.\n\nJawaban: A — $10$."
+    "pembahasan": "**Langkah 1: Syarat logaritma dalam**\n\nNumerus $\\frac{x}{x - 5}$ harus positif dan penyebut tidak nol ($x \\ne 5$):\n\n$$\n\\frac{x}{x - 5} > 0\n$$\n\nSolusi: $x < 0$ atau $x > 5$.\n\n**Langkah 2: Syarat logaritma luar**\n\n${}^{5}\\log\\left(\\frac{x}{x - 5}\\right)$ harus positif:\n\n$$\n\\frac{x}{x - 5} > 1\n$$\n\n$$\n\\begin{aligned}\n\\frac{x}{x - 5} - 1 &> 0 \\\\\n\\frac{x - (x - 5)}{x - 5} &> 0 \\\\\n\\frac{5}{x - 5} &> 0\n\\end{aligned}\n$$\n\nKarena pembilang $5 > 0$, maka $x - 5 > 0 \\Rightarrow x > 5$.\n\n**Langkah 3: Iriskan dengan rentang $-3 \\le x \\le 10$**\n\n$$\n5 < x \\le 10\n$$\n\nBilangan bulat yang memenuhi: $x = 6, 7, 8, 9, 10$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $10$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$10$** (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Untuk setiap real $x$, definisikan $F(x)=5^{x}+25\\cdot 5^{-x}+2$. Tentukan nilai minimum dikurangi nilai konstanta 2.",
-    "pilihan": [
-      "$12$",
-      "$9$",
-      "$8$",
-      "$11$",
-      "$10$"
-    ],
+    "pilihan": ["$12$", "$9$", "$8$", "$11$", "$10$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nDua suku pertama positif dan hasil kalinya $25$.\n\nLangkah 2\nKetaksamaan rata-rata aritmetika-geometri memberi jumlah minimal $10$, tercapai jika $5^{x}=5$. Jadi $x=1$.\n\nLangkah 3\nTambah konstanta atau substitusi sesuai pertanyaan. Hasilnya $10$.\n\nJawaban: E — $10$."
+    "pembahasan": "**Langkah 1: Gunakan ketaksamaan AM-GM**\n\nUntuk $a, b > 0$: $a + b \\ge 2\\sqrt{ab}$.\n\nDengan $a = 5^x$ dan $b = 25 \\cdot 5^{-x}$:\n\n$$\na \\cdot b = 5^x \\cdot 25 \\cdot 5^{-x} = 25\n$$\n\n$$\n5^x + 25 \\cdot 5^{-x} \\ge 2\\sqrt{25} = 10\n$$\n\nKesamaan tercapai saat $5^x = 25 \\cdot 5^{-x} \\Rightarrow 5^{2x} = 25 \\Rightarrow x = 1$.\n\n**Langkah 2: Hitung nilai minimum $F(x)$**\n\n$$\nF_{\\min} = 10 + 2 = 12\n$$\n\n**Langkah 3: Kurangi dengan konstanta 2**\n\n$$\n12 - 2 = 10\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$10$** (Jawaban: **E**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Dalam rentang bulat $-2\\le x\\le10$, berlaku $5^{x}\\ge5^{2}$ dan $5^{\\left(x - 3\\right)^{2}}>5$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$8$",
-      "$11$",
-      "$9$",
-      "$10$",
-      "$12$"
-    ],
+    "pilihan": ["$8$", "$11$", "$9$", "$10$", "$12$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nSamakan basis meningkat, sehingga $x\\ge2$ dan $\\left(x - 3\\right)^{2}>1$.\n\nLangkah 2\nSyarat kedua setara $x<2\\text{ atau }x>4$. Irisan dengan syarat awal memberi: Bilangan bulat yang memenuhi: 5, 6, 7, 8, 9, 10.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $10$.\n\nJawaban: D — $10$."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nBasis $5 > 1$: $x \\ge 2$.\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\nBasis $5 > 1$: $(x - 3)^2 > 1$.\n\n$$\nx - 3 < -1 \\quad \\text{atau} \\quad x - 3 > 1\n$$\n\n$$\nx < 2 \\quad \\text{atau} \\quad x > 4\n$$\n\n**Langkah 3: Iriskan semua syarat**\n\n$x \\ge 2$ dan ($x < 2$ atau $x > 4$) → $x > 4$.\n\n**Langkah 4: Daftarkan bilangan bulat dalam rentang $-2 \\le x \\le 10$**\n\n$x > 4$: $x = 5, 6, 7, 8, 9, 10$.\n\n**Langkah 5: Nilai terbesar**\n\nNilai terbesar adalah $10$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$10$** (Jawaban: **D**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $2^{2x} + \\frac{3 \\cdot 2^{x}}{2} - 1=0$. Tentukan nilai $2^{-x}$.",
-    "pilihan": [
-      "$4$",
-      "$3$",
-      "$1$",
-      "$0$",
-      "$2$"
-    ],
+    "pilihan": ["$4$", "$3$", "$1$", "$0$", "$2$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nAmbil $t=2^{x}>0$; bentuknya $t^{2} + \\frac{3 t}{2} - 1=0$.\n\nLangkah 2\nFaktor $\\frac{\\left(t + 2\\right) \\left(2 t - 1\\right)}{2}=0$. Akar negatif $-2$ ditolak. Maka $t=\\frac{1}{2},\\ x=-1$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $2$.\n\nJawaban: E — $2$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\nt^2 + \\frac{3}{2}t - 1 = 0\n$$\n\nKalikan dengan 2:\n\n$$\n2t^2 + 3t - 2 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(2t - 1)(t + 2) = 0\n$$\n\nAkar $t = \\frac{1}{2}$ atau $t = -2$. Karena $t > 0$, ambil $t = \\frac{1}{2}$.\n\n**Langkah 3: Hitung $2^{-x}$**\n\n$$\n2^x = \\frac{1}{2} \\Rightarrow x = -1\n$$\n\n$$\n2^{-x} = 2^{1} = 2\n$$\n\n**Kesimpulan:** Jadi, $2^{-x} = \\mathbf{2}$ (Jawaban: **E**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Selisih $2^{x}$ dan kebalikannya adalah $\\frac{63}{8}$. Tentukan selisih kubik kedua bilangan itu.",
-    "pilihan": [
-      "$\\frac{262145}{512}$",
-      "$\\frac{262141}{512}$",
-      "$\\frac{262143}{512}$",
-      "$\\frac{131071}{256}$",
-      "$512$"
-    ],
+    "pilihan": ["$\\frac{262145}{512}$", "$\\frac{262141}{512}$", "$\\frac{262143}{512}$", "$\\frac{131071}{256}$", "$512$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nMisalkan $p=2^{x},\\ q=2^{-x}$. Maka $pq=1,\\ p-q=\\frac{63}{8}$.\n\nLangkah 2\nDari akar kuadrat atau selisih kuadrat, $(p+q)^2=(p-q)^2+4pq=\\frac{4225}{64}$. Karena positif, $p+q=\\frac{65}{8}$.\n\nLangkah 3\nGunakan $p^3-q^3=(p-q)^3+3pq(p-q)=\\frac{262143}{512}$.\n\nJawaban: C — $\\frac{262143}{512}$."
+    "pembahasan": "**Langkah 1: Misalkan $p = 2^x$ dan $q = 2^{-x}$**\n\nMaka $pq = 1$ dan $p - q = \\frac{63}{8}$.\n\n**Langkah 2: Gunakan identitas $p^3 - q^3 = (p - q)^3 + 3pq(p - q)$**\n\n$$\n\\begin{aligned}\np^3 - q^3 &= \\left(\\frac{63}{8}\\right)^3 + 3(1)\\left(\\frac{63}{8}\\right) \\\\\n&= \\frac{250047}{512} + \\frac{189}{8} \\\\\n&= \\frac{250047}{512} + \\frac{12096}{512} \\\\\n&= \\frac{262143}{512}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisih kubiknya adalah **$\\frac{262143}{512}$** (Jawaban: **C**)."
   }
 ]
