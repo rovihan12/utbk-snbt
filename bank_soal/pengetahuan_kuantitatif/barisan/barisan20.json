@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret aritmetika dengan suku awal -17 dan beda 4 mempunyai sebagian suku negatif. Berapa jumlah seluruh suku sebelum suku pertama bernilai positif?",
-    "pilihan": [
-      "$-51$",
-      "$-48$",
-      "$-42$",
-      "$-45$",
-      "$-39$"
-    ],
+    "pilihan": ["$-51$", "$-48$", "$-42$", "$-45$", "$-39$"],
     "jawaban": "D",
-    "pembahasan": "Suku positif pertama ketika $-17+4(n-1)>0$, yaitu $n=6$. Lima suku sebelumnya adalah -17,-13,-9,-5,-1.\n\nJadi, hasilnya adalah $-45$."
+    "pembahasan": "**Langkah 1: Cari suku positif pertama**\n\nRumus suku ke-$n$: $U_n = -17 + 4(n-1)$.\n\n$$\n\\begin{aligned}\n-17 + 4(n-1) &> 0 \\\\\n4(n-1) &> 17 \\\\\nn - 1 &> 4{,}25 \\\\\nn &> 5{,}25\n\\end{aligned}\n$$\n\nSuku positif pertama adalah $n = 6$.\n\n**Langkah 2: Daftar suku sebelum suku positif pertama**\n\nLima suku sebelumnya ($n = 1$ sampai $5$):\n\n$$\n\\begin{aligned}\nU_1 &= -17 \\\\\nU_2 &= -13 \\\\\nU_3 &= -9 \\\\\nU_4 &= -5 \\\\\nU_5 &= -1\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\nS_5 &= \\frac{5}{2}(U_1 + U_5) \\\\\n&= \\frac{5}{2}(-17 + (-1)) \\\\\n&= \\frac{5}{2}(-18) \\\\\n&= -45\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **-45** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Untuk deret geometri dengan $0<r<1$, $S_3=7S_1/4$ dan $S_\\infty=20$. Tentukan $U_4$.",
-    "pilihan": [
-      "$\\frac{1}{2}$",
-      "$\\frac{5}{8}$",
-      "$\\frac{3}{2}$",
-      "$\\frac{5}{2}$",
-      "$\\frac{5}{4}$"
-    ],
+    "pilihan": ["$\\frac{1}{2}$", "$\\frac{5}{8}$", "$\\frac{3}{2}$", "$\\frac{5}{2}$", "$\\frac{5}{4}$"],
     "jawaban": "E",
-    "pembahasan": "Dari $1+r+r^2=7/4$, solusi positif $r=1/2$. Maka $a=20(1-1/2)=10$, dan $U_4=10/8$.\n\nJadi, hasilnya adalah $\\frac{5}{4}$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\nS_3 &= \\frac{7}{4} S_1 \\\\\na(1 + r + r^2) &= \\frac{7}{4} a \\\\\n1 + r + r^2 &= \\frac{7}{4} \\\\\nr^2 + r - \\frac{3}{4} &= 0 \\\\\n4r^2 + 4r - 3 &= 0 \\\\\n(2r - 1)(2r + 3) &= 0\n\\end{aligned}\n$$\n\nKarena $0 < r < 1$, maka $r = \\frac{1}{2}$.\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\n\\frac{a}{1 - \\frac{1}{2}} &= 20 \\\\\n2a &= 20 \\\\\na &= 10\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $U_4$**\n\n$$\n\\begin{aligned}\nU_4 &= a r^3 \\\\\n&= 10 \\left(\\frac{1}{2}\\right)^3 \\\\\n&= 10 \\times \\frac{1}{8} \\\\\n&= \\frac{5}{4}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_4$ adalah **$\\frac{5}{4}$** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Dua deret geometri tak hingga memiliki rasio $1/2$ dan $1/3$. Jika jumlah keduanya sama dan suku awal deret pertama 9, berapa selisih suku kedua deret kedua dan deret pertama?",
-    "pilihan": [
-      "$-\\frac{1}{2}$",
-      "$-2$",
-      "$-1$",
-      "$0$",
-      "$2$"
-    ],
+    "pilihan": ["$-\\frac{1}{2}$", "$-2$", "$-1$", "$0$", "$2$"],
     "jawaban": "A",
-    "pembahasan": "Jumlah pertama 18, maka suku awal kedua $18(1-1/3)=12$. Suku kedua masing-masing $9/2$ dan 4.\n\nJadi, hasilnya adalah $-\\frac{1}{2}$."
+    "pembahasan": "**Langkah 1: Hitung jumlah deret pertama**\n\n$$\nS_1 = \\frac{9}{1 - \\frac{1}{2}} = \\frac{9}{\\frac{1}{2}} = 18\n$$\n\n**Langkah 2: Cari suku awal deret kedua**\n\nKarena jumlah keduanya sama, $S_2 = 18$ dengan $r_2 = \\frac{1}{3}$:\n\n$$\n\\begin{aligned}\n\\frac{a_2}{1 - \\frac{1}{3}} &= 18 \\\\\n\\frac{a_2}{\\frac{2}{3}} &= 18 \\\\\na_2 &= 18 \\times \\frac{2}{3} = 12\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku kedua masing-masing deret**\n\n$$\n\\begin{aligned}\nU_2^{(1)} &= 9 \\times \\frac{1}{2} = \\frac{9}{2} \\\\\nU_2^{(2)} &= 12 \\times \\frac{1}{3} = 4\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung selisih**\n\n$$\n\\begin{aligned}\nU_2^{(2)} - U_2^{(1)} &= 4 - \\frac{9}{2} \\\\\n&= \\frac{8}{2} - \\frac{9}{2} \\\\\n&= -\\frac{1}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$-\\frac{1}{2}$** (Jawaban: **A**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan $a_n=2n+1$ dibagi menjadi blok berisi 1 suku, 2 suku, 3 suku, dan seterusnya. Berapa jumlah pada blok ke-10?",
-    "pilihan": [
-      "$898$",
-      "$959$",
-      "$1081$",
-      "$1142$",
-      "$1020$"
-    ],
+    "pilihan": ["$898$", "$959$", "$1081$", "$1142$", "$1020$"],
     "jawaban": "E",
-    "pembahasan": "Sebelum blok ke-10 ada $1+2+\\cdots+9=45$ suku. Blok itu memuat indeks 46–55. Jumlahkan sepuluh suku aritmetika tersebut.\n\nJadi, hasilnya adalah $1020$."
+    "pembahasan": "**Langkah 1: Tentukan indeks awal blok ke-10**\n\nBanyak suku sebelum blok ke-10:\n\n$$\n1 + 2 + \\cdots + 9 = \\frac{9 \\times 10}{2} = 45\n$$\n\nJadi blok ke-10 memuat indeks $46$ sampai $55$ (10 suku).\n\n**Langkah 2: Tentukan suku pertama dan terakhir blok**\n\n$$\n\\begin{aligned}\na_{46} &= 2(46) + 1 = 93 \\\\\na_{55} &= 2(55) + 1 = 111\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan 10 suku aritmetika tersebut**\n\n$$\n\\begin{aligned}\nS &= \\frac{10}{2}(a_{46} + a_{55}) \\\\\n&= 5(93 + 111) \\\\\n&= 5 \\times 204 \\\\\n&= 1020\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah pada blok ke-10 adalah **1020** (Jawaban: **E**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan barisan $a_n=2^n-n^2$. Berapa nilai minimum $a_n$ untuk indeks bulat positif?",
-    "pilihan": [
-      "$-4$",
-      "$-1$",
-      "$-2$",
-      "$0$",
-      "$1$"
-    ],
+    "pilihan": ["$-4$", "$-1$", "$-2$", "$0$", "$1$"],
     "jawaban": "B",
-    "pembahasan": "Untuk indeks 1–5 hasilnya 1,0,-1,0,7. Selisih untuk $n\\ge4$ adalah $2^n-(2n+1)>0$ dan terus positif, sehingga minimum terjadi pada indeks 3.\n\nJadi, hasilnya adalah $-1$."
+    "pembahasan": "**Langkah 1: Hitung beberapa suku awal**\n\n$$\n\\begin{array}{c|ccccc}\nn & 1 & 2 & 3 & 4 & 5 \\\\ \\hline\na_n = 2^n - n^2 & 1 & 0 & -1 & 0 & 7\n\\end{array}\n$$\n\n**Langkah 2: Analisis perilaku untuk $n \\ge 4$**\n\nSelisih $a_{n+1} - a_n = 2^n - (2n+1)$. Untuk $n \\ge 4$, $2^n > 2n+1$, sehingga barisan naik dan terus positif. Jadi nilai minimum terjadi pada $n = 3$.\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **-1** (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah kotak memiliki 5 lapisan. Banyak benda pada setiap lapisan membentuk barisan geometri positif dengan rasio bulat. Jumlah dua lapisan pertama 24, jumlah dua lapisan terakhir 648. Berapa total seluruh benda?",
-    "pilihan": [
-      "$726$",
-      "$638$",
-      "$682$",
-      "$770$",
-      "$814$"
-    ],
+    "pilihan": ["$726$", "$638$", "$682$", "$770$", "$814$"],
     "jawaban": "A",
-    "pembahasan": "Rasio jumlah dua lapisan terakhir terhadap pertama adalah $r^3=27$, sehingga $r=3$. Suku awal $24/4=6$. Jumlahkan lima suku 6,18,54,162,486.\n\nJadi, hasilnya adalah $726$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nMisalkan barisan: $a, ar, ar^2, ar^3, ar^4$.\n\nDua lapisan pertama: $a(1+r) = 24$.\n\nDua lapisan terakhir: $ar^3(1+r) = 648$.\n\nBagi kedua persamaan:\n\n$$\n\\begin{aligned}\nr^3 &= \\frac{648}{24} = 27 \\\\\nr &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku awal ($a$)**\n\n$$\n\\begin{aligned}\na(1 + 3) &= 24 \\\\\n4a &= 24 \\\\\na &= 6\n\\end{aligned}\n$$\n\nBarisan: $6, 18, 54, 162, 486$.\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\nS_5 &= \\frac{6(3^5 - 1)}{3 - 1} \\\\\n&= \\frac{6(243 - 1)}{2} \\\\\n&= 3 \\times 242 \\\\\n&= 726\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total seluruh benda adalah **726** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $S_n$ dari suatu deret aritmetika memenuhi $S_{2n}-2S_n=75$ saat $n=5$. Jika $U_7=25$, berapa $U_2$?",
-    "pilihan": [
-      "$8$",
-      "$10$",
-      "$9$",
-      "$11$",
-      "$12$"
-    ],
+    "pilihan": ["$8$", "$10$", "$9$", "$11$", "$12$"],
     "jawaban": "B",
-    "pembahasan": "Selisih jumlah dua blok $n$ suku adalah $n^2d$. Jadi $25d=75$, $d=3$. Turun lima indeks dari $U_7$ mengurangi 15.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Gunakan identitas $S_{2n} - 2S_n = n^2 d$**\n\nUntuk $n = 5$:\n\n$$\n\\begin{aligned}\n25d &= 75 \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $U_2$ dari $U_7$**\n\n$$\n\\begin{aligned}\nU_7 &= U_2 + 5d \\\\\n25 &= U_2 + 5(3) \\\\\n25 &= U_2 + 15 \\\\\nU_2 &= 10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_2$ adalah **10** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Pada barisan $a_n=2n+3$, tentukan $m$ bulat positif sehingga jumlah selisih $a_{2k}-a_k$ untuk $k=1$ sampai $m$ adalah 4 kali jumlah $m$ bilangan ganjil pertama dikurangi 70.",
-    "pilihan": [
-      "$3$",
-      "$4$",
-      "$6$",
-      "$5$",
-      "$7$"
-    ],
+    "pilihan": ["$3$", "$4$", "$6$", "$5$", "$7$"],
     "jawaban": "D",
-    "pembahasan": "Selisih $a_{2k}-a_k=2k$, sehingga jumlahnya $m(m+1)$. Jumlah $m$ ganjil pertama $m^2$. Maka $m(m+1)=4m^2-70$, yaitu $3m^2-m-70=(m-5)(3m+14)=0$. Akar positif adalah 5.\n\nJadi, hasilnya adalah $5$."
+    "pembahasan": "**Langkah 1: Sederhanakan $a_{2k} - a_k$**\n\n$$\n\\begin{aligned}\na_{2k} - a_k &= (2(2k) + 3) - (2k + 3) \\\\\n&= 4k + 3 - 2k - 3 \\\\\n&= 2k\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan dari $k=1$ sampai $m$**\n\n$$\n\\sum_{k=1}^{m} 2k = 2 \\cdot \\frac{m(m+1)}{2} = m(m+1)\n$$\n\n**Langkah 3: Tulis persamaan**\n\nJumlah $m$ bilangan ganjil pertama $= m^2$. Maka:\n\n$$\n\\begin{aligned}\nm(m+1) &= 4m^2 - 70 \\\\\nm^2 + m &= 4m^2 - 70 \\\\\n3m^2 - m - 70 &= 0 \\\\\n(m - 5)(3m + 14) &= 0\n\\end{aligned}\n$$\n\nAkar positif: $m = 5$.\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **5** (Jawaban: **D**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_n=3^{n-1}$, tentukan jumlah $a_1-a_2+a_3-\\cdots-a_{10}$ dibagi 2.",
-    "pilihan": [
-      "$-8267$",
-      "$-7824$",
-      "$-7381$",
-      "$-6938$",
-      "$-6495$"
-    ],
+    "pilihan": ["$-8267$", "$-7824$", "$-7381$", "$-6938$", "$-6495$"],
     "jawaban": "C",
-    "pembahasan": "Tanda berselang membuat deret berasio -3. Jumlah 10 suku adalah $(1-(-3)^{10})/4$, lalu bagi 2.\n\nJadi, hasilnya adalah $-7381$."
+    "pembahasan": "**Langkah 1: Kenali deret geometri berselang**\n\nDeret: $1 - 3 + 9 - 27 + \\cdots - 3^9$ dengan suku awal $1$ dan rasio $-3$.\n\n**Langkah 2: Hitung jumlah 10 suku**\n\n$$\n\\begin{aligned}\nS_{10} &= \\frac{1(1 - (-3)^{10})}{1 - (-3)} \\\\\n&= \\frac{1 - 59049}{4} \\\\\n&= \\frac{-59048}{4} \\\\\n&= -14762\n\\end{aligned}\n$$\n\n**Langkah 3: Bagi 2**\n\n$$\n\\frac{-14762}{2} = -7381\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **-7381** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika positif naik memiliki $U_1+U_4=26$ dan $U_4+U_7=50$. Berapa jumlah tujuh suku pertama setelah setiap suku dinaikkan 10%?",
-    "pilihan": [
-      "$\\frac{1199}{10}$",
-      "$\\frac{1331}{10}$",
-      "$\\frac{1463}{10}$",
-      "$\\frac{319}{2}$",
-      "$\\frac{1727}{10}$"
-    ],
+    "pilihan": ["$\\frac{1199}{10}$", "$\\frac{1331}{10}$", "$\\frac{1463}{10}$", "$\\frac{319}{2}$", "$\\frac{1727}{10}$"],
     "jawaban": "C",
-    "pembahasan": "Selisih kedua persamaan $U_7-U_1=24$, jadi $d=4$. Dari $2a+3d=26$ diperoleh $a=7$, dan $U_4=19$. Jumlah asli $7(19)$; kalikan 1,1.\n\nJadi, hasilnya adalah $\\frac{1463}{10}$."
+    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\nKurangi kedua persamaan:\n\n$$\n\\begin{aligned}\n(U_4 + U_7) - (U_1 + U_4) &= 50 - 26 \\\\\nU_7 - U_1 &= 24 \\\\\n6d &= 24 \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\nDari $U_1 + U_4 = 26$:\n\n$$\n\\begin{aligned}\na + (a + 3d) &= 26 \\\\\n2a + 12 &= 26 \\\\\n2a &= 14 \\\\\na &= 7\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_7$ asli**\n\nSuku tengah $U_4 = 7 + 3(4) = 19$.\n\n$$\nS_7 = 7 \\times 19 = 133\n$$\n\n**Langkah 4: Naikkan setiap suku 10%**\n\n$$\n\\begin{aligned}\nS_7' &= 1{,}1 \\times 133 \\\\\n&= \\frac{11}{10} \\times 133 \\\\\n&= \\frac{1463}{10}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$\\frac{1463}{10}$** (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_n=1+2+\\cdots+n$, tentukan jumlah $\\sum_{k=3}^{50}(a_k-2a_{k-1}+a_{k-2})$.",
-    "pilihan": [
-      "$42$",
-      "$45$",
-      "$51$",
-      "$48$",
-      "$54$"
-    ],
+    "pilihan": ["$42$", "$45$", "$51$", "$48$", "$54$"],
     "jawaban": "D",
-    "pembahasan": "Selisih pertama $a_k-a_{k-1}=k$. Selisih kedua adalah $k-(k-1)=1$. Dari indeks 3 sampai 50 terdapat 48 suku bernilai 1.\n\nJadi, hasilnya adalah $48$."
+    "pembahasan": "**Langkah 1: Cari selisih pertama**\n\n$a_n = \\frac{n(n+1)}{2}$, sehingga:\n\n$$\na_k - a_{k-1} = k\n$$\n\n**Langkah 2: Cari selisih kedua**\n\n$$\n\\begin{aligned}\na_k - 2a_{k-1} + a_{k-2} &= (a_k - a_{k-1}) - (a_{k-1} - a_{k-2}) \\\\\n&= k - (k-1) \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung banyak suku**\n\nDari $k = 3$ sampai $50$: $50 - 3 + 1 = 48$ suku, masing-masing bernilai 1.\n\nJumlah $= 48 \\times 1 = 48$.\n\n**Kesimpulan:** Jadi, hasilnya adalah **48** (Jawaban: **D**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan geometri positif memiliki $U_1=4$, $U_4=32$. Jika semua suku dikurangi 4, berapa jumlah 8 suku awal barisan hasil perubahan?",
-    "pilihan": [
-      "$988$",
-      "$870$",
-      "$929$",
-      "$1047$",
-      "$1106$"
-    ],
+    "pilihan": ["$988$", "$870$", "$929$", "$1047$", "$1106$"],
     "jawaban": "A",
-    "pembahasan": "Dari $r^3=8$ diperoleh $r=2$. Jumlah asli $4(2^8-1)$, lalu kurangi $8(4)$.\n\nJadi, hasilnya adalah $988$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\nU_4 &= a r^3 \\\\\n32 &= 4r^3 \\\\\nr^3 &= 8 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah 8 suku asli**\n\n$$\n\\begin{aligned}\nS_8 &= \\frac{4(2^8 - 1)}{2 - 1} \\\\\n&= 4(256 - 1) \\\\\n&= 4 \\times 255 \\\\\n&= 1020\n\\end{aligned}\n$$\n\n**Langkah 3: Kurangi 4 untuk setiap suku (8 suku)**\n\n$$\n\\begin{aligned}\nS_8' &= S_8 - 8(4) \\\\\n&= 1020 - 32 \\\\\n&= 988\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **988** (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah barisan aritmetika berjumlah $S_{n}=4n^2-10n$. Berapa nilai $n$ bulat positif terkecil sehingga rata-rata $n$ suku awal melebihi 100?",
-    "pilihan": [
-      "$26$",
-      "$27$",
-      "$28$",
-      "$29$",
-      "$30$"
-    ],
+    "pilihan": ["$26$", "$27$", "$28$", "$29$", "$30$"],
     "jawaban": "C",
-    "pembahasan": "Rata-rata $S_n/n=4n-10$. Syarat $4n>110$ berarti $n>27,5$, jadi 28.\n\nJadi, hasilnya adalah $28$."
+    "pembahasan": "**Langkah 1: Tulis rata-rata**\n\n$$\n\\bar{S}_n = \\frac{S_n}{n} = \\frac{4n^2 - 10n}{n} = 4n - 10\n$$\n\n**Langkah 2: Terapkan syarat**\n\n$$\n\\begin{aligned}\n4n - 10 &> 100 \\\\\n4n &> 110 \\\\\nn &> 27{,}5\n\\end{aligned}\n$$\n\nNilai bulat positif terkecil: $n = 28$.\n\n**Kesimpulan:** Jadi, nilai $n$ adalah **28** (Jawaban: **C**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_n$ memiliki bentuk $a_n=an+b$, dengan $a,b$ konstanta. Jika $a_1+a_2+a_3=24$ dan $a_1+2a_2+3a_3=52$, berapa $a_8$?",
-    "pilihan": [
-      "$18$",
-      "$19$",
-      "$21$",
-      "$22$",
-      "$20$"
-    ],
+    "pilihan": ["$18$", "$19$", "$21$", "$22$", "$20$"],
     "jawaban": "E",
-    "pembahasan": "Persamaan pertama $6a+3b=24$ sehingga $2a+b=8$. Persamaan kedua $14a+6b=52$. Kurangi dua kali persamaan pertama: $2a=4$, jadi $a=2,b=4$. Nilai $a_8=20$.\n\nJadi, hasilnya adalah $20$."
+    "pembahasan": "**Langkah 1: Nyatakan suku-suku awal**\n\n$$\n\\begin{aligned}\na_1 &= a + b \\\\\na_2 &= 2a + b \\\\\na_3 &= 3a + b\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan persamaan pertama**\n\n$$\n\\begin{aligned}\n(a+b) + (2a+b) + (3a+b) &= 24 \\\\\n6a + 3b &= 24 \\\\\n2a + b &= 8 \\quad \\cdots (1)\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan persamaan kedua**\n\n$$\n\\begin{aligned}\n(a+b) + 2(2a+b) + 3(3a+b) &= 52 \\\\\n(a+b) + (4a+2b) + (9a+3b) &= 52 \\\\\n14a + 6b &= 52 \\\\\n7a + 3b &= 26 \\quad \\cdots (2)\n\\end{aligned}\n$$\n\n**Langkah 4: Eliminasi**\n\nKalikan (1) dengan 3: $6a + 3b = 24$. Kurangi dari (2):\n\n$$\n\\begin{aligned}\n(7a + 3b) - (6a + 3b) &= 26 - 24 \\\\\na &= 2\n\\end{aligned}\n$$\n\nDari (1): $2(2) + b = 8 \\Rightarrow b = 4$.\n\n**Langkah 5: Hitung $a_8$**\n\n$$\n\\begin{aligned}\na_8 &= 2(8) + 4 \\\\\n&= 16 + 4 \\\\\n&= 20\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_8$ adalah **20** (Jawaban: **E**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri konvergen positif memiliki suku kedua 4 dan ekor dari suku ketiga berjumlah 2. Berapa $S_\\infty$?",
-    "pilihan": [
-      "$16$",
-      "$18$",
-      "$17$",
-      "$19$",
-      "$20$"
-    ],
+    "pilihan": ["$16$", "$18$", "$17$", "$19$", "$20$"],
     "jawaban": "B",
-    "pembahasan": "Ekor mulai ketiga $4r/(1-r)=2$, sehingga $r=1/3$. Suku pertama 12, total $12+4+2=18$.\n\nJadi, hasilnya adalah $18$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nSuku kedua $= ar = 4$. Ekor mulai suku ketiga $= U_3 + U_4 + \\cdots = \\frac{ar^2}{1-r} = 2$.\n\nBagi kedua persamaan:\n\n$$\n\\begin{aligned}\n\\frac{\\frac{ar^2}{1-r}}{ar} &= \\frac{2}{4} \\\\\n\\frac{r}{1-r} &= \\frac{1}{2} \\\\\n2r &= 1 - r \\\\\n3r &= 1 \\\\\nr &= \\frac{1}{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nar &= 4 \\\\\na \\cdot \\frac{1}{3} &= 4 \\\\\na &= 12\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n&= \\frac{12}{1 - \\frac{1}{3}} \\\\\n&= \\frac{12}{\\frac{2}{3}} \\\\\n&= 18\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $S_\\infty$ adalah **18** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_n$ adalah aritmetika dengan $a_1=3$ dan $d=2$. Tentukan jumlah seluruh suku barisan yang kurang dari 100 dan merupakan kuadrat sempurna.",
-    "pilihan": [
-      "$144$",
-      "$164$",
-      "$154$",
-      "$174$",
-      "$184$"
-    ],
+    "pilihan": ["$144$", "$164$", "$154$", "$174$", "$184$"],
     "jawaban": "B",
-    "pembahasan": "Suku barisan adalah ganjil mulai 3. Kuadrat ganjil yang memenuhi adalah 9,25,49,81. Jumlahkan.\n\nJadi, hasilnya adalah $164$."
+    "pembahasan": "**Langkah 1: Tentukan bentuk suku**\n\nBarisan: $3, 5, 7, 9, \\dots$ (bilangan ganjil mulai 3): $a_n = 2n + 1$.\n\n**Langkah 2: Cari kuadrat sempurna ganjil < 100**\n\nKuadrat ganjil: $1^2=1$ (tidak termasuk, karena barisan mulai 3), $3^2=9$, $5^2=25$, $7^2=49$, $9^2=81$.\n\nSemua ada di barisan karena bilangan ganjil ≥ 3.\n\n**Langkah 3: Jumlahkan**\n\n$$\n9 + 25 + 49 + 81 = 164\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **164** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Suatu proses mencatat nilai awal 160. Pada langkah ganjil, nilai dibagi dua lalu ditambah 10. Pada langkah genap, nilai dikali dua lalu dikurangi 30. Berapa nilai setelah 8 langkah?",
-    "pilihan": [
-      "$106$",
-      "$113$",
-      "$127$",
-      "$120$",
-      "$134$"
-    ],
+    "pilihan": ["$106$", "$113$", "$127$", "$120$", "$134$"],
     "jawaban": "D",
-    "pembahasan": "Satu pasangan langkah mengubah $x$ menjadi $2(x/2+10)-30=x-10$. Delapan langkah berarti empat pasangan, sehingga nilai akhir $160-4(10)$.\n\nJadi, hasilnya adalah $120$."
+    "pembahasan": "**Langkah 1: Analisis satu pasangan langkah**\n\nLangkah ganjil: $x \\mapsto \\frac{x}{2} + 10$.\n\nLangkah genap: $y \\mapsto 2y - 30$.\n\nGabungan satu pasangan:\n\n$$\n\\begin{aligned}\nx &\\mapsto 2\\left(\\frac{x}{2} + 10\\right) - 30 \\\\\n&= x + 20 - 30 \\\\\n&= x - 10\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan empat pasangan (8 langkah)**\n\n$$\n\\begin{aligned}\nx_8 &= 160 - 4(10) \\\\\n&= 160 - 40 \\\\\n&= 120\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai setelah 8 langkah adalah **120** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Misalkan $a_n$ geometri positif dengan $a_2=6$, $a_4=24$. Tentukan nilai $\\sum_{k=1}^{4} (a_{k+1}-a_k)^2$.",
-    "pilihan": [
-      "$673$",
-      "$719$",
-      "$811$",
-      "$857$",
-      "$765$"
-    ],
+    "pilihan": ["$673$", "$719$", "$811$", "$857$", "$765$"],
     "jawaban": "E",
-    "pembahasan": "Rasio 2 dan suku awal 3. Karena $a_{k+1}-a_k=a_k$, kuadrat selisih untuk $k=1$ hingga 4 adalah $3^2,6^2,12^2,24^2$.\n\nJadi, hasilnya adalah $765$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{a_4}{a_2} &= r^2 \\\\\nr^2 &= \\frac{24}{6} = 4 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a_1$)**\n\n$$\n\\begin{aligned}\na_2 &= a_1 r \\\\\n6 &= a_1(2) \\\\\na_1 &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung selisih berurutan**\n\nKarena $a_{k+1} - a_k = a_k(r - 1) = a_k(1) = a_k$, maka kuadrat selisih untuk $k=1$ sampai $4$ adalah $a_1^2, a_2^2, a_3^2, a_4^2$:\n\n$$\n\\begin{aligned}\na_1 &= 3 \\\\\na_2 &= 6 \\\\\na_3 &= 12 \\\\\na_4 &= 24\n\\end{aligned}\n$$\n\n**Langkah 4: Jumlahkan kuadrat**\n\n$$\n\\begin{aligned}\n3^2 + 6^2 + 12^2 + 24^2 &= 9 + 36 + 144 + 576 \\\\\n&= 765\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **765** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika dengan beda 4 memiliki 16 suku. Jika rata-rata 8 suku terbesar adalah 52, berapa rata-rata 6 suku terkecil?",
-    "pilihan": [
-      "$16$",
-      "$14$",
-      "$15$",
-      "$17$",
-      "$18$"
-    ],
+    "pilihan": ["$16$", "$14$", "$15$", "$17$", "$18$"],
     "jawaban": "A",
-    "pembahasan": "Delapan suku terbesar berindeks 9–16 (ambil urutan naik) dan berpusat pada indeks 12,5. Enam suku terkecil berpusat pada 3,5. Selisih sembilan indeks memberi penurunan rata-rata 36, jadi 16.\n\nJadi, hasilnya adalah $16$."
+    "pembahasan": "**Langkah 1: Tentukan posisi rata-rata 8 suku terbesar**\n\n8 suku terbesar adalah indeks 9 sampai 16, berpusat di indeks $12{,}5$ dengan nilai rata-rata 52.\n\n**Langkah 2: Tentukan posisi rata-rata 6 suku terkecil**\n\n6 suku terkecil adalah indeks 1 sampai 6, berpusat di indeks $3{,}5$.\n\n**Langkah 3: Hitung penurunan rata-rata**\n\nSelisih indeks: $12{,}5 - 3{,}5 = 9$. Dengan beda $d = 4$, penurunan nilai:\n\n$$\n9 \\times 4 = 36\n$$\n\n**Langkah 4: Hitung rata-rata 6 suku terkecil**\n\n$$\n\\text{Rata-rata} = 52 - 36 = 16\n$$\n\n**Kesimpulan:** Jadi, rata-ratanya adalah **16** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah deret disusun dari bilangan $1,2,2,3,3,3,4,4,4,4,\\ldots$, dengan bilangan $k$ muncul tepat $k$ kali. Berapa jumlah 30 suku awal?",
-    "pilihan": [
-      "$138$",
-      "$147$",
-      "$156$",
-      "$165$",
-      "$174$"
-    ],
+    "pilihan": ["$138$", "$147$", "$156$", "$165$", "$174$"],
     "jawaban": "C",
-    "pembahasan": "Tujuh blok awal memuat $1+2+\\cdots+7=28$ suku. Jumlahnya $1^2+2^2+\\cdots+7^2$. Tambahkan dua suku dari blok kedelapan, masing-masing 8.\n\nJadi, hasilnya adalah $156$."
+    "pembahasan": "**Langkah 1: Hitung banyak suku sampai blok ke-7**\n\nBlok ke-$k$ memuat $k$ suku bernilai $k$.\n\n$$\n1 + 2 + 3 + 4 + 5 + 6 + 7 = \\frac{7 \\times 8}{2} = 28\n$$\n\nJadi 28 suku pertama terdiri dari blok 1 sampai 7.\n\n**Langkah 2: Hitung jumlah 28 suku pertama**\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{7} k \\cdot k &= \\sum_{k=1}^{7} k^2 \\\\\n&= \\frac{7 \\times 8 \\times 15}{6} \\\\\n&= 140\n\\end{aligned}\n$$\n\n**Langkah 3: Tambahkan 2 suku berikutnya (dari blok ke-8)**\n\nDua suku berikutnya bernilai 8 masing-masing:\n\n$$\n140 + 8 + 8 = 156\n$$\n\n**Kesimpulan:** Jadi, jumlah 30 suku awal adalah **156** (Jawaban: **C**)."
   }
 ]
