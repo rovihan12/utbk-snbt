@@ -5,7 +5,7 @@
     "pertanyaan": "Sebuah barisan aritmetika memiliki suku ke-5 ($U_5$) adalah 22 dan suku ke-9 ($U_9$) adalah 42. Tentukan suku ke-15 ($U_{15}$) dari barisan tersebut.",
     "pilihan": ["62", "72", "67", "77", "82"],
     "jawaban": "B",
-    "pembahasan": "$U_9 - U_5 = 4d = 20 \\Rightarrow d = 5$\n$U_5 = a + 4d = 22 \\Rightarrow a = 2$\n$U_{15} = a + 14d = 2 + 70 = 72$"
+    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nU_9 - U_5 &= 4d \\\\\n42 - 22 &= 4d \\\\\n20 &= 4d \\\\\nd &= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_5 &= a + 4d \\\\\n22 &= a + 4(5) \\\\\na &= 22 - 20 \\\\\na &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku ke-15**\n\n$$\n\\begin{aligned}\nU_{15} &= a + 14d \\\\\n&= 2 + 14(5) \\\\\n&= 2 + 70 \\\\\n&= 72\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-15 adalah **72** (Jawaban: **B**)."
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "pertanyaan": "Jumlah 10 suku pertama deret aritmetika ($S_{10}$) adalah 190. Jika suku pertama ($a$) adalah 1, tentukan beda ($d$) deret tersebut.",
     "pilihan": ["2", "3", "4", "5", "6"],
     "jawaban": "C",
-    "pembahasan": "$S_{10} = \\frac{10}{2}(2a + 9d) = 190$\n$5(2 + 9d) = 190$\n$2 + 9d = 38 \\Rightarrow 9d = 36 \\Rightarrow d = 4$"
+    "pembahasan": "**Langkah 1: Substitusikan ke rumus jumlah $n$ suku pertama**\n\n$$\n\\begin{aligned}\nS_n &= \\frac{n}{2}\\bigl(2a + (n-1)d\\bigr) \\\\\nS_{10} &= \\frac{10}{2}\\bigl(2(1) + 9d\\bigr) \\\\\n190 &= 5(2 + 9d)\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $d$**\n\n$$\n\\begin{aligned}\n2 + 9d &= \\frac{190}{5} \\\\\n2 + 9d &= 38 \\\\\n9d &= 36 \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda deret tersebut adalah **4** (Jawaban: **C**)."
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "pertanyaan": "Dalam sebuah barisan geometri, suku ke-3 ($U_3$) adalah 20 dan suku ke-5 ($U_5$) adalah 80. Suku pertama ($a$) barisan tersebut adalah...",
     "pilihan": ["2.5", "5", "10", "15", "20"],
     "jawaban": "B",
-    "pembahasan": "$\\frac{U_5}{U_3} = r^2 = \\frac{80}{20} = 4 \\Rightarrow r = 2$\n$U_3 = ar^2 = 20 \\Rightarrow a \\times 4 = 20 \\Rightarrow a = 5$"
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{U_5}{U_3} &= \\frac{ar^4}{ar^2} = r^2 \\\\\nr^2 &= \\frac{80}{20} = 4 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_3 &= ar^2 = 20 \\\\\na(2)^2 &= 20 \\\\\n4a &= 20 \\\\\na &= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertama barisan tersebut adalah **5** (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "pertanyaan": "Jumlah tak hingga dari deret geometri $18 - 6 + 2 - \\frac{2}{3} + \\ldots$ adalah...",
     "pilihan": ["10.5", "12", "13.5", "15", "16.5"],
     "jawaban": "C",
-    "pembahasan": "$a = 18$, $r = -\\frac{6}{18} = -\\frac{1}{3}$\n$S_\\infty = \\frac{a}{1-r} = \\frac{18}{1-(-\\frac{1}{3})}$\n$S_\\infty = \\frac{18}{\\frac{4}{3}} = 18 \\times \\frac{3}{4} = 13.5$"
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na &= 18 \\\\\nr &= \\frac{-6}{18} = -\\frac{1}{3}\n\\end{aligned}\n$$\n\nKarena $|r| < 1$, deret konvergen.\n\n**Langkah 2: Substitusikan ke rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n&= \\frac{18}{1 - \\left(-\\frac{1}{3}\\right)} \\\\\n&= \\frac{18}{1 + \\frac{1}{3}} \\\\\n&= \\frac{18}{\\frac{4}{3}} \\\\\n&= 18 \\times \\frac{3}{4} \\\\\n&= 13{,}5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah tak hingganya adalah **13,5** (Jawaban: **C**)."
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "pertanyaan": "Sebuah barisan aritmetika memiliki suku ke-3 ($U_3$) adalah 11 dan suku ke-7 ($U_7$) adalah 23. Jumlah 10 suku pertama ($S_{10}$) dari barisan tersebut adalah...",
     "pilihan": ["140", "150", "160", "170", "185"],
     "jawaban": "E",
-    "pembahasan": "$U_7 - U_3 = 4d = 12 \\Rightarrow d = 3$\n$U_3 = a + 2d = 11 \\Rightarrow a = 5$\n$S_{10} = \\frac{10}{2}(2a + 9d) = 5(10 + 27) = 185$"
+    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nU_7 - U_3 &= 4d \\\\\n23 - 11 &= 4d \\\\\n12 &= 4d \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_3 &= a + 2d \\\\\n11 &= a + 2(3) \\\\\na &= 11 - 6 \\\\\na &= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_{10}$**\n\n$$\n\\begin{aligned}\nS_{10} &= \\frac{10}{2}\\bigl(2a + 9d\\bigr) \\\\\n&= 5\\bigl(2(5) + 9(3)\\bigr) \\\\\n&= 5(10 + 27) \\\\\n&= 5 \\times 37 \\\\\n&= 185\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah 10 suku pertama adalah **185** (Jawaban: **E**)."
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "pertanyaan": "Jika $2k-1$, $k+2$, $k-1$ adalah tiga suku berurutan dari sebuah barisan aritmetika, maka nilai $k$ adalah...",
     "pilihan": ["6", "-1", "0", "1", "3"],
     "jawaban": "A",
-    "pembahasan": "$2(k+2) = (2k-1) + (k-1)$\n$2k + 4 = 3k - 2$\n$4 + 2 = 3k - 2k \\Rightarrow k = 6$"
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\nTiga suku berurutan $a, b, c$ aritmetika jika $2b = a + c$.\n\nDengan $a = 2k-1$, $b = k+2$, $c = k-1$:\n\n$$\n\\begin{aligned}\n2(k+2) &= (2k-1) + (k-1) \\\\\n2k + 4 &= 3k - 2\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $k$**\n\n$$\n\\begin{aligned}\n4 + 2 &= 3k - 2k \\\\\n6 &= k \\\\\nk &= 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $k$ adalah **6** (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -53,7 +53,7 @@
     "pertanyaan": "Sebuah bola dijatuhkan dari ketinggian 20 meter ($H$) dan memantul kembali dengan ketinggian $\\frac{3}{5}$ ($r$) dari ketinggian sebelumnya. Panjang lintasan bola sampai berhenti adalah...",
     "pilihan": ["60", "70", "80", "90", "100"],
     "jawaban": "C",
-    "pembahasan": "$L = H \\times \\frac{1+r}{1-r}$\n$L = 20 \\times \\frac{1+\\frac{3}{5}}{1-\\frac{3}{5}}$\n$L = 20 \\times \\frac{\\frac{8}{5}}{\\frac{2}{5}} = 20 \\times 4 = 80$ meter"
+    "pembahasan": "**Langkah 1: Identifikasi ketinggian awal dan rasio**\n\n$$\n\\begin{aligned}\nH &= 20 \\text{ m} \\\\\nr &= \\frac{3}{5}\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus panjang lintasan bola memantul**\n\n$$\nL = H \\times \\frac{1+r}{1-r}\n$$\n\n**Langkah 3: Substitusikan nilai**\n\n$$\n\\begin{aligned}\nL &= 20 \\times \\frac{1 + \\frac{3}{5}}{1 - \\frac{3}{5}} \\\\\n&= 20 \\times \\frac{\\frac{8}{5}}{\\frac{2}{5}} \\\\\n&= 20 \\times 4 \\\\\n&= 80\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang lintasan bola sampai berhenti adalah **80 meter** (Jawaban: **C**)."
   },
   {
     "id": 8,
@@ -61,7 +61,7 @@
     "pertanyaan": "Jumlah $n$ suku pertama dari suatu deret dinyatakan dengan $S_n = n^2 + 2n$. Suku ke-5 ($U_5$) dari deret tersebut adalah...",
     "pilihan": ["9", "11", "13", "15", "17"],
     "jawaban": "B",
-    "pembahasan": "$S_5 = 5^2 + 2(5) = 35$\n$S_4 = 4^2 + 2(4) = 24$\n$U_5 = S_5 - S_4 = 35 - 24 = 11$"
+    "pembahasan": "**Langkah 1: Gunakan relasi $U_n = S_n - S_{n-1}$**\n\nHitung $S_5$ dan $S_4$:\n\n$$\n\\begin{aligned}\nS_5 &= 5^2 + 2(5) = 25 + 10 = 35 \\\\\nS_4 &= 4^2 + 2(4) = 16 + 8 = 24\n\\end{aligned}\n$$\n\n**Langkah 2: Kurangkan untuk memperoleh $U_5$**\n\n$$\n\\begin{aligned}\nU_5 &= S_5 - S_4 \\\\\n&= 35 - 24 \\\\\n&= 11\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-5 adalah **11** (Jawaban: **B**)."
   },
   {
     "id": 9,
@@ -69,7 +69,7 @@
     "pertanyaan": "Suku ke-$n$ ($U_n$) dari barisan $2, 5, 10, 17, 26, \\ldots$ adalah...",
     "pilihan": ["$n^2$", "$n^2+1$", "$n^2+2n-1$", "$n^2-1$", "$n^2+3n-2$"],
     "jawaban": "B",
-    "pembahasan": "$U_1 = 1^2+1 = 2$\n$U_2 = 2^2+1 = 5$\n$U_3 = 3^2+1 = 10$\n$U_4 = 4^2+1 = 17$\n$U_n = n^2+1$"
+    "pembahasan": "**Langkah 1: Periksa pola terhadap $n^2$**\n\nBandingkan setiap suku dengan $n^2$:\n\n$$\n\\begin{aligned}\nU_1 &= 2 = 1^2 + 1 \\\\\nU_2 &= 5 = 2^2 + 1 \\\\\nU_3 &= 10 = 3^2 + 1 \\\\\nU_4 &= 17 = 4^2 + 1 \\\\\nU_5 &= 26 = 5^2 + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Simpulkan rumus suku ke-$n$**\n\nSetiap suku sama dengan kuadrat indeksnya ditambah 1:\n\n$$\nU_n = n^2 + 1\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$n^2 + 1$** (Jawaban: **B**)."
   },
   {
     "id": 10,
@@ -77,7 +77,7 @@
     "pertanyaan": "Seorang petani menanam pohon mangga dalam barisan. Barisan pertama 10 pohon, barisan kedua 15 pohon, barisan ketiga 20 pohon, dan seterusnya. Jika ada 12 barisan, total pohon mangga yang ditanam adalah...",
     "pilihan": ["420", "435", "450", "465", "480"],
     "jawaban": "C",
-    "pembahasan": "$a=10$, $d=5$, $n=12$\n$S_{12} = \\frac{12}{2}(2a + 11d)$\n$S_{12} = 6(20 + 55) = 6 \\times 75 = 450$"
+    "pembahasan": "**Langkah 1: Identifikasi barisan aritmetika**\n\n$$\n\\begin{aligned}\na &= 10 \\\\\nd &= 15 - 10 = 5 \\\\\nn &= 12\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus jumlah $n$ suku pertama**\n\n$$\n\\begin{aligned}\nS_{12} &= \\frac{12}{2}\\bigl(2a + 11d\\bigr) \\\\\n&= 6\\bigl(2(10) + 11(5)\\bigr) \\\\\n&= 6(20 + 55) \\\\\n&= 6 \\times 75 \\\\\n&= 450\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total pohon mangga yang ditanam adalah **450** (Jawaban: **C**)."
   },
   {
     "id": 11,
@@ -85,7 +85,7 @@
     "pertanyaan": "Jika $a, b, c$ adalah barisan geometri, dan $a+b+c = 14$ serta $abc = 64$, maka rasio ($r$) barisan tersebut adalah...",
     "pilihan": ["2 atau 1/2", "3 atau 1/3", "4 atau 1/4", "5 atau 1/5", "Tidak ada jawaban yang benar"],
     "jawaban": "A",
-    "pembahasan": "$abc = b^3 = 64 \\Rightarrow b = 4$\n$\\frac{4}{r} + 4 + 4r = 14$\n$4r^2 - 10r + 4 = 0$\n$(2r-1)(r-2)=0 \\Rightarrow r = \\frac{1}{2}$ atau $r = 2$"
+    "pembahasan": "**Langkah 1: Gunakan sifat barisan geometri**\n\nUntuk barisan geometri $a, b, c$, berlaku $b^2 = ac$. Dari $abc = 64$:\n\n$$\n\\begin{aligned}\nabc &= b \\cdot (ac) \\\\\n&= b \\cdot b^2 \\\\\n&= b^3 \\\\\nb^3 &= 64 \\\\\nb &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Nyatakan $a$ dan $c$ dalam $r$**\n\nDengan $b = 4$, misalkan $a = \\frac{4}{r}$ dan $c = 4r$.\n\n**Langkah 3: Gunakan $a + b + c = 14$**\n\n$$\n\\begin{aligned}\n\\frac{4}{r} + 4 + 4r &= 14 \\\\\n\\frac{4}{r} + 4r &= 10 \\\\\n4 + 4r^2 &= 10r \\\\\n4r^2 - 10r + 4 &= 0 \\\\\n2r^2 - 5r + 2 &= 0 \\\\\n(2r-1)(r-2) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $r = \\frac{1}{2}$ atau $r = 2$.\n\n**Kesimpulan:** Jadi, rasio barisan tersebut adalah **2 atau $\\frac{1}{2}$** (Jawaban: **A**)."
   },
   {
     "id": 12,
@@ -93,7 +93,7 @@
     "pertanyaan": "Suku ke-$n$ dari barisan yang diberikan oleh $U_1=5$ dan $U_{n+1} = U_n + 4$ adalah...",
     "pilihan": ["$4n+1$", "$4n-1$", "$4n+5$", "$5n+4$", "$n+4$"],
     "jawaban": "A",
-    "pembahasan": "$a=5$, $d=4$\n$U_n = a + (n-1)d = 5 + (n-1)4$\n$U_n = 5 + 4n - 4 = 4n+1$"
+    "pembahasan": "**Langkah 1: Identifikasi barisan aritmetika**\n\nRelasi $U_{n+1} = U_n + 4$ menunjukkan beda tetap $d = 4$, dengan $a = U_1 = 5$.\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$**\n\n$$\n\\begin{aligned}\nU_n &= a + (n-1)d \\\\\n&= 5 + (n-1)4 \\\\\n&= 5 + 4n - 4 \\\\\n&= 4n + 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$4n + 1$** (Jawaban: **A**)."
   },
   {
     "id": 13,
@@ -101,7 +101,7 @@
     "pertanyaan": "Jika $S_n = 3n^2 - n$ adalah jumlah $n$ suku pertama dari suatu deret, maka suku pertama ($U_1$) deret tersebut adalah...",
     "pilihan": ["1", "2", "3", "4", "5"],
     "jawaban": "B",
-    "pembahasan": "$U_1 = S_1 = 3(1)^2 - 1 = 3 - 1 = 2$"
+    "pembahasan": "**Langkah 1: Gunakan sifat $U_1 = S_1$**\n\nSuku pertama sama dengan jumlah satu suku pertama:\n\n$$\n\\begin{aligned}\nU_1 &= S_1 \\\\\n&= 3(1)^2 - 1 \\\\\n&= 3 - 1 \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertama deret tersebut adalah **2** (Jawaban: **B**)."
   },
   {
     "id": 14,
@@ -109,7 +109,7 @@
     "pertanyaan": "Suku ke-10 ($U_{10}$) dari barisan geometri $1, -2, 4, -8, \\ldots$ adalah...",
     "pilihan": ["-512", "512", "-256", "256", "1024"],
     "jawaban": "A",
-    "pembahasan": "$a=1$, $r=-2$\n$U_{10} = a \\cdot r^{9} = 1 \\cdot (-2)^9 = -512$"
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na &= 1 \\\\\nr &= \\frac{-2}{1} = -2\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$ geometri**\n\n$$\n\\begin{aligned}\nU_n &= a \\cdot r^{n-1} \\\\\nU_{10} &= 1 \\cdot (-2)^{9} \\\\\n&= -512\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-10 adalah **-512** (Jawaban: **A**)."
   },
   {
     "id": 15,
@@ -117,7 +117,7 @@
     "pertanyaan": "Jumlah tak hingga suatu deret geometri ($S_{\\infty}$) adalah 36. Jika suku pertamanya ($a$) 24, maka rasionya ($r$) adalah...",
     "pilihan": ["$\\frac{1}{2}$", "$\\frac{1}{3}$", "$\\frac{1}{4}$", "$\\frac{1}{6}$", "$\\frac{2}{3}$"],
     "jawaban": "B",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r} = 36$\n$\\frac{24}{1-r} = 36 \\Rightarrow 1-r = \\frac{2}{3}$\n$r = 1 - \\frac{2}{3} = \\frac{1}{3}$"
+    "pembahasan": "**Langkah 1: Gunakan rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n36 &= \\frac{24}{1-r}\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $r$**\n\n$$\n\\begin{aligned}\n1 - r &= \\frac{24}{36} \\\\\n1 - r &= \\frac{2}{3} \\\\\nr &= 1 - \\frac{2}{3} \\\\\nr &= \\frac{1}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio deret tersebut adalah **$\\frac{1}{3}$** (Jawaban: **B**)."
   },
   {
     "id": 16,
@@ -125,7 +125,7 @@
     "pertanyaan": "Dalam deret aritmetika, diketahui $S_n = 2n^2 + 5n$. Tentukan beda ($d$) deret tersebut.",
     "pilihan": ["2", "3", "4", "5", "7"],
     "jawaban": "C",
-    "pembahasan": "Jika $S_n = An^2 + Bn$, maka $d = 2A$\n$A=2 \\Rightarrow d = 2 \\times 2 = 4$"
+    "pembahasan": "**Langkah 1: Gunakan sifat $S_n = An^2 + Bn$**\n\nUntuk deret aritmetika, jika $S_n = An^2 + Bn$, maka beda deret adalah $d = 2A$.\n\nDari $S_n = 2n^2 + 5n$, diperoleh $A = 2$.\n\n**Langkah 2: Hitung beda**\n\n$$\n\\begin{aligned}\nd &= 2A \\\\\n&= 2 \\times 2 \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda deret tersebut adalah **4** (Jawaban: **C**)."
   },
   {
     "id": 17,
@@ -133,7 +133,7 @@
     "pertanyaan": "Tiga bilangan membentuk barisan aritmetika. Jika jumlah ketiga bilangan tersebut adalah 24 dan hasil kali ketiganya adalah 440, maka bilangan terbesar adalah...",
     "pilihan": ["8", "10", "11", "13", "15"],
     "jawaban": "C",
-    "pembahasan": "Misal bilangan: $a-d, a, a+d$\n$3a = 24 \\Rightarrow a = 8$\n$a(a^2-d^2) = 440 \\Rightarrow 8(64-d^2)=440$\n$64-d^2=55 \\Rightarrow d^2=9 \\Rightarrow d=3$\nBilangan terbesar: $a+d = 8+3 = 11$"
+    "pembahasan": "**Langkah 1: Misalkan tiga bilangan aritmetika**\n\nMisalkan bilangan tersebut $a-d$, $a$, $a+d$.\n\nDari jumlahnya:\n\n$$\n\\begin{aligned}\n(a-d) + a + (a+d) &= 24 \\\\\n3a &= 24 \\\\\na &= 8\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan hasil kali ketiga bilangan**\n\n$$\n\\begin{aligned}\n(a-d) \\cdot a \\cdot (a+d) &= 440 \\\\\na(a^2 - d^2) &= 440 \\\\\n8(64 - d^2) &= 440 \\\\\n64 - d^2 &= 55 \\\\\nd^2 &= 9 \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan bilangan terbesar**\n\nBilangan terbesar adalah $a + d = 8 + 3 = 11$.\n\n**Kesimpulan:** Jadi, bilangan terbesar adalah **11** (Jawaban: **C**)."
   },
   {
     "id": 18,
@@ -141,7 +141,7 @@
     "pertanyaan": "Sebuah deret geometri tak hingga memiliki rasio ($r$) $\\frac{1}{3}$ dan suku pertamanya ($a$) 10. Jumlah deret tersebut adalah...",
     "pilihan": ["12", "15", "18", "20", "24"],
     "jawaban": "B",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r} = \\frac{10}{1-\\frac{1}{3}}$\n$S_\\infty = \\frac{10}{\\frac{2}{3}} = 10 \\times \\frac{3}{2} = 15$"
+    "pembahasan": "**Langkah 1: Substitusikan ke rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n&= \\frac{10}{1 - \\frac{1}{3}} \\\\\n&= \\frac{10}{\\frac{2}{3}} \\\\\n&= 10 \\times \\frac{3}{2} \\\\\n&= 15\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah deret tersebut adalah **15** (Jawaban: **B**)."
   },
   {
     "id": 19,
@@ -149,7 +149,7 @@
     "pertanyaan": "Jika $1, x, y, 27$ adalah barisan geometri, maka nilai $x+y$ adalah...",
     "pilihan": ["9", "10", "12", "15", "18"],
     "jawaban": "C",
-    "pembahasan": "$U_4 = 1 \\cdot r^3 = 27 \\Rightarrow r^3=27 \\Rightarrow r=3$\n$x = 1 \\cdot r = 3$, $y = 1 \\cdot r^2 = 9$\n$x+y = 3+9 = 12$"
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nSuku ke-4 adalah $U_4 = 1 \\cdot r^3 = 27$:\n\n$$\n\\begin{aligned}\nr^3 &= 27 \\\\\nr &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $x$ dan $y$**\n\n$$\n\\begin{aligned}\nx &= U_2 = 1 \\cdot r = 3 \\\\\ny &= U_3 = 1 \\cdot r^2 = 9\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 3 + 9 = 12\n$$\n\n**Kesimpulan:** Jadi, nilai $x+y$ adalah **12** (Jawaban: **C**)."
   },
   {
     "id": 20,
@@ -157,6 +157,6 @@
     "pertanyaan": "Suku ke-$n$ ($U_n$) dari deret $1 + \\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} + \\ldots$ adalah...",
     "pilihan": ["$\\frac{1}{2^n}$", "$\\frac{1}{2^{n-1}}$", "$2^{n-1}$", "$\\frac{1}{n}$", "$\\frac{1}{n^2}$"],
     "jawaban": "B",
-    "pembahasan": "$a=1$, $r=\\frac{1}{2}$\n$U_n = a \\cdot r^{n-1} = 1 \\cdot (\\frac{1}{2})^{n-1} = \\frac{1}{2^{n-1}}$"
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na &= 1 \\\\\nr &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$ geometri**\n\n$$\n\\begin{aligned}\nU_n &= a \\cdot r^{n-1} \\\\\n&= 1 \\cdot \\left(\\frac{1}{2}\\right)^{n-1} \\\\\n&= \\frac{1}{2^{n-1}}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$\\frac{1}{2^{n-1}}$** (Jawaban: **B**)."
   }
 ]
