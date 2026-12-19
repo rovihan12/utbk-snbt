@@ -3,127 +3,73 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Sistem A mempertahankan nilai 9375, sistem B mulai dari 3 lalu meningkat 5 kali per periode. Berapa nilai bersama pada saat keduanya sama?",
-    "pilihan": [
-      "$10546$",
-      "$11717$",
-      "$7033$",
-      "$9375$",
-      "$8204$"
-    ],
+    "pilihan": ["$10546$", "$11717$", "$7033$", "$9375$", "$8204$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nRasio pertama terhadap kedua setelah $n$ periode = $3125(\\frac{1}{5})^n$.\n\nLangkah 2\nRasio awal $3125$ sama dengan $(5)^{5}$, jadi kedua nilai sama pada tahap 5.\n\nLangkah 3\nNilai A tetap 9375, maka nilai bersama juga 9375.\n\nJawaban: D — $9375$."
+    "pembahasan": "**Langkah 1: Model kedua sistem**\n\nSistem A tetap: $A(n) = 9375$.\n\nSistem B tumbuh 5 kali: $B(n) = 3 \\cdot 5^n$.\n\n**Langkah 2: Cari saat keduanya sama**\n\n$$\n\\begin{aligned}\n3 \\cdot 5^n &= 9375 \\\\\n5^n &= 3125 = 5^5 \\\\\nn &= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Nilai bersama**\n\nKarena sistem A selalu $9375$, nilai bersama juga $9375$.\n\n**Kesimpulan:** Jadi, nilai bersamanya adalah **$9375$** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a=2$ dan $b=\\frac{1}{8}$, tentukan ${}^{a}\\log b^2$.",
-    "pilihan": [
-      "$-6$",
-      "$-8$",
-      "$-5$",
-      "$-4$",
-      "$-7$"
-    ],
+    "pilihan": ["$-6$", "$-8$", "$-5$", "$-4$", "$-7$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nTuliskan kedua bilangan sebagai pangkat basis bersama 2 yaitu $a=2^{1}$, $b=2^{-3}$.\n\nLangkah 2\nGunakan identitas ${}^{2^{p}}\\log 2^{q}=q/p$ apabila $p\\ne0$.\n\nLangkah 3\nSesuaikan eksponen basis dan numerus pada soal. Hasil tepatnya $-6$.\n\nJawaban: A — $-6$."
+    "pembahasan": "**Langkah 1: Hitung $b^2$**\n\n$$\nb^2 = \\left(\\frac{1}{8}\\right)^2 = \\frac{1}{64} = 2^{-6}\n$$\n\n**Langkah 2: Hitung ${}^{2}\\log b^2$**\n\n$$\n{}^{2}\\log(2^{-6}) = -6\n$$\n\n**Kesimpulan:** Jadi, ${}^{a}\\log b^2 = \\mathbf{-6}$ (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Intensitas mula-mula 4096 satuan, tersisa separuh tiap 5 menit. Setelah 30 menit, berapa kali intensitas awal dibanding intensitas akhir?",
-    "pilihan": [
-      "$56$",
-      "$72$",
-      "$64$",
-      "$48$",
-      "$80$"
-    ],
+    "pilihan": ["$56$", "$72$", "$64$", "$48$", "$80$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nModel $M(t)=4096(\\frac1{2})^{t/5}$.\n\nLangkah 2\nPada tahap 6, nilai sama dengan $64$. Model menurun terhadap waktu.\n\nLangkah 3\nRasio awal terhadap akhir adalah 2 pangkat 6 = 64.\n\nJawaban: C — $64$."
+    "pembahasan": "**Langkah 1: Model peluruhan**\n\n$$\nM(t) = 4096 \\cdot \\left(\\frac{1}{2}\\right)^{t/5}\n$$\n\n**Langkah 2: Hitung setelah 30 menit**\n\n$$\n\\frac{30}{5} = 6 \\text{ periode}\n$$\n\n$$\nM(30) = 4096 \\cdot \\left(\\frac{1}{2}\\right)^6 = 4096 \\cdot \\frac{1}{64} = 64\n$$\n\n**Langkah 3: Rasio awal terhadap akhir**\n\n$$\n\\frac{4096}{64} = 64\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$64$ kali** (Jawaban: **C**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan bulat $-5\\le x\\le7$ memenuhi $2^{x}\\ge2^{-1}$ dan $(\\frac1{2})^{x}>(\\frac1{2})^{3}$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$7$",
-      "$4$",
-      "$8$",
-      "$5$",
-      "$6$"
-    ],
+    "pilihan": ["$7$", "$4$", "$8$", "$5$", "$6$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nBasis pertama meningkat, sehingga $x\\ge-1$.\n\nLangkah 2\nBasis kedua menurun, sehingga $x<3$. Irisannya memberi Bilangan bulat yang memenuhi: -1, 0, 1, 2.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $6$.\n\nJawaban: E — $6$."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nBasis $2 > 1$: $x \\ge -1$.\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\nBasis $1/2 < 1$, tanda berbalik: $x < 3$.\n\n**Langkah 3: Iriskan**\n\n$$\n-1 \\le x < 3\n$$\n\nBilangan bulat yang memenuhi: $x = -1, 0, 1, 2$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n(-1)^2 + 0^2 + 1^2 + 2^2 = 1 + 0 + 1 + 4 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$6$** (Jawaban: **E**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{2}\\log (x^{2} - 5)=2$, tentukan jumlah kuadrat seluruh nilai $x$.",
-    "pilihan": [
-      "$20$",
-      "$22$",
-      "$14$",
-      "$18$",
-      "$16$"
-    ],
+    "pilihan": ["$20$", "$22$", "$14$", "$18$", "$16$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nArgumen log harus positif. Ubah persamaan menjadi $x^{2} - 5=4$.\n\nLangkah 2\nKurangi $4$ dan faktorkan $x^{2} - 9=0$. Akar $-3$, $3$, keduanya membuat argumen $4$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $18$.\n\nJawaban: D — $18$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx^2 - 5 = 2^2 = 4\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\n\\begin{aligned}\nx^2 - 5 &= 4 \\\\\nx^2 &= 9 \\\\\nx &= \\pm 3\n\\end{aligned}\n$$\n\n**Langkah 3: Verifikasi domain**\n\nKedua nilai membuat $x^2 - 5 = 4 > 0$, memenuhi syarat numerus.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n(-3)^2 + 3^2 = 9 + 9 = 18\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$18$** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $f(x)=2^{x}+9$ dan $g(x)=f(x+1)-9$. Hitung $g(4)/g(2)$.",
-    "pilihan": [
-      "$2$",
-      "$5$",
-      "$4$",
-      "$6$",
-      "$3$"
-    ],
+    "pilihan": ["$2$", "$5$", "$4$", "$6$", "$3$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nSubstitusi pada fungsi kedua: $g(x)=2^{x+1}$.\n\nLangkah 2\nGunakan aturan pangkat dan masukan yang diberikan: $f(x)=2^{x}+9$, $g(x)=2^{x+1}$.\n\nLangkah 3\nSetelah substitusi ke ekspresi, hasilnya $4$.\n\nJawaban: C — $4$."
+    "pembahasan": "**Langkah 1: Sederhanakan $g(x)$**\n\n$$\ng(x) = f(x + 1) - 9 = (2^{x+1} + 9) - 9 = 2^{x+1}\n$$\n\n**Langkah 2: Hitung $g(4)$ dan $g(2)$**\n\n$$\ng(4) = 2^{4+1} = 2^5 = 32\n$$\n\n$$\ng(2) = 2^{2+1} = 2^3 = 8\n$$\n\n**Langkah 3: Hitung rasio**\n\n$$\n\\frac{g(4)}{g(2)} = \\frac{32}{8} = 4\n$$\n\n**Kesimpulan:** Jadi, $g(4)/g(2) = \\mathbf{4}$ (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $g(x)={}^{2}\\log (x+1)+3$ dengan domain $x>-1$. Tentukan $g^{-1}(8)-g^{-1}(7)$.",
-    "pilihan": [
-      "$18$",
-      "$20$",
-      "$16$",
-      "$12$",
-      "$14$"
-    ],
+    "pilihan": ["$18$", "$20$", "$16$", "$12$", "$14$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nUntuk menghitung fungsi, masukkan $x$ dan ubah argumen menjadi pangkat 2.\n\nLangkah 2\nUntuk invers, persamaan $y={}^{2}\\log (x+1)+3$ memberi $x=-1+2^{y-3}$.\n\nLangkah 3\nTerapkan aturan yang diperlukan; hasilnya $16$.\n\nJawaban: C — $16$."
+    "pembahasan": "**Langkah 1: Tentukan invers $g$**\n\n$$\ny = {}^{2}\\log(x + 1) + 3 \\Rightarrow {}^{2}\\log(x + 1) = y - 3 \\Rightarrow x + 1 = 2^{y-3}\n$$\n\n$$\nx = 2^{y-3} - 1\n$$\n\nJadi, $g^{-1}(y) = 2^{y-3} - 1$.\n\n**Langkah 2: Hitung $g^{-1}(8)$ dan $g^{-1}(7)$**\n\n$$\ng^{-1}(8) = 2^{8-3} - 1 = 2^5 - 1 = 32 - 1 = 31\n$$\n\n$$\ng^{-1}(7) = 2^{7-3} - 1 = 2^4 - 1 = 16 - 1 = 15\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\ng^{-1}(8) - g^{-1}(7) = 31 - 15 = 16\n$$\n\n**Kesimpulan:** Jadi, $g^{-1}(8) - g^{-1}(7) = \\mathbf{16}$ (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $0\\le x\\le15$ bulat, berlaku ${}^{2}\\log (x-1)-{}^{2}\\log (x-5)<2$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$1006$",
-      "$863$",
-      "$1149$",
-      "$1435$",
-      "$1292$"
-    ],
+    "pilihan": ["$1006$", "$863$", "$1149$", "$1435$", "$1292$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nDomain $x>5$. Gabungkan sebagai log rasio.\n\nLangkah 2\nRasio $\\frac{x-1}{x-5}<4$. Penyebut positif, jadi kalikan tanpa membalik tanda. Bilangan bulat yang memenuhi: 7, 8, 9, 10, 11, 12, 13, 14, 15.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $1149$.\n\nJawaban: C — $1149$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 1 > 0 \\Rightarrow x > 1\n$$\n\n$$\nx - 5 > 0 \\Rightarrow x > 5\n$$\n\nSyarat irisan: $x > 5$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{2}\\log\\left(\\frac{x - 1}{x - 5}\\right) < 2\n$$\n\nBasis $2 > 1$:\n\n$$\n\\frac{x - 1}{x - 5} < 4\n$$\n\nKarena $x > 5$, penyebut positif:\n\n$$\n\\begin{aligned}\nx - 1 &< 4(x - 5) \\\\\nx - 1 &< 4x - 20 \\\\\n19 &< 3x \\\\\nx &> \\frac{19}{3} \\approx 6{,}33\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan rentang $0 \\le x \\le 15$**\n\n$$\n\\frac{19}{3} < x \\le 15\n$$\n\nBilangan bulat yang memenuhi: $x = 7, 8, 9, 10, 11, 12, 13, 14, 15$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n7^2 + 8^2 + 9^2 + 10^2 + 11^2 + 12^2 + 13^2 + 14^2 + 15^2\n$$\n\n$$\n= 49 + 64 + 81 + 100 + 121 + 144 + 169 + 196 + 225 = 1149\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$1149$** (Jawaban: **C**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{2}\\log (x-6)-{}^{2}\\log (x-9)=2$, tentukan $1/x$.",
-    "pilihan": [
-      "$- \\frac{1}{10}$",
-      "$\\frac{1}{10}$",
-      "$0$",
-      "$\\frac{3}{10}$",
-      "$\\frac{1}{5}$"
-    ],
+    "pilihan": ["$- \\frac{1}{10}$", "$\\frac{1}{10}$", "$0$", "$\\frac{3}{10}$", "$\\frac{1}{5}$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nDomain mensyaratkan $x>9$. Gabungkan selisih log sebagai log rasio.\n\nLangkah 2\nDiperoleh $\\frac{x-6}{x-9}=4$. Kalikan silang, lalu selesaikan persamaan linear. Akar $x=10$ sah.\n\nLangkah 3\nSubstitusi ke bentuk yang ditanyakan, hasil $\\frac{1}{10}$.\n\nJawaban: B — $\\frac{1}{10}$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 6 > 0 \\Rightarrow x > 6\n$$\n\n$$\nx - 9 > 0 \\Rightarrow x > 9\n$$\n\nSyarat irisan: $x > 9$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{2}\\log\\left(\\frac{x - 6}{x - 9}\\right) = 2\n$$\n\n$$\n\\frac{x - 6}{x - 9} = 2^2 = 4\n$$\n\n**Langkah 3: Selesaikan**\n\n$$\n\\begin{aligned}\nx - 6 &= 4(x - 9) \\\\\nx - 6 &= 4x - 36 \\\\\n30 &= 3x \\\\\nx &= 10\n\\end{aligned}\n$$\n\nMemenuhi syarat $x > 9$ ✓\n\n**Langkah 4: Hitung $1/x$**\n\n$$\n\\frac{1}{x} = \\frac{1}{10}\n$$\n\n**Kesimpulan:** Jadi, $1/x = \\mathbf{\\frac{1}{10}}$ (Jawaban: **B**)."
   },
   {
     "id": 10,
@@ -137,105 +83,63 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nPernyataan (1) membatasi basis tetapi tidak menetapkannya.\n\nLangkah 2\nPernyataan (2) juga hanya membatasi basis.\n\nLangkah 3\nGabungan mengizinkan $x=2$ dan $x=3$; log masing-masing berbeda karena $2^2>3$ dan $3^2>4$ serta log pertama lebih besar (misalnya $2^{3/2}<3$ sedangkan $3^{3/2}>4$).\n\nKesimpulan: pilihan E."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$x > 1$: banyak nilai basis, hasil ${}^{x}\\log(x+1)$ berbeda (misal $x = 2$: ${}^{2}\\log 3 \\approx 1{,}58$; $x = 10$: ${}^{10}\\log 11 \\approx 1{,}04$). **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x < 4$: banyak nilai, hasil berbeda. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\n$1 < x < 4$: bisa $x = 2$ (${}^{2}\\log 3 \\approx 1{,}58$) atau $x = 3$ (${}^{3}\\log 4 \\approx 1{,}26$). Berbeda. **TIDAK CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama tidak cukup (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Dalam rentang bulat $-2\\le x\\le14$, fungsi $f(x)=\\sqrt{{}^{2}\\log (x-2)-3}$ terdefinisi. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$639$",
-      "$730$",
-      "$548$",
-      "$821$",
-      "$912$"
-    ],
+    "pilihan": ["$639$", "$730$", "$548$", "$821$", "$912$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nEkspresi dalam akar harus tidak negatif: ${}^{2}\\log (x-2)\\ge3$.\n\nLangkah 2\nBasis meningkat, jadi $x-2\\ge8$; numerus otomatis positif. Bilangan bulat yang memenuhi: 10, 11, 12, 13, 14.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $730$.\n\nJawaban: B — $730$."
+    "pembahasan": "**Langkah 1: Syarat di dalam akar non-negatif**\n\n$$\n{}^{2}\\log(x - 2) - 3 \\ge 0 \\Rightarrow {}^{2}\\log(x - 2) \\ge 3\n$$\n\n**Langkah 2: Selesaikan**\n\nBasis $2 > 1$:\n\n$$\nx - 2 \\ge 2^3 = 8 \\Rightarrow x \\ge 10\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-2 \\le x \\le 14$**\n\nBilangan bulat yang memenuhi: $x = 10, 11, 12, 13, 14$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n10^2 + 11^2 + 12^2 + 13^2 + 14^2 = 100 + 121 + 144 + 169 + 196 = 730\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$730$** (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan positif $a,b$ memenuhi $ab=32$ serta $a/b=8$. Tentukan $a^2-b^2$.",
-    "pilihan": [
-      "$190$",
-      "$252$",
-      "$221$",
-      "$283$",
-      "$314$"
-    ],
+    "pilihan": ["$190$", "$252$", "$221$", "$283$", "$314$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nKalikan kedua data untuk mendapatkan $a^2=256$. Karena positif, $a=16$.\n\nLangkah 2\nGunakan hasil kali untuk memperoleh $b=2$.\n\nLangkah 3\nSubstitusikan nilai tersebut pada target. Hasil $252$.\n\nJawaban: B — $252$."
+    "pembahasan": "**Langkah 1: Tentukan $a$ dan $b$**\n\nKalikan kedua persamaan:\n\n$$\n(ab)\\left(\\frac{a}{b}\\right) = 32 \\cdot 8\n$$\n\n$$\na^2 = 256 \\Rightarrow a = 16\n$$\n\nMaka $b = 32/16 = 2$.\n\n**Langkah 2: Hitung $a^2 - b^2$**\n\n$$\na^2 - b^2 = 16^2 - 2^2 = 256 - 4 = 252\n$$\n\n**Kesimpulan:** Jadi, $a^2 - b^2 = \\mathbf{252}$ (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat tidak nol $-4\\le x\\le5$, diketahui $5^{x \\left(x - 1\\right)}\\le5^{x}$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$4$",
-      "$7$",
-      "$6$",
-      "$5$",
-      "$3$"
-    ],
+    "pilihan": ["$4$", "$7$", "$6$", "$5$", "$3$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nBasis sama dan meningkat, jadi $x \\left(x - 1\\right)\\le x$.\n\nLangkah 2\nKurangi dengan $x$: $x \\left(x - 2\\right)\\le0$. Solusi di antara akar; nol dikeluarkan. Bilangan bulat yang memenuhi: 1, 2.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $5$.\n\nJawaban: D — $5$."
+    "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $5 > 1$:\n\n$$\nx(x - 1) \\le x\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\nx^2 - x &\\le x \\\\\nx^2 - 2x &\\le 0 \\\\\nx(x - 2) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $0 \\le x \\le 2$.\n\n**Langkah 3: Daftarkan bilangan bulat tidak nol dalam rentang $-4 \\le x \\le 5$**\n\nBilangan bulat tidak nol yang memenuhi: $x = 1, 2$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n1^2 + 2^2 = 1 + 4 = 5\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$5$** (Jawaban: **D**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Hitung nilai $\\frac{{}^{2}\\log 7^{3}\\cdot {}^{7}\\log 2^{2}}{{}^{2}\\log 2^{2}}$ tanpa kalkulator.",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$4$",
-      "$3$",
-      "$5$"
-    ],
+    "pilihan": ["$1$", "$2$", "$4$", "$3$", "$5$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nGunakan ${}^{a}\\log b\\cdot {}^{b}\\log c={}^{a}\\log c$ dan aturan log pangkat.\n\nLangkah 2\nFaktor bilangan pada pangkat dapat dikeluarkan; log dengan basis dan numerus yang sama bernilai 1.\n\nLangkah 3\nSederhanakan hasil kali atau rasio sesuai ekspresi, diperoleh $3$.\n\nJawaban: D — $3$."
+    "pembahasan": "**Langkah 1: Sederhanakan pembilang**\n\n$$\n{}^{2}\\log 7^3 = 3 \\cdot {}^{2}\\log 7\n$$\n\n$$\n{}^{7}\\log 2^2 = 2 \\cdot {}^{7}\\log 2\n$$\n\nGunakan ${}^{2}\\log 7 \\cdot {}^{7}\\log 2 = 1$:\n\n$$\n3 \\cdot 2 \\cdot ({}^{2}\\log 7 \\cdot {}^{7}\\log 2) = 6 \\cdot 1 = 6\n$$\n\n**Langkah 2: Sederhanakan penyebut**\n\n$$\n{}^{2}\\log 2^2 = 2\n$$\n\n**Langkah 3: Bagi**\n\n$$\n\\frac{6}{2} = 3\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$3$** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Model produksi awal 2 unit, meningkat lima kali per putaran. Jika total awal dan akhir putaran ke-3 dijumlahkan, berapa hasilnya?",
-    "pilihan": [
-      "$221$",
-      "$314$",
-      "$190$",
-      "$283$",
-      "$252$"
-    ],
+    "pilihan": ["$221$", "$314$", "$190$", "$283$", "$252$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nPerubahan mengikuti model $Q(n)=2\\cdot 5^{n}$.\n\nLangkah 2\nSatu periode memakai faktor 5. Tentukan masing-masing nilai pada indeks yang relevan.\n\nLangkah 3\nJumlah awal dan akhir = 2 + 250. Hasil $252$.\n\nJawaban: E — $252$."
+    "pembahasan": "**Langkah 1: Model produksi**\n\n$$\nQ(n) = 2 \\cdot 5^n\n$$\n\n**Langkah 2: Hitung $Q(0)$ dan $Q(3)$**\n\n$$\nQ(0) = 2 \\cdot 5^0 = 2\n$$\n\n$$\nQ(3) = 2 \\cdot 5^3 = 2 \\cdot 125 = 250\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\nQ(0) + Q(3) = 2 + 250 = 252\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$252$** (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\frac{2^{x}-8}{2^{x}+3}=\\frac{8}{19}$, tentukan nilai $2^{-x}$.",
-    "pilihan": [
-      "$- \\frac{1}{16}$",
-      "$\\frac{1}{16}$",
-      "$0$",
-      "$\\frac{3}{16}$",
-      "$\\frac{1}{8}$"
-    ],
+    "pilihan": ["$- \\frac{1}{16}$", "$\\frac{1}{16}$", "$0$", "$\\frac{3}{16}$", "$\\frac{1}{8}$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nPenyebut selalu positif. Ambil $t=2^{x}$, lalu kalikan silang.\n\nLangkah 2\nPersamaan linear pada $t$ menghasilkan $t=16$, maka $x=4$.\n\nLangkah 3\nBesaran yang ditanyakan bernilai $\\frac{1}{16}$.\n\nJawaban: B — $\\frac{1}{16}$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\n\\frac{t - 8}{t + 3} = \\frac{8}{19}\n$$\n\n**Langkah 2: Kalikan silang**\n\n$$\n\\begin{aligned}\n19(t - 8) &= 8(t + 3) \\\\\n19t - 152 &= 8t + 24 \\\\\n11t &= 176 \\\\\nt &= 16\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $2^{-x}$**\n\n$$\n2^x = 16 = 2^4 \\Rightarrow x = 4\n$$\n\n$$\n2^{-x} = 2^{-4} = \\frac{1}{16}\n$$\n\n**Kesimpulan:** Jadi, $2^{-x} = \\mathbf{\\frac{1}{16}}$ (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)={}^{2}\\log \\left(\\frac{x}{32}\\right)$ pada $8\\le x\\le32$. Tentukan jumlah nilai di kedua ujung domain.",
-    "pilihan": [
-      "$-2$",
-      "$-3$",
-      "$0$",
-      "$-1$",
-      "$-4$"
-    ],
+    "pilihan": ["$-2$", "$-3$", "$0$", "$-1$", "$-4$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nArgumen positif dan meningkat pada interval; basis lebih dari 1, jadi fungsi juga meningkat.\n\nLangkah 2\nBatas bawah: $f(8)=-2$. Batas atas: $f(32)=0$.\n\nLangkah 3\nGunakan kedua nilai batas. Hasilnya $-2$.\n\nJawaban: A — $-2$."
+    "pembahasan": "**Langkah 1: Hitung $f(8)$**\n\n$$\nf(8) = {}^{2}\\log\\left(\\frac{8}{32}\\right) = {}^{2}\\log\\left(\\frac{1}{4}\\right) = {}^{2}\\log 2^{-2} = -2\n$$\n\n**Langkah 2: Hitung $f(32)$**\n\n$$\nf(32) = {}^{2}\\log\\left(\\frac{32}{32}\\right) = {}^{2}\\log 1 = 0\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\nf(8) + f(32) = -2 + 0 = -2\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$-2$** (Jawaban: **A**)."
   },
   {
     "id": 18,
@@ -249,34 +153,22 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nPernyataan (1) mengizinkan $x=2,4,8$ dan seterusnya.\n\nLangkah 2\nPernyataan (2) hanya memberi batas atas.\n\nLangkah 3\nGabungan masih mengizinkan 2, 4, dan 8; jumlah log masing-masing $3/2$, 3, dan $9/2$.\n\nKesimpulan: pilihan E."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$x$ pangkat positif dari 2: bisa $x = 2, 4, 8, \\dots$ dengan nilai ${}^{2}\\log x + {}^{4}\\log x = \\frac{3}{2}{}^{2}\\log x$ berbeda-beda. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x < 10$: banyak nilai, hasil berbeda. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\nGabungan masih mengizinkan $x = 2, 4, 8$. Nilai ekspresi masing-masing: $\\frac{3}{2}, 3, \\frac{9}{2}$. Berbeda. **TIDAK CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama tidak cukup (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Selesaikan $2^{|x-4|}=2^{5}$. Tentukan jumlah kuadrat seluruh nilai $x$.",
-    "pilihan": [
-      "$82$",
-      "$72$",
-      "$92$",
-      "$102$",
-      "$62$"
-    ],
+    "pilihan": ["$82$", "$72$", "$92$", "$102$", "$62$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nBasis positif lebih dari 1, sehingga eksponen sama: $|x-4|=5$.\n\nLangkah 2\nPisahkan nilai mutlak menjadi dua cabang. Akar $-1$, $9$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $82$.\n\nJawaban: A — $82$."
+    "pembahasan": "**Langkah 1: Samakan eksponen**\n\nBasis $2 > 1$:\n\n$$\n|x - 4| = 5\n$$\n\n**Langkah 2: Pisahkan nilai mutlak**\n\n$$\nx - 4 = 5 \\quad \\text{atau} \\quad x - 4 = -5\n$$\n\n$$\nx = 9 \\quad \\text{atau} \\quad x = -1\n$$\n\n**Langkah 3: Jumlah kuadrat**\n\n$$\n9^2 + (-1)^2 = 81 + 1 = 82\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$82$** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan ${}^{x+3}\\log (4 x + 17)=2$ memiliki akar real. Berapa $x+2$ untuk akar yang sah?",
-    "pilihan": [
-      "$4$",
-      "$2$",
-      "$5$",
-      "$6$",
-      "$3$"
-    ],
+    "pilihan": ["$4$", "$2$", "$5$", "$6$", "$3$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nTetapkan $t=x+3$, dengan $t>0,\\ t\\ne1$.\n\nLangkah 2\nUbah log menjadi $t^2=4t+5$. Faktor $\\left(t - 5\\right) \\left(t + 1\\right)=0$. Akar negatif ditolak, sehingga $t=5$.\n\nLangkah 3\nMaka $x=2$, hasil target $4$.\n\nJawaban: A — $4$."
+    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx + 3 > 0 \\Rightarrow x > -3\n$$\n\n$$\nx + 3 \\ne 1 \\Rightarrow x \\ne -2\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x+3}\\log(4x + 17) = 2 \\Rightarrow (x + 3)^2 = 4x + 17\n$$\n\n$$\n\\begin{aligned}\nx^2 + 6x + 9 &= 4x + 17 \\\\\nx^2 + 2x - 8 &= 0 \\\\\n(x + 4)(x - 2) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 2$ atau $x = -4$.\n\n**Langkah 3: Cek syarat**\n\n- $x = 2$: memenuhi $x > -3$ dan $x \\ne -2$ ✓\n- $x = -4$: tidak memenuhi $x > -3$ ✗\n\n**Langkah 4: Hitung $x + 2$**\n\n$$\nx + 2 = 2 + 2 = 4\n$$\n\n**Kesimpulan:** Jadi, $x + 2 = \\mathbf{4}$ (Jawaban: **A**)."
   }
 ]
