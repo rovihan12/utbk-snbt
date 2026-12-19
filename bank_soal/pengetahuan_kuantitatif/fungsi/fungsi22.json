@@ -2,7 +2,7 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Tiga bilangan positif $a,b,c$ memenuhi $a+b=12$, $b+c=17$ dan $ac=24$. Berapa jumlah seluruh nilai $b$ yang mungkin?",
+    "pertanyaan": "Tiga bilangan positif $a, b, c$ memenuhi $a+b=12$, $b+c=17$, dan $ac=24$. Berapa jumlah seluruh nilai $b$ yang mungkin?",
     "pilihan": [
       "8",
       "10",
@@ -11,12 +11,12 @@
       "7"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nNyatakan $a=12-b$ dan $c=17-b$.\n\n**Langkah 2:**\n\nKalikan: $(12-b)(17-b)=24$, maka $b^2-29b+180=0$.\n\n**Langkah 3:**\n\nAkar 9 dan 20, tetapi agar $a,c>0$ harus $b<12$. Hanya 9.\n\n**Kesimpulan:** 9."
+    "pembahasan": "**Langkah 1: Nyatakan $a$ dan $c$ dalam $b$**\n\n$$\n\\begin{aligned}\na &= 12 - b \\\\\nc &= 17 - b\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi ke $ac = 24$**\n\n$$\n\\begin{aligned}\n(12 - b)(17 - b) &= 24 \\\\\n204 - 29b + b^2 &= 24 \\\\\nb^2 - 29b + 180 &= 0 \\\\\n(b - 9)(b - 20) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $b = 9$ atau $b = 20$.\n\n**Langkah 3: Cek syarat positif**\n\nAgar $a = 12 - b > 0$ dan $c = 17 - b > 0$, haruslah $b < 12$. Jadi hanya $b = 9$ yang memenuhi.\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $b$ yang mungkin adalah **$9$** (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x,y$ memenuhi $x+y=9$ dan $x^3+y^3=189$, berapa $(x-y)^2$?",
+    "pertanyaan": "Jika $x$ dan $y$ memenuhi $x+y=9$ dan $x^3+y^3=189$, berapa $(x-y)^2$?",
     "pilihan": [
       "-1",
       "0",
@@ -25,12 +25,12 @@
       "3"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGunakan identitas $x^3+y^3=(x+y)^3-3xy(x+y)$.\n\n**Langkah 2:**\n\nMaka $189=729-27xy$, sehingga $xy=20$.\n\n**Langkah 3:**\n\nHitung $(x-y)^2=81-80=1$.\n\n**Kesimpulan:** 1."
+    "pembahasan": "**Langkah 1: Gunakan identitas jumlah pangkat tiga**\n\n$$\nx^3 + y^3 = (x + y)^3 - 3xy(x + y)\n$$\n\n**Langkah 2: Substitusi nilai untuk mencari $xy$**\n\n$$\n\\begin{aligned}\n189 &= 9^3 - 3xy(9) \\\\\n189 &= 729 - 27xy \\\\\n27xy &= 540 \\\\\nxy &= 20\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $(x - y)^2$**\n\n$$\n\\begin{aligned}\n(x - y)^2 &= (x + y)^2 - 4xy \\\\\n&= 9^2 - 4(20) \\\\\n&= 81 - 80 = 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $(x - y)^2 = \\mathbf{1}$ (Jawaban: **C**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat positif $x,y$, diketahui $5x+8y=103$. Berapa banyak pasangan terurut $(x,y)$ yang memenuhi?",
+    "pertanyaan": "Untuk bilangan bulat positif $x$ dan $y$, diketahui $5x+8y=103$. Berapa banyak pasangan terurut $(x,y)$ yang memenuhi?",
     "pilihan": [
       "3",
       "4",
@@ -39,12 +39,12 @@
       "1"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nModulus 5 memberi $3y\\equiv3\\pmod5$, sehingga $y=1+5k$ untuk bilangan bulat $k$.\n\n**Langkah 2:**\n\nSubstitusi menghasilkan $x=19-8k$. Positif jika $0\\le k\\le2$.\n\n**Langkah 3:**\n\nAda tiga pasangan, yaitu $(19,1),(11,6),(3,11)$.\n\n**Kesimpulan:** 3."
+    "pembahasan": "**Langkah 1: Gunakan modulo $5$**\n\n$$\n\\begin{aligned}\n5x + 8y &= 103 \\\\\n3y &\\equiv 3 \\pmod{5} \\\\\ny &\\equiv 1 \\pmod{5}\n\\end{aligned}\n$$\n\nMaka $y = 1 + 5k$ untuk bilangan bulat $k$.\n\n**Langkah 2: Substitusi untuk mencari $x$ dan batas $k$**\n\n$$\n\\begin{aligned}\n5x + 8(1 + 5k) &= 103 \\\\\n5x + 8 + 40k &= 103 \\\\\n5x &= 95 - 40k \\\\\nx &= 19 - 8k\n\\end{aligned}\n$$\n\nSyarat $x > 0$ dan $y > 0$ memberi $0 \\le k \\le 2$.\n\n**Langkah 3: Daftar semua pasangan**\n\nUntuk $k = 0, 1, 2$, diperoleh $3$ pasangan yaitu $(19, 1)$, $(11, 6)$, dan $(3, 11)$.\n\n**Kesimpulan:** Jadi, banyak pasangan terurut $(x, y)$ adalah **$3$** (Jawaban: **A**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x,y,z$ memenuhi $x+2y=11$, $y+2z=14$, dan $z+2x=11$, berapa $x+y+z$?",
+    "pertanyaan": "Jika $x, y, z$ memenuhi $x+2y=11$, $y+2z=14$, dan $z+2x=11$, berapa $x+y+z$?",
     "pilihan": [
       "10",
       "13",
@@ -53,7 +53,7 @@
       "12"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJumlahkan ketiga persamaan. Setiap variabel muncul dengan koefisien total 3.\n\n**Langkah 2:**\n\nDiperoleh $3(x+y+z)=36$.\n\n**Langkah 3:**\n\nBagi dengan 3 untuk mendapatkan 12.\n\n**Kesimpulan:** 12."
+    "pembahasan": "**Langkah 1: Jumlahkan ketiga persamaan**\n\n$$\n\\begin{aligned}\n(x + 2y) + (y + 2z) + (z + 2x) &= 11 + 14 + 11 \\\\\n3x + 3y + 3z &= 36 \\\\\n3(x + y + z) &= 36\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi kedua ruas dengan $3$**\n\n$$\nx + y + z = \\frac{36}{3} = 12\n$$\n\n**Kesimpulan:** Jadi, $x + y + z = \\mathbf{12}$ (Jawaban: **E**)."
   },
   {
     "id": 5,
@@ -67,12 +67,12 @@
       "$\\frac{56}{9}$"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena $x+2y=8\\ne0$, persamaan kedua memberi $x-y=3$.\n\n**Langkah 2:**\n\nKurangkan: $3y=5$, maka $y=5/3$ dan $x=14/3$.\n\n**Langkah 3:**\n\nProduk $xy=70/9$.\n\n**Kesimpulan:** $\\frac{70}{9}$."
+    "pembahasan": "**Langkah 1: Cari nilai $x - y$**\n\nSubstitusi $x + 2y = 8$ ke persamaan kedua:\n\n$$\n\\begin{aligned}\n8(x - y) &= 24 \\\\\nx - y &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi $x$ untuk mencari $y$ dan $x$**\n\nKurangkan $x - y = 3$ dari $x + 2y = 8$:\n\n$$\n\\begin{aligned}\n3y &= 5 \\Rightarrow y = \\frac{5}{3} \\\\\nx &= 3 + \\frac{5}{3} = \\frac{14}{3}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung hasil kali $xy$**\n\n$$\nxy = \\frac{14}{3} \\cdot \\frac{5}{3} = \\frac{70}{9}\n$$\n\n**Kesimpulan:** Jadi, hasil kali $xy = \\mathbf{\\frac{70}{9}}$ (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $a,b>0$ dengan $a/b=3/2$. Jika $(a+4)/(b+4)=5/4$, berapa $a+b$?",
+    "pertanyaan": "Diketahui $a > 0$ dan $b > 0$ dengan $a/b=3/2$. Jika $(a+4)/(b+4)=5/4$, berapa $a+b$?",
     "pilihan": [
       "11",
       "10",
@@ -81,12 +81,12 @@
       "9"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan $a=3t,b=2t$, dengan $t>0$.\n\n**Langkah 2:**\n\nKalikan silang $4(3t+4)=5(2t+4)$. Maka $2t=4$, jadi $t=2$.\n\n**Langkah 3:**\n\nJumlah $a+b=5t=10$.\n\n**Kesimpulan:** 10."
+    "pembahasan": "**Langkah 1: Gunakan pemisalan rasio**\n\nMisalkan $a = 3t$ dan $b = 2t$ dengan $t > 0$.\n\n**Langkah 2: Substitusi ke persamaan kedua**\n\n$$\n\\begin{aligned}\n\\frac{3t + 4}{2t + 4} &= \\frac{5}{4} \\\\\n4(3t + 4) &= 5(2t + 4) \\\\\n12t + 16 &= 10t + 20 \\\\\n2t &= 4 \\Rightarrow t = 2\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $a + b$**\n\n$$\na + b = 3t + 2t = 5t = 5(2) = 10\n$$\n\n**Kesimpulan:** Jadi, $a + b = \\mathbf{10}$ (Jawaban: **B**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Tiga bilangan $x,y,z$ memenuhi $x+y+z=15$ dan $x^2+y^2+z^2=83$. Tentukan $xy+yz+zx$.",
+    "pertanyaan": "Tiga bilangan $x, y, z$ memenuhi $x+y+z=15$ dan $x^2+y^2+z^2=83$. Tentukan $xy+yz+zx$.",
     "pilihan": [
       "71",
       "83",
@@ -95,7 +95,7 @@
       "77"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKuadratkan jumlah: $(x+y+z)^2=x^2+y^2+z^2+2(xy+yz+zx)$.\n\n**Langkah 2:**\n\nSubstitusi $225=83+2(xy+yz+zx)$.\n\n**Langkah 3:**\n\nHasilnya $(225-83)/2=71$.\n\n**Kesimpulan:** 71."
+    "pembahasan": "**Langkah 1: Gunakan identitas kuadrat tiga suku**\n\n$$\n(x + y + z)^2 = x^2 + y^2 + z^2 + 2(xy + yz + zx)\n$$\n\n**Langkah 2: Substitusi nilai yang diketahui**\n\n$$\n\\begin{aligned}\n15^2 &= 83 + 2(xy + yz + zx) \\\\\n225 &= 83 + 2(xy + yz + zx) \\\\\n2(xy + yz + zx) &= 142\n\\end{aligned}\n$$\n\n**Langkah 3: Bagi kedua ruas dengan $2$**\n\n$$\nxy + yz + zx = \\frac{142}{2} = 71\n$$\n\n**Kesimpulan:** Jadi, $xy + yz + zx = \\mathbf{71}$ (Jawaban: **A**)."
   },
   {
     "id": 8,
@@ -109,12 +109,12 @@
       "4"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJika tak hingga solusi, baris koefisien dan konstanta harus sebanding. Dari konstanta, rasio baris pertama terhadap kedua ialah $4/3$.\n\n**Langkah 2:**\n\nMaka $k=8/3$ dan $3=4k/3$, yang kedua menuntut $k=9/4$.\n\n**Langkah 3:**\n\nTidak ada nilai $k$ yang memenuhi keduanya.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Tulis syarat tak hingga banyak solusi**\n\nKedua persamaan harus sebanding:\n\n$$\n\\frac{k}{2} = \\frac{3}{k} = \\frac{8}{6} = \\frac{4}{3}\n$$\n\n**Langkah 2: Uji masing-masing persamaan untuk $k$**\n\n$$\n\\begin{aligned}\n\\frac{k}{2} = \\frac{4}{3} &\\Rightarrow k = \\frac{8}{3} \\\\\n\\frac{3}{k} = \\frac{4}{3} &\\Rightarrow k = \\frac{9}{4}\n\\end{aligned}\n$$\n\n**Langkah 3: Bandingkan kedua nilai $k$**\n\nKarena $\\frac{8}{3} \\ne \\frac{9}{4}$, tidak ada nilai real $k$ yang memenuhi kedua syarat sekaligus.\n\n**Kesimpulan:** Jadi, banyak nilai real $k$ yang memenuhi adalah **$0$** (Jawaban: **D**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $x,y$ real, $x-y=4$, dan $xy=-5$. Berapa banyak pasangan terurut real $(x,y)$ yang memenuhi?",
+    "pertanyaan": "Diketahui $x$ dan $y$ real dengan $x-y=4$ serta $xy=-5$. Berapa banyak pasangan terurut real $(x,y)$ yang memenuhi?",
     "pilihan": [
       "2",
       "1",
@@ -123,12 +123,12 @@
       "3"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSubstitusi $y=x-4$ menghasilkan $x^2-4x+5=0$.\n\n**Langkah 2:**\n\nLengkapi kuadrat: $(x-2)^2+1=0$.\n\n**Langkah 3:**\n\nKuadrat real tidak negatif, sehingga tidak ada pasangan real.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Substitusi $y = x - 4$ ke $xy = -5$**\n\n$$\n\\begin{aligned}\nx(x - 4) &= -5 \\\\\nx^2 - 4x + 5 &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Lengkapi kuadrat sempurna**\n\n$$\n(x - 2)^2 + 1 = 0 \\Rightarrow (x - 2)^2 = -1\n$$\n\n**Langkah 3: Cek solusi real**\n\nKuadrat bilangan real selalu taknegatif, sehingga tidak ada nilai real $x$ yang memenuhi.\n\n**Kesimpulan:** Jadi, banyak pasangan terurut real $(x, y)$ adalah **$0$** (Jawaban: **D**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x,y>0$, $x+3y=22$, dan $2x-y=2$, berapa nilai $x/y+ y/x$?",
+    "pertanyaan": "Jika $x > 0$, $y > 0$, $x+3y=22$, dan $2x-y=2$, berapa nilai $x/y+ y/x$?",
     "pilihan": [
       "2",
       "$\\frac{11}{6}$",
@@ -137,7 +137,7 @@
       "$\\frac{7}{3}$"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari persamaan kedua, $y=2x-2$.\n\n**Langkah 2:**\n\nSubstitusi ke pertama: $7x=28$, maka $x=4,y=6$.\n\n**Langkah 3:**\n\nJumlah rasio $4/6+6/4=13/6$.\n\n**Kesimpulan:** $\\frac{13}{6}$."
+    "pembahasan": "**Langkah 1: Substitusi $y = 2x - 2$ ke persamaan pertama**\n\n$$\n\\begin{aligned}\nx + 3(2x - 2) &= 22 \\\\\n7x - 6 &= 22 \\\\\n7x &= 28 \\Rightarrow x = 4\n\\end{aligned}\n$$\n\nMaka $y = 2(4) - 2 = 6$.\n\n**Langkah 2: Hitung $\\frac{x}{y} + \\frac{y}{x}$**\n\n$$\n\\begin{aligned}\n\\frac{4}{6} + \\frac{6}{4} &= \\frac{2}{3} + \\frac{3}{2} \\\\\n&= \\frac{4 + 9}{6} = \\frac{13}{6}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{13}{6}$** (Jawaban: **D**)."
   },
   {
     "id": 11,
@@ -151,12 +151,12 @@
       "68"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan digit puluhan $a$ dan satuan $b$. Maka $a+b=11$.\n\n**Langkah 2:**\n\nSelisih $10a+b-(10b+a)=9(a-b)=27$, jadi $a-b=3$.\n\n**Langkah 3:**\n\nDiperoleh $a=7,b=4$, bilangan 74.\n\n**Kesimpulan:** 74."
+    "pembahasan": "**Langkah 1: Modelkan kedua persamaan**\n\nMisalkan digit puluhan adalah $a$ dan digit satuan adalah $b$:\n\n$$\n\\begin{aligned}\na + b &= 11 \\\\\n(10a + b) - (10b + a) &= 27\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan persamaan kedua**\n\n$$\n\\begin{aligned}\n9a - 9b &= 27 \\\\\n9(a - b) &= 27 \\\\\na - b &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Eliminasi untuk mencari $a$ dan $b$**\n\nJumlahkan $a + b = 11$ dan $a - b = 3$:\n\n$$\n\\begin{aligned}\n2a &= 14 \\Rightarrow a = 7 \\\\\nb &= 11 - 7 = 4\n\\end{aligned}\n$$\n\nBilangan awalnya adalah $74$.\n\n**Kesimpulan:** Jadi, bilangan awalnya adalah **$74$** (Jawaban: **A**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x,y$ memenuhi $x^2+xy=24$ dan $y^2+xy=12$, berapa nilai $x/y$?",
+    "pertanyaan": "Jika $x$ dan $y$ memenuhi $x^2+xy=24$ dan $y^2+xy=12$, berapa nilai $x/y$?",
     "pilihan": [
       "4",
       "3",
@@ -165,7 +165,7 @@
       "2"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nFaktorkan data menjadi $x(x+y)=24$ dan $y(x+y)=12$.\n\n**Langkah 2:**\n\nPersamaan kedua menunjukkan $y\\ne0$ dan $x+y\\ne0$. Bagi persamaan pertama dengan kedua.\n\n**Langkah 3:**\n\nDiperoleh $x/y=24/12=2$.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Faktorkan kedua persamaan**\n\n$$\n\\begin{aligned}\nx(x + y) &= 24 \\\\\ny(x + y) &= 12\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi persamaan pertama dengan kedua**\n\nDari persamaan kedua terlihat $y \\ne 0$ dan $x + y \\ne 0$, sehingga kita dapat membagi langsung:\n\n$$\n\\begin{aligned}\n\\frac{x(x + y)}{y(x + y)} &= \\frac{24}{12} \\\\\n\\frac{x}{y} &= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $\\frac{x}{y} = \\mathbf{2}$ (Jawaban: **E**)."
   },
   {
     "id": 13,
@@ -179,12 +179,12 @@
       "0"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGunakan $u=1/x,v=1/y$ sehingga $2u+3v=4$ dan $4u-v=1$.\n\n**Langkah 2:**\n\nDari $v=4u-1$, dapat $14u=7$, sehingga $u=1/2,v=1$.\n\n**Langkah 3:**\n\nMaka $x=2,y=1$ dan $xy=2$.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Gunakan pemisalan $u = \\frac{1}{x}$ dan $v = \\frac{1}{y}$**\n\n$$\n\\begin{aligned}\n2u + 3v &= 4 \\\\\n4u - v &= 1\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi $v = 4u - 1$ ke persamaan pertama**\n\n$$\n\\begin{aligned}\n2u + 3(4u - 1) &= 4 \\\\\n14u - 3 &= 4 \\\\\n14u &= 7 \\Rightarrow u = \\frac{1}{2}\n\\end{aligned}\n$$\n\nMaka $v = 4\\left(\\frac{1}{2}\\right) - 1 = 1$.\n\n**Langkah 3: Kembalikan ke $x$ dan $y$**\n\nDiperoleh $x = 2$ dan $y = 1$, sehingga $xy = 2 \\cdot 1 = 2$.\n\n**Kesimpulan:** Jadi, $xy = \\mathbf{2}$ (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x,y,z$ positif, $xy=18$, $yz=24$ dan $zx=12$. Berapa jumlah $x+y+z$?",
+    "pertanyaan": "Untuk $x, y, z$ positif, $xy=18$, $yz=24$, dan $zx=12$. Berapa jumlah $x+y+z$?",
     "pilihan": [
       "15",
       "11",
@@ -193,7 +193,7 @@
       "13"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGunakan $x^2=(xy)(xz)/(yz)=18\\cdot12/24=9$.\n\n**Langkah 2:**\n\nKarena positif, $x=3$, sehingga $y=6$ dan $z=4$.\n\n**Langkah 3:**\n\nJumlah ketiganya 13.\n\n**Kesimpulan:** 13."
+    "pembahasan": "**Langkah 1: Cari nilai $x^2$**\n\n$$\n\\begin{aligned}\nx^2 &= \\frac{(xy)(zx)}{yz} \\\\\n&= \\frac{18 \\cdot 12}{24} = 9\n\\end{aligned}\n$$\n\nKarena $x > 0$, maka $x = 3$.\n\n**Langkah 2: Cari nilai $y$ dan $z$**\n\n$$\n\\begin{aligned}\ny &= \\frac{18}{3} = 6 \\\\\nz &= \\frac{12}{3} = 4\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan ketiganya**\n\n$$\nx + y + z = 3 + 6 + 4 = 13\n$$\n\n**Kesimpulan:** Jadi, $x + y + z = \\mathbf{13}$ (Jawaban: **E**)."
   },
   {
     "id": 15,
@@ -207,12 +207,12 @@
       "25"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTarget tidak memuat $z$. Koefisien $z$ dapat dihapus dengan mengalikan persamaan pertama dengan 2.\n\n**Langkah 2:**\n\nHasilnya $8x-2y+2z=6$. Jumlahkan dengan persamaan kedua.\n\n**Langkah 3:**\n\nDiperoleh langsung $10x+3y=23$, tanpa mencari tiga variabel.\n\n**Kesimpulan:** 23."
+    "pembahasan": "**Langkah 1: Kalikan persamaan pertama dengan $2$**\n\nTujuannya agar variabel $z$ dapat langsung dieliminasi:\n\n$$\n\\begin{aligned}\n2(4x - y + z) &= 2(3) \\\\\n8x - 2y + 2z &= 6\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan dengan persamaan kedua**\n\n$$\n\\begin{aligned}\n(8x - 2y + 2z) + (2x + 5y - 2z) &= 6 + 17 \\\\\n10x + 3y &= 23\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $10x + 3y = \\mathbf{23}$ (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Persamaan $x+2y+3z=18$ dan $2x+3y+4z=25$ berlaku. Jika $x,y,z$ bilangan bulat positif, berapa maksimum $z$?",
+    "pertanyaan": "Persamaan $x+2y+3z=18$ dan $2x+3y+4z=25$ berlaku. Jika $x, y, z$ bilangan bulat positif, berapa maksimum $z$?",
     "pilihan": [
       "7",
       "6",
@@ -221,12 +221,12 @@
       "5"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKurangkan: $x+y+z=7$. Kurangi persamaan pertama dengan jumlah ini: $y+2z=11$.\n\n**Langkah 2:**\n\nMaka $y=11-2z$ dan $x=z-4$. Syarat positif memberi $z\\ge5$ dan $z\\le5$.\n\n**Langkah 3:**\n\nHanya $z=5$ mungkin, dengan $x=y=1$.\n\n**Kesimpulan:** 5."
+    "pembahasan": "**Langkah 1: Kurangkan persamaan pertama dari persamaan kedua**\n\n$$\n\\begin{aligned}\n(2x + 3y + 4z) - (x + 2y + 3z) &= 25 - 18 \\\\\nx + y + z &= 7\n\\end{aligned}\n$$\n\n**Langkah 2: Nyatakan $y$ dan $x$ dalam $z$**\n\nKurangkan $x + y + z = 7$ dari $x + 2y + 3z = 18$:\n\n$$\n\\begin{aligned}\ny + 2z &= 11 \\Rightarrow y = 11 - 2z \\\\\nx &= 7 - y - z = z - 4\n\\end{aligned}\n$$\n\n**Langkah 3: Terapkan syarat positif ($x \\ge 1$ dan $y \\ge 1$)**\n\n$$\n\\begin{aligned}\nz - 4 \\ge 1 &\\Rightarrow z \\ge 5 \\\\\n11 - 2z \\ge 1 &\\Rightarrow z \\le 5\n\\end{aligned}\n$$\n\nMaka satu-satunya nilai yang memenuhi adalah $z = 5$ (dengan $x = 1$ dan $y = 1$).\n\n**Kesimpulan:** Jadi, nilai maksimum $z$ adalah **$5$** (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x,y>0$, diketahui $x+y=18$ dan $1/x+1/y=1/4$. Berapa nilai $x^2+y^2$?",
+    "pertanyaan": "Untuk $x > 0$ dan $y > 0$, diketahui $x+y=18$ dan $1/x+1/y=1/4$. Berapa nilai $x^2+y^2$?",
     "pilihan": [
       "208",
       "180",
@@ -235,7 +235,7 @@
       "194"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSatukan pecahan: $18/(xy)=1/4$, jadi $xy=72$.\n\n**Langkah 2:**\n\nGunakan $x^2+y^2=(x+y)^2-2xy$.\n\n**Langkah 3:**\n\nHitung $324-144=180$.\n\n**Kesimpulan:** 180."
+    "pembahasan": "**Langkah 1: Cari nilai $xy$**\n\nSatukan pecahan pada persamaan kedua:\n\n$$\n\\begin{aligned}\n\\frac{x + y}{xy} &= \\frac{1}{4} \\\\\n\\frac{18}{xy} &= \\frac{1}{4} \\\\\nxy &= 72\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $x^2 + y^2$**\n\n$$\n\\begin{aligned}\nx^2 + y^2 &= (x + y)^2 - 2xy \\\\\n&= 18^2 - 2(72) \\\\\n&= 324 - 144 = 180\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x^2 + y^2 = \\mathbf{180}$ (Jawaban: **B**)."
   },
   {
     "id": 18,
@@ -249,12 +249,12 @@
       "$\\frac{12}{5}$"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKesamaan kuadrat memberi $x=z$ atau $x=-z$.\n\n**Langkah 2:**\n\nCabang pertama: $2y+1=3y-2$, jadi $y=3$. Cabang kedua: $2y+1=-3y+2$, jadi $y=1/5$.\n\n**Langkah 3:**\n\nJumlah $3+1/5=16/5$.\n\n**Kesimpulan:** $\\frac{16}{5}$."
+    "pembahasan": "**Langkah 1: Pecah persamaan $x^2 = z^2$**\n\n$$\nx = z \\quad \\text{atau} \\quad x = -z\n$$\n\n**Langkah 2: Selesaikan kedua cabang**\n\n- Cabang pertama ($x = z$):\n\n$$\n\\begin{aligned}\n2y + 1 &= 3y - 2 \\\\\ny &= 3\n\\end{aligned}\n$$\n\n- Cabang kedua ($x = -z$):\n\n$$\n\\begin{aligned}\n2y + 1 &= -(3y - 2) \\\\\n2y + 1 &= -3y + 2 \\\\\n5y &= 1 \\Rightarrow y = \\frac{1}{5}\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan kedua nilai $y$**\n\n$$\n3 + \\frac{1}{5} = \\frac{15}{5} + \\frac{1}{5} = \\frac{16}{5}\n$$\n\n**Kesimpulan:** Jadi, jumlah semua nilai real $y$ yang mungkin adalah **$\\frac{16}{5}$** (Jawaban: **D**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x,y$ memenuhi $x+y=5$ dan $x^4-y^4=65$, berapa nilai $x-y$?",
+    "pertanyaan": "Jika $x$ dan $y$ memenuhi $x+y=5$ dan $x^4-y^4=65$, berapa nilai $x-y$?",
     "pilihan": [
       "2",
       "3",
@@ -263,12 +263,12 @@
       "0"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTetapkan $d=x-y$. Maka $x^2+y^2=(25+d^2)/2$.\n\n**Langkah 2:**\n\nFaktorkan $x^4-y^4=(x-y)(x+y)(x^2+y^2)$, jadi $d(25+d^2)=26$.\n\n**Langkah 3:**\n\nSusun $(d-1)(d^2+d+26)=0$. Faktor kuadrat selalu positif, sehingga $d=1$.\n\n**Kesimpulan:** 1."
+    "pembahasan": "**Langkah 1: Nyatakan $x^2 + y^2$ dalam $d = x - y$**\n\n$$\n\\begin{aligned}\nx^2 + y^2 &= \\frac{(x + y)^2 + (x - y)^2}{2} \\\\\n&= \\frac{25 + d^2}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Faktorkan $x^4 - y^4 = 65$**\n\n$$\n\\begin{aligned}\n(x - y)(x + y)(x^2 + y^2) &= 65 \\\\\nd(5)\\left(\\frac{25 + d^2}{2}\\right) &= 65 \\\\\nd(25 + d^2) &= 26 \\\\\nd^3 + 25d - 26 &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Faktorkan persamaan kubik**\n\n$$\n(d - 1)(d^2 + d + 26) = 0\n$$\n\nKarena $d^2 + d + 26$ selalu positif ($D = 1 - 104 < 0$), satu-satunya solusi real adalah $d = 1$.\n\n**Kesimpulan:** Jadi, nilai $x - y = \\mathbf{1}$ (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $a,b,c$ real dengan $a-b=2$, $b-c=3$, serta $a^2-c^2=35$. Tentukan $a+b+c$.",
+    "pertanyaan": "Diketahui $a, b, c$ real dengan $a-b=2$, $b-c=3$, serta $a^2-c^2=35$. Tentukan $a+b+c$.",
     "pilihan": [
       "10",
       "9",
@@ -277,6 +277,6 @@
       "12"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJumlahkan selisih: $a-c=5$. Karena $a^2-c^2=(a-c)(a+c)$, diperoleh $a+c=7$.\n\n**Langkah 2:**\n\nMaka $a=6,c=1$ dan $b=4$.\n\n**Langkah 3:**\n\nJumlah ketiga bilangan ialah 11.\n\n**Kesimpulan:** 11."
+    "pembahasan": "**Langkah 1: Cari nilai $a - c$ dan $a + c$**\n\nJumlahkan $a - b = 2$ dan $b - c = 3$, diperoleh $a - c = 5$. Lalu faktorkan $a^2 - c^2 = 35$:\n\n$$\n\\begin{aligned}\n(a - c)(a + c) &= 35 \\\\\n5(a + c) &= 35 \\\\\na + c &= 7\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $a$, $c$, dan $b$**\n\n$$\n\\begin{aligned}\na - c = 5,\\; a + c = 7 &\\Rightarrow a = 6,\\; c = 1 \\\\\nb = a - 2 &\\Rightarrow b = 4\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan ketiganya**\n\n$$\na + b + c = 6 + 4 + 1 = 11\n$$\n\n**Kesimpulan:** Jadi, $a + b + c = \\mathbf{11}$ (Jawaban: **C**)."
   }
 ]
