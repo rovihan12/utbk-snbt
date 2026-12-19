@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Dua barisan $A_n=4n+1$ dan $B_n=5\\cdot2^{n-1}$ berawal pada nilai sama. Berapa indeks bulat positif terkecil saat $B_n>3A_n$?",
-    "pilihan": [
-      "$2$",
-      "$3$",
-      "$4$",
-      "$6$",
-      "$5$"
-    ],
+    "pilihan": ["$2$", "$3$", "$4$", "$6$", "$5$"],
     "jawaban": "E",
-    "pembahasan": "Periksa indeks 1 sampai 5: $B_n=5,10,20,40,80$ dan $3A_n=15,27,39,51,63$. Pertama kali ketidaksamaan terjadi pada indeks 5.\n\nJadi, hasilnya adalah $5$."
+    "pembahasan": "**Langkah 1: Hitung nilai $A_n$ dan $B_n$ untuk beberapa indeks**\n\n$$\n\\begin{array}{c|c|c|c}\nn & A_n = 4n+1 & 3A_n & B_n = 5 \\cdot 2^{n-1} \\\\ \\hline\n1 & 5 & 15 & 5 \\\\\n2 & 9 & 27 & 10 \\\\\n3 & 13 & 39 & 20 \\\\\n4 & 17 & 51 & 40 \\\\\n5 & 21 & 63 & 80\n\\end{array}\n$$\n\n**Langkah 2: Periksa ketidaksamaan $B_n > 3A_n$**\n\n- $n=1$: $5 > 15$? Tidak\n- $n=2$: $10 > 27$? Tidak\n- $n=3$: $20 > 39$? Tidak\n- $n=4$: $40 > 51$? Tidak\n- $n=5$: $80 > 63$? **Ya**\n\nIndeks terkecil yang memenuhi adalah $n = 5$.\n\n**Kesimpulan:** Jadi, indeks terkecil adalah **5** (Jawaban: **E**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a,b,c$ tiga suku berurutan barisan aritmetika positif dengan beda tidak nol, sedangkan $a,c,4b$ membentuk barisan geometri, berapa nilai $(c/a-1)^2$?",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$4$",
-      "$5$",
-      "$3$"
-    ],
+    "pilihan": ["$1$", "$2$", "$4$", "$5$", "$3$"],
     "jawaban": "E",
-    "pembahasan": "Tuliskan $c^2=4ab=2a(a+c)$. Dengan $t=c/a$, diperoleh $t^2-2t-2=0$, atau $(t-1)^2=3$.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\n$$\n2b = a + c \\Rightarrow b = \\frac{a+c}{2}\n$$\n\n**Langkah 2: Gunakan syarat barisan geometri**\n\n$a, c, 4b$ geometri → $c^2 = a \\cdot 4b$:\n\n$$\n\\begin{aligned}\nc^2 &= 4a \\cdot \\frac{a+c}{2} \\\\\nc^2 &= 2a(a+c) \\\\\nc^2 &= 2a^2 + 2ac\n\\end{aligned}\n$$\n\n**Langkah 3: Bagi dengan $a^2$ dan misalkan $t = c/a$**\n\n$$\n\\begin{aligned}\nt^2 &= 2 + 2t \\\\\nt^2 - 2t - 2 &= 0 \\\\\n(t - 1)^2 - 3 &= 0 \\\\\n(t - 1)^2 &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $(c/a - 1)^2$ adalah **3** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Empat bilangan positif membentuk barisan geometri naik. Jumlah dua suku awal 12, jumlah dua suku akhir 108. Jika disisipkan satu bilangan di antara setiap dua suku agar menjadi barisan aritmetika lokal, berapa jumlah tiga bilangan sisipan?",
-    "pilihan": [
-      "$68$",
-      "$73$",
-      "$83$",
-      "$88$",
-      "$78$"
-    ],
+    "pilihan": ["$68$", "$73$", "$83$", "$88$", "$78$"],
     "jawaban": "E",
-    "pembahasan": "Perbandingan kedua jumlah adalah $r^2=9$, sehingga $r=3$. Suku asli 3,9,27,81. Bilangan sisipan adalah rata-rata setiap pasangan bersebelahan.\n\nJadi, hasilnya adalah $78$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nMisalkan barisan geometri: $a, ar, ar^2, ar^3$.\n\nDua suku awal: $a + ar = a(1+r) = 12$.\n\nDua suku akhir: $ar^2 + ar^3 = ar^2(1+r) = 108$.\n\nBagi kedua persamaan:\n\n$$\n\\begin{aligned}\n\\frac{ar^2(1+r)}{a(1+r)} &= \\frac{108}{12} \\\\\nr^2 &= 9 \\\\\nr &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku-suku asli**\n\n$$\n\\begin{aligned}\na(1+3) &= 12 \\\\\n4a &= 12 \\\\\na &= 3\n\\end{aligned}\n$$\n\nBarisan: $3, 9, 27, 81$.\n\n**Langkah 3: Hitung tiga bilangan sisipan (rata-rata setiap pasangan bersebelahan)**\n\n$$\n\\begin{aligned}\n\\frac{3+9}{2} &= 6 \\\\\n\\frac{9+27}{2} &= 18 \\\\\n\\frac{27+81}{2} &= 54\n\\end{aligned}\n$$\n\nJumlah sisipan: $6 + 18 + 54 = 78$.\n\n**Kesimpulan:** Jadi, jumlah tiga bilangan sisipan adalah **78** (Jawaban: **E**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Tiga suku awal geometri positif adalah $x,2x,4x$. Ketiganya merupakan suku ke-2, ke-5, dan ke-$k$ dari barisan aritmetika naik. Berapa $k$?",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$11$",
-      "$10$",
-      "$12$"
-    ],
+    "pilihan": ["$8$", "$9$", "$11$", "$10$", "$12$"],
     "jawaban": "C",
-    "pembahasan": "Selisih $x$ ditempuh dalam tiga langkah, sehingga beda $x/3$. Dari $2x$ ke $4x$ diperlukan enam langkah lagi; indeks terakhir 11.\n\nJadi, hasilnya adalah $11$."
+    "pembahasan": "**Langkah 1: Tentukan beda barisan aritmetika**\n\nSuku ke-2 $= x$ dan suku ke-5 $= 2x$. Selisih nilai $= x$ ditempuh dalam $5 - 2 = 3$ langkah:\n\n$$\nd = \\frac{x}{3}\n$$\n\n**Langkah 2: Cari indeks $k$ untuk suku $4x$**\n\nDari $2x$ (suku ke-5) ke $4x$ diperlukan selisih $2x$:\n\n$$\n\\begin{aligned}\n2x &= (k - 5) \\cdot \\frac{x}{3} \\\\\n2 &= \\frac{k - 5}{3} \\\\\nk - 5 &= 6 \\\\\nk &= 11\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $k$ adalah **11** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah barisan memiliki suku ganjil membentuk aritmetika 4,7,10,... dan suku genap membentuk geometri 2,6,18,... . Berapa jumlah 11 suku awal?",
-    "pilihan": [
-      "$273$",
-      "$292$",
-      "$330$",
-      "$311$",
-      "$349$"
-    ],
+    "pilihan": ["$273$", "$292$", "$330$", "$311$", "$349$"],
     "jawaban": "D",
-    "pembahasan": "Ada enam suku ganjil dan lima suku genap. Hitung jumlah masing-masing subsekuens dengan rumus deret yang sesuai, kemudian jumlahkan.\n\nJadi, hasilnya adalah $311$."
+    "pembahasan": "**Langkah 1: Identifikasi banyak suku ganjil dan genap**\n\nDari 11 suku awal: suku ganjil $= 6$ suku ($U_1, U_3, \\dots, U_{11}$), suku genap $= 5$ suku ($U_2, U_4, \\dots, U_{10}$).\n\n**Langkah 2: Jumlah suku ganjil (aritmetika)**\n\nBarisan: $4, 7, 10, \\dots$ dengan $a = 4$, $d = 3$, $n = 6$:\n\n$$\n\\begin{aligned}\nS_{\\text{ganjil}} &= \\frac{6}{2}\\bigl(2(4) + 5(3)\\bigr) \\\\\n&= 3(8 + 15) \\\\\n&= 3 \\times 23 \\\\\n&= 69\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlah suku genap (geometri)**\n\nBarisan: $2, 6, 18, \\dots$ dengan $a = 2$, $r = 3$, $n = 5$:\n\n$$\n\\begin{aligned}\nS_{\\text{genap}} &= \\frac{2(3^5 - 1)}{3 - 1} \\\\\n&= \\frac{2(243 - 1)}{2} \\\\\n&= 242\n\\end{aligned}\n$$\n\n**Langkah 4: Jumlahkan**\n\n$$\nS_{11} = 69 + 242 = 311\n$$\n\n**Kesimpulan:** Jadi, jumlah 11 suku awal adalah **311** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika positif memiliki $U_1=4$ dan $U_4=16$. Definisikan $V_n=2^{U_n/4}$. Berapa indeks $m$ sehingga $V_1+\\cdots+V_m=3V_m-66$?",
-    "pilihan": [
-      "$4$",
-      "$6$",
-      "$5$",
-      "$7$",
-      "$8$"
-    ],
+    "pilihan": ["$4$", "$6$", "$5$", "$7$", "$8$"],
     "jawaban": "B",
-    "pembahasan": "Beda $U$ adalah 4, sehingga $U_n=4n$. Maka $V_n=2^n$ dan jumlah $2^{m+1}-2$. Persamaan $2^{m+1}-2=3\\cdot2^m-66$ memberi $2^m=64$.\n\nJadi, hasilnya adalah $6$."
+    "pembahasan": "**Langkah 1: Cari beda barisan aritmetika**\n\n$$\n\\begin{aligned}\nU_4 - U_1 &= 3d \\\\\n16 - 4 &= 3d \\\\\n12 &= 3d \\\\\nd &= 4\n\\end{aligned}\n$$\n\nMaka $U_n = 4 + (n-1)4 = 4n$.\n\n**Langkah 2: Tentukan $V_n$**\n\n$$\nV_n = 2^{U_n/4} = 2^{4n/4} = 2^n\n$$\n\n**Langkah 3: Hitung jumlah $V_1 + \\cdots + V_m$**\n\n$$\n\\begin{aligned}\nV_1 + \\cdots + V_m &= \\frac{2(2^m - 1)}{2 - 1} \\\\\n&= 2^{m+1} - 2\n\\end{aligned}\n$$\n\n**Langkah 4: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n2^{m+1} - 2 &= 3 \\cdot 2^m - 66 \\\\\n2 \\cdot 2^m - 2 &= 3 \\cdot 2^m - 66 \\\\\n64 &= 2^m \\\\\nm &= 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, indeks $m$ adalah **6** (Jawaban: **B**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Lima suku geometri positif $a,ar,ar^2,ar^3,ar^4$ memiliki rata-rata geometrik 16 dan $r=2$. Berapa rata-rata aritmetiknya?",
-    "pilihan": [
-      "$\\frac{102}{5}$",
-      "$\\frac{124}{5}$",
-      "$\\frac{113}{5}$",
-      "$27$",
-      "$\\frac{146}{5}$"
-    ],
+    "pilihan": ["$\\frac{102}{5}$", "$\\frac{124}{5}$", "$\\frac{113}{5}$", "$27$", "$\\frac{146}{5}$"],
     "jawaban": "B",
-    "pembahasan": "Rata-rata geometrik ialah akar pangkat lima hasil kali, sama dengan suku tengah 16. Suku-sukunya 4,8,16,32,64. Bagi jumlah dengan 5.\n\nJadi, hasilnya adalah $\\frac{124}{5}$."
+    "pembahasan": "**Langkah 1: Gunakan sifat rata-rata geometrik**\n\nRata-rata geometrik 5 suku geometri sama dengan suku tengah $U_3 = ar^2$:\n\n$$\nar^2 = 16\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\nDengan $r = 2$:\n\n$$\n\\begin{aligned}\na(2)^2 &= 16 \\\\\n4a &= 16 \\\\\na &= 4\n\\end{aligned}\n$$\n\nSuku-suku: $4, 8, 16, 32, 64$.\n\n**Langkah 3: Hitung rata-rata aritmetik**\n\n$$\n\\begin{aligned}\n\\text{Rata-rata} &= \\frac{4 + 8 + 16 + 32 + 64}{5} \\\\\n&= \\frac{124}{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rata-rata aritmetiknya adalah **$\\frac{124}{5}$** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Dalam barisan aritmetika positif, $U_2,U_4,U_8$ membentuk barisan geometri berasio 2. Berapa $U_1/d$?",
-    "pilihan": [
-      "$0$",
-      "$2$",
-      "$3$",
-      "$4$",
-      "$1$"
-    ],
+    "pilihan": ["$0$", "$2$", "$3$", "$4$", "$1$"],
     "jawaban": "E",
-    "pembahasan": "Syarat $a+3d=2(a+d)$ memberikan $a=d$. Jadi $a/d=1$.\n\nJadi, hasilnya adalah $1$."
+    "pembahasan": "**Langkah 1: Nyatakan suku-suku dalam $a$ dan $d$**\n\n$$\n\\begin{aligned}\nU_2 &= a + d \\\\\nU_4 &= a + 3d \\\\\nU_8 &= a + 7d\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan syarat barisan geometri**\n\n$U_2, U_4, U_8$ geometri → $U_4^2 = U_2 \\cdot U_8$:\n\n$$\n\\begin{aligned}\n(a + 3d)^2 &= (a + d)(a + 7d) \\\\\na^2 + 6ad + 9d^2 &= a^2 + 8ad + 7d^2 \\\\\n6ad + 9d^2 &= 8ad + 7d^2 \\\\\n2d^2 &= 2ad \\\\\nd &= a \\quad (d \\neq 0)\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $U_1/d$**\n\n$$\n\\frac{U_1}{d} = \\frac{a}{d} = \\frac{a}{a} = 1\n$$\n\n**Kesimpulan:** Jadi, $U_1/d$ adalah **1** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika $A_n=3n-1$ dan $G_n=2^n$, berapa jumlah nilai $n$ positif sehingga $A_n\\ge G_n$?",
-    "pilihan": [
-      "$3$",
-      "$1$",
-      "$2$",
-      "$4$",
-      "$5$"
-    ],
+    "pilihan": ["$3$", "$1$", "$2$", "$4$", "$5$"],
     "jawaban": "A",
-    "pembahasan": "Untuk $n=1,2,3$, nilai $A_n$ adalah 2,5,8 dan $G_n$ 2,4,8. Untuk $n=4$, $G_n=16>A_n=11$; kenaikan geometri selanjutnya selalu lebih dari 3.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Hitung nilai untuk beberapa $n$**\n\n$$\n\\begin{array}{c|c|c|c}\nn & A_n = 3n-1 & G_n = 2^n & A_n \\ge G_n? \\\\ \\hline\n1 & 2 & 2 & \\text{Ya} \\\\\n2 & 5 & 4 & \\text{Ya} \\\\\n3 & 8 & 8 & \\text{Ya} \\\\\n4 & 11 & 16 & \\text{Tidak}\n\\end{array}\n$$\n\n**Langkah 2: Pastikan untuk $n \\ge 4$ tidak terpenuhi**\n\nUntuk $n \\ge 4$, $G_n = 2^n$ tumbuh jauh lebih cepat daripada $A_n = 3n-1$. Misalnya $n=4$: $16 > 11$; $n=5$: $32 > 14$; dan seterusnya.\n\nJadi $n = 1, 2, 3$ → 3 nilai.\n\n**Kesimpulan:** Jadi, banyak nilai $n$ adalah **3** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika $a_n$ memiliki beda 2. Barisan $b_n=3^{a_n}$ memiliki jumlah tiga suku awal 273. Berapa $b_1$?",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$4$",
-      "$3$",
-      "$5$"
-    ],
+    "pilihan": ["$1$", "$2$", "$4$", "$3$", "$5$"],
     "jawaban": "D",
-    "pembahasan": "Karena $a_{n+1}-a_n=2$, rasio $b$ adalah 9; jumlah tiga suku $b_1(1+9+81)=273$.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Tentukan rasio barisan geometri $b_n$**\n\nKarena $a_{n+1} - a_n = 2$:\n\n$$\n\\frac{b_{n+1}}{b_n} = \\frac{3^{a_{n+1}}}{3^{a_n}} = 3^{a_{n+1} - a_n} = 3^2 = 9\n$$\n\nJadi $b_n$ adalah geometri dengan rasio $r = 9$.\n\n**Langkah 2: Gunakan jumlah tiga suku awal**\n\n$$\n\\begin{aligned}\nb_1 + b_2 + b_3 &= b_1(1 + 9 + 81) = 273 \\\\\n91b_1 &= 273 \\\\\nb_1 &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $b_1$ adalah **3** (Jawaban: **D**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Empat suku aritmetika positif berurutan dikalikan masing-masing dengan 1,2,4,8. Jumlah hasil 98. Jika beda aritmetika 2, berapa suku pertama?",
-    "pilihan": [
-      "$0$",
-      "$1$",
-      "$2$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$0$", "$1$", "$2$", "$3$", "$4$"],
     "jawaban": "C",
-    "pembahasan": "Suku asli $a,a+2,a+4,a+6$. Jumlah berbobot $15a+68=98$; selesaikan persamaan.\n\nJadi, hasilnya adalah $2$."
+    "pembahasan": "**Langkah 1: Nyatakan empat suku aritmetika**\n\nDengan beda $d = 2$: $a, a+2, a+4, a+6$.\n\n**Langkah 2: Kalikan dengan $1, 2, 4, 8$ dan jumlahkan**\n\n$$\n\\begin{aligned}\n1(a) + 2(a+2) + 4(a+4) + 8(a+6) &= 98 \\\\\na + 2a + 4 + 4a + 16 + 8a + 48 &= 98 \\\\\n15a + 68 &= 98 \\\\\n15a &= 30 \\\\\na &= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertamanya adalah **2** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $U_n=2^n+3n$ memenuhi $U_{n+1}-2U_n=-21$. Berapakah indeks $n$?",
-    "pilihan": [
-      "$8$",
-      "$6$",
-      "$7$",
-      "$9$",
-      "$10$"
-    ],
+    "pilihan": ["$8$", "$6$", "$7$", "$9$", "$10$"],
     "jawaban": "A",
-    "pembahasan": "Bagian eksponensial hilang: $2^{n+1}-2\\cdot2^n=0$. Bagian linear adalah $3(n+1)-6n=3-3n$. Maka $3-3n=-21$.\n\nJadi, hasilnya adalah $8$."
+    "pembahasan": "**Langkah 1: Substitusikan rumus $U_n$ ke persamaan**\n\n$$\n\\begin{aligned}\nU_{n+1} - 2U_n &= (2^{n+1} + 3(n+1)) - 2(2^n + 3n) \\\\\n&= 2^{n+1} + 3n + 3 - 2^{n+1} - 6n \\\\\n&= 3 - 3n\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n3 - 3n &= -21 \\\\\n-3n &= -24 \\\\\nn &= 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, indeks $n$ adalah **8** (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_n$ aritmetika dengan $a_1=6,d=3$ dan $b_n$ geometri dengan $b_1=2,r=3$, tentukan $\\sum_{n=1}^4 a_nb_n$.",
-    "pilihan": [
-      "$960$",
-      "$1026$",
-      "$1158$",
-      "$1092$",
-      "$1224$"
-    ],
+    "pilihan": ["$960$", "$1026$", "$1158$", "$1092$", "$1224$"],
     "jawaban": "D",
-    "pembahasan": "Bentuk hasil kali suku seindeks: $6(2)+9(6)+12(18)+15(54)$. Jumlahkan keempat hasil.\n\nJadi, hasilnya adalah $1092$."
+    "pembahasan": "**Langkah 1: Hitung suku-suku $a_n$ dan $b_n$ untuk $n=1,2,3,4$**\n\n$$\n\\begin{array}{c|c|c}\nn & a_n = 6 + (n-1)3 & b_n = 2 \\cdot 3^{n-1} \\\\ \\hline\n1 & 6 & 2 \\\\\n2 & 9 & 6 \\\\\n3 & 12 & 18 \\\\\n4 & 15 & 54\n\\end{array}\n$$\n\n**Langkah 2: Hitung hasil kali dan jumlahkan**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^4 a_nb_n &= 6(2) + 9(6) + 12(18) + 15(54) \\\\\n&= 12 + 54 + 216 + 810 \\\\\n&= 1092\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **1092** (Jawaban: **D**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Suku $x_n$ mengikuti $x_n=2^{n+1}-n$. Tentukan jumlah 8 beda berurutan $x_{n+1}-x_n$ dari $n=3$ sampai 10.",
-    "pilihan": [
-      "$3584$",
-      "$3828$",
-      "$4316$",
-      "$4072$",
-      "$4560$"
-    ],
+    "pilihan": ["$3584$", "$3828$", "$4316$", "$4072$", "$4560$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah selisih berteleskop menjadi $x_{11}-x_3$. Substitusikan kedua indeks.\n\nJadi, hasilnya adalah $4072$."
+    "pembahasan": "**Langkah 1: Gunakan sifat teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=3}^{10} (x_{n+1} - x_n) &= (x_4 - x_3) + (x_5 - x_4) + \\cdots + (x_{11} - x_{10}) \\\\\n&= x_{11} - x_3\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $x_{11}$ dan $x_3$**\n\n$$\n\\begin{aligned}\nx_{11} &= 2^{12} - 11 = 4096 - 11 = 4085 \\\\\nx_3 &= 2^{4} - 3 = 16 - 3 = 13\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\nx_{11} - x_3 = 4085 - 13 = 4072\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **4072** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Tiga bilangan positif $x,y,z$ memenuhi $x,y,z$ aritmetika dan $x,y+2,z+8$ geometri dengan rasio 2. Tentukan $x+y+z$.",
-    "pilihan": [
-      "$16$",
-      "$18$",
-      "$17$",
-      "$19$",
-      "$20$"
-    ],
+    "pilihan": ["$16$", "$18$", "$17$", "$19$", "$20$"],
     "jawaban": "B",
-    "pembahasan": "Dari geometri $y+2=2x$ dan $z+8=4x$. Dari aritmetika $2y=x+z$. Substitusi menghasilkan $4x-4=5x-8$, jadi $x=4,y=6,z=8$.\n\nJadi, hasilnya adalah $18$."
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan geometri (rasio 2)**\n\n$$\n\\begin{aligned}\ny + 2 &= 2x \\Rightarrow y = 2x - 2 \\\\\nz + 8 &= 4x \\Rightarrow z = 4x - 8\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan syarat barisan aritmetika**\n\n$$\n2y = x + z\n$$\n\nSubstitusi:\n\n$$\n\\begin{aligned}\n2(2x - 2) &= x + (4x - 8) \\\\\n4x - 4 &= 5x - 8 \\\\\n4 &= x\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan $y$ dan $z$**\n\n$$\n\\begin{aligned}\ny &= 2(4) - 2 = 6 \\\\\nz &= 4(4) - 8 = 8\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung $x + y + z$**\n\n$$\nx + y + z = 4 + 6 + 8 = 18\n$$\n\n**Kesimpulan:** Jadi, $x + y + z$ adalah **18** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan geometri positif memiliki logaritma basis 2 dari suku pertama dan kesembilan masing-masing 3 dan 19. Berapa jumlah logaritma basis 2 dari semua suku berindeks 2 sampai 8?",
-    "pilihan": [
-      "$67$",
-      "$77$",
-      "$72$",
-      "$82$",
-      "$87$"
-    ],
+    "pilihan": ["$67$", "$77$", "$72$", "$82$", "$87$"],
     "jawaban": "B",
-    "pembahasan": "Logaritma suku geometri membentuk barisan aritmetika. Suku tengah adalah logaritma $U_5$, yaitu $(3+19)/2=11$. Ada 7 suku.\n\nJadi, hasilnya adalah $77$."
+    "pembahasan": "**Langkah 1: Kenali bahwa logaritma suku geometri membentuk barisan aritmetika**\n\nMisalkan $L_n = \\log_2 U_n$. Karena $U_n$ geometri, $L_n$ aritmetika.\n\nDiketahui $L_1 = 3$ dan $L_9 = 19$.\n\n**Langkah 2: Cari suku tengah**\n\nSuku tengah antara $L_1$ dan $L_9$ adalah $L_5$:\n\n$$\nL_5 = \\frac{L_1 + L_9}{2} = \\frac{3 + 19}{2} = 11\n$$\n\n**Langkah 3: Hitung jumlah $L_2$ sampai $L_8$**\n\nAda 7 suku ($L_2, L_3, \\dots, L_8$) dengan suku tengah $L_5 = 11$:\n\n$$\n\\begin{aligned}\n\\sum_{n=2}^{8} L_n &= 7 \\times L_5 \\\\\n&= 7 \\times 11 \\\\\n&= 77\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **77** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Dalam barisan aritmetika $U_n=3n+3$, tiga suku $U_p,U_{p+4},U_{p+12}$ membentuk geometri. Berapa $p$?",
-    "pilihan": [
-      "$3$",
-      "$1$",
-      "$2$",
-      "$4$",
-      "$5$"
-    ],
+    "pilihan": ["$3$", "$1$", "$2$", "$4$", "$5$"],
     "jawaban": "A",
-    "pembahasan": "Geometri memberi $(x+12)^2=x(x+36)$ dengan $x=3p+3$. Jadi $144=12x$, $x=12$ dan $p=3$.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Nyatakan suku-suku dalam $p$**\n\n$$\n\\begin{aligned}\nU_p &= 3p + 3 \\\\\nU_{p+4} &= 3(p+4) + 3 = 3p + 15 \\\\\nU_{p+12} &= 3(p+12) + 3 = 3p + 39\n\\end{aligned}\n$$\n\nMisalkan $x = 3p + 3$, maka $U_{p+4} = x + 12$ dan $U_{p+12} = x + 36$.\n\n**Langkah 2: Gunakan syarat barisan geometri**\n\n$$\n\\begin{aligned}\n(x + 12)^2 &= x(x + 36) \\\\\nx^2 + 24x + 144 &= x^2 + 36x \\\\\n144 &= 12x \\\\\nx &= 12\n\\end{aligned}\n$$\n\n**Langkah 3: Cari $p$**\n\n$$\n\\begin{aligned}\n3p + 3 &= 12 \\\\\n3p &= 9 \\\\\np &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $p$ adalah **3** (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $A_n$ adalah aritmetika berawal 7 dengan beda 3. Definisikan $B_n=2A_n-A_{n+1}$ dan $C_n=2^{B_n}$. Berapa $C_4/C_1$?",
-    "pilihan": [
-      "$512$",
-      "$450$",
-      "$481$",
-      "$543$",
-      "$574$"
-    ],
+    "pilihan": ["$512$", "$450$", "$481$", "$543$", "$574$"],
     "jawaban": "A",
-    "pembahasan": "Karena $B_n=A_n-3$, beda $B$ tetap 3. Maka $B_4-B_1=9$ dan rasio yang diminta $2^9$.\n\nJadi, hasilnya adalah $512$."
+    "pembahasan": "**Langkah 1: Tentukan rumus $B_n$**\n\nDengan $A_n = 7 + (n-1)3$ dan $A_{n+1} = A_n + 3$:\n\n$$\n\\begin{aligned}\nB_n &= 2A_n - A_{n+1} \\\\\n&= 2A_n - (A_n + 3) \\\\\n&= A_n - 3\n\\end{aligned}\n$$\n\nKarena $A_n$ aritmetika dengan beda 3, maka $B_n$ juga aritmetika dengan beda 3.\n\n**Langkah 2: Hitung $B_4 - B_1$**\n\n$$\nB_4 - B_1 = 3(4 - 1) = 9\n$$\n\n**Langkah 3: Hitung $C_4/C_1$**\n\n$$\n\\begin{aligned}\n\\frac{C_4}{C_1} &= \\frac{2^{B_4}}{2^{B_1}} \\\\\n&= 2^{B_4 - B_1} \\\\\n&= 2^9 \\\\\n&= 512\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $C_4/C_1$ adalah **512** (Jawaban: **A**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $U_n=3^n$ dan $V_n=2n$. Hasil kali $U_{V_1}U_{V_2}\\cdots U_{V_m}=3^{110}$. Berapa nilai $m$?",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$10$",
-      "$11$",
-      "$12$"
-    ],
+    "pilihan": ["$8$", "$9$", "$10$", "$11$", "$12$"],
     "jawaban": "C",
-    "pembahasan": "Pangkat pada hasil kali adalah $2+4+\\cdots+2m=m(m+1)$. Maka $m(m+1)=110$, sehingga indeks positif $m=10$.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Tulis hasil kali dalam bentuk pangkat 3**\n\n$$\n\\begin{aligned}\nU_{V_1} U_{V_2} \\cdots U_{V_m} &= 3^{V_1} \\cdot 3^{V_2} \\cdots 3^{V_m} \\\\\n&= 3^{V_1 + V_2 + \\cdots + V_m} \\\\\n&= 3^{2(1) + 2(2) + \\cdots + 2(m)} \\\\\n&= 3^{2(1 + 2 + \\cdots + m)} \\\\\n&= 3^{m(m+1)}\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\nm(m+1) &= 110 \\\\\nm^2 + m - 110 &= 0 \\\\\n(m - 10)(m + 11) &= 0\n\\end{aligned}\n$$\n\nAmbil $m = 10$ (positif).\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **10** (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret aritmetika memiliki suku ke-$n$ sebesar $4n$. Jika suku ke-$n$ dari deret geometri adalah $2^n$, berapa selisih jumlah 7 suku pertama kedua deret (geometri dikurangi aritmetika)?",
-    "pilihan": [
-      "$124$",
-      "$133$",
-      "$142$",
-      "$151$",
-      "$160$"
-    ],
+    "pilihan": ["$124$", "$133$", "$142$", "$151$", "$160$"],
     "jawaban": "C",
-    "pembahasan": "Jumlah geometri $2(2^7-1)$ dan jumlah aritmetika $4(7)(8)/2$. Kurangkan.\n\nJadi, hasilnya adalah $142$."
+    "pembahasan": "**Langkah 1: Hitung jumlah 7 suku pertama deret geometri**\n\nDeret geometri: $a_n = 2^n$ dengan $a_1 = 2$, $r = 2$:\n\n$$\n\\begin{aligned}\nS_7^{\\text{geo}} &= \\frac{2(2^7 - 1)}{2 - 1} \\\\\n&= 2(128 - 1) \\\\\n&= 2 \\times 127 \\\\\n&= 254\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah 7 suku pertama deret aritmetika**\n\nDeret aritmetika: $a_n = 4n$ dengan $a_1 = 4$, $d = 4$:\n\n$$\n\\begin{aligned}\nS_7^{\\text{arit}} &= \\frac{7}{2}\\bigl(2(4) + 6(4)\\bigr) \\\\\n&= \\frac{7}{2}(8 + 24) \\\\\n&= \\frac{7}{2} \\times 32 \\\\\n&= 112\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\nS_7^{\\text{geo}} - S_7^{\\text{arit}} = 254 - 112 = 142\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **142** (Jawaban: **C**)."
   }
 ]
