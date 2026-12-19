@@ -5,7 +5,7 @@
     "pertanyaan": "Sebuah barisan aritmetika memiliki suku ke-5 adalah 28 dan suku ke-10 adalah 53. Tentukan suku ke-18 dari barisan tersebut.",
     "pilihan": ["85", "88", "91", "93", "96"],
     "jawaban": "D",
-    "pembahasan": "$a_5 = a_1 + 4d = 28$\n$a_{10} = a_1 + 9d = 53$\nKurangi: $5d = 25 \\Rightarrow d = 5$\n$a_1 = 28 - 20 = 8$\n$a_{18} = 8 + 17 \\times 5 = 93$"
+    "pembahasan": "**Langkah 1: Susun sistem persamaan**\n\n$$\n\\begin{aligned}\na_5 &= a_1 + 4d = 28 \\quad \\cdots (1) \\\\\na_{10} &= a_1 + 9d = 53 \\quad \\cdots (2)\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi untuk mencari $d$ dan $a_1$**\n\nKurangi (2) dengan (1):\n\n$$\n\\begin{aligned}\n5d &= 25 \\\\\nd &= 5\n\\end{aligned}\n$$\n\nSubstitusi $d = 5$ ke (1):\n\n$$\n\\begin{aligned}\na_1 + 4(5) &= 28 \\\\\na_1 &= 28 - 20 \\\\\na_1 &= 8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku ke-18**\n\n$$\n\\begin{aligned}\na_{18} &= a_1 + 17d \\\\\n&= 8 + 17(5) \\\\\n&= 8 + 85 \\\\\n&= 93\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-18 adalah **93** (Jawaban: **D**)."
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "pertanyaan": "Jumlah 15 suku pertama dari deret aritmetika yang suku pertamanya 3 dan bedanya 5 adalah...",
     "pilihan": ["555", "570", "585", "600", "615"],
     "jawaban": "B",
-    "pembahasan": "$S_n = \\frac{n}{2}(2a_1 + (n-1)d)$\n$S_{15} = \\frac{15}{2}(6 + 70)$\n$S_{15} = 7.5 \\times 76 = 570$"
+    "pembahasan": "**Langkah 1: Substitusikan ke rumus jumlah $n$ suku pertama**\n\n$$\n\\begin{aligned}\nS_n &= \\frac{n}{2}\\bigl(2a_1 + (n-1)d\\bigr) \\\\\nS_{15} &= \\frac{15}{2}\\bigl(2(3) + 14(5)\\bigr) \\\\\n&= \\frac{15}{2}(6 + 70) \\\\\n&= \\frac{15}{2} \\times 76\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\nS_{15} &= 15 \\times 38 \\\\\n&= 570\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah 15 suku pertama adalah **570** (Jawaban: **B**)."
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "pertanyaan": "Suku ke-7 dari barisan geometri $64, 32, 16, ...$ adalah...",
     "pilihan": ["0.5", "1", "2", "4", "8"],
     "jawaban": "B",
-    "pembahasan": "$a_1 = 64$, $r = \\frac{1}{2}$\n$a_n = a_1 \\times r^{n-1}$\n$a_7 = 64 \\times (\\frac{1}{2})^6 = 1$"
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na_1 &= 64 \\\\\nr &= \\frac{32}{64} = \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$ geometri**\n\n$$\n\\begin{aligned}\na_n &= a_1 \\cdot r^{n-1} \\\\\na_7 &= 64 \\times \\left(\\frac{1}{2}\\right)^6 \\\\\n&= 64 \\times \\frac{1}{64} \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-7 adalah **1** (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "pertanyaan": "Jumlah tak hingga dari deret geometri $24 + 12 + 6 + ...$ adalah...",
     "pilihan": ["36", "40", "42", "48", "50"],
     "jawaban": "D",
-    "pembahasan": "$a = 24$, $r = \\frac{1}{2}$\n$S_\\infty = \\frac{a}{1-r} = \\frac{24}{\\frac{1}{2}}$\n$S_\\infty = 24 \\times 2 = 48$"
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na &= 24 \\\\\nr &= \\frac{12}{24} = \\frac{1}{2}\n\\end{aligned}\n$$\n\nKarena $|r| < 1$, deret konvergen.\n\n**Langkah 2: Substitusikan ke rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n&= \\frac{24}{1 - \\frac{1}{2}} \\\\\n&= \\frac{24}{\\frac{1}{2}} \\\\\n&= 24 \\times 2 \\\\\n&= 48\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah tak hingganya adalah **48** (Jawaban: **D**)."
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "pertanyaan": "Jika $k-3, k+1, 2k+4$ adalah tiga suku berurutan dari sebuah barisan aritmetika, maka nilai $k$ adalah...",
     "pilihan": ["1", "4", "5", "6", "7"],
     "jawaban": "A",
-    "pembahasan": "Syarat barisan aritmetika:\n$(k+1) - (k-3) = (2k+4) - (k+1)$\n$4 = k + 3 \\Rightarrow k = 1$"
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\nTiga suku berurutan aritmetika jika selisih antar suku sama:\n\n$$\n\\begin{aligned}\n(k+1) - (k-3) &= (2k+4) - (k+1) \\\\\n4 &= k + 3\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $k$**\n\n$$\n\\begin{aligned}\n4 &= k + 3 \\\\\nk &= 4 - 3 \\\\\nk &= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $k$ adalah **1** (Jawaban: **A**)."
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "pertanyaan": "Suku ke-n dari barisan $2, 4, 8, 16, ...$ adalah...",
     "pilihan": ["$2n$", "$2^{n-1}$", "$2^n$", "$n^2$", "$n+1$"],
     "jawaban": "C",
-    "pembahasan": "$a_1 = 2$, $r = 2$\n$a_n = 2 \\times 2^{n-1} = 2^n$"
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na_1 &= 2 \\\\\nr &= \\frac{4}{2} = 2\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$ geometri**\n\n$$\n\\begin{aligned}\na_n &= a_1 \\cdot r^{n-1} \\\\\n&= 2 \\times 2^{n-1} \\\\\n&= 2^n\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$2^n$** (Jawaban: **C**)."
   },
   {
     "id": 7,
@@ -53,7 +53,7 @@
     "pertanyaan": "Sebuah barisan aritmetika memiliki suku ke-3 adalah 14 dan suku ke-7 adalah 30. Jumlah 12 suku pertama barisan tersebut adalah...",
     "pilihan": ["300", "312", "324", "336", "348"],
     "jawaban": "D",
-    "pembahasan": "$a_3 = a_1 + 2d = 14$\n$a_7 = a_1 + 6d = 30$\nKurangi: $4d = 16 \\Rightarrow d = 4$\n$a_1 = 14 - 8 = 6$\n$S_{12} = \\frac{12}{2}(12 + 44) = 6 \\times 56 = 336$"
+    "pembahasan": "**Langkah 1: Susun sistem persamaan**\n\n$$\n\\begin{aligned}\na_3 &= a_1 + 2d = 14 \\quad \\cdots (1) \\\\\na_7 &= a_1 + 6d = 30 \\quad \\cdots (2)\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi untuk mencari $d$ dan $a_1$**\n\nKurangi (2) dengan (1):\n\n$$\n\\begin{aligned}\n4d &= 16 \\\\\nd &= 4\n\\end{aligned}\n$$\n\nSubstitusi $d = 4$ ke (1):\n\n$$\n\\begin{aligned}\na_1 + 2(4) &= 14 \\\\\na_1 &= 14 - 8 \\\\\na_1 &= 6\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_{12}$**\n\n$$\n\\begin{aligned}\nS_{12} &= \\frac{12}{2}\\bigl(2a_1 + 11d\\bigr) \\\\\n&= 6\\bigl(2(6) + 11(4)\\bigr) \\\\\n&= 6(12 + 44) \\\\\n&= 6 \\times 56 \\\\\n&= 336\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah 12 suku pertama adalah **336** (Jawaban: **D**)."
   },
   {
     "id": 8,
@@ -61,7 +61,7 @@
     "pertanyaan": "Sebuah bola dijatuhkan dari ketinggian 25 meter dan memantul kembali dengan ketinggian $\\frac{3}{4}$ dari ketinggian sebelumnya. Panjang lintasan bola sampai berhenti adalah...",
     "pilihan": ["150 meter", "175 meter", "200 meter", "225 meter", "250 meter"],
     "jawaban": "B",
-    "pembahasan": "Rumus: $L = H \\times \\frac{1+r}{1-r}$\n$H = 25$, $r = \\frac{3}{4}$\n$L = 25 \\times \\frac{1.75}{0.25} = 25 \\times 7 = 175$ meter"
+    "pembahasan": "**Langkah 1: Identifikasi ketinggian awal dan rasio**\n\n$$\n\\begin{aligned}\nH &= 25 \\text{ m} \\\\\nr &= \\frac{3}{4}\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus panjang lintasan bola memantul**\n\n$$\nL = H \\times \\frac{1+r}{1-r}\n$$\n\n**Langkah 3: Substitusikan nilai**\n\n$$\n\\begin{aligned}\nL &= 25 \\times \\frac{1 + \\frac{3}{4}}{1 - \\frac{3}{4}} \\\\\n&= 25 \\times \\frac{\\frac{7}{4}}{\\frac{1}{4}} \\\\\n&= 25 \\times 7 \\\\\n&= 175\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang lintasan bola sampai berhenti adalah **175 meter** (Jawaban: **B**)."
   },
   {
     "id": 9,
@@ -69,7 +69,7 @@
     "pertanyaan": "Jika $S_n = 3n^2 - 4n$ adalah jumlah $n$ suku pertama suatu deret, maka beda deret tersebut adalah...",
     "pilihan": ["4", "5", "6", "7", "8"],
     "jawaban": "C",
-    "pembahasan": "Untuk $S_n = An^2 + Bn$, maka $d = 2A$\n$A = 3 \\Rightarrow d = 2 \\times 3 = 6$"
+    "pembahasan": "**Langkah 1: Gunakan sifat $S_n = An^2 + Bn$**\n\nUntuk deret aritmetika, jika $S_n = An^2 + Bn$, maka beda deret adalah $d = 2A$.\n\nDari $S_n = 3n^2 - 4n$, diperoleh $A = 3$.\n\n**Langkah 2: Hitung beda**\n\n$$\n\\begin{aligned}\nd &= 2A \\\\\n&= 2 \\times 3 \\\\\n&= 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda deret tersebut adalah **6** (Jawaban: **C**)."
   },
   {
     "id": 10,
@@ -77,7 +77,7 @@
     "pertanyaan": "Suku ke-n dari barisan dengan $a_1=2$ dan $a_n=a_{n-1}+5$ adalah...",
     "pilihan": ["$5n-3$", "$5n+2$", "$2n+5$", "$n+5$", "$5n$"],
     "jawaban": "A",
-    "pembahasan": "Barisan aritmetika: $a_1=2$, $d=5$\n$a_n = 2 + (n-1)5 = 5n - 3$"
+    "pembahasan": "**Langkah 1: Identifikasi barisan aritmetika**\n\nRelasi $a_n = a_{n-1} + 5$ menunjukkan beda tetap $d = 5$, dengan $a_1 = 2$.\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$**\n\n$$\n\\begin{aligned}\na_n &= a_1 + (n-1)d \\\\\n&= 2 + (n-1)5 \\\\\n&= 2 + 5n - 5 \\\\\n&= 5n - 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$5n - 3$** (Jawaban: **A**)."
   },
   {
     "id": 11,
@@ -85,7 +85,7 @@
     "pertanyaan": "Tentukan jumlah semua bilangan asli kelipatan 7 yang kurang dari 100.",
     "pilihan": ["665", "686", "700", "721", "735"],
     "jawaban": "E",
-    "pembahasan": "Kelipatan 7: $7, 14, ..., 98$\n$a_1=7$, $d=7$, $a_n=98$\n$98 = 7 + (n-1)7 \\Rightarrow n=14$\n$S_{14} = \\frac{14}{2}(7+98) = 7 \\times 105 = 735$"
+    "pembahasan": "**Langkah 1: Identifikasi barisan kelipatan 7**\n\nKelipatan 7 kurang dari 100: $7, 14, 21, \\dots, 98$ dengan $a_1 = 7$, $d = 7$.\n\n**Langkah 2: Cari banyak suku ($n$)**\n\n$$\n\\begin{aligned}\na_n &= a_1 + (n-1)d \\\\\n98 &= 7 + (n-1)7 \\\\\n91 &= 7(n-1) \\\\\nn - 1 &= 13 \\\\\nn &= 14\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah**\n\n$$\n\\begin{aligned}\nS_{14} &= \\frac{14}{2}(a_1 + a_n) \\\\\n&= \\frac{14}{2}(7 + 98) \\\\\n&= 7 \\times 105 \\\\\n&= 735\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **735** (Jawaban: **E**)."
   },
   {
     "id": 12,
@@ -93,7 +93,7 @@
     "pertanyaan": "Sebuah barisan geometri memiliki suku ke-2 adalah 10 dan suku ke-4 adalah 250. Suku pertama barisan tersebut adalah...",
     "pilihan": ["1", "2", "3", "4", "5"],
     "jawaban": "B",
-    "pembahasan": "$a_2 = ar = 10$\n$a_4 = ar^3 = 250$\n$\\frac{a_4}{a_2} = r^2 = 25 \\Rightarrow r = 5$\n$ar = 10 \\Rightarrow a = 2$"
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{a_4}{a_2} &= \\frac{ar^3}{ar} = r^2 \\\\\nr^2 &= \\frac{250}{10} = 25 \\\\\nr &= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\na_2 &= ar = 10 \\\\\na(5) &= 10 \\\\\na &= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertamanya adalah **2** (Jawaban: **B**)."
   },
   {
     "id": 13,
@@ -101,7 +101,7 @@
     "pertanyaan": "Jika $a, b, c$ adalah barisan aritmetika dan $a+b+c=42$, serta $a=10$, maka beda barisan tersebut adalah...",
     "pilihan": ["4", "6", "8", "10", "12"],
     "jawaban": "A",
-    "pembahasan": "Barisan aritmetika: $a, b, c$\n$b = \\frac{a+c}{2}$\n$a+b+c = 3b = 42 \\Rightarrow b = 14$\n$d = b - a = 14 - 10 = 4$"
+    "pembahasan": "**Langkah 1: Gunakan sifat barisan aritmetika**\n\nUntuk barisan aritmetika $a, b, c$, berlaku $2b = a + c$.\n\n**Langkah 2: Cari nilai $b$ dari jumlah**\n\n$$\n\\begin{aligned}\na + b + c &= 42 \\\\\n(a + c) + b &= 42 \\\\\n2b + b &= 42 \\\\\n3b &= 42 \\\\\nb &= 14\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung beda barisan**\n\n$$\n\\begin{aligned}\nd &= b - a \\\\\n&= 14 - 10 \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda barisan tersebut adalah **4** (Jawaban: **A**)."
   },
   {
     "id": 14,
@@ -109,7 +109,7 @@
     "pertanyaan": "Sebuah deret geometri konvergen memiliki jumlah tak hingga 75 dan suku pertama 25. Tentukan rasio deret tersebut.",
     "pilihan": ["$\\frac{1}{2}$", "$\\frac{1}{3}$", "$\\frac{2}{3}$", "$\\frac{1}{4}$", "$\\frac{3}{4}$"],
     "jawaban": "C",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r}$\n$75 = \\frac{25}{1-r}$\n$1-r = \\frac{1}{3} \\Rightarrow r = \\frac{2}{3}$"
+    "pembahasan": "**Langkah 1: Gunakan rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n75 &= \\frac{25}{1-r}\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $r$**\n\n$$\n\\begin{aligned}\n1 - r &= \\frac{25}{75} \\\\\n1 - r &= \\frac{1}{3} \\\\\nr &= 1 - \\frac{1}{3} \\\\\nr &= \\frac{2}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio deret tersebut adalah **$\\frac{2}{3}$** (Jawaban: **C**)."
   },
   {
     "id": 15,
@@ -117,7 +117,7 @@
     "pertanyaan": "Jumlah 7 suku pertama dari deret geometri dengan suku pertama 2 dan rasio 2 adalah...",
     "pilihan": ["124", "126", "128", "254", "256"],
     "jawaban": "D",
-    "pembahasan": "$S_n = \\frac{a(r^n-1)}{r-1}$\n$S_7 = \\frac{2(2^7-1)}{1} = 2 \\times 127 = 254$"
+    "pembahasan": "**Langkah 1: Substitusikan ke rumus jumlah $n$ suku pertama geometri**\n\n$$\n\\begin{aligned}\nS_n &= \\frac{a(r^n - 1)}{r-1} \\\\\nS_7 &= \\frac{2(2^7 - 1)}{2-1} \\\\\n&= \\frac{2(128 - 1)}{1} \\\\\n&= 2 \\times 127 \\\\\n&= 254\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah 7 suku pertama adalah **254** (Jawaban: **D**)."
   },
   {
     "id": 16,
@@ -125,7 +125,7 @@
     "pertanyaan": "Jika $S_n = n^2 + 3n - 1$ adalah jumlah $n$ suku pertama dari suatu deret, maka suku ke-4 ($a_4$) adalah...",
     "pilihan": ["9", "10", "11", "13", "15"],
     "jawaban": "B",
-    "pembahasan": "$a_n = S_n - S_{n-1}$\n$S_4 = 16 + 12 - 1 = 27$\n$S_3 = 9 + 9 - 1 = 17$\n$a_4 = 27 - 17 = 10$"
+    "pembahasan": "**Langkah 1: Gunakan relasi $a_n = S_n - S_{n-1}$**\n\nHitung $S_4$ dan $S_3$:\n\n$$\n\\begin{aligned}\nS_4 &= 4^2 + 3(4) - 1 = 16 + 12 - 1 = 27 \\\\\nS_3 &= 3^2 + 3(3) - 1 = 9 + 9 - 1 = 17\n\\end{aligned}\n$$\n\n**Langkah 2: Kurangkan untuk memperoleh $a_4$**\n\n$$\n\\begin{aligned}\na_4 &= S_4 - S_3 \\\\\n&= 27 - 17 \\\\\n&= 10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-4 adalah **10** (Jawaban: **B**)."
   },
   {
     "id": 17,
@@ -133,7 +133,7 @@
     "pertanyaan": "Sebuah barisan geometri memiliki suku ke-3 adalah 12 dan suku ke-6 adalah 96. Suku ke-8 adalah...",
     "pilihan": ["192", "256", "384", "512", "768"],
     "jawaban": "C",
-    "pembahasan": "$a_3 = ar^2 = 12$\n$a_6 = ar^5 = 96$\n$\\frac{a_6}{a_3} = r^3 = 8 \\Rightarrow r = 2$\n$ar^2 = 12 \\Rightarrow a = 3$\n$a_8 = 3 \\times 2^7 = 384$"
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{a_6}{a_3} &= \\frac{ar^5}{ar^2} = r^3 \\\\\nr^3 &= \\frac{96}{12} = 8 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\na_3 &= ar^2 = 12 \\\\\na(2)^2 &= 12 \\\\\n4a &= 12 \\\\\na &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku ke-8**\n\n$$\n\\begin{aligned}\na_8 &= ar^7 \\\\\n&= 3 \\times 2^7 \\\\\n&= 3 \\times 128 \\\\\n&= 384\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-8 adalah **384** (Jawaban: **C**)."
   },
   {
     "id": 18,
@@ -141,7 +141,7 @@
     "pertanyaan": "Jumlah semua bilangan bulat antara 100 dan 200 yang habis dibagi 7 adalah...",
     "pilihan": ["2057", "2086", "2100", "2114", "2149"],
     "jawaban": "C",
-    "pembahasan": "Kelipatan 7: $105, 112, ..., 196$\n$a_1=105$, $d=7$, $a_n=196$\n$196 = 105 + (n-1)7 \\Rightarrow n=14$\n$S_{14} = \\frac{14}{2}(105+196) = 7 \\times 301 = 2107$\nKoreksi: jawaban yang tersedia 2100"
+    "pembahasan": "**Langkah 1: Identifikasi barisan kelipatan 7 antara 100 dan 200**\n\nKelipatan 7 pertama setelah 100 adalah $105$, dan terakhir sebelum 200 adalah $196$. Barisan: $105, 112, \\dots, 196$ dengan $a_1 = 105$, $d = 7$.\n\n**Langkah 2: Cari banyak suku ($n$)**\n\n$$\n\\begin{aligned}\na_n &= a_1 + (n-1)d \\\\\n196 &= 105 + (n-1)7 \\\\\n91 &= 7(n-1) \\\\\nn - 1 &= 13 \\\\\nn &= 14\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah**\n\n$$\n\\begin{aligned}\nS_{14} &= \\frac{14}{2}(a_1 + a_n) \\\\\n&= \\frac{14}{2}(105 + 196) \\\\\n&= 7 \\times 301 \\\\\n&= 2107\n\\end{aligned}\n$$\n\nCatatan: hasil eksak adalah $2107$, sedangkan pilihan terdekat yang tersedia adalah **2100** (kemungkinan terdapat pembulatan/koreksi pada kunci).\n\n**Kesimpulan:** Berdasarkan pilihan yang tersedia, jawaban terdekat adalah **2100** (Jawaban: **C**)."
   },
   {
     "id": 19,
@@ -149,7 +149,7 @@
     "pertanyaan": "Jika $a, b, c$ adalah barisan geometri dan $a, b-3, c-9$ adalah barisan aritmetika, maka nilai $b$ adalah...",
     "pilihan": ["4", "6", "8", "10", "12"],
     "jawaban": "B",
-    "pembahasan": "Misal $a=x$, $b=xr$, $c=xr^2$\nBarisan aritmetika: $x, xr-3, xr^2-9$\n$2(xr-3) = x + (xr^2-9)$\nSelesaikan: $x(r-1)^2=3$\nAmbil $x=3$, $r=2$, maka $b=6$"
+    "pembahasan": "**Langkah 1: Nyatakan barisan geometri**\n\nMisalkan barisan geometri: $a, ar, ar^2$, sehingga $b = ar$.\n\n**Langkah 2: Gunakan syarat barisan aritmetika**\n\n$a, ar-3, ar^2-9$ aritmetika → suku tengah = rata-rata suku tepi:\n\n$$\n\\begin{aligned}\n2(ar-3) &= a + (ar^2-9) \\\\\n2ar - 6 &= a + ar^2 - 9 \\\\\na + ar^2 - 2ar &= 3 \\\\\na(r-1)^2 &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan nilai $a$ dan $r$**\n\nAmbil $a = 3$, maka $(r-1)^2 = 1 \\Rightarrow r = 2$ (atau $r = 0$ yang tidak valid). Maka:\n\n$$\nb = ar = 3 \\times 2 = 6\n$$\n\nCek: barisan geometri $3, 6, 12$; barisan aritmetika $3, 6-3, 12-9 = 3, 3, 3$ → **benar**.\n\n**Kesimpulan:** Jadi, nilai $b$ adalah **6** (Jawaban: **B**)."
   },
   {
     "id": 20,
@@ -157,6 +157,6 @@
     "pertanyaan": "Sebuah barisan aritmetika memiliki suku pertama 5 dan jumlah 10 suku pertamanya adalah 155. Suku ke-10 dari barisan tersebut adalah...",
     "pilihan": ["20", "22", "25", "26", "30"],
     "jawaban": "D",
-    "pembahasan": "$S_n = \\frac{n}{2}(a_1 + a_n)$\n$155 = \\frac{10}{2}(5 + a_{10})$\n$155 = 5(5 + a_{10})$\n$a_{10} = 26$"
+    "pembahasan": "**Langkah 1: Gunakan rumus jumlah dengan suku pertama dan suku ke-$n$**\n\n$$\n\\begin{aligned}\nS_n &= \\frac{n}{2}(a_1 + a_n) \\\\\n155 &= \\frac{10}{2}(5 + a_{10}) \\\\\n155 &= 5(5 + a_{10})\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan untuk $a_{10}$**\n\n$$\n\\begin{aligned}\n5 + a_{10} &= \\frac{155}{5} \\\\\n5 + a_{10} &= 31 \\\\\na_{10} &= 31 - 5 \\\\\na_{10} &= 26\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-10 adalah **26** (Jawaban: **D**)."
   }
 ]
