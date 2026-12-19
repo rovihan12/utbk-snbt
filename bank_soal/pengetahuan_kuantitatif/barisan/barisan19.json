@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika naik terdiri dari 7 bilangan bulat positif. Jumlahnya 105 dan hasil kali kedua suku ujung 189. Tentukan beda.",
-    "pilihan": [
-      "$2$",
-      "$0$",
-      "$1$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$2$", "$0$", "$1$", "$3$", "$4$"],
     "jawaban": "A",
-    "pembahasan": "Suku tengah 15. Suku ujung $15-3d$ dan $15+3d$, sehingga $225-9d^2=189$. Karena naik, $d=2$.\n\nJadi, hasilnya adalah $2$."
+    "pembahasan": "**Langkah 1: Tentukan suku tengah**\n\nUntuk 7 suku (ganjil), rata-rata = suku tengah $U_4$:\n\n$$\nU_4 = \\frac{105}{7} = 15\n$$\n\n**Langkah 2: Nyatakan suku ujung dalam $d$**\n\n$$\n\\begin{aligned}\nU_1 &= 15 - 3d \\\\\nU_7 &= 15 + 3d\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan hasil kali suku ujung**\n\n$$\n\\begin{aligned}\n(15 - 3d)(15 + 3d) &= 189 \\\\\n225 - 9d^2 &= 189 \\\\\n9d^2 &= 36 \\\\\nd^2 &= 4 \\\\\nd &= 2 \\quad (\\text{karena barisan naik})\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda barisan adalah **2** (Jawaban: **A**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah $n$ suku awal deret aritmetika adalah $S_n=n(n+3)$. Berapa banyak nilai $n$ bulat positif sehingga $S_n$ merupakan kelipatan 12 untuk $n\\le24$?",
-    "pilihan": [
-      "$2$",
-      "$3$",
-      "$5$",
-      "$6$",
-      "$4$"
-    ],
+    "pilihan": ["$2$", "$3$", "$5$", "$6$", "$4$"],
     "jawaban": "E",
-    "pembahasan": "Agar hasil kali habis dibagi 3, $n$ kelipatan 3. Agar habis dibagi 4, $n$ bersisa 0 atau 1 modulo 4. Indeks yang memenuhi 9,12,21,24.\n\nJadi, hasilnya adalah $4$."
+    "pembahasan": "**Langkah 1: Tentukan syarat $S_n = n(n+3)$ habis dibagi 12**\n\n$12 = 3 \\times 4$. Kita perlu $n(n+3)$ habis dibagi 3 dan 4.\n\n**Langkah 2: Syarat habis dibagi 3**\n\n$n(n+3) \\equiv n^2 \\pmod{3}$. Habis dibagi 3 jika $n \\equiv 0 \\pmod{3}$, yaitu $n$ kelipatan 3.\n\n**Langkah 3: Syarat habis dibagi 4**\n\n$n(n+3) \\equiv n(n-1) \\pmod{4}$. Hasil kali dua bilangan berurutan habis dibagi 4 jika $n \\equiv 0$ atau $1 \\pmod{4}$.\n\n**Langkah 4: Cari $n \\le 24$ yang memenuhi kedua syarat**\n\n$n$ kelipatan 3: $3, 6, 9, 12, 15, 18, 21, 24$.\n\nCek modulo 4:\n\n$$\n\\begin{array}{c|cccccccc}\nn & 3 & 6 & 9 & 12 & 15 & 18 & 21 & 24 \\\\ \\hline\nn \\bmod 4 & 3 & 2 & 1 & 0 & 3 & 2 & 1 & 0 \\\\\n\\checkmark & & & \\checkmark & \\checkmark & & & \\checkmark & \\checkmark\n\\end{array}\n$$\n\nYang memenuhi: $n = 9, 12, 21, 24$ → 4 nilai.\n\n**Kesimpulan:** Jadi, banyak nilai $n$ adalah **4** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Di antara 2 dan 162 disisipkan beberapa bilangan real sehingga terbentuk barisan geometri dengan rasio 3. Berapa jumlah kuadrat bilangan yang disisipkan?",
-    "pilihan": [
-      "$2916$",
-      "$3276$",
-      "$3240$",
-      "$3272$",
-      "$3280$"
-    ],
+    "pilihan": ["$2916$", "$3276$", "$3240$", "$3272$", "$3280$"],
     "jawaban": "B",
-    "pembahasan": "Karena $162/2=81=3^4$, barisan adalah 2,6,18,54,162. Kuadratkan tiga bilangan sisipan dan jumlahkan.\n\nJadi, hasilnya adalah $3276$."
+    "pembahasan": "**Langkah 1: Tentukan banyak bilangan sisipan**\n\nBarisan geometri dari 2 sampai 162 dengan rasio 3:\n\n$$\n\\frac{162}{2} = 81 = 3^4\n$$\n\nMaka ada 4 langkah rasio, sehingga barisan: $2, 6, 18, 54, 162$.\n\nBilangan sisipan: $6, 18, 54$.\n\n**Langkah 2: Hitung jumlah kuadrat sisipan**\n\n$$\n\\begin{aligned}\n6^2 + 18^2 + 54^2 &= 36 + 324 + 2916 \\\\\n&= 3276\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadrat bilangan sisipan adalah **3276** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_n$ memenuhi $a_{2n-1}=n^2$ dan $a_{2n}=n(n+1)$. Berapa $a_{40}-a_{39}$ ditambah $a_{41}-a_{40}$?",
-    "pilihan": [
-      "$37$",
-      "$41$",
-      "$39$",
-      "$43$",
-      "$45$"
-    ],
+    "pilihan": ["$37$", "$41$", "$39$", "$43$", "$45$"],
     "jawaban": "B",
-    "pembahasan": "Jumlah dua selisih menjadi $a_{41}-a_{39}=21^2-20^2$.\n\nJadi, hasilnya adalah $41$."
+    "pembahasan": "**Langkah 1: Sederhanakan jumlah yang diminta**\n\n$$\n(a_{40} - a_{39}) + (a_{41} - a_{40}) = a_{41} - a_{39}\n$$\n\n**Langkah 2: Tentukan $a_{41}$ dan $a_{39}$**\n\nKeduanya indeks ganjil, gunakan $a_{2n-1} = n^2$:\n\n- $39 = 2(20) - 1 \\Rightarrow n = 20 \\Rightarrow a_{39} = 20^2 = 400$\n- $41 = 2(21) - 1 \\Rightarrow n = 21 \\Rightarrow a_{41} = 21^2 = 441$\n\n**Langkah 3: Hitung selisih**\n\n$$\na_{41} - a_{39} = 441 - 400 = 41\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **41** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Dari 12 suku pertama suatu barisan aritmetika, jumlah enam suku berindeks ganjil adalah 120 dan jumlah enam suku genap 138. Berapa nilai $U_{12}-U_1$?",
-    "pilihan": [
-      "$29$",
-      "$31$",
-      "$35$",
-      "$37$",
-      "$33$"
-    ],
+    "pilihan": ["$29$", "$31$", "$35$", "$37$", "$33$"],
     "jawaban": "E",
-    "pembahasan": "Selisih jumlah kedua kelompok adalah $6d=18$, sehingga $d=3$. Selisih indeks dari 1 ke 12 adalah 11, maka selisih suku $11d$.\n\nJadi, hasilnya adalah $33$."
+    "pembahasan": "**Langkah 1: Hubungkan selisih jumlah dengan beda**\n\nSuku ganjil: $U_1, U_3, U_5, U_7, U_9, U_{11}$.\n\nSuku genap: $U_2, U_4, U_6, U_8, U_{10}, U_{12}$.\n\nSetiap suku genap lebih besar $d$ dari suku ganjil yang bersesuaian:\n\n$$\n\\begin{aligned}\nS_{\\text{genap}} - S_{\\text{ganjil}} &= 6d \\\\\n138 - 120 &= 6d \\\\\n18 &= 6d \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $U_{12} - U_1$**\n\n$$\n\\begin{aligned}\nU_{12} - U_1 &= 11d \\\\\n&= 11(3) \\\\\n&= 33\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **33** (Jawaban: **E**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan geometri positif memenuhi $U_2+U_3=24$ dan $U_3+U_4=48$. Berapa $U_1+U_5$?",
-    "pilihan": [
-      "$68$",
-      "$60$",
-      "$64$",
-      "$72$",
-      "$76$"
-    ],
+    "pilihan": ["$68$", "$60$", "$64$", "$72$", "$76$"],
     "jawaban": "A",
-    "pembahasan": "Rasio kedua jumlah adalah 2, jadi $r=2$. $a(2+4)=24$ memberi $a=4$. Jumlah $U_1+U_5=4+4(16)$.\n\nJadi, hasilnya adalah $68$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nBagi kedua persamaan:\n\n$$\n\\begin{aligned}\n\\frac{U_3 + U_4}{U_2 + U_3} &= \\frac{48}{24} \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_2 + U_3 &= a(2) + a(4) = 24 \\\\\n6a &= 24 \\\\\na &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $U_1 + U_5$**\n\n$$\n\\begin{aligned}\nU_1 &= 4 \\\\\nU_5 &= 4(2^4) = 64 \\\\\nU_1 + U_5 &= 4 + 64 = 68\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_1 + U_5$ adalah **68** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Untuk suatu deret, $S_n=n^2+(-1)^n-1$. Berapa jumlah suku berindeks genap dari 20 suku awal?",
-    "pilihan": [
-      "$202$",
-      "$216$",
-      "$244$",
-      "$230$",
-      "$258$"
-    ],
+    "pilihan": ["$202$", "$216$", "$244$", "$230$", "$258$"],
     "jawaban": "D",
-    "pembahasan": "Suku genap $U_{2k}=S_{2k}-S_{2k-1}=4k-1+2=4k+1$. Jumlahkan untuk $k=1,\\ldots,10$.\n\nJadi, hasilnya adalah $230$."
+    "pembahasan": "**Langkah 1: Cari rumus suku genap $U_{2k}$**\n\nGunakan $U_n = S_n - S_{n-1}$ untuk $n = 2k$:\n\n$$\n\\begin{aligned}\nU_{2k} &= S_{2k} - S_{2k-1} \\\\\n&= \\bigl((2k)^2 + (-1)^{2k} - 1\\bigr) - \\bigl((2k-1)^2 + (-1)^{2k-1} - 1\\bigr) \\\\\n&= (4k^2 + 1 - 1) - (4k^2 - 4k + 1 - 1 - 1) \\\\\n&= 4k^2 - (4k^2 - 4k - 1) \\\\\n&= 4k + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan untuk $k = 1$ sampai $10$**\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{10} (4k + 1) &= 4 \\cdot \\frac{10 \\cdot 11}{2} + 10 \\\\\n&= 4(55) + 10 \\\\\n&= 220 + 10 \\\\\n&= 230\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **230** (Jawaban: **D**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika seluruh sukunya bilangan bulat, $U_1=11$ dan $d=7$. Berapa banyak suku di antara 100 dan 300 (batas tidak termasuk) yang habis dibagi 5?",
-    "pilihan": [
-      "$5$",
-      "$3$",
-      "$4$",
-      "$6$",
-      "$7$"
-    ],
+    "pilihan": ["$5$", "$3$", "$4$", "$6$", "$7$"],
     "jawaban": "A",
-    "pembahasan": "Syarat suku adalah $x=11+7k$. Agar kelipatan 5, $1+2k\\equiv0$ modulo 5 sehingga $k\\equiv2$. Suku demikian mulai 25 dan berjarak 35. Di interval yang diminta adalah 130,165,200,235,270.\n\nJadi, hasilnya adalah $5$."
+    "pembahasan": "**Langkah 1: Tulis rumus suku**\n\n$$\nU_k = 11 + 7(k-1) = 7k + 4\n$$\n\n**Langkah 2: Syarat habis dibagi 5**\n\n$$\n\\begin{aligned}\n7k + 4 &\\equiv 0 \\pmod{5} \\\\\n2k + 4 &\\equiv 0 \\pmod{5} \\\\\n2k &\\equiv 1 \\pmod{5} \\\\\nk &\\equiv 3 \\pmod{5}\n\\end{aligned}\n$$\n\nJadi $k = 3, 8, 13, 18, \\dots$ (berselisih 5), yang berarti suku-suku $U_k$ berselisih $5 \\times 7 = 35$.\n\n**Langkah 3: Daftar suku yang memenuhi**\n\nUntuk $k = 3$: $U_3 = 11 + 7(2) = 25$.\n\nSuku: $25, 60, 95, 130, 165, 200, 235, 270, 305, \\dots$\n\nYang berada di antara 100 dan 300: $130, 165, 200, 235, 270$ → **5 suku**.\n\n**Kesimpulan:** Jadi, banyaknya adalah **5** (Jawaban: **A**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika $x_n=(2n+1)/(n+1)$, berapa $\\sum_{n=1}^{20}(2-x_n)(2-x_{n+1})$?",
-    "pilihan": [
-      "$\\frac{3}{11}$",
-      "$\\frac{5}{11}$",
-      "$\\frac{4}{11}$",
-      "$\\frac{6}{11}$",
-      "$\\frac{7}{11}$"
-    ],
+    "pilihan": ["$\\frac{3}{11}$", "$\\frac{5}{11}$", "$\\frac{4}{11}$", "$\\frac{6}{11}$", "$\\frac{7}{11}$"],
     "jawaban": "B",
-    "pembahasan": "Karena $2-x_n=1/(n+1)$, hasil kali adalah $1/[(n+1)(n+2)]$. Uraikan menjadi selisih pecahan berurutan.\n\nJadi, hasilnya adalah $\\frac{5}{11}$."
+    "pembahasan": "**Langkah 1: Sederhanakan $2 - x_n$**\n\n$$\n\\begin{aligned}\n2 - x_n &= 2 - \\frac{2n+1}{n+1} \\\\\n&= \\frac{2(n+1) - (2n+1)}{n+1} \\\\\n&= \\frac{1}{n+1}\n\\end{aligned}\n$$\n\n**Langkah 2: Tulis hasil kali**\n\n$$\n(2 - x_n)(2 - x_{n+1}) = \\frac{1}{(n+1)(n+2)} = \\frac{1}{n+1} - \\frac{1}{n+2}\n$$\n\n**Langkah 3: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{20} \\left(\\frac{1}{n+1} - \\frac{1}{n+2}\\right) &= \\frac{1}{2} - \\frac{1}{22} \\\\\n&= \\frac{11 - 1}{22} \\\\\n&= \\frac{10}{22} \\\\\n&= \\frac{5}{11}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{5}{11}$** (Jawaban: **B**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan jumlah semua bilangan tiga digit yang digit ratusan, puluhan, dan satuannya membentuk barisan aritmetika dengan beda 2.",
-    "pilihan": [
-      "$1571$",
-      "$1678$",
-      "$1892$",
-      "$1999$",
-      "$1785$"
-    ],
+    "pilihan": ["$1571$", "$1678$", "$1892$", "$1999$", "$1785$"],
     "jawaban": "E",
-    "pembahasan": "Digit ratusan $d$ minimal 1 dan maksimal 5 agar digit satuan $d+4\\le9$. Kelima bilangan membentuk aritmetika 135,246,357,468,579.\n\nJadi, hasilnya adalah $1785$."
+    "pembahasan": "**Langkah 1: Tentukan bentuk bilangan**\n\nMisalkan digit ratusan $d$, maka digit puluhan $d+2$, dan digit satuan $d+4$.\n\nSyarat: $d \\ge 1$ dan $d + 4 \\le 9 \\Rightarrow d \\le 5$.\n\n**Langkah 2: Daftar bilangan yang memenuhi**\n\n$$\n\\begin{array}{c|c}\nd & \\text{Bilangan} \\\\ \\hline\n1 & 135 \\\\\n2 & 246 \\\\\n3 & 357 \\\\\n4 & 468 \\\\\n5 & 579\n\\end{array}\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n135 + 246 + 357 + 468 + 579 &= \\frac{5}{2}(135 + 579) \\\\\n&= \\frac{5}{2} \\times 714 \\\\\n&= 5 \\times 357 \\\\\n&= 1785\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **1785** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan barisan $a_n=7^n-1$. Berapa banyak dari 100 suku awal yang habis dibagi 8?",
-    "pilihan": [
-      "$44$",
-      "$47$",
-      "$50$",
-      "$53$",
-      "$56$"
-    ],
+    "pilihan": ["$44$", "$47$", "$50$", "$53$", "$56$"],
     "jawaban": "C",
-    "pembahasan": "Modulo 8, $7\\equiv-1$. Maka $7^n-1$ habis dibagi 8 jika dan hanya jika $n$ genap. Ada 50 indeks genap.\n\nJadi, hasilnya adalah $50$."
+    "pembahasan": "**Langkah 1: Analisis modulo 8**\n\nKarena $7 \\equiv -1 \\pmod{8}$:\n\n$$\n7^n \\equiv (-1)^n \\pmod{8}\n$$\n\n**Langkah 2: Tentukan syarat $7^n - 1 \\equiv 0 \\pmod{8}$**\n\n$$\n(-1)^n - 1 \\equiv 0 \\pmod{8}\n$$\n\n- Jika $n$ genap: $(-1)^n = 1$, maka $1 - 1 = 0$ ✓\n- Jika $n$ ganjil: $(-1)^n = -1$, maka $-1 - 1 = -2 \\not\\equiv 0$ ✗\n\nJadi $a_n$ habis dibagi 8 jika dan hanya jika $n$ genap.\n\n**Langkah 3: Hitung banyak $n$ genap dari 1 sampai 100**\n\nBanyak $n$ genap $= 50$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **50** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah barisan aritmetika memiliki suku pertama $x$ dan beda $x+1$. Jumlah 8 sukunya adalah 100. Tentukan jumlah 4 suku berikutnya.",
-    "pilihan": [
-      "$108$",
-      "$115$",
-      "$122$",
-      "$129$",
-      "$136$"
-    ],
+    "pilihan": ["$108$", "$115$", "$122$", "$129$", "$136$"],
     "jawaban": "C",
-    "pembahasan": "Jumlah 8 suku $8x+28(x+1)=100$, sehingga $36x=72$ dan $x=2$. Suku ke-9 sampai 12 ialah 26,29,32,35.\n\nJadi, hasilnya adalah $122$."
+    "pembahasan": "**Langkah 1: Gunakan $S_8 = 100$**\n\nDengan $a = x$ dan $d = x+1$:\n\n$$\n\\begin{aligned}\nS_8 &= \\frac{8}{2}\\bigl(2x + 7(x+1)\\bigr) = 100 \\\\\n4(9x + 7) &= 100 \\\\\n9x + 7 &= 25 \\\\\n9x &= 18 \\\\\nx &= 2\n\\end{aligned}\n$$\n\nMaka $a = 2$ dan $d = 3$.\n\n**Langkah 2: Tentukan suku ke-9 sampai ke-12**\n\n$$\n\\begin{aligned}\nU_9 &= 2 + 8(3) = 26 \\\\\nU_{10} &= 2 + 9(3) = 29 \\\\\nU_{11} &= 2 + 10(3) = 32 \\\\\nU_{12} &= 2 + 11(3) = 35\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n26 + 29 + 32 + 35 = 122\n$$\n\n**Kesimpulan:** Jadi, jumlah 4 suku berikutnya adalah **122** (Jawaban: **C**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $x_n=2n-1$ dan $y_n=n^2$ memenuhi $x_n+y_n=79$. Berapa jumlah $n$ suku pertama barisan $x$?",
-    "pilihan": [
-      "$56$",
-      "$64$",
-      "$60$",
-      "$68$",
-      "$72$"
-    ],
+    "pilihan": ["$56$", "$64$", "$60$", "$68$", "$72$"],
     "jawaban": "B",
-    "pembahasan": "Persamaan $n^2+2n-1=79$ memberi $(n+1)^2=81$, sehingga $n=8$. Jumlah delapan ganjil positif pertama adalah $8^2$.\n\nJadi, hasilnya adalah $64$."
+    "pembahasan": "**Langkah 1: Selesaikan persamaan untuk $n$**\n\n$$\n\\begin{aligned}\n(2n - 1) + n^2 &= 79 \\\\\nn^2 + 2n - 80 &= 0 \\\\\n(n + 10)(n - 8) &= 0\n\\end{aligned}\n$$\n\nAmbil $n = 8$ (positif).\n\n**Langkah 2: Hitung jumlah 8 suku pertama barisan $x_n = 2n-1$**\n\nBarisan $x$: $1, 3, 5, \\dots, 15$ (8 bilangan ganjil pertama).\n\nJumlah $n$ bilangan ganjil pertama $= n^2$:\n\n$$\nS_8 = 8^2 = 64\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **64** (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_n=3^n+3^{-n}$, tentukan nilai $a_3-a_1a_2+a_1$.",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$3$",
-      "$0$",
-      "$4$"
-    ],
+    "pilihan": ["$1$", "$2$", "$3$", "$0$", "$4$"],
     "jawaban": "D",
-    "pembahasan": "Perkalian $a_1a_2=(3+3^{-1})(3^2+3^{-2})=3^3+3^{-3}+3+3^{-1}=a_3+a_1$. Jadi selisihnya nol.\n\nJadi, hasilnya adalah $0$."
+    "pembahasan": "**Langkah 1: Hitung $a_1 a_2$**\n\n$$\n\\begin{aligned}\na_1 &= 3 + 3^{-1} \\\\\na_2 &= 3^2 + 3^{-2} = 9 + \\frac{1}{9}\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\na_1 a_2 &= (3 + 3^{-1})(3^2 + 3^{-2}) \\\\\n&= 3^3 + 3 \\cdot 3^{-2} + 3^{-1} \\cdot 3^2 + 3^{-1} \\cdot 3^{-2} \\\\\n&= 27 + 3^{-1} + 3 + 3^{-3} \\\\\n&= (3^3 + 3^{-3}) + (3 + 3^{-1}) \\\\\n&= a_3 + a_1\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung ekspresi yang diminta**\n\n$$\n\\begin{aligned}\na_3 - a_1 a_2 + a_1 &= a_3 - (a_3 + a_1) + a_1 \\\\\n&= a_3 - a_3 - a_1 + a_1 \\\\\n&= 0\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **0** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret aritmetika dengan beda positif memenuhi $S_{10}-S_4-S_6=72$. Jika $S_4=34$, tentukan $S_7$.",
-    "pilihan": [
-      "$81$",
-      "$86$",
-      "$96$",
-      "$91$",
-      "$101$"
-    ],
+    "pilihan": ["$81$", "$86$", "$96$", "$91$", "$101$"],
     "jawaban": "D",
-    "pembahasan": "Berdasarkan rumus deret aritmetika, $S_{m+n}-S_m-S_n=mnd$. Maka $24d=72$ dan $d=3$. Dari $S_4=2(2a+9)=34$ diperoleh $a=4$. Jadi $S_7=7(4+3\\cdot3)=91$.\n\nJadi, hasilnya adalah $91$."
+    "pembahasan": "**Langkah 1: Gunakan identitas $S_{m+n} - S_m - S_n = mnd$**\n\nDengan $m = 4$ dan $n = 6$:\n\n$$\n\\begin{aligned}\nS_{10} - S_4 - S_6 &= 4 \\cdot 6 \\cdot d \\\\\n72 &= 24d \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$) dari $S_4 = 34$**\n\n$$\n\\begin{aligned}\nS_4 &= \\frac{4}{2}(2a + 3d) = 34 \\\\\n2(2a + 9) &= 34 \\\\\n2a + 9 &= 17 \\\\\n2a &= 8 \\\\\na &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_7$**\n\n$$\n\\begin{aligned}\nS_7 &= \\frac{7}{2}\\bigl(2(4) + 6(3)\\bigr) \\\\\n&= \\frac{7}{2}(8 + 18) \\\\\n&= \\frac{7}{2} \\times 26 \\\\\n&= 7 \\times 13 \\\\\n&= 91\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $S_7$ adalah **91** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan jumlah bilangan berbentuk $2^k+2^{k+1}$ untuk $k=0,1,\\ldots,7$ yang habis dibagi 12.",
-    "pilihan": [
-      "$666$",
-      "$711$",
-      "$801$",
-      "$846$",
-      "$756$"
-    ],
+    "pilihan": ["$666$", "$711$", "$801$", "$846$", "$756$"],
     "jawaban": "E",
-    "pembahasan": "Ekspresi sama dengan $3\\cdot2^k$. Supaya habis dibagi 12 diperlukan $k\\ge2$. Jumlah yang memenuhi $3(2^2+\\cdots+2^7)$.\n\nJadi, hasilnya adalah $756$."
+    "pembahasan": "**Langkah 1: Sederhanakan bentuk bilangan**\n\n$$\n2^k + 2^{k+1} = 2^k(1 + 2) = 3 \\cdot 2^k\n$$\n\n**Langkah 2: Syarat habis dibagi 12**\n\n$$\n12 \\mid 3 \\cdot 2^k \\iff 4 \\mid 2^k \\iff k \\ge 2\n$$\n\nJadi $k = 2, 3, 4, 5, 6, 7$ memenuhi.\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n\\sum_{k=2}^{7} 3 \\cdot 2^k &= 3(2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7) \\\\\n&= 3(4 + 8 + 16 + 32 + 64 + 128) \\\\\n&= 3(252) \\\\\n&= 756\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **756** (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret berisi bilangan $a_n=n^2-(n-2)^2$ untuk $n\\ge2$. Jika jumlah suku dari indeks 2 sampai $m$ adalah 180, berapa $m$?",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$11$",
-      "$10$",
-      "$12$"
-    ],
+    "pilihan": ["$8$", "$9$", "$11$", "$10$", "$12$"],
     "jawaban": "D",
-    "pembahasan": "Sederhanakan $a_n=4(n-1)$. Jumlah $4(1+2+\\cdots+(m-1))=2m(m-1)=180$. Solusi positif $m=10$.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Sederhanakan $a_n$**\n\n$$\n\\begin{aligned}\na_n &= n^2 - (n-2)^2 \\\\\n&= n^2 - (n^2 - 4n + 4) \\\\\n&= 4n - 4 \\\\\n&= 4(n - 1)\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan dari $n=2$ sampai $m$**\n\n$$\n\\begin{aligned}\n\\sum_{n=2}^{m} 4(n-1) &= 4(1 + 2 + \\cdots + (m-1)) \\\\\n&= 4 \\cdot \\frac{(m-1)m}{2} \\\\\n&= 2m(m-1)\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n2m(m-1) &= 180 \\\\\nm(m-1) &= 90 \\\\\nm^2 - m - 90 &= 0 \\\\\n(m - 10)(m + 9) &= 0\n\\end{aligned}\n$$\n\nAmbil $m = 10$ (positif).\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **10** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika naik $a_n$ memenuhi $a_1=4$. Jika $a_2a_4=a_3^2-49$, berapa $a_5$?",
-    "pilihan": [
-      "$32$",
-      "$28$",
-      "$30$",
-      "$34$",
-      "$36$"
-    ],
+    "pilihan": ["$32$", "$28$", "$30$", "$34$", "$36$"],
     "jawaban": "A",
-    "pembahasan": "Suku $a_2=a_3-d$ dan $a_4=a_3+d$, sehingga hasil kali $a_3^2-d^2$. Maka $d=7$, lalu $a_5=4+4(7)$.\n\nJadi, hasilnya adalah $32$."
+    "pembahasan": "**Langkah 1: Nyatakan $a_2$ dan $a_4$ dalam $a_3$ dan $d$**\n\n$$\n\\begin{aligned}\na_2 &= a_3 - d \\\\\na_4 &= a_3 + d\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan persamaan**\n\n$$\n\\begin{aligned}\na_2 a_4 &= a_3^2 - 49 \\\\\n(a_3 - d)(a_3 + d) &= a_3^2 - 49 \\\\\na_3^2 - d^2 &= a_3^2 - 49 \\\\\nd^2 &= 49 \\\\\nd &= 7 \\quad (\\text{barisan naik})\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $a_5$**\n\n$$\n\\begin{aligned}\na_5 &= a_1 + 4d \\\\\n&= 4 + 4(7) \\\\\n&= 4 + 28 \\\\\n&= 32\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_5$ adalah **32** (Jawaban: **A**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $a_1=2,a_2=6$ dan $a_{n+2}=4a_{n+1}-3a_n$. Berapa $a_{10}-a_9$?",
-    "pilihan": [
-      "$23094$",
-      "$24669$",
-      "$26244$",
-      "$27819$",
-      "$29394$"
-    ],
+    "pilihan": ["$23094$", "$24669$", "$26244$", "$27819$", "$29394$"],
     "jawaban": "C",
-    "pembahasan": "Beda berurutan memenuhi $a_{n+2}-a_{n+1}=3(a_{n+1}-a_n)$. Beda pertama 4; beda kesembilan $4\\cdot3^8$.\n\nJadi, hasilnya adalah $26244$."
+    "pembahasan": "**Langkah 1: Cari pola beda berurutan**\n\nMisalkan $b_n = a_{n+1} - a_n$. Dari rekurensi:\n\n$$\n\\begin{aligned}\na_{n+2} - a_{n+1} &= 3a_{n+1} - 3a_n \\\\\nb_{n+1} &= 3b_n\n\\end{aligned}\n$$\n\nJadi $b_n$ adalah barisan geometri dengan rasio 3.\n\n**Langkah 2: Tentukan suku awal $b_1$**\n\n$$\nb_1 = a_2 - a_1 = 6 - 2 = 4\n$$\n\n**Langkah 3: Hitung $b_9 = a_{10} - a_9$**\n\n$$\n\\begin{aligned}\nb_9 &= b_1 \\cdot 3^{8} \\\\\n&= 4 \\cdot 6561 \\\\\n&= 26244\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_{10} - a_9$ adalah **26244** (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Untuk barisan geometri positif dengan suku pertama 2, jumlah $n$ suku awal adalah 62 dan rasio 2. Jika semua suku dikalikan indeksnya, berapakah jumlah baru?",
-    "pilihan": [
-      "$228$",
-      "$243$",
-      "$258$",
-      "$273$",
-      "$288$"
-    ],
+    "pilihan": ["$228$", "$243$", "$258$", "$273$", "$288$"],
     "jawaban": "C",
-    "pembahasan": "Dari $2(2^n-1)=62$, diperoleh $2^n=32$, $n=5$. Jumlah baru $1(2)+2(4)+3(8)+4(16)+5(32)$.\n\nJadi, hasilnya adalah $258$."
+    "pembahasan": "**Langkah 1: Cari banyak suku ($n$)**\n\n$$\n\\begin{aligned}\nS_n &= \\frac{2(2^n - 1)}{2 - 1} = 62 \\\\\n2(2^n - 1) &= 62 \\\\\n2^n - 1 &= 31 \\\\\n2^n &= 32 \\\\\nn &= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Daftar suku dan hasil kali dengan indeks**\n\n$$\n\\begin{array}{c|ccccc}\nn & 1 & 2 & 3 & 4 & 5 \\\\ \\hline\nU_n & 2 & 4 & 8 & 16 & 32 \\\\\nn U_n & 2 & 8 & 24 & 64 & 160\n\\end{array}\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{5} n U_n &= 2 + 8 + 24 + 64 + 160 \\\\\n&= 258\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah barunya adalah **258** (Jawaban: **C**)."
   }
 ]
