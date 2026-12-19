@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sedang",
     "pertanyaan": "Di toko roti, nilai 61, 68, dan 75 memiliki frekuensi berturut-turut 4, x, dan 6. Jika total pengamatan 21, berapa frekuensi relatif nilai tengah dalam persen?",
-    "pilihan": [
-      "1300/21%",
-      "300/7%",
-      "400/7%",
-      "1000/21%",
-      "1100/21%"
-    ],
+    "pilihan": ["1300/21%", "300/7%", "400/7%", "1000/21%", "1100/21%"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nTotal frekuensi = 4 + x + 6 = 21.\nMaka x = 11.\nFrekuensi relatif = 11/21 × 100% = 1100/21%.\nKesimpulan: jawaban E (1100/21%)."
+    "pembahasan": "**Langkah 1: Hitung nilai $x$ dari total frekuensi**\n\n$$\n\\begin{aligned}\n4 + x + 6 &= 21 \\\\\nx + 10 &= 21 \\\\\nx &= 11\n\\end{aligned}\n$$\n\n**Langkah 2: Identifikasi nilai tengah**\n\nNilai tengah adalah $68$ dengan frekuensi $x = 11$.\n\n**Langkah 3: Hitung frekuensi relatif dalam persen**\n\n$$\n\\begin{aligned}\n\\text{Frekuensi relatif} &= \\frac{11}{21} \\times 100\\% \\\\\n&= \\frac{1100}{21}\\%\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, frekuensi relatif nilai tengah adalah **$\\frac{1100}{21}\\%$** (Jawaban: **E**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Dari 17 laporan, 3 terlambat. Dua laporan dipilih tanpa pengembalian. Jika diketahui sedikitnya satu terlambat, berapa peluang keduanya terlambat?",
-    "pilihan": [
-      "1/9",
-      "1/45",
-      "1/15",
-      "4/45",
-      "2/45"
-    ],
+    "pilihan": ["1/9", "1/45", "1/15", "4/45", "2/45"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nPasangan dengan sedikitnya satu terlambat = C(17,2) − C(14,2) = 45.\nPasangan keduanya terlambat = C(3,2) = 3.\nPeluang bersyarat = 1/15.\nKesimpulan: jawaban C (1/15)."
+    "pembahasan": "**Langkah 1: Identifikasi jenis peluang**\n\nIni adalah **peluang bersyarat**: peluang keduanya terlambat dengan syarat sedikitnya satu terlambat.\n\n**Langkah 2: Hitung banyak pasangan dengan sedikitnya satu terlambat**\n\nTotal pasangan dari 17 laporan = $C(17,2)$.\nPasangan tanpa terlambat (semua dari 14 tidak terlambat) = $C(14,2)$.\n\n$$\n\\begin{aligned}\n\\text{Sedikitnya satu terlambat} &= C(17,2) - C(14,2) \\\\\n&= 136 - 91 \\\\\n&= 45\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung pasangan keduanya terlambat**\n\n$$\n\\begin{aligned}\nC(3,2) &= \\frac{3 \\times 2}{2} \\\\\n&= 3\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung peluang bersyarat**\n\n$$\n\\begin{aligned}\nP(\\text{keduanya terlambat} \\mid \\text{minimal satu}) &= \\frac{3}{45} \\\\\n&= \\frac{1}{15}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang keduanya terlambat adalah **$\\frac{1}{15}$** (Jawaban: **C**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Di toko roti, 140 transaksi berasal dari kanal A dan 40 dari kanal B. Sebanyak 50% transaksi A dan 20% transaksi B berhasil. Jika dipilih satu transaksi berhasil, berapa peluang berasal dari B?",
-    "pilihan": [
-      "1/13",
-      "4/39",
-      "2/13",
-      "5/39",
-      "2/39"
-    ],
+    "pilihan": ["1/13", "4/39", "2/13", "5/39", "2/39"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nTransaksi berhasil A = 70; berhasil B = 8.\nTotal berhasil = 78.\nPeluang berasal dari B dengan syarat berhasil = 8/78 = 4/39.\nKesimpulan: jawaban B (4/39)."
+    "pembahasan": "**Langkah 1: Hitung banyak transaksi berhasil dari kanal A**\n\n$$\n\\begin{aligned}\n\\text{Berhasil A} &= 50\\% \\times 140 \\\\\n&= 70\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung banyak transaksi berhasil dari kanal B**\n\n$$\n\\begin{aligned}\n\\text{Berhasil B} &= 20\\% \\times 40 \\\\\n&= 8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung total transaksi berhasil**\n\n$$\n\\begin{aligned}\n\\text{Total berhasil} &= 70 + 8 \\\\\n&= 78\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung peluang bersyarat berasal dari B**\n\n$$\n\\begin{aligned}\nP(B \\mid \\text{berhasil}) &= \\frac{\\text{Berhasil B}}{\\text{Total berhasil}} \\\\\n&= \\frac{8}{78} \\\\\n&= \\frac{4}{39}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang transaksi berhasil berasal dari B adalah **$\\frac{4}{39}$** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Sedang",
     "pertanyaan": "Data terurut jumlah pesanan: 29, 37, 45, 53, 61, 69, 77. Jika nilai terbesar bertambah 4, berapa perubahan rata-rata dikurangi perubahan median?",
-    "pilihan": [
-      "2/7",
-      "3/7",
-      "4/7",
-      "6/7",
-      "5/7"
-    ],
+    "pilihan": ["2/7", "3/7", "4/7", "6/7", "5/7"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nJumlah data bertambah 4, sehingga rata-rata naik 4/7.\nPosisi tengah tetap data ke-4, yaitu 53; median tidak berubah.\nSelisih perubahan = 4/7.\nKesimpulan: jawaban C (4/7)."
+    "pembahasan": "**Langkah 1: Hitung perubahan rata-rata**\n\nJumlah data $n = 7$. Nilai terbesar bertambah $4$, maka total data bertambah $4$:\n\n$$\n\\text{Perubahan rata-rata} = \\frac{4}{7}\n$$\n\n**Langkah 2: Hitung perubahan median**\n\nData terurut: $29, 37, 45, 53, 61, 69, 77$. Median adalah data ke-4, yaitu $53$.\n\nSetelah nilai terbesar bertambah menjadi $81$, data menjadi: $29, 37, 45, 53, 61, 69, 81$. Data ke-4 tetap $53$, sehingga **median tidak berubah**.\n\n$$\n\\text{Perubahan median} = 0\n$$\n\n**Langkah 3: Hitung selisih perubahan**\n\n$$\n\\begin{aligned}\n\\text{Selisih} &= \\frac{4}{7} - 0 \\\\\n&= \\frac{4}{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisih perubahan rata-rata dikurangi perubahan median adalah **$\\frac{4}{7}$** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Dari 6 peserta, dua peserta tertentu tidak boleh berada dalam tim yang sama. Berapa cara memilih tim berisi 4 peserta?",
-    "pilihan": [
-      "8",
-      "10",
-      "9",
-      "11",
-      "7"
-    ],
+    "pilihan": ["8", "10", "9", "11", "7"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nSemua tim = C(6,4) = 15.\nTim terlarang memuat kedua peserta tertentu; pilih 2 sisanya dari 4: 6.\nTim sah = 15 − 6 = 9.\nKesimpulan: jawaban C (9)."
+    "pembahasan": "**Langkah 1: Gunakan konsep komplemen**\n\nCara sah = semua cara $-$ cara tim memuat kedua peserta tertentu.\n\n**Langkah 2: Hitung semua cara memilih 4 dari 6**\n\n$$\n\\begin{aligned}\nC(6,4) &= \\frac{6 \\times 5}{2} \\\\\n&= 15\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung cara tim memuat kedua peserta tertentu**\n\nKedua peserta tertentu sudah pasti masuk, maka perlu memilih $2$ peserta lagi dari $4$ peserta lainnya:\n\n$$\n\\begin{aligned}\nC(4,2) &= \\frac{4 \\times 3}{2} \\\\\n&= 6\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung cara tim yang sah**\n\n$$\n\\begin{aligned}\n\\text{Tim sah} &= 15 - 6 \\\\\n&= 9\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak cara memilih tim yang sah adalah **$9$** (Jawaban: **C**)."
   },
   {
     "id": 6,
     "kategori": "Sedang",
     "pertanyaan": "Dua kelompok di toko roti memiliki rata-rata 31 dan 71. Rata-rata gabungannya 39. Berapa rasio banyak data kelompok pertama terhadap kedua? (Nyatakan sebagai hasil bagi.)",
-    "pilihan": [
-      "3",
-      "6",
-      "2",
-      "5",
-      "4"
-    ],
+    "pilihan": ["3", "6", "2", "5", "4"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nMisalkan banyak data pertama x dan kedua y.\nPersamaan: 31x + 71y = 39(x+y).\nMaka 8x = 32y.\nRasio x/y = 4.\nKesimpulan: jawaban E (4)."
+    "pembahasan": "**Langkah 1: Misalkan banyak data kelompok pertama $x$ dan kedua $y$**\n\n**Langkah 2: Gunakan rumus rata-rata gabungan**\n\n$$\n\\frac{31x + 71y}{x + y} = 39\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n31x + 71y &= 39(x + y) \\\\\n31x + 71y &= 39x + 39y \\\\\n71y - 39y &= 39x - 31x \\\\\n32y &= 8x \\\\\n\\frac{x}{y} &= \\frac{32}{8} \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio banyak data kelompok pertama terhadap kedua adalah **$4$** (Jawaban: **E**)."
   },
   {
     "id": 7,
     "kategori": "Sedang",
     "pertanyaan": "Suatu data memiliki kuartil bawah 28, median 33, dan kuartil atas 38. Dengan aturan pencilan atas Q3 + 1,5 IQR, berapa batas atas pencilan?",
-    "pilihan": [
-      "53",
-      "55",
-      "51",
-      "54",
-      "52"
-    ],
+    "pilihan": ["53", "55", "51", "54", "52"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nIQR = Q3 − Q1 = 10.\nBatas atas = 38 + 1,5 × 10 = 53.\nNilai di atas batas tersebut merupakan pencilan.\nKesimpulan: jawaban A (53)."
+    "pembahasan": "**Langkah 1: Hitung jangkauan interkuartil (IQR)**\n\n$$\n\\begin{aligned}\n\\text{IQR} &= Q_3 - Q_1 \\\\\n&= 38 - 28 \\\\\n&= 10\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus batas atas pencilan**\n\n$$\n\\text{Batas atas} = Q_3 + 1{,}5 \\times \\text{IQR}\n$$\n\n**Langkah 3: Hitung batas atas**\n\n$$\n\\begin{aligned}\n\\text{Batas atas} &= 38 + 1{,}5 \\times 10 \\\\\n&= 38 + 15 \\\\\n&= 53\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, batas atas pencilan adalah **$53$** (Jawaban: **A**)."
   },
   {
     "id": 8,
     "kategori": "Mudah",
     "pertanyaan": "Data waktu layanan di toko roti memiliki median 38 menit. Seluruh waktu dikonversi dengan aturan y = 3x + 4. Berapa median data hasil konversi?",
-    "pilihan": [
-      "116",
-      "117",
-      "120",
-      "119",
-      "118"
-    ],
+    "pilihan": ["116", "117", "120", "119", "118"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nKarena pengali 3 positif, urutan data tetap.\nMedian baru = 3 × median lama + 4.\nHasil = 3 × 38 + 4 = 118.\nKesimpulan: jawaban E (118)."
+    "pembahasan": "**Langkah 1: Identifikasi sifat transformasi linear**\n\nTransformasi $y = 3x + 4$ memiliki pengali $3 > 0$, sehingga **urutan data tidak berubah** dan median baru dapat dihitung langsung dari median lama.\n\n**Langkah 2: Hitung median baru**\n\n$$\n\\begin{aligned}\n\\text{Median baru} &= 3 \\times \\text{median lama} + 4 \\\\\n&= 3 \\times 38 + 4 \\\\\n&= 114 + 4 \\\\\n&= 118\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, median data hasil konversi adalah **$118$** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sedang",
     "pertanyaan": "Data produksi toko roti selama 15 hari memiliki rata-rata 15. Pada 5 hari pertama rata-ratanya 6. Berapa selisih rata-rata hari sisanya terhadap rata-rata seluruh hari?",
-    "pilihan": [
-      "23/5",
-      "22/5",
-      "9/2",
-      "47/10",
-      "43/10"
-    ],
+    "pilihan": ["23/5", "22/5", "9/2", "47/10", "43/10"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nTotal seluruh hari = 225.\nTotal 5 hari pertama = 30.\nRata-rata sisa = 195/10.\nKurangi rata-rata awal 15, diperoleh 9/2.\nKesimpulan: jawaban C (9/2)."
+    "pembahasan": "**Langkah 1: Hitung total produksi seluruh 15 hari**\n\n$$\n\\begin{aligned}\n\\text{Total 15 hari} &= 15 \\times 15 \\\\\n&= 225\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total produksi 5 hari pertama**\n\n$$\n\\begin{aligned}\n\\text{Total 5 hari} &= 5 \\times 6 \\\\\n&= 30\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung rata-rata 10 hari sisanya**\n\n$$\n\\begin{aligned}\n\\text{Total 10 hari sisa} &= 225 - 30 \\\\\n&= 195 \\\\\n\\text{Rata-rata sisa} &= \\frac{195}{10} \\\\\n&= \\frac{39}{2}\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung selisih terhadap rata-rata seluruh hari**\n\n$$\n\\begin{aligned}\n\\text{Selisih} &= \\frac{39}{2} - 15 \\\\\n&= \\frac{39}{2} - \\frac{30}{2} \\\\\n&= \\frac{9}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$\\frac{9}{2}$** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sedang",
     "pertanyaan": "Catatan toko roti menunjukkan rata-rata 64 unit dari 12 pengamatan. Satu catatan ternyata ditulis 76 padahal seharusnya 71. Berapa rata-rata setelah koreksi?",
-    "pilihan": [
-      "761/12",
-      "127/2",
-      "763/12",
-      "255/4",
-      "191/3"
-    ],
+    "pilihan": ["761/12", "127/2", "763/12", "255/4", "191/3"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nJumlah awal = 12 × 64 = 768.\nKoreksi jumlah = 71 − 76 = −5.\nJumlah benar = 763.\nRata-rata benar = 763/12 = 763/12.\nKesimpulan: jawaban C (763/12)."
+    "pembahasan": "**Langkah 1: Hitung jumlah awal data**\n\n$$\n\\begin{aligned}\n\\text{Jumlah awal} &= 12 \\times 64 \\\\\n&= 768\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung koreksi jumlah**\n\nNilai yang salah $76$ diganti $71$, maka koreksi:\n\n$$\n\\begin{aligned}\n\\text{Koreksi} &= 71 - 76 \\\\\n&= -5\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah benar**\n\n$$\n\\begin{aligned}\n\\text{Jumlah benar} &= 768 - 5 \\\\\n&= 763\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung rata-rata setelah koreksi**\n\n$$\n\\begin{aligned}\n\\text{Rata-rata benar} &= \\frac{763}{12}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rata-rata setelah koreksi adalah **$\\frac{763}{12}$** (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sedang",
     "pertanyaan": "Sebuah undian di toko roti memberikan hadiah 56 poin dengan peluang 1/9, hadiah 7 poin dengan peluang sisanya. Berapa nilai harapan hadiah?",
-    "pilihan": [
-      "38/3",
-      "112/9",
-      "113/9",
-      "37/3",
-      "110/9"
-    ],
+    "pilihan": ["38/3", "112/9", "113/9", "37/3", "110/9"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nPeluang hadiah kedua = 8/9.\nNilai harapan = jumlah hasil kali hadiah dan peluangnya.\nE = 56/9 + 7 × 8/9 = 112/9.\nKesimpulan: jawaban B (112/9)."
+    "pembahasan": "**Langkah 1: Tentukan peluang masing-masing hadiah**\n\n- Peluang hadiah 56 poin = $\\frac{1}{9}$\n- Peluang hadiah 7 poin = $1 - \\frac{1}{9} = \\frac{8}{9}$\n\n**Langkah 2: Gunakan rumus nilai harapan**\n\n$$\nE(X) = \\sum x_i \\cdot P(x_i)\n$$\n\n**Langkah 3: Hitung nilai harapan**\n\n$$\n\\begin{aligned}\nE(X) &= 56 \\times \\frac{1}{9} + 7 \\times \\frac{8}{9} \\\\\n&= \\frac{56}{9} + \\frac{56}{9} \\\\\n&= \\frac{112}{9}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai harapan hadiah adalah **$\\frac{112}{9}$** (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Dua kelompok data masing-masing memiliki 12 pengamatan. Rata-rata keduanya 54 dan 60, sedangkan variansi populasi masing-masing 5 dan 7. Berapa variansi populasi gabungan?",
-    "pilihan": [
-      "14",
-      "15",
-      "13",
-      "16",
-      "17"
-    ],
+    "pilihan": ["14", "15", "13", "16", "17"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nKarena ukuran sama, rata-rata gabungan = 57.\nRata-rata variansi dalam kelompok = (5+7)/2 = 6.\nKedua rata-rata kelompok berjarak 3 dari rata-rata gabungan.\nVariansi gabungan = 6 + 3² = 15.\nKesimpulan: jawaban B (15)."
+    "pembahasan": "**Langkah 1: Hitung rata-rata gabungan**\n\nKarena ukuran kedua kelompok sama ($n_1 = n_2 = 12$):\n\n$$\n\\begin{aligned}\n\\bar{x}_{\\text{gab}} &= \\frac{54 + 60}{2} \\\\\n&= 57\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung rata-rata variansi dalam kelompok**\n\n$$\n\\begin{aligned}\n\\bar{s}^2_{\\text{dalam}} &= \\frac{5 + 7}{2} \\\\\n&= 6\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung variansi antar kelompok**\n\nSelisih rata-rata kelompok terhadap rata-rata gabungan:\n- $|54 - 57| = 3$\n- $|60 - 57| = 3$\n\nKarena jarak keduanya sama, variansi antar kelompok = $3^2 = 9$.\n\n**Langkah 4: Hitung variansi gabungan**\n\n$$\n\\begin{aligned}\ns^2_{\\text{gab}} &= \\bar{s}^2_{\\text{dalam}} + s^2_{\\text{antar}} \\\\\n&= 6 + 9 \\\\\n&= 15\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, variansi populasi gabungan adalah **$15$** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Mudah",
     "pertanyaan": "Nilai tes berbobot di toko roti: praktik 64 berbobot 90%, teori 44 berbobot sisanya. Berapa nilai akhir?",
-    "pilihan": [
-      "64",
-      "60",
-      "61",
-      "63",
-      "62"
-    ],
+    "pilihan": ["64", "60", "61", "63", "62"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nBobot teori = 10%.\nNilai akhir = (64 × 9/10) + (44 × 1/10) = 62.\nKesimpulan: jawaban E (62)."
+    "pembahasan": "**Langkah 1: Tentukan bobot masing-masing komponen**\n\n- Bobot praktik = $90\\% = \\frac{9}{10}$\n- Bobot teori = $100\\% - 90\\% = 10\\% = \\frac{1}{10}$\n\n**Langkah 2: Hitung nilai akhir berbobot**\n\n$$\n\\begin{aligned}\n\\text{Nilai akhir} &= (64 \\times \\frac{9}{10}) + (44 \\times \\frac{1}{10}) \\\\\n&= 57{,}6 + 4{,}4 \\\\\n&= 62\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai akhirnya adalah **$62$** (Jawaban: **E**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah survei toko roti memiliki 110 responden. Sebanyak 50 responden memilih opsi A. Berapa responden tambahan yang semuanya memilih A diperlukan agar proporsi A tepat 50%?",
-    "pilihan": [
-      "5",
-      "20",
-      "0",
-      "15",
-      "10"
-    ],
+    "pilihan": ["5", "20", "0", "15", "10"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nMisalkan tambahan responden x.\nProporsi baru = (50+x)/(110+x) = 1/2.\nMaka 100+2x = 110+x.\nx = 10.\nKesimpulan: jawaban E (10)."
+    "pembahasan": "**Langkah 1: Misalkan tambahan responden adalah $x$**\n\nJumlah responden baru = $110 + x$.\nJumlah pemilih A baru = $50 + x$.\n\n**Langkah 2: Susun persamaan proporsi 50%**\n\n$$\n\\frac{50 + x}{110 + x} = \\frac{1}{2}\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\nKalikan silang:\n\n$$\n\\begin{aligned}\n2(50 + x) &= 110 + x \\\\\n100 + 2x &= 110 + x \\\\\n2x - x &= 110 - 100 \\\\\nx &= 10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, diperlukan **$10$** responden tambahan (Jawaban: **E**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Dua mesin bekerja independen. Peluang mesin pertama gagal adalah 1/9, mesin kedua 1/2. Berapa peluang tepat satu mesin gagal?",
-    "pilihan": [
-      "7/18",
-      "4/9",
-      "1/2",
-      "5/9",
-      "11/18"
-    ],
+    "pilihan": ["7/18", "4/9", "1/2", "5/9", "11/18"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nKasus 1: pertama gagal, kedua tidak = 1/9 × 1/2.\nKasus 2: pertama tidak, kedua gagal = 8/9 × 1/2.\nJumlahkan kedua kasus yang saling lepas: 1/2.\nKesimpulan: jawaban C (1/2)."
+    "pembahasan": "**Langkah 1: Identifikasi peluang setiap mesin**\n\n- $P(G_1) = \\frac{1}{9}$, maka $P(T_1) = \\frac{8}{9}$\n- $P(G_2) = \\frac{1}{2}$, maka $P(T_2) = \\frac{1}{2}$\n\n**Langkah 2: Hitung peluang kasus pertama (mesin 1 gagal, mesin 2 tidak)**\n\nKarena kedua mesin independen, kalikan peluangnya:\n\n$$\n\\begin{aligned}\nP(G_1 \\cap T_2) &= P(G_1) \\times P(T_2) \\\\\n&= \\frac{1}{9} \\times \\frac{1}{2} \\\\\n&= \\frac{1}{18}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung peluang kasus kedua (mesin 1 tidak, mesin 2 gagal)**\n\n$$\n\\begin{aligned}\nP(T_1 \\cap G_2) &= P(T_1) \\times P(G_2) \\\\\n&= \\frac{8}{9} \\times \\frac{1}{2} \\\\\n&= \\frac{8}{18}\n\\end{aligned}\n$$\n\n**Langkah 4: Jumlahkan kedua kasus yang saling lepas**\n\n$$\n\\begin{aligned}\nP(\\text{tepat satu gagal}) &= \\frac{1}{18} + \\frac{8}{18} \\\\\n&= \\frac{9}{18} \\\\\n&= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang tepat satu mesin gagal adalah **$\\frac{1}{2}$** (Jawaban: **C**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah rak memuat 2 buku identik berwarna biru dan 6 buku identik berwarna hijau. Berapa susunan warna jika tidak ada dua buku biru berdampingan?",
-    "pilihan": [
-      "21",
-      "23",
-      "20",
-      "22",
-      "19"
-    ],
+    "pilihan": ["21", "23", "20", "22", "19"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nSusun 6 buku hijau terlebih dahulu.\nTersedia 7 celah, termasuk kedua ujung.\nPilih 2 celah berbeda untuk buku biru: C(7,2) = 21.\nKesimpulan: jawaban A (21)."
+    "pembahasan": "**Langkah 1: Susun 6 buku hijau terlebih dahulu**\n\nSusunan buku hijau: $H\\ H\\ H\\ H\\ H\\ H$\n\n**Langkah 2: Tentukan celah yang tersedia untuk buku biru**\n\nDari 6 buku hijau, terdapat $6 + 1 = 7$ celah (termasuk kedua ujung):\n\n$$\\_\\ H\\ \\_\\ H\\ \\_\\ H\\ \\_\\ H\\ \\_\\ H\\ \\_\\ H\\ \\_$$\n\n**Langkah 3: Pilih 2 celah berbeda untuk menempatkan buku biru**\n\nKarena tidak ada dua buku biru berdampingan, setiap celah maksimal diisi 1 buku biru:\n\n$$\n\\begin{aligned}\nC(7,2) &= \\frac{7 \\times 6}{2} \\\\\n&= 21\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak susunan warna yang mungkin adalah **$21$** (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sedang",
     "pertanyaan": "Jumlah pelanggan toko roti naik dari 480 menjadi 570, lalu turun kembali ke jumlah awal. Berapa persentase penurunan pada tahap kedua?",
-    "pilihan": [
-      "1000/57%",
-      "300/19%",
-      "800/57%",
-      "700/57%",
-      "1100/57%"
-    ],
+    "pilihan": ["1000/57%", "300/19%", "800/57%", "700/57%", "1100/57%"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nPenurunan = 90 pelanggan.\nDasar persentase adalah jumlah sebelum turun, yaitu 570.\nPersentase = 90/570 × 100% = 300/19%.\nKesimpulan: jawaban B (300/19%)."
+    "pembahasan": "**Langkah 1: Hitung besar penurunan**\n\nDari $570$ turun kembali ke $480$:\n\n$$\n\\begin{aligned}\n\\text{Penurunan} &= 570 - 480 \\\\\n&= 90\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan dasar persentase**\n\nDasar persentase adalah jumlah **sebelum** penurunan, yaitu $570$.\n\n**Langkah 3: Hitung persentase penurunan**\n\n$$\n\\begin{aligned}\n\\text{Persentase} &= \\frac{90}{570} \\times 100\\% \\\\\n&= \\frac{9000}{570}\\% \\\\\n&= \\frac{300}{19}\\%\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, persentase penurunan pada tahap kedua adalah **$\\frac{300}{19}\\%$** (Jawaban: **B**)."
   },
   {
     "id": 18,
     "kategori": "Mudah",
     "pertanyaan": "Dalam diagram lingkaran pengeluaran toko roti. sektor bahan baku bersudut 60° dan bernilai Rp2.520.000. Berapa rupiah total pengeluaran?",
-    "pilihan": [
-      "15240000",
-      "15120000",
-      "15360000",
-      "14880000",
-      "15000000"
-    ],
+    "pilihan": ["15240000", "15120000", "15360000", "14880000", "15000000"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nBagian bahan baku = 60/360.\nTotal = nilai bagian ÷ proporsi bagian.\nTotal = 2520000 × 360/60 = 15120000 rupiah.\nKesimpulan: jawaban B (15120000)."
+    "pembahasan": "**Langkah 1: Tentukan proporsi sektor bahan baku**\n\nSatu lingkaran penuh = $360^\\circ$.\n\n$$\n\\text{Proporsi} = \\frac{60}{360}\n$$\n\n**Langkah 2: Hitung total pengeluaran**\n\n$$\n\\begin{aligned}\n\\text{Total} &= \\text{nilai bagian} \\div \\text{proporsi bagian} \\\\\n&= 2{,}520{,}000 \\times \\frac{360}{60} \\\\\n&= 2{,}520{,}000 \\times 6 \\\\\n&= 15{,}120{,}000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total pengeluaran adalah **Rp15.120.000** (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sedang",
     "pertanyaan": "Kode rak toko roti terdiri dari dua huruf berbeda yang dipilih dari 9 huruf dan satu angka dari 9 angka berbeda. Angka boleh berada di posisi mana saja. Berapa banyak kode?",
-    "pilihan": [
-      "648",
-      "1944",
-      "2592",
-      "3240",
-      "1296"
-    ],
+    "pilihan": ["648", "1944", "2592", "3240", "1296"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nPosisi angka: 3 pilihan.\nAngka: 9 pilihan.\nHuruf pertama: 9 pilihan, huruf kedua: 8 pilihan.\nTotal = 3 × 9 × 9 × 8 = 1944.\nKesimpulan: jawaban B (1944)."
+    "pembahasan": "**Langkah 1: Tentukan posisi angka**\n\nKode terdiri dari 3 karakter (2 huruf + 1 angka). Angka dapat menempati **3 posisi** (depan, tengah, belakang).\n\n**Langkah 2: Hitung pilihan angka**\n\nTersedia 9 angka berbeda → **9 pilihan**.\n\n**Langkah 3: Hitung pilihan huruf berbeda**\n\n- Huruf pertama: 9 pilihan\n- Huruf kedua: 8 pilihan (harus berbeda dari huruf pertama)\n\n**Langkah 4: Kalikan seluruh pilihan**\n\n$$\n\\begin{aligned}\n\\text{Total kode} &= 3 \\times 9 \\times 9 \\times 8 \\\\\n&= 1944\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak kode yang dapat dibentuk adalah **$1944$** (Jawaban: **B**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Simpangan baku populasi data produksi toko roti adalah 4. Setiap nilai dikalikan 2, lalu dikurangi 63. Berapa variansi populasi hasil transformasi?",
-    "pilihan": [
-      "56",
-      "72",
-      "64",
-      "80",
-      "48"
-    ],
+    "pilihan": ["56", "72", "64", "80", "48"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1–3: Identifikasi dan perhitungan.\nPenambahan atau pengurangan konstanta tidak mengubah penyebaran.\nSimpangan baku baru = 2 × 4 = 8.\nVariansi = (8)² = 64.\nKesimpulan: jawaban C (64)."
+    "pembahasan": "**Langkah 1: Identifikasi sifat transformasi terhadap simpangan baku**\n\nTransformasi $y = 2x - 63$:\n- Pengali $2$ mengubah simpangan baku menjadi $2 \\times s$\n- Pengurangan konstanta $63$ **tidak mengubah** penyebaran data\n\n**Langkah 2: Hitung simpangan baku baru**\n\n$$\n\\begin{aligned}\ns_{\\text{baru}} &= 2 \\times 4 \\\\\n&= 8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung variansi baru**\n\n$$\n\\begin{aligned}\ns^2_{\\text{baru}} &= (8)^2 \\\\\n&= 64\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, variansi populasi hasil transformasi adalah **$64$** (Jawaban: **C**)."
   }
 ]
