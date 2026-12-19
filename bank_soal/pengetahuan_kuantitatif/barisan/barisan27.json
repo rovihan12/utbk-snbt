@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Dalam pengiriman, kapasitas kendaraan bertambah 10 paket tiap hari, mulai 40 paket. Setiap hari, 10% kapasitas dialihkan untuk pelanggan prioritas. Berapa kapasitas reguler total selama 11 hari?",
-    "pilihan": [
-      "$880$",
-      "$792$",
-      "$900$",
-      "$891$",
-      "$990$"
-    ],
+    "pilihan": ["$880$", "$792$", "$900$", "$891$", "$990$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah kapasitas $11(40+140)/2=990$. Pelanggan reguler menerima 90% dari jumlah itu. Setiap kapasitas harian kelipatan 10, sehingga jumlah paket bulat.\n\nJadi, hasilnya adalah $891$."
+    "pembahasan": "**Langkah 1: Hitung total kapasitas 11 hari**\n\nBarisan aritmetika dengan $a = 40$, $d = 10$, $n = 11$:\n\n$$\n\\begin{aligned}\nS_{11} &= \\frac{11}{2}\\bigl(2(40) + 10(10)\\bigr) \\\\\n&= \\frac{11}{2}(80 + 100) \\\\\n&= \\frac{11}{2} \\times 180 \\\\\n&= 990\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung kapasitas reguler (90%)**\n\n$$\n\\begin{aligned}\n\\text{Reguler} &= 90\\% \\times 990 \\\\\n&= \\frac{9}{10} \\times 990 \\\\\n&= 891\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, kapasitas reguler total adalah **891 paket** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah gedung memiliki baris kursi berturut-turut 20,24,28,... . Pada pementasan, setiap baris genap terisi 75% sedangkan baris ganjil penuh. Jika jumlah baris 14, berapa kursi terisi?",
-    "pilihan": [
-      "$628$",
-      "$560$",
-      "$594$",
-      "$526$",
-      "$492$"
-    ],
+    "pilihan": ["$628$", "$560$", "$594$", "$526$", "$492$"],
     "jawaban": "B",
-    "pembahasan": "Tujuh baris ganjil memiliki kursi 20,28,...,68; tujuh genap 24,32,...,72. Jumlah keduanya dikalikan tingkat keterisian masing-masing.\n\nJadi, hasilnya adalah $560$."
+    "pembahasan": "**Langkah 1: Tentukan kursi baris ganjil dan genap**\n\nBaris: $20, 24, 28, \\dots$ dengan $a = 20$, $d = 4$.\n\n- Baris ganjil (1, 3, 5, 7, 9, 11, 13): $20, 28, 36, 44, 52, 60, 68$ (7 baris, $a=20$, $d=8$)\n- Baris genap (2, 4, 6, 8, 10, 12, 14): $24, 32, 40, 48, 56, 64, 72$ (7 baris, $a=24$, $d=8$)\n\n**Langkah 2: Hitung kursi terisi baris ganjil (penuh)**\n\n$$\n\\begin{aligned}\nS_{\\text{ganjil}} &= \\frac{7}{2}\\bigl(2(20) + 6(8)\\bigr) \\\\\n&= \\frac{7}{2}(40 + 48) \\\\\n&= \\frac{7}{2} \\times 88 \\\\\n&= 308\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung kursi terisi baris genap (75%)**\n\n$$\n\\begin{aligned}\nS_{\\text{genap}} &= \\frac{7}{2}\\bigl(2(24) + 6(8)\\bigr) \\\\\n&= \\frac{7}{2}(48 + 48) \\\\\n&= \\frac{7}{2} \\times 96 \\\\\n&= 336\n\\end{aligned}\n$$\n\nKursi terisi: $75\\% \\times 336 = 252$.\n\n**Langkah 4: Total kursi terisi**\n\n$$\n308 + 252 = 560\n$$\n\n**Kesimpulan:** Jadi, kursi terisi adalah **560** (Jawaban: **B**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah tim menyelesaikan 5 modul pada hari pertama, lalu setiap hari menambah jumlah penyelesaian 4 modul. Pada hari ke-4 dan ke-8 tidak bekerja, tetapi target hari lain tetap menurut jadwal semula. Berapa indeks hari pertama saat total aktual mencapai 200 modul?",
-    "pilihan": [
-      "$11$",
-      "$12$",
-      "$10$",
-      "$9$",
-      "$13$"
-    ],
+    "pilihan": ["$11$", "$12$", "$10$", "$9$", "$13$"],
     "jawaban": "A",
-    "pembahasan": "Jumlah teoritis setelah $n$ hari $n(2n+3)$. Untuk $n\\ge8$, kurangi 17 dan 33. Pada hari 10 total 180; hari 11 total 225. Hari pertama mencapai target 11.\n\nJadi, hasilnya adalah $11$."
+    "pembahasan": "**Langkah 1: Tulis jumlah teoritis**\n\nBarisan: $5, 9, 13, \\dots$ dengan $a = 5$, $d = 4$:\n\n$$\n\\begin{aligned}\nS_n &= \\frac{n}{2}\\bigl(2(5) + (n-1)4\\bigr) \\\\\n&= \\frac{n}{2}(10 + 4n - 4) \\\\\n&= \\frac{n}{2}(4n + 6) \\\\\n&= n(2n + 3)\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total aktual dengan pengurangan hari ke-4 dan ke-8**\n\n- Hari ke-4: $U_4 = 5 + 3(4) = 17$\n- Hari ke-8: $U_8 = 5 + 7(4) = 33$\n\nUntuk $n \\ge 8$, total aktual $= S_n - 17 - 33 = S_n - 50$.\n\n**Langkah 3: Cari $n$ terkecil dengan total aktual $\\ge 200$**\n\n- $n = 10$: $S_{10} = 10(23) = 230$, aktual $= 230 - 50 = 180 < 200$\n- $n = 11$: $S_{11} = 11(25) = 275$, aktual $= 275 - 50 = 225 \\ge 200$\n\n**Kesimpulan:** Jadi, hari pertama mencapai target adalah **11** (Jawaban: **A**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah perpustakaan membeli 30 buku minggu pertama, kemudian menambah pembelian 6 buku per minggu. Dalam empat minggu terakhir dari siklus 12 minggu, jumlah buku yang rusak meningkat dari 3 sebanyak 2 per minggu. Berapa total penambahan buku bersih selama siklus?",
-    "pilihan": [
-      "$644$",
-      "$732$",
-      "$776$",
-      "$820$",
-      "$688$"
-    ],
+    "pilihan": ["$644$", "$732$", "$776$", "$820$", "$688$"],
     "jawaban": "B",
-    "pembahasan": "Jumlah pembelian $12(30+96)/2=756$. Kerusakan empat minggu 3,5,7,9, total 24. Selisihnya penambahan bersih.\n\nJadi, hasilnya adalah $732$."
+    "pembahasan": "**Langkah 1: Hitung total pembelian 12 minggu**\n\nBarisan: $30, 36, 42, \\dots$ dengan $a = 30$, $d = 6$, $n = 12$:\n\n$$\n\\begin{aligned}\nS_{12} &= \\frac{12}{2}\\bigl(2(30) + 11(6)\\bigr) \\\\\n&= 6(60 + 66) \\\\\n&= 6 \\times 126 \\\\\n&= 756\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung buku rusak empat minggu terakhir**\n\nEmpat minggu terakhir: $3, 5, 7, 9$ (4 suku, $a=3$, $d=2$):\n\n$$\n\\begin{aligned}\nS_{\\text{rusak}} &= \\frac{4}{2}\\bigl(2(3) + 3(2)\\bigr) \\\\\n&= 2(6 + 6) \\\\\n&= 24\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung penambahan bersih**\n\n$$\n756 - 24 = 732\n$$\n\n**Kesimpulan:** Jadi, penambahan buku bersih adalah **732** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah usaha menjual 16 unit hari pertama. Setiap hari jumlah terjual 50% lebih tinggi dari hari sebelumnya selama empat hari. Jika laba per unit tetap Rp2.000, berapa laba total dalam ribu rupiah?",
-    "pilihan": [
-      "$292$",
-      "$276$",
-      "$244$",
-      "$228$",
-      "$260$"
-    ],
+    "pilihan": ["$292$", "$276$", "$244$", "$228$", "$260$"],
     "jawaban": "E",
-    "pembahasan": "Penjualan berturut-turut 16,24,36,54 unit, total 130. Kalikan dengan laba 2 ribu per unit.\n\nJadi, hasilnya adalah $260$."
+    "pembahasan": "**Langkah 1: Tentukan penjualan tiap hari**\n\nKenaikan 50% berarti rasio $r = 1{,}5$.\n\n$$\n\\begin{aligned}\nU_1 &= 16 \\\\\nU_2 &= 16 \\times 1{,}5 = 24 \\\\\nU_3 &= 24 \\times 1{,}5 = 36 \\\\\nU_4 &= 36 \\times 1{,}5 = 54\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total penjualan**\n\n$$\n16 + 24 + 36 + 54 = 130\n$$\n\n**Langkah 3: Hitung laba total**\n\n$$\n130 \\times 2 = 260 \\text{ ribu rupiah}\n$$\n\n**Kesimpulan:** Jadi, laba totalnya adalah **260 ribu rupiah** (Jawaban: **E**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah stok tercatat 500 unit. Setiap bulan selama 10 bulan, pemasukan adalah 60,70,80,... unit, sedangkan pengeluaran 90 unit tetap. Di akhir bulan keberapa stok pertama kali kembali setidaknya 500 setelah sebelumnya berkurang?",
-    "pilihan": [
-      "$7$",
-      "$4$",
-      "$6$",
-      "$8$",
-      "$5$"
-    ],
+    "pilihan": ["$7$", "$4$", "$6$", "$8$", "$5$"],
     "jawaban": "A",
-    "pembahasan": "Perubahan tiap bulan $-30,-20,-10,0,10,20,30,\\ldots$. Jumlah perubahan setelah $n$ bulan $n(5n-35)$, negatif untuk indeks 1–6 dan nol pada bulan 7.\n\nJadi, hasilnya adalah $7$."
+    "pembahasan": "**Langkah 1: Tentukan perubahan bersih tiap bulan**\n\nPemasukan bulan ke-$n$: $60 + 10(n-1)$. Pengeluaran: 90.\n\n$$\n\\Delta_n = (60 + 10(n-1)) - 90 = 10n - 40\n$$\n\nNilai: $-30, -20, -10, 0, 10, 20, 30, \\dots$\n\n**Langkah 2: Hitung jumlah perubahan kumulatif**\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{n} (10k - 40) &= 10 \\cdot \\frac{n(n+1)}{2} - 40n \\\\\n&= 5n(n+1) - 40n \\\\\n&= 5n^2 + 5n - 40n \\\\\n&= 5n(n - 7)\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan $n$ terkecil dengan stok kembali $\\ge 500$**\n\nPerubahan kumulatif $\\ge 0$ jika $5n(n-7) \\ge 0$, yaitu $n \\ge 7$.\n\nUntuk $n = 1$ sampai $6$, perubahan negatif (stok berkurang). Pada $n = 7$, perubahan $= 0$ (stok kembali 500).\n\n**Kesimpulan:** Jadi, stok kembali setidaknya 500 pada bulan ke-**7** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah ruang belajar memuat 10 meja pada lantai pertama, 14 pada lantai kedua, dan seterusnya. Gedung terdiri dari 9 lantai dengan total kapasitas 702 siswa dan jumlah siswa per meja sama. Dua lantai teratas dikosongkan. Berapa meja tambahan minimum yang harus ditempatkan di lantai tersisa agar kapasitas gedung melampaui kapasitas awal sedikitnya 76 siswa?",
-    "pilihan": [
-      "$104$",
-      "$105$",
-      "$107$",
-      "$80$",
-      "$106$"
-    ],
+    "pilihan": ["$104$", "$105$", "$107$", "$80$", "$106$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah meja awal $9(10+42)/2=234$. Kapasitas 702 berarti 3 siswa per meja. Dua lantai atas memuat 38 dan 42 meja, sehingga perlu mengganti 80 meja dahulu. Untuk melebihi kapasitas awal sedikitnya 76 siswa, perlu $\\lceil76/3\\rceil=26$ meja lagi; total 106.\n\nJadi, hasilnya adalah $106$."
+    "pembahasan": "**Langkah 1: Hitung total meja awal**\n\nBarisan: $10, 14, 18, \\dots$ dengan $a = 10$, $d = 4$, $n = 9$:\n\n$$\n\\begin{aligned}\nS_9 &= \\frac{9}{2}\\bigl(2(10) + 8(4)\\bigr) \\\\\n&= \\frac{9}{2}(20 + 32) \\\\\n&= \\frac{9}{2} \\times 52 \\\\\n&= 234\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan siswa per meja**\n\nKapasitas 702 siswa untuk 234 meja: $\\frac{702}{234} = 3$ siswa per meja.\n\n**Langkah 3: Hitung meja di dua lantai teratas**\n\n- Lantai 8: $10 + 7(4) = 38$ meja\n- Lantai 9: $10 + 8(4) = 42$ meja\n\nTotal meja dikosongkan: $38 + 42 = 80$ meja.\n\n**Langkah 4: Hitung meja tambahan minimum**\n\nMeja tersisa: $234 - 80 = 154$ meja → kapasitas $154 \\times 3 = 462$ siswa.\n\nTarget kapasitas: $702 + 76 = 778$ siswa.\n\nTambahan siswa yang diperlukan: $778 - 462 = 316$ siswa.\n\nTambahan meja: $\\lceil 316/3 \\rceil = \\lceil 105{,}33 \\rceil = 106$ meja.\n\n**Kesimpulan:** Jadi, meja tambahan minimum adalah **106** (Jawaban: **E**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Jarak lari harian seorang peserta selama 10 hari membentuk aritmetika naik. Total jarak 55 km dan hari ke-10 ia berlari 4 kali jarak hari pertama. Berapa total jarak tiga hari terakhir?",
-    "pilihan": [
-      "$25$",
-      "$27$",
-      "$22$",
-      "$\\frac{121}{5}$",
-      "$\\frac{99}{5}$"
-    ],
+    "pilihan": ["$25$", "$27$", "$22$", "$\\frac{121}{5}$", "$\\frac{99}{5}$"],
     "jawaban": "D",
-    "pembahasan": "Rata-rata 5,5, sehingga $a+4a=11$, $a=11/5$. Beda $(4a-a)/9=11/15$. Tiga hari terakhir berpusat pada hari ke-9 dengan jarak $a+8d=121/15$. Total 121/5.\n\nJadi, hasilnya adalah $\\frac{121}{5}$."
+    "pembahasan": "**Langkah 1: Tentukan $a$ dan $d$**\n\nTotal 10 hari $= 55$ → rata-rata $= 5{,}5$, yaitu $U_5 + U_6 = 11$? Lebih tepat: rata-rata $= \\frac{U_1 + U_{10}}{2} = 5{,}5$.\n\nDiketahui $U_{10} = 4U_1 = 4a$. Maka:\n\n$$\n\\begin{aligned}\n\\frac{a + 4a}{2} &= 5{,}5 \\\\\n\\frac{5a}{2} &= 5{,}5 \\\\\n5a &= 11 \\\\\na &= \\frac{11}{5}\n\\end{aligned}\n$$\n\nBeda: $U_{10} = a + 9d = 4a \\Rightarrow 9d = 3a \\Rightarrow d = \\frac{a}{3} = \\frac{11}{15}$.\n\n**Langkah 2: Hitung total tiga hari terakhir ($U_8, U_9, U_{10}$)**\n\nTiga hari terakhir berpusat pada $U_9$:\n\n$$\n\\begin{aligned}\nU_9 &= a + 8d \\\\\n&= \\frac{11}{5} + 8 \\cdot \\frac{11}{15} \\\\\n&= \\frac{33}{15} + \\frac{88}{15} \\\\\n&= \\frac{121}{15}\n\\end{aligned}\n$$\n\nTotal tiga hari terakhir $= 3 \\times U_9 = 3 \\times \\frac{121}{15} = \\frac{121}{5}$.\n\n**Kesimpulan:** Jadi, total jarak tiga hari terakhir adalah **$\\frac{121}{5}$ km** (Jawaban: **D**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah pabrik memiliki tiga lini dengan produksi awal 20,30,40 unit. Produksi harian setiap lini bertambah 4 unit. Lini kedua berhenti setelah hari ke-5, dua lainnya bekerja hingga hari ke-10. Berapa total produksi seluruh lini?",
-    "pilihan": [
-      "$1150$",
-      "$1012$",
-      "$1288$",
-      "$1081$",
-      "$1219$"
-    ],
+    "pilihan": ["$1150$", "$1012$", "$1288$", "$1081$", "$1219$"],
     "jawaban": "A",
-    "pembahasan": "Lini pertama dan ketiga bersama-sama menghasilkan $60+8i$ untuk $i=0,\\ldots,9$. Lini kedua hanya lima hari menghasilkan $30+4i$. Jumlahkan.\n\nJadi, hasilnya adalah $1150$."
+    "pembahasan": "**Langkah 1: Hitung produksi lini 1 dan 3 (10 hari)**\n\nLini 1: $a = 20$, $d = 4$, $n = 10$:\n\n$$\nS_1 = \\frac{10}{2}\\bigl(2(20) + 9(4)\\bigr) = 5(40 + 36) = 380\n$$\n\nLini 3: $a = 40$, $d = 4$, $n = 10$:\n\n$$\nS_3 = \\frac{10}{2}\\bigl(2(40) + 9(4)\\bigr) = 5(80 + 36) = 580\n$$\n\n**Langkah 2: Hitung produksi lini 2 (5 hari)**\n\nLini 2: $a = 30$, $d = 4$, $n = 5$:\n\n$$\nS_2 = \\frac{5}{2}\\bigl(2(30) + 4(4)\\bigr) = \\frac{5}{2}(60 + 16) = \\frac{5}{2} \\times 76 = 190\n$$\n\n**Langkah 3: Total**\n\n$$\n380 + 580 + 190 = 1150\n$$\n\n**Kesimpulan:** Jadi, total produksi seluruh lini adalah **1150 unit** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah kolam kehilangan 20% volume air setiap hari akibat penguapan. Awalnya terdapat 625 liter, lalu tepat setelah penguapan hari kedua ditambah 100 liter. Berapa volume setelah penguapan hari keempat?",
-    "pilihan": [
-      "$300$",
-      "$320$",
-      "$336$",
-      "$400$",
-      "$256$"
-    ],
+    "pilihan": ["$300$", "$320$", "$336$", "$400$", "$256$"],
     "jawaban": "B",
-    "pembahasan": "Dua hari pertama menyisakan $625(4/5)^2=400$. Tambah 100 menjadi 500, lalu dua hari penguapan berikutnya menyisakan $500(4/5)^2=320$.\n\nJadi, hasilnya adalah $320$."
+    "pembahasan": "**Langkah 1: Hitung volume setelah dua hari penguapan**\n\nSetiap hari tersisa 80% $= \\frac{4}{5}$:\n\n$$\n\\begin{aligned}\nV_2 &= 625 \\times \\left(\\frac{4}{5}\\right)^2 \\\\\n&= 625 \\times \\frac{16}{25} \\\\\n&= 400\n\\end{aligned}\n$$\n\n**Langkah 2: Tambahkan 100 liter**\n\n$$\n400 + 100 = 500\n$$\n\n**Langkah 3: Hitung volume setelah dua hari penguapan berikutnya**\n\n$$\n\\begin{aligned}\nV_4 &= 500 \\times \\left(\\frac{4}{5}\\right)^2 \\\\\n&= 500 \\times \\frac{16}{25} \\\\\n&= 320\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, volume setelah penguapan hari keempat adalah **320 liter** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah perusahaan menguji 486 komponen pada hari pertama. Setiap hari jumlah pengujian menjadi sepertiga sebelumnya, sampai tahap terakhir sebelum jumlah berikutnya menjadi bukan bilangan bulat. Berapa total komponen yang diuji?",
-    "pilihan": [
-      "$640$",
-      "$684$",
-      "$728$",
-      "$772$",
-      "$816$"
-    ],
+    "pilihan": ["$640$", "$684$", "$728$", "$772$", "$816$"],
     "jawaban": "C",
-    "pembahasan": "Pembagian 3 menghasilkan 486,162,54,18,6,2. Tahap selanjutnya $2/3$ bukan bilangan bulat, sehingga berhenti. Jumlahkan keenam suku.\n\nJadi, hasilnya adalah $728$."
+    "pembahasan": "**Langkah 1: Daftar jumlah pengujian tiap hari**\n\n$$\n\\begin{aligned}\n486 &\\div 3 = 162 \\\\\n162 &\\div 3 = 54 \\\\\n54 &\\div 3 = 18 \\\\\n18 &\\div 3 = 6 \\\\\n6 &\\div 3 = 2\n\\end{aligned}\n$$\n\nTahap berikutnya $2/3$ bukan bilangan bulat, sehingga berhenti. Enam suku: $486, 162, 54, 18, 6, 2$.\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\nS_6 &= \\frac{486\\left(1 - \\left(\\frac{1}{3}\\right)^6\\right)}{1 - \\frac{1}{3}} \\\\\n&= \\frac{486 \\cdot \\frac{728}{729}}{\\frac{2}{3}} \\\\\n&= 486 \\cdot \\frac{728}{729} \\cdot \\frac{3}{2} \\\\\n&= 728\n\\end{aligned}\n$$\n\nAtau langsung: $486 + 162 + 54 + 18 + 6 + 2 = 728$.\n\n**Kesimpulan:** Jadi, total komponen yang diuji adalah **728** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah tabungan bertambah 25 ribu rupiah pada minggu pertama, 35 ribu minggu kedua, dan seterusnya beda 10 ribu. Setelah minggu keenam, penabung mengambil 40% dari tabungan. Berapa saldo setelah 10 minggu (dalam ribu rupiah)?",
-    "pilihan": [
-      "$700$",
-      "$580$",
-      "$480$",
-      "$520$",
-      "$600$"
-    ],
+    "pilihan": ["$700$", "$580$", "$480$", "$520$", "$600$"],
     "jawaban": "B",
-    "pembahasan": "Jumlah enam minggu awal $6(25+75)/2=300$; tersisa 180. Empat minggu berikutnya 85,95,105,115, total 400. Saldo 580.\n\nJadi, hasilnya adalah $580$."
+    "pembahasan": "**Langkah 1: Hitung tabungan 6 minggu pertama**\n\nBarisan: $25, 35, 45, \\dots$ dengan $a = 25$, $d = 10$, $n = 6$:\n\n$$\n\\begin{aligned}\nS_6 &= \\frac{6}{2}\\bigl(2(25) + 5(10)\\bigr) \\\\\n&= 3(50 + 50) \\\\\n&= 300\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung saldo setelah pengambilan 40%**\n\n$$\n300 \\times 60\\% = 180\n$$\n\n**Langkah 3: Hitung tabungan 4 minggu berikutnya (minggu 7–10)**\n\n- Minggu 7: $25 + 6(10) = 85$\n- Minggu 8: $95$\n- Minggu 9: $105$\n- Minggu 10: $115$\n\nJumlah: $85 + 95 + 105 + 115 = 400$.\n\n**Langkah 4: Saldo akhir**\n\n$$\n180 + 400 = 580\n$$\n\n**Kesimpulan:** Jadi, saldo setelah 10 minggu adalah **580 ribu rupiah** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah aula menerima sumbangan 5 lampu pada hari pertama dan setiap hari menerima 2 lampu lebih banyak. Setiap hari ketiga, 4 lampu dibuang dari penerimaan hari tersebut karena rusak. Berapa total lampu baik setelah 15 hari?",
-    "pilihan": [
-      "$297$",
-      "$281$",
-      "$233$",
-      "$265$",
-      "$249$"
-    ],
+    "pilihan": ["$297$", "$281$", "$233$", "$265$", "$249$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah seluruh lampu $15(5+33)/2=285$. Ada 5 hari kelipatan 3, sehingga lampu rusak 20.\n\nJadi, hasilnya adalah $265$."
+    "pembahasan": "**Langkah 1: Hitung total lampu diterima 15 hari**\n\nBarisan: $5, 7, 9, \\dots$ dengan $a = 5$, $d = 2$, $n = 15$:\n\n$$\n\\begin{aligned}\nS_{15} &= \\frac{15}{2}\\bigl(2(5) + 14(2)\\bigr) \\\\\n&= \\frac{15}{2}(10 + 28) \\\\\n&= \\frac{15}{2} \\times 38 \\\\\n&= 285\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung lampu rusak**\n\nHari kelipatan 3 dalam 1–15: $3, 6, 9, 12, 15$ → 5 hari. Setiap hari 4 lampu rusak:\n\n$$\n5 \\times 4 = 20\n$$\n\n**Langkah 3: Hitung total lampu baik**\n\n$$\n285 - 20 = 265\n$$\n\n**Kesimpulan:** Jadi, total lampu baik adalah **265** (Jawaban: **D**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Suatu festival menetapkan harga tiket harian 50 ribu rupiah pada hari awal lalu naik 5 ribu setiap hari. Pengunjung tetap 20 orang per hari, kecuali hari ke-5 sebanyak 40 orang. Berapa pendapatan total lima hari dalam ribu rupiah?",
-    "pilihan": [
-      "$6512$",
-      "$6956$",
-      "$7400$",
-      "$7844$",
-      "$8288$"
-    ],
+    "pilihan": ["$6512$", "$6956$", "$7400$", "$7844$", "$8288$"],
     "jawaban": "C",
-    "pembahasan": "Pendapatan dasar 20 kali jumlah harga lima hari, ditambah pendapatan ekstra 20 tiket pada harga hari ke-5 sebesar 70 ribu.\n\nJadi, hasilnya adalah $7400$."
+    "pembahasan": "**Langkah 1: Hitung pendapatan dasar (20 pengunjung per hari)**\n\nHarga tiket 5 hari: $50, 55, 60, 65, 70$ ribu.\n\nJumlah harga: $50 + 55 + 60 + 65 + 70 = 300$ ribu.\n\nPendapatan dasar: $20 \\times 300 = 6000$ ribu.\n\n**Langkah 2: Hitung pendapatan ekstra hari ke-5**\n\nHari ke-5 ada 40 pengunjung (20 lebih banyak dari biasanya). Harga tiket hari ke-5 = 70 ribu.\n\nPendapatan ekstra: $20 \\times 70 = 1400$ ribu.\n\n**Langkah 3: Total pendapatan**\n\n$$\n6000 + 1400 = 7400 \\text{ ribu rupiah}\n$$\n\n**Kesimpulan:** Jadi, pendapatan total lima hari adalah **7400 ribu rupiah** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah lembar origami dilipat dua sehingga jumlah lapisan berlipat ganda. Setelah 8 lipatan, lapisan dibagi merata ke empat tumpukan. Masing-masing tumpukan dilipat dua lagi dua kali. Berapa jumlah lapisan satu tumpukan?",
-    "pilihan": [
-      "$271$",
-      "$226$",
-      "$256$",
-      "$241$",
-      "$286$"
-    ],
+    "pilihan": ["$271$", "$226$", "$256$", "$241$", "$286$"],
     "jawaban": "C",
-    "pembahasan": "Setelah 8 lipatan ada $2^8=256$ lapisan. Satu tumpukan mempunyai 64 lapisan. Dua lipatan melipatgandakan 4 kali, menjadi 256.\n\nJadi, hasilnya adalah $256$."
+    "pembahasan": "**Langkah 1: Hitung lapisan setelah 8 lipatan**\n\nSetiap lipatan menggandakan lapisan:\n\n$$\n2^8 = 256 \\text{ lapisan}\n$$\n\n**Langkah 2: Bagi ke empat tumpukan**\n\n$$\n\\frac{256}{4} = 64 \\text{ lapisan per tumpukan}\n$$\n\n**Langkah 3: Lipat dua lagi dua kali**\n\nSetiap lipatan menggandakan, dua lipatan berarti dikali $2^2 = 4$:\n\n$$\n64 \\times 4 = 256\n$$\n\n**Kesimpulan:** Jadi, jumlah lapisan satu tumpukan adalah **256** (Jawaban: **C**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Pada rantai produksi robot, satu robot membuat 2 robot baru per periode. Semua robot baru aktif mulai periode berikutnya, dan robot lama tetap aktif. Dimulai dengan 1 robot aktif. Berapa banyak robot baru yang dibuat khusus pada periode kelima?",
-    "pilihan": [
-      "$486$",
-      "$160$",
-      "$81$",
-      "$162$",
-      "$243$"
-    ],
+    "pilihan": ["$486$", "$160$", "$81$", "$162$", "$243$"],
     "jawaban": "D",
-    "pembahasan": "Total robot aktif meningkat tiga kali per periode. Pada awal periode 5 ada $3^4=81$ robot aktif, masing-masing menghasilkan 2 robot baru.\n\nJadi, hasilnya adalah $162$."
+    "pembahasan": "**Langkah 1: Tentukan jumlah robot aktif tiap periode**\n\nSetiap robot membuat 2 robot baru, sehingga total robot aktif menjadi 3 kali lipat tiap periode.\n\n- Awal periode 1: $1$ robot aktif\n- Awal periode 2: $3$ robot aktif\n- Awal periode 3: $9$ robot aktif\n- Awal periode 4: $27$ robot aktif\n- Awal periode 5: $81$ robot aktif\n\n**Langkah 2: Hitung robot baru pada periode 5**\n\nSetiap robot aktif membuat 2 robot baru:\n\n$$\n81 \\times 2 = 162\n$$\n\n**Kesimpulan:** Jadi, robot baru pada periode kelima adalah **162** (Jawaban: **D**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah jalan dihias lampu dengan jarak dari pangkal berturut-turut 8,14,20,... meter. Jalan panjangnya 150 m. Lampu pada posisi kelipatan 5 meter saja diberi warna merah. Berapa banyak lampu merah?",
-    "pilihan": [
-      "$5$",
-      "$3$",
-      "$4$",
-      "$6$",
-      "$7$"
-    ],
+    "pilihan": ["$5$", "$3$", "$4$", "$6$", "$7$"],
     "jawaban": "A",
-    "pembahasan": "Syarat $8+6i$ kelipatan 5 memberi $i\\equiv2$ modulo 5. Dengan $8+6i\\le150$, $i\\le23$. Indeks mulai nol yang memenuhi 2,7,12,17,22.\n\nJadi, hasilnya adalah $5$."
+    "pembahasan": "**Langkah 1: Tulis rumus posisi lampu**\n\nPosisi lampu ke-$i$ (mulai $i = 0$): $8 + 6i$.\n\n**Langkah 2: Syarat kelipatan 5**\n\n$$\n\\begin{aligned}\n8 + 6i &\\equiv 0 \\pmod{5} \\\\\n3 + i &\\equiv 0 \\pmod{5} \\\\\ni &\\equiv 2 \\pmod{5}\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan batas $i$**\n\n$$\n\\begin{aligned}\n8 + 6i &\\le 150 \\\\\n6i &\\le 142 \\\\\ni &\\le 23{,}67\n\\end{aligned}\n$$\n\nJadi $i \\le 23$.\n\n**Langkah 4: Daftar $i$ yang memenuhi**\n\n$i \\equiv 2 \\pmod{5}$ dengan $i \\le 23$: $i = 2, 7, 12, 17, 22$ → **5 lampu**.\n\n**Kesimpulan:** Jadi, banyak lampu merah adalah **5** (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah pompa bekerja selama 12 menit. Debit menit ganjil berturut-turut 20,24,28,... liter per menit, sedangkan debit menit genap selalu 10 liter per menit. Berapa debit rata-rata selama 12 menit?",
-    "pilihan": [
-      "$22$",
-      "$18$",
-      "$20$",
-      "$21$",
-      "$19$"
-    ],
+    "pilihan": ["$22$", "$18$", "$20$", "$21$", "$19$"],
     "jawaban": "C",
-    "pembahasan": "Total menit ganjil adalah $6(20+40)/2=180$, menit genap 60. Total 240, rata-rata 20.\n\nJadi, hasilnya adalah $20$."
+    "pembahasan": "**Langkah 1: Hitung total debit menit ganjil**\n\nMenit ganjil (1, 3, 5, 7, 9, 11): 6 menit dengan debit $20, 24, 28, \\dots$ (barisan aritmetika $a=20$, $d=4$, $n=6$):\n\n$$\n\\begin{aligned}\nS_{\\text{ganjil}} &= \\frac{6}{2}\\bigl(2(20) + 5(4)\\bigr) \\\\\n&= 3(40 + 20) \\\\\n&= 180\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total debit menit genap**\n\n6 menit genap × 10 liter = 60 liter.\n\n**Langkah 3: Hitung total dan rata-rata**\n\n$$\n\\begin{aligned}\n\\text{Total} &= 180 + 60 = 240 \\\\\n\\text{Rata-rata} &= \\frac{240}{12} = 20\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, debit rata-ratanya adalah **20 liter per menit** (Jawaban: **C**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah wadah berisi 256 kelereng. Pada setiap giliran, separuh kelereng dipindahkan ke kotak A; setelah empat giliran, sisa wadah dibagi sama rata ke kotak B dan C. Berapa selisih jumlah kelereng di kotak A dan B?",
-    "pilihan": [
-      "$256$",
-      "$248$",
-      "$224$",
-      "$240$",
-      "$232$"
-    ],
+    "pilihan": ["$256$", "$248$", "$224$", "$240$", "$232$"],
     "jawaban": "E",
-    "pembahasan": "Sisa setelah empat giliran $256/16=16$. Kotak A mendapat $256-16=240$, sedangkan B mendapat 8. Selisih 232.\n\nJadi, hasilnya adalah $232$."
+    "pembahasan": "**Langkah 1: Hitung sisa di wadah setelah empat giliran**\n\nSetiap giliran menyisakan separuh, setelah 4 giliran tersisa:\n\n$$\n256 \\times \\left(\\frac{1}{2}\\right)^4 = \\frac{256}{16} = 16\n$$\n\n**Langkah 2: Hitung isi kotak A**\n\nKotak A menerima total $256 - 16 = 240$ kelereng.\n\n**Langkah 3: Hitung isi kotak B**\n\nSisa 16 dibagi rata ke B dan C: masing-masing 8.\n\n**Langkah 4: Hitung selisih A dan B**\n\n$$\n240 - 8 = 232\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **232** (Jawaban: **E**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah koperasi membagikan voucher pada 8 kelompok; jumlah voucher tiap kelompok membentuk geometri dengan rasio 2. Kelompok terakhir menerima 128 voucher. Jika masing-masing kelompok ke-2 hingga ke-8 membagikan separuh vouchernya kepada siswa baru, berapa total voucher bagi siswa baru?",
-    "pilihan": [
-      "$143$",
-      "$111$",
-      "$135$",
-      "$119$",
-      "$127$"
-    ],
+    "pilihan": ["$143$", "$111$", "$135$", "$119$", "$127$"],
     "jawaban": "E",
-    "pembahasan": "Suku pertama 1 karena $128/2^7=1$. Jumlah kelompok 2–8 adalah $2+4+\\cdots+128=254$, separuhnya 127.\n\nJadi, hasilnya adalah $127$."
+    "pembahasan": "**Langkah 1: Cari suku pertama**\n\n8 kelompok geometri dengan rasio 2, suku ke-8 = 128:\n\n$$\n\\begin{aligned}\na r^7 &= 128 \\\\\na \\cdot 2^7 &= 128 \\\\\n128a &= 128 \\\\\na &= 1\n\\end{aligned}\n$$\n\nBarisan: $1, 2, 4, 8, 16, 32, 64, 128$.\n\n**Langkah 2: Hitung total kelompok 2–8**\n\n$$\n2 + 4 + 8 + 16 + 32 + 64 + 128 = 254\n$$\n\n**Langkah 3: Hitung yang dibagikan (separuh)**\n\n$$\n\\frac{1}{2} \\times 254 = 127\n$$\n\n**Kesimpulan:** Jadi, total voucher bagi siswa baru adalah **127** (Jawaban: **E**)."
   }
 ]
