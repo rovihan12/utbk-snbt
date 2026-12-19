@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret aritmetika memiliki $S_{12}=0$ dan $S_{20}=160$. Berapa jumlah suku negatifnya?",
-    "pilihan": [
-      "$5$",
-      "$6$",
-      "$7$",
-      "$8$",
-      "$11$"
-    ],
+    "pilihan": ["$5$", "$6$", "$7$", "$8$", "$11$"],
     "jawaban": "B",
-    "pembahasan": "Karena $S_{12}=0$, berlaku $2a+11d=0$. Dari $S_{20}=10(2a+19d)=160$ diperoleh $d=2$ dan $a=-11$. Suku ke-$n$ adalah $2n-13$, negatif tepat untuk $n=1$ sampai $6$.\n\nJadi, hasilnya adalah $6$."
+    "pembahasan": "**Langkah 1: Tulis persamaan dari $S_{12}$ dan $S_{20}$**\n\n$$\n\\begin{aligned}\nS_{12} &= \\frac{12}{2}(2a + 11d) = 0 \\\\\n6(2a + 11d) &= 0 \\\\\n2a + 11d &= 0 \\quad \\cdots (1) \\\\\nS_{20} &= \\frac{20}{2}(2a + 19d) = 160 \\\\\n10(2a + 19d) &= 160 \\\\\n2a + 19d &= 16 \\quad \\cdots (2)\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi untuk mencari $d$ dan $a$**\n\nKurangi (2) dengan (1):\n\n$$\n\\begin{aligned}\n8d &= 16 \\\\\nd &= 2\n\\end{aligned}\n$$\n\nSubstitusi $d = 2$ ke (1):\n\n$$\n\\begin{aligned}\n2a + 11(2) &= 0 \\\\\n2a + 22 &= 0 \\\\\na &= -11\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan suku-suku negatif**\n\nRumus suku ke-$n$:\n\n$$\nU_n = a + (n-1)d = -11 + (n-1)2 = 2n - 13\n$$\n\n$U_n < 0$ jika $2n - 13 < 0 \\Rightarrow n < 6{,}5$. Jadi $n = 1, 2, \\dots, 6$ → **6 suku negatif**.\n\n**Kesimpulan:** Jadi, jumlah suku negatifnya adalah **6** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Dua barisan aritmetika adalah $7,12,17,\\ldots$ dan $9,16,23,\\ldots$. Jumlah lima bilangan positif terkecil yang terdapat pada kedua barisan adalah ...",
-    "pilihan": [
-      "$471$",
-      "$503$",
-      "$535$",
-      "$567$",
-      "$599$"
-    ],
+    "pilihan": ["$471$", "$503$", "$535$", "$567$", "$599$"],
     "jawaban": "C",
-    "pembahasan": "Bilangan bersama harus bersisa 2 ketika dibagi 5 dan bersisa 2 ketika dibagi 7. Jadi bilangan tersebut berbentuk $35k+2$. Bilangan 2 belum masuk kedua barisan; lima yang pertama adalah $37,72,107,142,177$.\n\nJadi, hasilnya adalah $535$."
+    "pembahasan": "**Langkah 1: Tentukan bentuk umum bilangan bersama**\n\nBarisan pertama: $7, 12, 17, \\dots$ → beda $5$, suku $\\equiv 2 \\pmod{5}$.\n\nBarisan kedua: $9, 16, 23, \\dots$ → beda $7$, suku $\\equiv 2 \\pmod{7}$.\n\nBilangan bersama harus memenuhi $x \\equiv 2 \\pmod{5}$ dan $x \\equiv 2 \\pmod{7}$, sehingga $x \\equiv 2 \\pmod{35}$, yaitu $x = 35k + 2$.\n\n**Langkah 2: Tentukan lima bilangan positif terkecil**\n\nBilangan $2$ belum masuk kedua barisan (suku pertama barisan pertama $7$, barisan kedua $9$). Lima bilangan pertama yang masuk kedua barisan:\n\n$$\n37, 72, 107, 142, 177\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n37 + 72 + 107 + 142 + 177 &= 535\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **535** (Jawaban: **C**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah $n$ suku awal suatu deret aritmetika adalah $S_n=n(51-2n)$. Berapa nilai maksimum $S_n$ untuk indeks bulat positif?",
-    "pilihan": [
-      "$312$",
-      "$324$",
-      "$326$",
-      "$325$",
-      "$338$"
-    ],
+    "pilihan": ["$312$", "$324$", "$326$", "$325$", "$338$"],
     "jawaban": "D",
-    "pembahasan": "Lengkapi kuadrat: $S_n=-2(n-51/4)^2+2601/8$. Titik puncak berada di $n=12,75$. Bilangan bulat terdekat adalah 13, sehingga $S_{13}=13(51-26)$.\n\nJadi, hasilnya adalah $325$."
+    "pembahasan": "**Langkah 1: Lengkapi kuadrat fungsi $S_n$**\n\n$$\n\\begin{aligned}\nS_n &= n(51 - 2n) \\\\\n&= -2n^2 + 51n \\\\\n&= -2\\left(n^2 - \\frac{51}{2}n\\right) \\\\\n&= -2\\left(n - \\frac{51}{4}\\right)^2 + \\frac{2601}{8}\n\\end{aligned}\n$$\n\nTitik puncak berada di $n = \\frac{51}{4} = 12{,}75$.\n\n**Langkah 2: Uji bilangan bulat terdekat**\n\nBilangan bulat terdekat adalah $n = 13$ (dan $n = 12$):\n\n$$\n\\begin{aligned}\nS_{13} &= 13(51 - 26) = 13 \\times 25 = 325 \\\\\nS_{12} &= 12(51 - 24) = 12 \\times 27 = 324\n\\end{aligned}\n$$\n\nNilai maksimum adalah $325$.\n\n**Kesimpulan:** Jadi, nilai maksimum $S_n$ adalah **325** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Dalam barisan aritmetika naik, $U_3+U_{13}=60$ dan $U_3U_{13}=500$. Tentukan $S_{15}$.",
-    "pilihan": [
-      "$396$",
-      "$423$",
-      "$450$",
-      "$477$",
-      "$504$"
-    ],
+    "pilihan": ["$396$", "$423$", "$450$", "$477$", "$504$"],
     "jawaban": "C",
-    "pembahasan": "Kedua suku adalah akar $t^2-60t+500=0$, yaitu 10 dan 50. Suku tengah $U_8=(10+50)/2=30$. Jumlah 15 suku adalah 15 kali suku tengah.\n\nJadi, hasilnya adalah $450$."
+    "pembahasan": "**Langkah 1: Tentukan $U_3$ dan $U_{13}$**\n\n$U_3$ dan $U_{13}$ adalah akar persamaan kuadrat $t^2 - 60t + 500 = 0$:\n\n$$\n\\begin{aligned}\n(t - 10)(t - 50) &= 0 \\\\\nt &= 10 \\text{ atau } t = 50\n\\end{aligned}\n$$\n\nKarena barisan naik, $U_3 = 10$ dan $U_{13} = 50$.\n\n**Langkah 2: Cari suku tengah**\n\nSuku tengah antara $U_3$ dan $U_{13}$ adalah $U_8$:\n\n$$\nU_8 = \\frac{U_3 + U_{13}}{2} = \\frac{10 + 50}{2} = 30\n$$\n\n**Langkah 3: Hitung $S_{15}$**\n\nUntuk 15 suku (ganjil), $S_{15} = 15 \\times U_8$:\n\n$$\nS_{15} = 15 \\times 30 = 450\n$$\n\n**Kesimpulan:** Jadi, $S_{15}$ adalah **450** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika memiliki 18 suku. Jumlah 6 suku pertama 90 dan jumlah 6 suku terakhir 378. Berapa jumlah suku berindeks kelipatan 4 dari 18 suku tersebut?",
-    "pilihan": [
-      "$164$",
-      "$148$",
-      "$156$",
-      "$172$",
-      "$180$"
-    ],
+    "pilihan": ["$164$", "$148$", "$156$", "$172$", "$180$"],
     "jawaban": "A",
-    "pembahasan": "Selisih jumlah dua blok adalah $6(12d)=288$, sehingga $d=4$. Blok pertama memberi $6a+15(4)=90$, jadi $a=5$. Indeks 4,8,12,16 menghasilkan 17,33,49,65; jumlahnya 164.\n\nJadi, hasilnya adalah $164$."
+    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\nJumlah 6 suku pertama: $S_6 = 90$. Jumlah 6 suku terakhir ($U_{13}$ sampai $U_{18}$) $= 378$.\n\nSelisih kedua blok: setiap suku blok kedua lebih besar $12d$ dari suku blok pertama yang bersesuaian, sehingga:\n\n$$\n\\begin{aligned}\n6(12d) &= 378 - 90 \\\\\n72d &= 288 \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nS_6 &= \\frac{6}{2}(2a + 5d) = 90 \\\\\n3(2a + 20) &= 90 \\\\\n2a + 20 &= 30 \\\\\na &= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku berindeks kelipatan 4**\n\nIndeks kelipatan 4 dari 18 suku: $4, 8, 12, 16$.\n\n$$\n\\begin{aligned}\nU_4 &= 5 + 3(4) = 17 \\\\\nU_8 &= 5 + 7(4) = 33 \\\\\nU_{12} &= 5 + 11(4) = 49 \\\\\nU_{16} &= 5 + 15(4) = 65\n\\end{aligned}\n$$\n\nJumlah: $17 + 33 + 49 + 65 = 164$.\n\n**Kesimpulan:** Jadi, jumlahnya adalah **164** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika naik terdiri dari 21 bilangan bulat positif berbeda. Rata-ratanya 36 dan suku terakhir kurang dari 70. Berapa jumlah lima suku terakhir yang maksimum?",
-    "pilihan": [
-      "$270$",
-      "$285$",
-      "$315$",
-      "$330$",
-      "$300$"
-    ],
+    "pilihan": ["$270$", "$285$", "$315$", "$330$", "$300$"],
     "jawaban": "E",
-    "pembahasan": "Suku tengah 36, suku terakhir $36+10d$. Karena $d$ bilangan bulat positif, $10d<34$ sehingga $d$ maksimum 3 (suku pertama 6). Lima suku terakhir berpusat pada indeks 19, yakni $36+8(3)=60$. Jumlahnya 300.\n\nJadi, hasilnya adalah $300$."
+    "pembahasan": "**Langkah 1: Tentukan suku tengah**\n\nUntuk 21 suku, rata-rata = suku tengah $U_{11} = 36$.\n\n**Langkah 2: Tentukan beda maksimum**\n\nSuku terakhir $U_{21} = 36 + 10d < 70$, sehingga $10d < 34 \\Rightarrow d \\le 3$ (bilangan bulat positif). Beda maksimum $d = 3$, dengan suku pertama $36 - 10(3) = 6 > 0$ (valid).\n\n**Langkah 3: Hitung jumlah lima suku terakhir**\n\nLima suku terakhir berpusat pada $U_{19}$:\n\n$$\nU_{19} = 36 + 8(3) = 60\n$$\n\nJumlah lima suku terakhir $= 5 \\times U_{19} = 5 \\times 60 = 300$.\n\n**Kesimpulan:** Jadi, jumlah maksimum lima suku terakhir adalah **300** (Jawaban: **E**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah 8 suku pertama suatu deret aritmetika sama dengan jumlah 13 suku berikutnya. Jika beda 2, berapa suku pertama?",
-    "pilihan": [
-      "$-\\frac{364}{5}$",
-      "$-70$",
-      "$-56$",
-      "$-\\frac{308}{5}$",
-      "$-\\frac{252}{5}$"
-    ],
+    "pilihan": ["$-\\frac{364}{5}$", "$-70$", "$-56$", "$-\\frac{308}{5}$", "$-\\frac{252}{5}$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah blok pertama $8a+56$. Blok kedua dari indeks 9 sampai 21 berjumlah $13a+364$. Samakan: $-5a=308$.\n\nJadi, hasilnya adalah $-\\frac{308}{5}$."
+    "pembahasan": "**Langkah 1: Tulis jumlah blok pertama ($S_8$)**\n\n$$\n\\begin{aligned}\nS_8 &= \\frac{8}{2}(2a + 7(2)) \\\\\n&= 4(2a + 14) \\\\\n&= 8a + 56\n\\end{aligned}\n$$\n\n**Langkah 2: Tulis jumlah blok kedua (suku ke-9 sampai ke-21)**\n\nBlok kedua berisi 13 suku, dimulai dari $U_9 = a + 8(2) = a + 16$:\n\n$$\n\\begin{aligned}\nS_{\\text{blok2}} &= \\frac{13}{2}\\bigl(2(a+16) + 12(2)\\bigr) \\\\\n&= \\frac{13}{2}(2a + 32 + 24) \\\\\n&= \\frac{13}{2}(2a + 56) \\\\\n&= 13a + 364\n\\end{aligned}\n$$\n\n**Langkah 3: Samakan kedua jumlah**\n\n$$\n\\begin{aligned}\n8a + 56 &= 13a + 364 \\\\\n56 - 364 &= 13a - 8a \\\\\n-308 &= 5a \\\\\na &= -\\frac{308}{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertamanya adalah **$-\\frac{308}{5}$** (Jawaban: **D**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah deret aritmetika memiliki $S_5=35$ dan $S_{10}=120$. Jika setiap suku berindeks kelipatan 3 dari 15 suku awal dihapus, berapa jumlah suku tersisa?",
-    "pilihan": [
-      "$140$",
-      "$160$",
-      "$150$",
-      "$170$",
-      "$180$"
-    ],
+    "pilihan": ["$140$", "$160$", "$150$", "$170$", "$180$"],
     "jawaban": "B",
-    "pembahasan": "Dari $S_5=5(a+2d)$ dan $S_{10}=5(2a+9d)$ diperoleh $a=3,d=2$. Jumlah tersisa adalah $S_{15}-(U_3+U_6+U_9+U_{12}+U_{15})$.\n\nJadi, hasilnya adalah $160$."
+    "pembahasan": "**Langkah 1: Cari $a$ dan $d$**\n\n$$\n\\begin{aligned}\nS_5 &= \\frac{5}{2}(2a + 4d) = 35 \\\\\n5(a + 2d) &= 35 \\\\\na + 2d &= 7 \\quad \\cdots (1) \\\\\nS_{10} &= \\frac{10}{2}(2a + 9d) = 120 \\\\\n5(2a + 9d) &= 120 \\\\\n2a + 9d &= 24 \\quad \\cdots (2)\n\\end{aligned}\n$$\n\nDari (1): $a = 7 - 2d$. Substitusi ke (2):\n\n$$\n\\begin{aligned}\n2(7 - 2d) + 9d &= 24 \\\\\n14 - 4d + 9d &= 24 \\\\\n5d &= 10 \\\\\nd &= 2 \\\\\na &= 7 - 4 = 3\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $S_{15}$**\n\n$$\n\\begin{aligned}\nS_{15} &= \\frac{15}{2}\\bigl(2(3) + 14(2)\\bigr) \\\\\n&= \\frac{15}{2}(6 + 28) \\\\\n&= \\frac{15}{2} \\times 34 \\\\\n&= 255\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku berindeks kelipatan 3 yang dihapus**\n\nIndeks kelipatan 3: $3, 6, 9, 12, 15$.\n\n$$\n\\begin{aligned}\nU_3 &= 3 + 2(2) = 7 \\\\\nU_6 &= 3 + 5(2) = 13 \\\\\nU_9 &= 3 + 8(2) = 19 \\\\\nU_{12} &= 3 + 11(2) = 25 \\\\\nU_{15} &= 3 + 14(2) = 31\n\\end{aligned}\n$$\n\nJumlah yang dihapus: $7 + 13 + 19 + 25 + 31 = 95$.\n\n**Langkah 4: Hitung jumlah suku tersisa**\n\n$$\nS_{\\text{tersisa}} = 255 - 95 = 160\n$$\n\n**Kesimpulan:** Jadi, jumlah suku tersisa adalah **160** (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika naik memiliki 9 suku dengan jumlah 90 dan jumlah kuadrat suku pertama serta terakhir 328. Berapa beda barisan?",
-    "pilihan": [
-      "$0$",
-      "$2$",
-      "$1$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$0$", "$2$", "$1$", "$3$", "$4$"],
     "jawaban": "B",
-    "pembahasan": "Suku tengah 10. Suku ujung $10-4d$ dan $10+4d$. Jumlah kuadratnya $200+32d^2=328$, sehingga $d=2$.\n\nJadi, hasilnya adalah $2$."
+    "pembahasan": "**Langkah 1: Tentukan suku tengah**\n\nUntuk 9 suku, rata-rata = suku tengah $U_5 = \\frac{90}{9} = 10$.\n\n**Langkah 2: Nyatakan suku ujung dalam $d$**\n\n$$\n\\begin{aligned}\nU_1 &= 10 - 4d \\\\\nU_9 &= 10 + 4d\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan jumlah kuadrat suku ujung**\n\n$$\n\\begin{aligned}\n(10 - 4d)^2 + (10 + 4d)^2 &= 328 \\\\\n(100 - 80d + 16d^2) + (100 + 80d + 16d^2) &= 328 \\\\\n200 + 32d^2 &= 328 \\\\\n32d^2 &= 128 \\\\\nd^2 &= 4 \\\\\nd &= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda barisan adalah **2** (Jawaban: **B**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan memiliki $U_n=5n-17$. Berapa jumlah nilai mutlak dari 10 suku awal?",
-    "pilihan": [
-      "$105$",
-      "$126$",
-      "$135$",
-      "$168$",
-      "$147$"
-    ],
+    "pilihan": ["$105$", "$126$", "$135$", "$168$", "$147$"],
     "jawaban": "E",
-    "pembahasan": "Tiga suku pertama negatif, yaitu -12,-7,-2. Jumlah biasa 10 suku adalah 105. Mengubah suku negatif menjadi positif menambah $2(12+7+2)$.\n\nJadi, hasilnya adalah $147$."
+    "pembahasan": "**Langkah 1: Identifikasi suku-suku negatif**\n\n$U_n = 5n - 17 < 0$ jika $n < 3{,}4$, yaitu $n = 1, 2, 3$:\n\n$$\n\\begin{aligned}\nU_1 &= -12 \\\\\nU_2 &= -7 \\\\\nU_3 &= -2\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah biasa 10 suku**\n\n$$\n\\begin{aligned}\nS_{10} &= \\frac{10}{2}\\bigl(2(-12) + 9(5)\\bigr) \\\\\n&= 5(-24 + 45) \\\\\n&= 5 \\times 21 \\\\\n&= 105\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah nilai mutlak**\n\nMengubah suku negatif menjadi positif menambah $2 \\times$ (jumlah suku negatif):\n\n$$\n\\begin{aligned}\n\\sum |U_n| &= 105 + 2(12 + 7 + 2) \\\\\n&= 105 + 2(21) \\\\\n&= 105 + 42 \\\\\n&= 147\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah nilai mutlaknya adalah **147** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Dalam deret aritmetika, $S_n=3n^2-30n$. Jika $S_m=S_{m+4}$, berapa $m$ bulat positif?",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$4$",
-      "$3$",
-      "$5$"
-    ],
+    "pilihan": ["$1$", "$2$", "$4$", "$3$", "$5$"],
     "jawaban": "D",
-    "pembahasan": "Selisih kedua jumlah adalah $3((m+4)^2-m^2)-120=24m-72$. Samakan dengan nol.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Tulis persamaan $S_m = S_{m+4}$**\n\n$$\n\\begin{aligned}\n3m^2 - 30m &= 3(m+4)^2 - 30(m+4) \\\\\n3m^2 - 30m &= 3(m^2 + 8m + 16) - 30m - 120 \\\\\n3m^2 - 30m &= 3m^2 + 24m + 48 - 30m - 120 \\\\\n3m^2 - 30m &= 3m^2 - 6m - 72\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan dan selesaikan untuk $m$**\n\n$$\n\\begin{aligned}\n-30m &= -6m - 72 \\\\\n-30m + 6m &= -72 \\\\\n-24m &= -72 \\\\\nm &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **3** (Jawaban: **D**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika naik dengan $U_4=18$ dan $U_9=43$. Berapa banyak pasang indeks $1\\le i<j\\le20$ yang memenuhi $U_i+U_j=101$?",
-    "pilihan": [
-      "$10$",
-      "$8$",
-      "$9$",
-      "$11$",
-      "$12$"
-    ],
+    "pilihan": ["$10$", "$8$", "$9$", "$11$", "$12$"],
     "jawaban": "A",
-    "pembahasan": "Diperoleh $d=5$ dan $U_n=5n-2$. Persyaratan menjadi $i+j=21$. Pasangan dimulai dari $(1,20)$ sampai $(10,11)$.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Cari $d$ dan rumus $U_n$**\n\n$$\n\\begin{aligned}\nU_9 - U_4 &= 5d \\\\\n43 - 18 &= 5d \\\\\n25 &= 5d \\\\\nd &= 5\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\nU_4 &= a + 3(5) = 18 \\\\\na + 15 &= 18 \\\\\na &= 3\n\\end{aligned}\n$$\n\nRumus suku ke-$n$: $U_n = 3 + (n-1)5 = 5n - 2$.\n\n**Langkah 2: Terapkan syarat $U_i + U_j = 101$**\n\n$$\n\\begin{aligned}\n(5i - 2) + (5j - 2) &= 101 \\\\\n5(i + j) - 4 &= 101 \\\\\n5(i + j) &= 105 \\\\\ni + j &= 21\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung banyak pasangan**\n\nDengan $1 \\le i < j \\le 20$ dan $i + j = 21$:\n\n$$\n(1,20), (2,19), \\dots, (10,11)\n$$\n\nBanyak pasangan $= 10$.\n\n**Kesimpulan:** Jadi, banyak pasangan adalah **10** (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Dari 30 suku awal barisan aritmetika, rata-rata suku berindeks ganjil adalah 44 dan rata-rata suku berindeks genap adalah 47. Berapa jumlah suku berindeks prima?",
-    "pilihan": [
-      "$331$",
-      "$354$",
-      "$377$",
-      "$400$",
-      "$423$"
-    ],
+    "pilihan": ["$331$", "$354$", "$377$", "$400$", "$423$"],
     "jawaban": "C",
-    "pembahasan": "Rata-rata kelompok ganjil adalah $U_{15}$ dan kelompok genap $U_{16}$. Maka $d=3$ dan $a=2$. Indeks prima sampai 30 adalah 2,3,5,7,11,13,17,19,23,29; jumlahkan suku terkait.\n\nJadi, hasilnya adalah $377$."
+    "pembahasan": "**Langkah 1: Tentukan $d$ dan $a$**\n\nRata-rata suku ganjil ($U_1, U_3, \\dots, U_{29}$) adalah suku tengahnya, yaitu $U_{15} = 44$.\n\nRata-rata suku genap ($U_2, U_4, \\dots, U_{30}$) adalah suku tengahnya, yaitu $U_{16} = 47$.\n\nMaka $d = U_{16} - U_{15} = 47 - 44 = 3$.\n\n$$\n\\begin{aligned}\nU_{15} &= a + 14d = 44 \\\\\na + 14(3) &= 44 \\\\\na + 42 &= 44 \\\\\na &= 2\n\\end{aligned}\n$$\n\nRumus suku ke-$n$: $U_n = 2 + (n-1)3 = 3n - 1$.\n\n**Langkah 2: Identifikasi indeks prima sampai 30**\n\nIndeks prima: $2, 3, 5, 7, 11, 13, 17, 19, 23, 29$.\n\n**Langkah 3: Hitung jumlah suku berindeks prima**\n\n$$\n\\begin{aligned}\nU_2 &= 3(2) - 1 = 5 \\\\\nU_3 &= 3(3) - 1 = 8 \\\\\nU_5 &= 3(5) - 1 = 14 \\\\\nU_7 &= 3(7) - 1 = 20 \\\\\nU_{11} &= 3(11) - 1 = 32 \\\\\nU_{13} &= 3(13) - 1 = 38 \\\\\nU_{17} &= 3(17) - 1 = 50 \\\\\nU_{19} &= 3(19) - 1 = 56 \\\\\nU_{23} &= 3(23) - 1 = 68 \\\\\nU_{29} &= 3(29) - 1 = 86\n\\end{aligned}\n$$\n\nJumlah:\n\n$$\n5 + 8 + 14 + 20 + 32 + 38 + 50 + 56 + 68 + 86 = 377\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **377** (Jawaban: **C**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah barisan aritmetika naik dengan beda bilangan bulat mempunyai $U_2+U_5+U_8=51$. Jika $U_2,U_5,U_8$ masing-masing bilangan prima, berapa beda positif terkecil yang mungkin?",
-    "pilihan": [
-      "$0$",
-      "$2$",
-      "$1$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$0$", "$2$", "$1$", "$3$", "$4$"],
     "jawaban": "B",
-    "pembahasan": "Suku tengah $U_5=17$, maka dua suku lain $17-3d$ dan $17+3d$. Untuk $d=1$ keduanya genap dan bukan prima. Untuk $d=2$ diperoleh 11 dan 23, keduanya prima.\n\nJadi, hasilnya adalah $2$."
+    "pembahasan": "**Langkah 1: Tentukan suku tengah**\n\nUntuk tiga suku berjarak sama $U_2, U_5, U_8$:\n\n$$\nU_2 + U_5 + U_8 = 3U_5 = 51 \\Rightarrow U_5 = 17\n$$\n\nMaka $U_2 = 17 - 3d$ dan $U_8 = 17 + 3d$.\n\n**Langkah 2: Uji beda positif terkecil**\n\n- $d = 1$: $U_2 = 14$ (bukan prima), $U_8 = 20$ (bukan prima) → gagal.\n- $d = 2$: $U_2 = 17 - 6 = 11$ (prima), $U_8 = 17 + 6 = 23$ (prima) → **berhasil**.\n\n**Kesimpulan:** Jadi, beda positif terkecil adalah **2** (Jawaban: **B**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah $n$ suku awal deret aritmetika sama dengan 4 kali jumlah $n$ suku berikutnya. Jika $a=32,d=-2$, tentukan $n$ positif.",
-    "pilihan": [
-      "$7$",
-      "$8$",
-      "$10$",
-      "$11$",
-      "$9$"
-    ],
+    "pilihan": ["$7$", "$8$", "$10$", "$11$", "$9$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah blok pertama $n(33-n)$, blok kedua $n(33-3n)$. Maka $33-n=4(33-3n)$, sehingga $11n=99$.\n\nJadi, hasilnya adalah $9$."
+    "pembahasan": "**Langkah 1: Tulis jumlah blok pertama**\n\n$$\n\\begin{aligned}\nS_{\\text{blok1}} &= \\frac{n}{2}\\bigl(2(32) + (n-1)(-2)\\bigr) \\\\\n&= \\frac{n}{2}(64 - 2n + 2) \\\\\n&= \\frac{n}{2}(66 - 2n) \\\\\n&= n(33 - n)\n\\end{aligned}\n$$\n\n**Langkah 2: Tulis jumlah blok kedua (n suku berikutnya)**\n\nBlok kedua dimulai dari $U_{n+1} = 32 - 2n$:\n\n$$\n\\begin{aligned}\nS_{\\text{blok2}} &= \\frac{n}{2}\\bigl(2(32 - 2n) + (n-1)(-2)\\bigr) \\\\\n&= \\frac{n}{2}(64 - 4n - 2n + 2) \\\\\n&= \\frac{n}{2}(66 - 6n) \\\\\n&= n(33 - 3n)\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan syarat $S_{\\text{blok1}} = 4 \\times S_{\\text{blok2}}$**\n\n$$\n\\begin{aligned}\nn(33 - n) &= 4n(33 - 3n) \\\\\n33 - n &= 4(33 - 3n) \\\\\n33 - n &= 132 - 12n \\\\\n11n &= 99 \\\\\nn &= 9\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $n$ adalah **9** (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Sebanyak 25 bilangan membentuk barisan aritmetika. Setelah suku tepat di tengah dihilangkan, jumlahnya 480. Jika jumlah tiga suku terkecil adalah 6 dan beda positif, berapa suku ke-20?",
-    "pilihan": [
-      "$\\frac{346}{11}$",
-      "$\\frac{284}{11}$",
-      "$\\frac{315}{11}$",
-      "$\\frac{377}{11}$",
-      "$\\frac{408}{11}$"
-    ],
+    "pilihan": ["$\\frac{346}{11}$", "$\\frac{284}{11}$", "$\\frac{315}{11}$", "$\\frac{377}{11}$", "$\\frac{408}{11}$"],
     "jawaban": "A",
-    "pembahasan": "Rata-rata 24 suku tersisa adalah suku tengah, 20. Tiga suku terkecil berpusat pada $U_2=6/3=2$. Karena $U_{13}-U_2=18$, beda $18/11$. Maka $U_{20}=20+7(18/11)=346/11$.\n\nJadi, hasilnya adalah $\\frac{346}{11}$."
+    "pembahasan": "**Langkah 1: Tentukan suku tengah**\n\n25 suku memiliki suku tengah $U_{13}$. Setelah $U_{13}$ dihilangkan, tersisa 24 suku dengan rata-rata sama dengan suku tengah:\n\n$$\nU_{13} = \\frac{480}{24} = 20\n$$\n\n**Langkah 2: Gunakan jumlah tiga suku terkecil**\n\nTiga suku terkecil: $U_1 + U_2 + U_3 = 6$. Karena berpusat di $U_2$:\n\n$$\n3U_2 = 6 \\Rightarrow U_2 = 2\n$$\n\n**Langkah 3: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nU_{13} - U_2 &= 11d \\\\\n20 - 2 &= 11d \\\\\n18 &= 11d \\\\\nd &= \\frac{18}{11}\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung suku ke-20**\n\n$$\n\\begin{aligned}\nU_{20} &= U_{13} + 7d \\\\\n&= 20 + 7\\left(\\frac{18}{11}\\right) \\\\\n&= 20 + \\frac{126}{11} \\\\\n&= \\frac{220 + 126}{11} \\\\\n&= \\frac{346}{11}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-20 adalah **$\\frac{346}{11}$** (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret aritmetika memiliki $U_n=4n-33$. Berapa jumlah terbesar dari suatu blok suku berurutan yang seluruh indeksnya tidak melebihi 15?",
-    "pilihan": [
-      "$93$",
-      "$99$",
-      "$111$",
-      "$105$",
-      "$117$"
-    ],
+    "pilihan": ["$93$", "$99$", "$111$", "$105$", "$117$"],
     "jawaban": "D",
-    "pembahasan": "Untuk memaksimalkan jumlah, abaikan semua suku negatif ($n\\le8$) dan ambil seluruh suku positif dari $U_9$ hingga $U_{15}$.\n\nJadi, hasilnya adalah $105$."
+    "pembahasan": "**Langkah 1: Tentukan suku-suku positif**\n\n$U_n = 4n - 33 > 0$ jika $n > 8{,}25$, yaitu $n \\ge 9$. Suku negatif untuk $n \\le 8$.\n\n**Langkah 2: Ambil seluruh suku positif dari $U_9$ hingga $U_{15}$**\n\nUntuk memaksimalkan jumlah blok berurutan, ambil semua suku positif:\n\n$$\n\\begin{aligned}\nU_9 &= 4(9) - 33 = 3 \\\\\nU_{15} &= 4(15) - 33 = 27\n\\end{aligned}\n$$\n\nBanyak suku $= 15 - 9 + 1 = 7$.\n\n**Langkah 3: Hitung jumlah**\n\n$$\n\\begin{aligned}\nS &= \\frac{7}{2}(U_9 + U_{15}) \\\\\n&= \\frac{7}{2}(3 + 27) \\\\\n&= \\frac{7}{2} \\times 30 \\\\\n&= 105\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah terbesar adalah **105** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah tiga suku berindeks $k,2k,4k$ dari barisan $U_n=3n+5$ adalah 141. Berapa jumlah $k$ suku pertama?",
-    "pilihan": [
-      "$81$",
-      "$87$",
-      "$99$",
-      "$105$",
-      "$93$"
-    ],
+    "pilihan": ["$81$", "$87$", "$99$", "$105$", "$93$"],
     "jawaban": "E",
-    "pembahasan": "Persamaan $3(k+2k+4k)+15=141$ menghasilkan $k=6$. Jumlah suku indeks 1 sampai 6 dapat dihitung dengan rumus deret aritmetika.\n\nJadi, hasilnya adalah $93$."
+    "pembahasan": "**Langkah 1: Tulis persamaan dari jumlah tiga suku**\n\n$$\n\\begin{aligned}\nU_k + U_{2k} + U_{4k} &= 141 \\\\\n(3k + 5) + (6k + 5) + (12k + 5) &= 141 \\\\\n21k + 15 &= 141 \\\\\n21k &= 126 \\\\\nk &= 6\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah 6 suku pertama**\n\nBarisan $U_n = 3n + 5$ adalah aritmetika dengan $a = U_1 = 8$ dan $d = 3$:\n\n$$\n\\begin{aligned}\nS_6 &= \\frac{6}{2}\\bigl(2(8) + 5(3)\\bigr) \\\\\n&= 3(16 + 15) \\\\\n&= 3 \\times 31 \\\\\n&= 93\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah $k$ suku pertama adalah **93** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika menurun terdiri dari bilangan bulat. $U_4=24$ dan $U_{11}>0$, sedangkan $U_{12}\\le0$. Berapa beda barisan?",
-    "pilihan": [
-      "$-3$",
-      "$-5$",
-      "$-4$",
-      "$-2$",
-      "$-1$"
-    ],
+    "pilihan": ["$-3$", "$-5$", "$-4$", "$-2$", "$-1$"],
     "jawaban": "A",
-    "pembahasan": "Tuliskan $24+7d>0$ dan $24+8d\\le0$. Maka $-24/7<d\\le-3$. Satu-satunya bilangan bulat adalah -3.\n\nJadi, hasilnya adalah $-3$."
+    "pembahasan": "**Langkah 1: Nyatakan $U_{11}$ dan $U_{12}$ dalam $d$**\n\nDari $U_4 = a + 3d = 24$, diperoleh $a = 24 - 3d$.\n\n$$\n\\begin{aligned}\nU_{11} &= a + 10d = 24 + 7d > 0 \\\\\nU_{12} &= a + 11d = 24 + 8d \\le 0\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan**\n\n$$\n\\begin{aligned}\n24 + 7d &> 0 \\Rightarrow d > -\\frac{24}{7} \\approx -3{,}43 \\\\\n24 + 8d &\\le 0 \\Rightarrow d \\le -3\n\\end{aligned}\n$$\n\nJadi $-\\frac{24}{7} < d \\le -3$. Satu-satunya bilangan bulat adalah $d = -3$.\n\n**Kesimpulan:** Jadi, beda barisan adalah **-3** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Rata-rata seluruh suku sebuah barisan aritmetika 14 suku adalah 25. Rata-rata setelah empat suku pertama dibuang menjadi 31. Tentukan jumlah empat suku terakhir.",
-    "pilihan": [
-      "$140$",
-      "$150$",
-      "$160$",
-      "$170$",
-      "$180$"
-    ],
+    "pilihan": ["$140$", "$150$", "$160$", "$170$", "$180$"],
     "jawaban": "C",
-    "pembahasan": "Rata-rata awal berada di indeks 7,5, sedangkan rata-rata baru di indeks 9,5. Kenaikan 6 dalam 2 indeks berarti $d=3$. Rata-rata empat suku terakhir berada di indeks 12,5, yaitu $25+5(3)$.\n\nJadi, hasilnya adalah $160$."
+    "pembahasan": "**Langkah 1: Tentukan posisi rata-rata awal dan baru**\n\nRata-rata 14 suku berada di antara $U_7$ dan $U_8$, yaitu indeks $7{,}5$: nilai $25$.\n\nSetelah 4 suku pertama dibuang, tersisa 10 suku ($U_5$ sampai $U_{14}$), rata-ratanya di indeks $9{,}5$: nilai $31$.\n\n**Langkah 2: Cari beda ($d$)**\n\nKenaikan nilai $31 - 25 = 6$ terjadi dalam $9{,}5 - 7{,}5 = 2$ indeks:\n\n$$\nd = \\frac{6}{2} = 3\n$$\n\n**Langkah 3: Hitung rata-rata dan jumlah empat suku terakhir**\n\nEmpat suku terakhir ($U_{11}$ sampai $U_{14}$) berpusat di indeks $12{,}5$:\n\n$$\n\\begin{aligned}\n\\text{Rata-rata} &= 25 + 5(3) \\\\\n&= 25 + 15 \\\\\n&= 40\n\\end{aligned}\n$$\n\nJumlah empat suku terakhir $= 4 \\times 40 = 160$.\n\n**Kesimpulan:** Jadi, jumlah empat suku terakhir adalah **160** (Jawaban: **C**)."
   }
 ]
