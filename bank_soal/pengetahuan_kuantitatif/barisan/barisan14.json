@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri positif tak hingga memiliki jumlah 54. Jumlah ekor mulai suku keempat adalah 16. Berapa rasio deret?",
-    "pilihan": [
-      "$\\frac{1}{3}$",
-      "$\\frac{1}{2}$",
-      "$\\frac{2}{3}$",
-      "$\\frac{3}{4}$",
-      "$\\frac{4}{5}$"
-    ],
+    "pilihan": ["$\\frac{1}{3}$", "$\\frac{1}{2}$", "$\\frac{2}{3}$", "$\\frac{3}{4}$", "$\\frac{4}{5}$"],
     "jawaban": "C",
-    "pembahasan": "Jumlah ekor adalah $r^3 S_\\infty$. Maka $r^3=16/54=8/27$, sehingga $r=2/3$.\n\nJadi, hasilnya adalah $\\frac{2}{3}$."
+    "pembahasan": "**Langkah 1: Tulis hubungan jumlah ekor dengan jumlah total**\n\nJumlah ekor mulai suku keempat adalah $r^3 S_\\infty$:\n\n$$\nr^3 \\cdot 54 = 16\n$$\n\n**Langkah 2: Selesaikan untuk $r$**\n\n$$\n\\begin{aligned}\nr^3 &= \\frac{16}{54} \\\\\n&= \\frac{8}{27} \\\\\nr &= \\frac{2}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio deret adalah **$\\frac{2}{3}$** (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri tak hingga memiliki $a=12$ dan $r=-1/3$. Berapa selisih jumlah mutlak seluruh suku dan jumlah bertanda?",
-    "pilihan": [
-      "$6$",
-      "$12$",
-      "$15$",
-      "$9$",
-      "$18$"
-    ],
+    "pilihan": ["$6$", "$12$", "$15$", "$9$", "$18$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah mutlak menggunakan rasio positif $1/3$, sedangkan jumlah bertanda menggunakan rasio $-1/3$. Kurangi dua hasil rumus jumlah tak hingga.\n\nJadi, hasilnya adalah $9$."
+    "pembahasan": "**Langkah 1: Hitung jumlah bertanda**\n\n$$\n\\begin{aligned}\nS_{\\text{bertanda}} &= \\frac{a}{1-r} \\\\\n&= \\frac{12}{1 - \\left(-\\frac{1}{3}\\right)} \\\\\n&= \\frac{12}{\\frac{4}{3}} \\\\\n&= 9\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah mutlak**\n\nJumlah mutlak menggunakan rasio positif $|r| = \\frac{1}{3}$:\n\n$$\n\\begin{aligned}\nS_{\\text{mutlak}} &= \\frac{12}{1 - \\frac{1}{3}} \\\\\n&= \\frac{12}{\\frac{2}{3}} \\\\\n&= 18\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\nS_{\\text{mutlak}} - S_{\\text{bertanda}} = 18 - 9 = 9\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **9** (Jawaban: **D**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Deret $1+1/2+1/4+\\cdots$ dihentikan pada suku ke-$n$. Berapa indeks minimum agar galat terhadap jumlah tak hingga kurang dari $1/1000$?",
-    "pilihan": [
-      "$9$",
-      "$10$",
-      "$11$",
-      "$12$",
-      "$13$"
-    ],
+    "pilihan": ["$9$", "$10$", "$11$", "$12$", "$13$"],
     "jawaban": "C",
-    "pembahasan": "Galat ekor adalah $2(1/2)^n=2^{1-n}$. Syarat $2^{n-1}>1000$. Karena $2^{10}=1024$, indeks terkecil 11.\n\nJadi, hasilnya adalah $11$."
+    "pembahasan": "**Langkah 1: Tentukan galat (jumlah ekor)**\n\nDeret geometri dengan $a = 1$, $r = \\frac{1}{2}$. Galat setelah $n$ suku adalah jumlah ekor:\n\n$$\n\\begin{aligned}\n\\text{Galat} &= r^n S_\\infty \\\\\n&= \\left(\\frac{1}{2}\\right)^n \\cdot 2 \\\\\n&= 2^{1-n}\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan syarat galat**\n\n$$\n\\begin{aligned}\n2^{1-n} &< \\frac{1}{1000} \\\\\n2^{n-1} &> 1000\n\\end{aligned}\n$$\n\nKarena $2^{10} = 1024 > 1000$, maka $n - 1 \\ge 10 \\Rightarrow n \\ge 11$.\n\n**Kesimpulan:** Jadi, indeks minimum adalah **11** (Jawaban: **C**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Awalnya terdapat persegi luas 256. Pada setiap langkah dibuat persegi baru dengan sisi setengah sisi persegi sebelumnya. Berapa bagian dari jumlah luas semua persegi (termasuk awal) yang berasal dari persegi bernomor genap, dengan persegi awal bernomor 1?",
-    "pilihan": [
-      "$\\frac{1}{5}$",
-      "$\\frac{1}{6}$",
-      "$\\frac{1}{4}$",
-      "$\\frac{1}{3}$",
-      "$\\frac{2}{5}$"
-    ],
+    "pilihan": ["$\\frac{1}{5}$", "$\\frac{1}{6}$", "$\\frac{1}{4}$", "$\\frac{1}{3}$", "$\\frac{2}{5}$"],
     "jawaban": "A",
-    "pembahasan": "Luas berasio $1/4$, sehingga total $256/(1-1/4)$. Luas bernomor genap memiliki suku awal 64 dan rasio $1/16$, jumlah $64/(1-1/16)$. Perbandingan kedua hasil adalah $1/5$.\n\nJadi, hasilnya adalah $\\frac{1}{5}$."
+    "pembahasan": "**Langkah 1: Hitung total luas semua persegi**\n\nSisi setengah → luas menjadi $\\frac{1}{4}$ kali. Luas: $256, 64, 16, \\dots$ dengan rasio $\\frac{1}{4}$:\n\n$$\n\\begin{aligned}\nS_{\\text{total}} &= \\frac{256}{1 - \\frac{1}{4}} \\\\\n&= \\frac{256}{\\frac{3}{4}} \\\\\n&= \\frac{1024}{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung luas persegi bernomor genap**\n\nPersegi genap: nomor 2, 4, 6, ... → luas $64, 16, 4, \\dots$ dengan suku awal $64$ dan rasio $\\frac{1}{16}$:\n\n$$\n\\begin{aligned}\nS_{\\text{genap}} &= \\frac{64}{1 - \\frac{1}{16}} \\\\\n&= \\frac{64}{\\frac{15}{16}} \\\\\n&= \\frac{1024}{15}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung bagian (perbandingan)**\n\n$$\n\\begin{aligned}\n\\frac{S_{\\text{genap}}}{S_{\\text{total}}} &= \\frac{\\frac{1024}{15}}{\\frac{1024}{3}} \\\\\n&= \\frac{3}{15} \\\\\n&= \\frac{1}{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bagiannya adalah **$\\frac{1}{5}$** (Jawaban: **A**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah pola terdiri dari lingkaran berjari-jari 12,6,3,... cm. Berapa jumlah keliling semua lingkaran dibagi jumlah luasnya, dalam satuan $\\mathrm{cm}^{-1}$?",
-    "pilihan": [
-      "$\\frac{1}{8}$",
-      "$\\frac{1}{4}$",
-      "$\\frac{1}{6}$",
-      "$\\frac{3}{8}$",
-      "$\\frac{1}{2}$"
-    ],
+    "pilihan": ["$\\frac{1}{8}$", "$\\frac{1}{4}$", "$\\frac{1}{6}$", "$\\frac{3}{8}$", "$\\frac{1}{2}$"],
     "jawaban": "B",
-    "pembahasan": "Keliling total $2\\pi(12/(1-1/2))=48\\pi$. Luas total $\\pi(144/(1-1/4))=192\\pi$. Rasio kedua total adalah $48/192$.\n\nJadi, hasilnya adalah $\\frac{1}{4}$."
+    "pembahasan": "**Langkah 1: Hitung total keliling**\n\nKeliling: $2\\pi(12), 2\\pi(6), 2\\pi(3), \\dots$ dengan suku awal $24\\pi$ dan rasio $\\frac{1}{2}$:\n\n$$\n\\begin{aligned}\nK_{\\text{total}} &= \\frac{24\\pi}{1 - \\frac{1}{2}} \\\\\n&= 48\\pi\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total luas**\n\nLuas: $\\pi(12^2), \\pi(6^2), \\pi(3^2), \\dots$ dengan suku awal $144\\pi$ dan rasio $\\frac{1}{4}$:\n\n$$\n\\begin{aligned}\nL_{\\text{total}} &= \\frac{144\\pi}{1 - \\frac{1}{4}} \\\\\n&= \\frac{144\\pi}{\\frac{3}{4}} \\\\\n&= 192\\pi\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung rasio**\n\n$$\n\\frac{K_{\\text{total}}}{L_{\\text{total}}} = \\frac{48\\pi}{192\\pi} = \\frac{1}{4}\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$\\frac{1}{4}$** (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri positif tak hingga memiliki jumlah 40. Jika setiap suku dikalikan dengan nomor indeksnya, jumlah deret baru adalah 100. Berapa jumlah deret yang diperoleh bila setiap suku asli dikuadratkan?",
-    "pilihan": [
-      "$352$",
-      "$376$",
-      "$400$",
-      "$424$",
-      "$448$"
-    ],
+    "pilihan": ["$352$", "$376$", "$400$", "$424$", "$448$"],
     "jawaban": "C",
-    "pembahasan": "Untuk jumlah berbobot $T=\\sum nU_n$, pengurangan $T-rT$ memberi $S_\\infty$. Maka $1-r=40/100=2/5$, sehingga $r=3/5$ dan $a=16$. Jumlah kuadrat $a^2/(1-r^2)=256/(16/25)$.\n\nJadi, hasilnya adalah $400$."
+    "pembahasan": "**Langkah 1: Gunakan hubungan jumlah berbobot**\n\nMisalkan $S = \\sum U_n = 40$ dan $T = \\sum nU_n = 100$. Untuk deret geometri, berlaku:\n\n$$\nT = \\frac{a}{(1-r)^2} = \\frac{S}{1-r}\n$$\n\nMaka:\n\n$$\n\\begin{aligned}\n1 - r &= \\frac{S}{T} \\\\\n&= \\frac{40}{100} \\\\\n&= \\frac{2}{5} \\\\\nr &= \\frac{3}{5}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nS &= \\frac{a}{1-r} \\\\\n40 &= \\frac{a}{\\frac{2}{5}} \\\\\na &= 40 \\times \\frac{2}{5} = 16\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah kuadrat suku**\n\nDeret kuadrat: $a^2, a^2r^2, a^2r^4, \\dots$ dengan rasio $r^2 = \\frac{9}{25}$:\n\n$$\n\\begin{aligned}\nS_{\\text{kuadrat}} &= \\frac{a^2}{1 - r^2} \\\\\n&= \\frac{256}{1 - \\frac{9}{25}} \\\\\n&= \\frac{256}{\\frac{16}{25}} \\\\\n&= 256 \\times \\frac{25}{16} \\\\\n&= 400\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **400** (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Sebatang tali dipotong bertahap. Pada tiap tahap, sepertiga panjang yang masih tersisa dibuang. Bila total awal 90 m, berapa panjang total yang dibuang pada tahap bernomor kelipatan 3?",
-    "pilihan": [
-      "$\\frac{360}{19}$",
-      "$\\frac{296}{19}$",
-      "$\\frac{328}{19}$",
-      "$\\frac{392}{19}$",
-      "$\\frac{424}{19}$"
-    ],
+    "pilihan": ["$\\frac{360}{19}$", "$\\frac{296}{19}$", "$\\frac{328}{19}$", "$\\frac{392}{19}$", "$\\frac{424}{19}$"],
     "jawaban": "A",
-    "pembahasan": "Potongan tahap ke-$n$ ialah $30(2/3)^{n-1}$. Pilih tahap 3,6,9,..., membentuk deret dengan rasio $(2/3)^3$.\n\nJadi, hasilnya adalah $\\frac{360}{19}$."
+    "pembahasan": "**Langkah 1: Tentukan panjang yang dibuang tiap tahap**\n\nTahap 1: buang $\\frac{1}{3} \\times 90 = 30$ m, tersisa 60 m.\n\nTahap 2: buang $\\frac{1}{3} \\times 60 = 20$ m, tersisa 40 m.\n\nTahap 3: buang $\\frac{1}{3} \\times 40 = \\frac{40}{3}$ m.\n\nPotongan tahap ke-$n$: $30 \\left(\\frac{2}{3}\\right)^{n-1}$.\n\n**Langkah 2: Ambil tahap kelipatan 3**\n\nTahap 3, 6, 9, ... membentuk deret geometri dengan suku awal $30 \\left(\\frac{2}{3}\\right)^2 = \\frac{40}{3}$ dan rasio $\\left(\\frac{2}{3}\\right)^3 = \\frac{8}{27}$:\n\n$$\n\\begin{aligned}\nS &= \\frac{\\frac{40}{3}}{1 - \\frac{8}{27}} \\\\\n&= \\frac{\\frac{40}{3}}{\\frac{19}{27}} \\\\\n&= \\frac{40}{3} \\times \\frac{27}{19} \\\\\n&= \\frac{360}{19}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang total yang dibuang adalah **$\\frac{360}{19}$ m** (Jawaban: **A**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui deret tak hingga $x+x^2+x^3+\\cdots$ bernilai 3 untuk $0<x<1$. Berapa jumlah deret $x^2+x^4+x^6+\\cdots$?",
-    "pilihan": [
-      "$\\frac{9}{7}$",
-      "$\\frac{3}{7}$",
-      "$\\frac{9}{16}$",
-      "$\\frac{3}{4}$",
-      "$\\frac{9}{4}$"
-    ],
+    "pilihan": ["$\\frac{9}{7}$", "$\\frac{3}{7}$", "$\\frac{9}{16}$", "$\\frac{3}{4}$", "$\\frac{9}{4}$"],
     "jawaban": "A",
-    "pembahasan": "Persamaan $x/(1-x)=3$ memberi $x=3/4$. Deret kedua berasio $x^2=9/16$ dengan suku pertama sama.\n\nJadi, hasilnya adalah $\\frac{9}{7}$."
+    "pembahasan": "**Langkah 1: Cari nilai $x$**\n\n$$\n\\begin{aligned}\n\\frac{x}{1-x} &= 3 \\\\\nx &= 3(1-x) \\\\\nx &= 3 - 3x \\\\\n4x &= 3 \\\\\nx &= \\frac{3}{4}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung deret $x^2 + x^4 + x^6 + \\cdots$**\n\nDeret ini geometri dengan suku awal $x^2 = \\frac{9}{16}$ dan rasio $x^2 = \\frac{9}{16}$:\n\n$$\n\\begin{aligned}\nS &= \\frac{\\frac{9}{16}}{1 - \\frac{9}{16}} \\\\\n&= \\frac{\\frac{9}{16}}{\\frac{7}{16}} \\\\\n&= \\frac{9}{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$\\frac{9}{7}$** (Jawaban: **A**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri tak hingga dengan rasio negatif memiliki jumlah 20 dan suku pertama 30. Berapa jumlah seluruh suku negatif?",
-    "pilihan": [
-      "$-20$",
-      "$-22$",
-      "$-21$",
-      "$-19$",
-      "$-18$"
-    ],
+    "pilihan": ["$-20$", "$-22$", "$-21$", "$-19$", "$-18$"],
     "jawaban": "A",
-    "pembahasan": "Dari $30/(1-r)=20$ diperoleh $r=-1/2$. Suku negatif pertama -15 dan rasio antar suku negatif $1/4$. Jumlahnya $-15/(1-1/4)=-20$.\n\nJadi, hasilnya adalah $-20$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{30}{1-r} &= 20 \\\\\n1 - r &= \\frac{30}{20} = \\frac{3}{2} \\\\\nr &= 1 - \\frac{3}{2} = -\\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Identifikasi suku negatif**\n\nSuku negatif: $U_2, U_4, U_6, \\dots$ dengan suku pertama $U_2 = 30 \\left(-\\frac{1}{2}\\right) = -15$ dan rasio antar suku negatif $r^2 = \\frac{1}{4}$:\n\n$$\n\\begin{aligned}\nS_{\\text{negatif}} &= \\frac{-15}{1 - \\frac{1}{4}} \\\\\n&= \\frac{-15}{\\frac{3}{4}} \\\\\n&= -20\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah suku negatif adalah **-20** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan desimal $0,\\overline{273}$ ditulis sebagai pecahan paling sederhana $p/q$. Berapa $p+q$?",
-    "pilihan": [
-      "$374$",
-      "$424$",
-      "$399$",
-      "$449$",
-      "$474$"
-    ],
+    "pilihan": ["$374$", "$424$", "$399$", "$449$", "$474$"],
     "jawaban": "B",
-    "pembahasan": "Bilangan tersebut adalah $273/1000+273/1000^2+\\cdots=273/999=91/333$.\n\nJadi, hasilnya adalah $424$."
+    "pembahasan": "**Langkah 1: Nyatakan sebagai deret geometri**\n\n$$\n0,\\overline{273} = \\frac{273}{1000} + \\frac{273}{1000^2} + \\cdots\n$$\n\nDeret geometri dengan $a = \\frac{273}{1000}$ dan $r = \\frac{1}{1000}$:\n\n$$\n\\begin{aligned}\nS &= \\frac{\\frac{273}{1000}}{1 - \\frac{1}{1000}} \\\\\n&= \\frac{273}{999} \\\\\n&= \\frac{91}{333}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $p + q$**\n\nPecahan paling sederhana: $p = 91$, $q = 333$.\n\n$$\np + q = 91 + 333 = 424\n$$\n\n**Kesimpulan:** Jadi, $p + q$ adalah **424** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah robot bergerak ke timur 10 m, lalu ke barat 6 m, lalu ke timur 3,6 m, dan seterusnya dengan arah berganti dan panjang dikali 0,6. Berapa jarak dari titik awal setelah tak hingga langkah?",
-    "pilihan": [
-      "$4$",
-      "$\\frac{25}{4}$",
-      "$10$",
-      "$16$",
-      "$25$"
-    ],
+    "pilihan": ["$4$", "$\\frac{25}{4}$", "$10$", "$16$", "$25$"],
     "jawaban": "B",
-    "pembahasan": "Gunakan perpindahan bertanda: timur positif, barat negatif. Deret berawal 10 dan rasio $-0,6$, sehingga perpindahan akhirnya $10/(1+0,6)$.\n\nJadi, hasilnya adalah $\\frac{25}{4}$."
+    "pembahasan": "**Langkah 1: Gunakan perpindahan bertanda**\n\nTimur positif, barat negatif. Perpindahan: $10, -6, 3{,}6, -2{,}16, \\dots$\n\nDeret geometri dengan suku awal $10$ dan rasio $-0{,}6$:\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{10}{1 - (-0{,}6)} \\\\\n&= \\frac{10}{1{,}6} \\\\\n&= \\frac{25}{4}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jarak dari titik awal adalah **$\\frac{25}{4}$ m** (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret tak hingga adalah $8+2+8/4+2/4+8/16+2/16+\\cdots$. Tentukan jumlah dari deret baru yang diperoleh dengan mengurangi setiap suku berindeks genap sebesar setengah suku ganjil tepat sebelumnya.",
-    "pilihan": [
-      "$6$",
-      "$7$",
-      "$8$",
-      "$9$",
-      "$10$"
-    ],
+    "pilihan": ["$6$", "$7$", "$8$", "$9$", "$10$"],
     "jawaban": "C",
-    "pembahasan": "Setiap pasangan awal adalah $(8,2)$, $(2,1/2)$, dan seterusnya. Setelah perubahan pasangan pertama menjadi $(8,-2)$ dengan jumlah 6. Jumlah setiap pasangan berikutnya seperempat sebelumnya.\n\nJadi, hasilnya adalah $8$."
+    "pembahasan": "**Langkah 1: Kelompokkan menjadi pasangan**\n\nPasangan: $(8, 2), (2, \\frac{1}{2}), (\\frac{1}{2}, \\frac{1}{8}), \\dots$\n\nSetiap pasangan berikutnya adalah $\\frac{1}{4}$ dari pasangan sebelumnya.\n\n**Langkah 2: Terapkan perubahan pada setiap pasangan**\n\nSetiap suku genap dikurangi setengah suku ganjil sebelumnya. Untuk pasangan $(x, y)$:\n\n- Suku ganjil $x$ tetap.\n- Suku genap $y$ menjadi $y - \\frac{1}{2}x$.\n\nPasangan pertama $(8, 2)$ → $(8, 2 - 4) = (8, -2)$, jumlah $= 6$.\n\n**Langkah 3: Jumlahkan deret pasangan baru**\n\nJumlah pasangan membentuk deret geometri dengan suku awal $6$ dan rasio $\\frac{1}{4}$:\n\n$$\n\\begin{aligned}\nS &= \\frac{6}{1 - \\frac{1}{4}} \\\\\n&= \\frac{6}{\\frac{3}{4}} \\\\\n&= 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah deret baru adalah **8** (Jawaban: **C**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Pada deret geometri $a+ar+\\cdots$ dengan $0<r<1$, jumlah ekor setelah 2 suku adalah seperempat jumlah total. Berapa bagian jumlah total yang dimiliki suku ke-3 sampai ke-4?",
-    "pilihan": [
-      "$\\frac{1}{16}$",
-      "$\\frac{1}{8}$",
-      "$\\frac{1}{4}$",
-      "$\\frac{3}{16}$",
-      "$\\frac{3}{8}$"
-    ],
+    "pilihan": ["$\\frac{1}{16}$", "$\\frac{1}{8}$", "$\\frac{1}{4}$", "$\\frac{3}{16}$", "$\\frac{3}{8}$"],
     "jawaban": "D",
-    "pembahasan": "Ekor setelah 2 suku adalah $r^2S$, sehingga $r^2=1/4$. Blok suku 3–4 adalah ekor setelah 2 dikurangi ekor setelah 4, yaitu $(r^2-r^4)S$.\n\nJadi, hasilnya adalah $\\frac{3}{16}$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nJumlah ekor setelah 2 suku $= r^2 S_\\infty = \\frac{1}{4} S_\\infty$:\n\n$$\n\\begin{aligned}\nr^2 &= \\frac{1}{4} \\\\\nr &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung bagian suku ke-3 sampai ke-4**\n\nBlok suku 3–4 $=$ ekor setelah 2 suku $-$ ekor setelah 4 suku:\n\n$$\n\\begin{aligned}\n\\text{Bagian} &= r^2 - r^4 \\\\\n&= \\frac{1}{4} - \\frac{1}{16} \\\\\n&= \\frac{4}{16} - \\frac{1}{16} \\\\\n&= \\frac{3}{16}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bagiannya adalah **$\\frac{3}{16}$** (Jawaban: **D**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah tangki berisi 120 liter larutan. Tiap proses mengeluarkan seperempat isi lalu menambah air murni hingga volume kembali 120 liter. Awalnya zat terlarut 64 gram. Berapa total massa zat yang keluar pada 3 proses pertama?",
-    "pilihan": [
-      "$33$",
-      "$35$",
-      "$39$",
-      "$41$",
-      "$37$"
-    ],
+    "pilihan": ["$33$", "$35$", "$39$", "$41$", "$37$"],
     "jawaban": "E",
-    "pembahasan": "Setelah setiap proses zat yang tersisa menjadi $3/4$ kali sebelumnya. Setelah tiga proses tersisa $64(3/4)^3$, sehingga keluaran kumulatif adalah selisih dari 64.\n\nJadi, hasilnya adalah $37$."
+    "pembahasan": "**Langkah 1: Tentukan massa zat setelah setiap proses**\n\nSetiap proses mengeluarkan $\\frac{1}{4}$ isi, sehingga zat tersisa $\\frac{3}{4}$ kali sebelumnya.\n\nSetelah 3 proses, zat tersisa:\n\n$$\n64 \\left(\\frac{3}{4}\\right)^3 = 64 \\times \\frac{27}{64} = 27 \\text{ gram}\n$$\n\n**Langkah 2: Hitung total zat yang keluar**\n\n$$\n\\begin{aligned}\n\\text{Keluar} &= 64 - 27 \\\\\n&= 37 \\text{ gram}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total massa zat yang keluar adalah **37 gram** (Jawaban: **E**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah pola persegi berulang dimulai dengan 1 persegi luas 81. Setiap persegi menghasilkan 3 persegi generasi selanjutnya yang masing-masing luasnya 1/9 induknya. Berapa jumlah luas seluruh generasi termasuk awal?",
-    "pilihan": [
-      "$81$",
-      "$108$",
-      "$135$",
-      "$\\frac{243}{2}$",
-      "$162$"
-    ],
+    "pilihan": ["$81$", "$108$", "$135$", "$\\frac{243}{2}$", "$162$"],
     "jawaban": "D",
-    "pembahasan": "Total luas generasi berikutnya adalah $3/9=1/3$ kali sebelumnya. Jumlah semua generasi adalah deret geometri dengan suku awal 81.\n\nJadi, hasilnya adalah $\\frac{243}{2}$."
+    "pembahasan": "**Langkah 1: Tentukan total luas setiap generasi**\n\nGenerasi 0: $81$.\n\nGenerasi 1: $3 \\times 81 \\times \\frac{1}{9} = 27$.\n\nGenerasi 2: $3 \\times 27 \\times \\frac{1}{9} = 9$.\n\nSetiap generasi adalah $\\frac{1}{3}$ dari generasi sebelumnya.\n\n**Langkah 2: Hitung jumlah deret geometri tak hingga**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{81}{1 - \\frac{1}{3}} \\\\\n&= \\frac{81}{\\frac{2}{3}} \\\\\n&= \\frac{243}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah luas seluruh generasi adalah **$\\frac{243}{2}$** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Dua deret tak hingga mempunyai suku pertama sama, 6, dan rasio $r$ serta $-r$. Jumlah keduanya adalah 16. Berapa $r^2$?",
-    "pilihan": [
-      "$\\frac{1}{2}$",
-      "$\\frac{3}{4}$",
-      "$1$",
-      "$\\frac{1}{4}$",
-      "$\\frac{5}{4}$"
-    ],
+    "pilihan": ["$\\frac{1}{2}$", "$\\frac{3}{4}$", "$1$", "$\\frac{1}{4}$", "$\\frac{5}{4}$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah keduanya $6/(1-r)+6/(1+r)=12/(1-r^2)=16$. Jadi $1-r^2=3/4$.\n\nJadi, hasilnya adalah $\\frac{1}{4}$."
+    "pembahasan": "**Langkah 1: Tulis jumlah kedua deret**\n\n$$\n\\frac{6}{1-r} + \\frac{6}{1+r} = 16\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\n6\\left(\\frac{1}{1-r} + \\frac{1}{1+r}\\right) &= 16 \\\\\n6 \\cdot \\frac{(1+r) + (1-r)}{1-r^2} &= 16 \\\\\n6 \\cdot \\frac{2}{1-r^2} &= 16 \\\\\n\\frac{12}{1-r^2} &= 16 \\\\\n1 - r^2 &= \\frac{12}{16} = \\frac{3}{4} \\\\\nr^2 &= 1 - \\frac{3}{4} = \\frac{1}{4}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $r^2$ adalah **$\\frac{1}{4}$** (Jawaban: **D**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Dari deret $1+1/3+1/9+\\cdots$, hapus semua suku dengan indeks yang bersisa 1 jika dibagi 3. Berapa jumlah yang tersisa?",
-    "pilihan": [
-      "$\\frac{4}{13}$",
-      "$\\frac{5}{13}$",
-      "$\\frac{7}{13}$",
-      "$\\frac{8}{13}$",
-      "$\\frac{6}{13}$"
-    ],
+    "pilihan": ["$\\frac{4}{13}$", "$\\frac{5}{13}$", "$\\frac{7}{13}$", "$\\frac{8}{13}$", "$\\frac{6}{13}$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah semula $3/2$. Suku yang dihapus berindeks 1,4,7,... dengan suku awal 1 dan rasio $1/27$. Kurangi jumlah deret yang dihapus.\n\nJadi, hasilnya adalah $\\frac{6}{13}$."
+    "pembahasan": "**Langkah 1: Hitung jumlah deret semula**\n\nDeret geometri dengan $a = 1$, $r = \\frac{1}{3}$:\n\n$$\nS_{\\text{semula}} = \\frac{1}{1 - \\frac{1}{3}} = \\frac{3}{2}\n$$\n\n**Langkah 2: Hitung jumlah suku yang dihapus**\n\nIndeks bersisa 1 jika dibagi 3: $1, 4, 7, \\dots$\n\nSuku-suku: $U_1 = 1$, $U_4 = \\frac{1}{27}$, $U_7 = \\frac{1}{3^6}$, ...\n\nDeret geometri dengan suku awal $1$ dan rasio $\\frac{1}{27}$:\n\n$$\nS_{\\text{dihapus}} = \\frac{1}{1 - \\frac{1}{27}} = \\frac{27}{26}\n$$\n\n**Langkah 3: Kurangi**\n\n$$\n\\begin{aligned}\nS_{\\text{tersisa}} &= \\frac{3}{2} - \\frac{27}{26} \\\\\n&= \\frac{39}{26} - \\frac{27}{26} \\\\\n&= \\frac{12}{26} \\\\\n&= \\frac{6}{13}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah yang tersisa adalah **$\\frac{6}{13}$** (Jawaban: **E**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Nilai $0,2\\overline{45}$ merupakan desimal berulang, yaitu 0,2454545... . Berapa nilainya sebagai pecahan?",
-    "pilihan": [
-      "$\\frac{23}{110}$",
-      "$\\frac{5}{22}$",
-      "$\\frac{29}{110}$",
-      "$\\frac{31}{110}$",
-      "$\\frac{27}{110}$"
-    ],
+    "pilihan": ["$\\frac{23}{110}$", "$\\frac{5}{22}$", "$\\frac{29}{110}$", "$\\frac{31}{110}$", "$\\frac{27}{110}$"],
     "jawaban": "E",
-    "pembahasan": "Pisahkan $0,2$ dan $0,0454545\\ldots$. Bagian berulang adalah $45/1000$ dengan rasio $1/100$, sehingga total $1/5+45/990$.\n\nJadi, hasilnya adalah $\\frac{27}{110}$."
+    "pembahasan": "**Langkah 1: Pisahkan bagian desimal**\n\n$$\n0{,}2\\overline{45} = 0{,}2 + 0{,}0\\overline{45}\n$$\n\n**Langkah 2: Hitung $0{,}0\\overline{45}$**\n\nBagian berulang $45$ mulai dari perseribuan: $\\frac{45}{1000} + \\frac{45}{1000 \\cdot 100} + \\cdots$\n\nDeret geometri dengan $a = \\frac{45}{1000}$ dan $r = \\frac{1}{100}$:\n\n$$\n\\begin{aligned}\n0{,}0\\overline{45} &= \\frac{\\frac{45}{1000}}{1 - \\frac{1}{100}} \\\\\n&= \\frac{45}{990} \\\\\n&= \\frac{1}{22}\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan dengan $0{,}2$**\n\n$$\n\\begin{aligned}\n0{,}2\\overline{45} &= \\frac{1}{5} + \\frac{1}{22} \\\\\n&= \\frac{22 + 5}{110} \\\\\n&= \\frac{27}{110}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, pecahannya adalah **$\\frac{27}{110}$** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri mempunyai $S_\\infty=32$ dan $S_5=31$, dengan rasio positif. Berapa suku pertama yang nilainya kurang dari $1/10$? Jawab nomor indeksnya.",
-    "pilihan": [
-      "$7$",
-      "$8$",
-      "$10$",
-      "$11$",
-      "$9$"
-    ],
+    "pilihan": ["$7$", "$8$", "$10$", "$11$", "$9$"],
     "jawaban": "E",
-    "pembahasan": "Ekor setelah 5 suku adalah 1, jadi $32r^5=1$ atau $r=1/2$. Suku pertama 16. $U_8=16/128=1/8$ masih lebih dari 1/10, sedangkan $U_9=16/256=1/16$ lebih kecil.\n\nJadi, hasilnya adalah $9$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nJumlah ekor setelah 5 suku $= S_\\infty - S_5 = 32 - 31 = 1$.\n\nEkor $= r^5 S_\\infty = 32r^5 = 1$:\n\n$$\n\\begin{aligned}\nr^5 &= \\frac{1}{32} \\\\\nr &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\n\\frac{a}{1 - \\frac{1}{2}} &= 32 \\\\\n2a &= 32 \\\\\na &= 16\n\\end{aligned}\n$$\n\n**Langkah 3: Cari indeks pertama dengan $U_n < \\frac{1}{10}$**\n\nRumus $U_n = 16 \\left(\\frac{1}{2}\\right)^{n-1}$:\n\n- $U_8 = 16 \\left(\\frac{1}{2}\\right)^7 = \\frac{16}{128} = \\frac{1}{8} > \\frac{1}{10}$ (belum)\n- $U_9 = 16 \\left(\\frac{1}{2}\\right)^8 = \\frac{16}{256} = \\frac{1}{16} < \\frac{1}{10}$ (memenuhi)\n\n**Kesimpulan:** Jadi, indeksnya adalah **9** (Jawaban: **E**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Dalam deret geometri konvergen positif, $U_1=20$ dan $r=1/5$. Berapa jumlah dari $U_1+2U_2+3U_3+\\cdots$?",
-    "pilihan": [
-      "$\\frac{103}{4}$",
-      "$\\frac{125}{4}$",
-      "$\\frac{57}{2}$",
-      "$34$",
-      "$\\frac{147}{4}$"
-    ],
+    "pilihan": ["$\\frac{103}{4}$", "$\\frac{125}{4}$", "$\\frac{57}{2}$", "$34$", "$\\frac{147}{4}$"],
     "jawaban": "B",
-    "pembahasan": "Misalkan $T=U_1+2U_2+\\cdots$. Kurangi $rT$ sehingga $(1-r)T=U_1+U_2+\\cdots=20/(1-r)$. Jadi $T=20/(1-r)^2$.\n\nJadi, hasilnya adalah $\\frac{125}{4}$."
+    "pembahasan": "**Langkah 1: Gunakan rumus jumlah berbobot**\n\nMisalkan $T = U_1 + 2U_2 + 3U_3 + \\cdots = \\sum nU_n$.\n\nUntuk deret geometri, berlaku:\n\n$$\nT = \\frac{a}{(1-r)^2}\n$$\n\n**Langkah 2: Substitusikan nilai**\n\n$$\n\\begin{aligned}\nT &= \\frac{20}{\\left(1 - \\frac{1}{5}\\right)^2} \\\\\n&= \\frac{20}{\\left(\\frac{4}{5}\\right)^2} \\\\\n&= \\frac{20}{\\frac{16}{25}} \\\\\n&= 20 \\times \\frac{25}{16} \\\\\n&= \\frac{125}{4}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$\\frac{125}{4}$** (Jawaban: **B**)."
   }
 ]
