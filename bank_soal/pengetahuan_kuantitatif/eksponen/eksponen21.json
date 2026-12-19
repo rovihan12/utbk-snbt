@@ -3,169 +3,97 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Ukuran file awal 7 KB dan bertambah dua kali setiap tahap. Berapa rasio ukuran setelah tahap ke-5 terhadap tahap ke-3?",
-    "pilihan": [
-      "$2$",
-      "$5$",
-      "$4$",
-      "$6$",
-      "$3$"
-    ],
+    "pilihan": ["$2$", "$5$", "$4$", "$6$", "$3$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nPerubahan mengikuti model $Q(n)=7\\cdot 2^{n}$.\n\nLangkah 2\nSatu periode memakai faktor 2. Tentukan masing-masing nilai pada indeks yang relevan.\n\nLangkah 3\nRasio adalah faktor pertumbuhan untuk dua tahap. Hasil $4$.\n\nJawaban: C — $4$."
+    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nQ(n) = 7 \\cdot 2^n\n$$\n\n**Langkah 2: Hitung $Q(5)$ dan $Q(3)$**\n\n$$\nQ(5) = 7 \\cdot 2^5 = 7 \\cdot 32 = 224\n$$\n\n$$\nQ(3) = 7 \\cdot 2^3 = 7 \\cdot 8 = 56\n$$\n\n**Langkah 3: Hitung rasio**\n\n$$\n\\frac{Q(5)}{Q(3)} = \\frac{224}{56} = 4\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Bahan uji 3125 satuan menyusut menjadi seperlima setiap 2 hari. Berapa hari terakhir (kelipatan 2) saat jumlah masih lebih besar daripada 25?",
-    "pilihan": [
-      "$6$",
-      "$2$",
-      "$5$",
-      "$4$",
-      "$3$"
-    ],
+    "pilihan": ["$6$", "$2$", "$5$", "$4$", "$3$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nModel $M(t)=3125(\\frac1{5})^{t/2}$.\n\nLangkah 2\nPada tahap 3, nilai sama dengan $25$. Model menurun terhadap waktu.\n\nLangkah 3\nTahap 2 terakhir di atas batas, waktu 4 hari.\n\nJawaban: D — $4$."
+    "pembahasan": "**Langkah 1: Model peluruhan**\n\n$$\nM(t) = 3125 \\cdot \\left(\\frac{1}{5}\\right)^{t/2}\n$$\n\n**Langkah 2: Cari saat $M(t) = 25$**\n\n$$\n\\begin{aligned}\n3125 \\cdot \\left(\\frac{1}{5}\\right)^{t/2} &= 25 \\\\\n\\left(\\frac{1}{5}\\right)^{t/2} &= \\frac{25}{3125} = \\frac{1}{125} = \\left(\\frac{1}{5}\\right)^3 \\\\\n\\frac{t}{2} &= 3 \\\\\nt &= 6\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan waktu terakhir saat masih $> 25$**\n\nPada $t = 6$: $M = 25$ (tidak lebih dari 25).\n\nPada $t = 4$: $M = 3125 \\cdot (1/5)^2 = 125 > 25$ ✓\n\n**Kesimpulan:** Jadi, waktu terakhir adalah **$4$ hari** (Jawaban: **D**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Jika $2\\,{}^{5}\\log x+{}^{5}\\log y=5$ dan ${}^{5}\\log x-2\\,{}^{5}\\log y=-5$, hitung $x^2-y^2$.",
-    "pilihan": [
-      "$-19500$",
-      "$-11700$",
-      "$-15600$",
-      "$-17550$",
-      "$-13650$"
-    ],
+    "pilihan": ["$-19500$", "$-11700$", "$-15600$", "$-17550$", "$-13650$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nTetapkan $u={}^{5}\\log x,\\ v={}^{5}\\log y$. Sistem linear $2u+v=5$ dan $u-2v=-5$.\n\nLangkah 2\nEliminasi memberi $5u=5$ sehingga $u=1,\\ v=3$. Maka $x=5,\\ y=125$.\n\nLangkah 3\nSubstitusi ke target: $-15600$.\n\nJawaban: C — $-15600$."
+    "pembahasan": "**Langkah 1: Misalkan $u = {}^{5}\\log x$ dan $v = {}^{5}\\log y$**\n\n$$\n\\begin{cases}\n2u + v = 5 \\\\\nu - 2v = -5\n\\end{cases}\n$$\n\n**Langkah 2: Eliminasi**\n\nKalikan persamaan kedua dengan 2: $2u - 4v = -10$.\n\nKurangkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n(2u + v) - (2u - 4v) &= 5 - (-10) \\\\\n5v &= 15 \\\\\nv &= 3\n\\end{aligned}\n$$\n\nSubstitusi ke $2u + v = 5$: $2u = 2 \\Rightarrow u = 1$.\n\n**Langkah 3: Kembalikan ke $x$ dan $y$**\n\n$$\nx = 5^1 = 5, \\quad y = 5^3 = 125\n$$\n\n**Langkah 4: Hitung $x^2 - y^2$**\n\n$$\nx^2 - y^2 = 25 - 15625 = -15600\n$$\n\n**Kesimpulan:** Jadi, $x^2 - y^2 = \\mathbf{-15600}$ (Jawaban: **C**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{5}\\log ({}^{5}\\log x)=1$, hitung ${}^{5}\\log (x^2)$.",
-    "pilihan": [
-      "$11$",
-      "$10$",
-      "$8$",
-      "$9$",
-      "$12$"
-    ],
+    "pilihan": ["$11$", "$10$", "$8$", "$9$", "$12$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nLogaritma luar memerlukan ${}^{5}\\log x>0$. Ubah ke bentuk eksponen: ${}^{5}\\log x=5$.\n\nLangkah 2\nPangkat dua pada numerus menjadi pengali 2 pada nilai log.\n\nLangkah 3\nNilai akhirnya $10$.\n\nJawaban: B — $10$."
+    "pembahasan": "**Langkah 1: Selesaikan logaritma bersarang**\n\n$$\n{}^{5}\\log({}^{5}\\log x) = 1 \\Rightarrow {}^{5}\\log x = 5^1 = 5\n$$\n\n**Langkah 2: Gunakan sifat logaritma pangkat**\n\n$$\n{}^{5}\\log(x^2) = 2 \\cdot {}^{5}\\log x = 2 \\cdot 5 = 10\n$$\n\n**Kesimpulan:** Jadi, ${}^{5}\\log(x^2) = \\mathbf{10}$ (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan bulat $-3\\le x\\le6$ memenuhi $5^{x}\\ge5^{0}$ dan $(\\frac1{5})^{x}>(\\frac1{5})^{2}$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$1$",
-      "$-1$",
-      "$2$",
-      "$3$",
-      "$0$"
-    ],
+    "pilihan": ["$1$", "$-1$", "$2$", "$3$", "$0$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nBasis pertama meningkat, sehingga $x\\ge0$.\n\nLangkah 2\nBasis kedua menurun, sehingga $x<2$. Irisannya memberi Bilangan bulat yang memenuhi: 0, 1.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $1$.\n\nJawaban: A — $1$."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nBasis $5 > 1$: $x \\ge 0$.\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\nBasis $1/5 < 1$, tanda berbalik: $x < 2$.\n\n**Langkah 3: Iriskan**\n\n$$\n0 \\le x < 2\n$$\n\nBilangan bulat yang memenuhi: $x = 0, 1$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $1$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$1$** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan bulat $-2\\le x\\le11$ memenuhi ${}^{5}\\log \\sqrt{x-1}<1$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$13$",
-      "$12$",
-      "$9$",
-      "$10$",
-      "$11$"
-    ],
+    "pilihan": ["$13$", "$12$", "$9$", "$10$", "$11$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nNumerus akar harus positif, jadi $x>1$.\n\nLangkah 2\nDengan basis meningkat, akar kurang dari $5$. Kuadratkan kedua ruas positif: $x-1<25$. Bilangan bulat yang memenuhi: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $11$.\n\nJawaban: E — $11$."
+    "pembahasan": "**Langkah 1: Syarat numerus**\n\n$$\nx - 1 > 0 \\Rightarrow x > 1\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $5 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n{}^{5}\\log\\sqrt{x - 1} &< 1 \\\\\n\\sqrt{x - 1} &< 5^1 = 5 \\\\\nx - 1 &< 25 \\\\\nx &< 26\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan rentang $-2 \\le x \\le 11$**\n\n$$\n1 < x \\le 11\n$$\n\nBilangan bulat yang memenuhi: $x = 2, 3, \\dots, 11$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $11$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$11$** (Jawaban: **E**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan bulat $x$ memenuhi $-2\\le{}^{\\frac{1}{5}}\\log (x+2)<-1$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$27$",
-      "$23$",
-      "$19$",
-      "$21$",
-      "$25$"
-    ],
+    "pilihan": ["$27$", "$23$", "$19$", "$21$", "$25$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nBasis berada di antara 0 dan 1. Saat diubah ke eksponen, arah tanda berbalik.\n\nLangkah 2\nDiperoleh $5<x+2\\le25$. Bilangan bulat yang memenuhi: 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $23$.\n\nJawaban: B — $23$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\nBasis $\\frac{1}{5} < 1$, tanda pertidaksamaan **berbalik**:\n\n$$\n\\left(\\frac{1}{5}\\right)^{-2} \\ge x + 2 > \\left(\\frac{1}{5}\\right)^{-1}\n$$\n\n$$\n25 \\ge x + 2 > 5\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\n5 < x + 2 \\le 25 \\Rightarrow 3 < x \\le 23\n$$\n\n**Langkah 3: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = 4, 5, \\dots, 23$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $23$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$23$** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui ${}^{x}\\log 5=\\frac{1}{2}$. Tentukan $x^2$.",
-    "pilihan": [
-      "$547$",
-      "$625$",
-      "$469$",
-      "$703$",
-      "$781$"
-    ],
+    "pilihan": ["$547$", "$625$", "$469$", "$703$", "$781$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nBasis $x$ harus positif dan bukan 1. Definisi log memberikan $x^{\\frac{1}{2}}=5$.\n\nLangkah 2\nPangkatkan kedua ruas dengan $2$ sehingga $x=25$. Nilai ini memenuhi syarat basis.\n\nLangkah 3\nSubstitusi menghasilkan $625$.\n\nJawaban: B — $625$."
+    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx > 0, \\quad x \\ne 1\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x}\\log 5 = \\frac{1}{2} \\Rightarrow x^{1/2} = 5\n$$\n\n**Langkah 3: Selesaikan**\n\nPangkatkan kedua ruas dengan 2:\n\n$$\nx = 5^2 = 25\n$$\n\n**Langkah 4: Hitung $x^2$**\n\n$$\nx^2 = 25^2 = 625\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{625}$ (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $-3\\le x\\le8$ bulat, berlaku ${}^{5}\\log (\\left(x - 2\\right)^{2})>1$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$7$",
-      "$10$",
-      "$6$"
-    ],
+    "pilihan": ["$8$", "$9$", "$7$", "$10$", "$6$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nBasis meningkat; syarat numerus positif juga tercakup oleh $\\left(x - 2\\right)^{2}>5$.\n\nLangkah 2\nMaka $|x-2|>\\sqrt{5}$. Enumerasi bilangan bulat sesuai rentang: Bilangan bulat yang memenuhi: -3, -2, -1, 5, 6, 7, 8.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $8$.\n\nJawaban: A — $8$."
+    "pembahasan": "**Langkah 1: Syarat numerus**\n\n$(x - 2)^2 > 0 \\Rightarrow x \\ne 2$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $5 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n(x - 2)^2 &> 5^1 = 5 \\\\\n|x - 2| &> \\sqrt{5} \\approx 2{,}24\n\\end{aligned}\n$$\n\n$$\nx - 2 < -2{,}24 \\quad \\text{atau} \\quad x - 2 > 2{,}24\n$$\n\n$$\nx < -0{,}24 \\quad \\text{atau} \\quad x > 4{,}24\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-3 \\le x \\le 8$**\n\n$x < -0{,}24$: $x = -3, -2, -1$.\n\n$x > 4{,}24$: $x = 5, 6, 7, 8$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $8$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$8$** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan bulat $x$ memenuhi $1\\le{}^{5}\\log (x+1)<2$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$23$",
-      "$21$",
-      "$25$",
-      "$27$",
-      "$19$"
-    ],
+    "pilihan": ["$23$", "$21$", "$25$", "$27$", "$19$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nBasis lebih dari 1, sehingga pertidaksamaan tetap searah.\n\nLangkah 2\nUbah batas: $5\\le x+1<25$; domain otomatis positif. Bilangan bulat yang memenuhi: 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $23$.\n\nJawaban: A — $23$."
+    "pembahasan": "**Langkah 1: Ubah batas logaritma**\n\nBasis $5 > 1$, tanda tetap:\n\n$$\n5^1 \\le x + 1 < 5^2\n$$\n\n$$\n5 \\le x + 1 < 25\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\n4 \\le x < 24\n$$\n\n**Langkah 3: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = 4, 5, \\dots, 23$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $23$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$23$** (Jawaban: **A**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan positif $x,y$ memenuhi ${}^{5}\\log (xy)=3$ dan ${}^{5}\\log (x/y)=-1$. Tentukan $x+y$.",
-    "pilihan": [
-      "$27$",
-      "$33$",
-      "$24$",
-      "$36$",
-      "$30$"
-    ],
+    "pilihan": ["$27$", "$33$", "$24$", "$36$", "$30$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nUbah ke eksponen: $xy=125$, $x/y=\\frac{1}{5}$.\n\nLangkah 2\nKalikan kedua persamaan: $x^2=25$. Karena positif, $x=5,\\ y=25$.\n\nLangkah 3\nBesaran yang dicari $30$.\n\nJawaban: E — $30$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n{}^{5}\\log(xy) = 3 \\Rightarrow xy = 5^3 = 125\n$$\n\n$$\n{}^{5}\\log\\left(\\frac{x}{y}\\right) = -1 \\Rightarrow \\frac{x}{y} = 5^{-1} = \\frac{1}{5}\n$$\n\n**Langkah 2: Tentukan $x$ dan $y$**\n\nKalikan kedua persamaan:\n\n$$\nxy \\cdot \\frac{x}{y} = 125 \\cdot \\frac{1}{5} \\Rightarrow x^2 = 25 \\Rightarrow x = 5\n$$\n\nMaka $y = 125/5 = 25$.\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 5 + 25 = 30\n$$\n\n**Kesimpulan:** Jadi, $x + y = \\mathbf{30}$ (Jawaban: **E**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan positif $a,b$ memenuhi $ab=3125$ serta $a/b=\\frac{1}{5}$. Tentukan $1/(ab)$.",
-    "pilihan": [
-      "$\\frac{3}{3125}$",
-      "$\\frac{1}{3125}$",
-      "$- \\frac{1}{3125}$",
-      "$\\frac{2}{3125}$",
-      "$0$"
-    ],
+    "pilihan": ["$\\frac{3}{3125}$", "$\\frac{1}{3125}$", "$- \\frac{1}{3125}$", "$\\frac{2}{3125}$", "$0$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nKalikan kedua data untuk mendapatkan $a^2=625$. Karena positif, $a=25$.\n\nLangkah 2\nGunakan hasil kali untuk memperoleh $b=125$.\n\nLangkah 3\nSubstitusikan nilai tersebut pada target. Hasil $\\frac{1}{3125}$.\n\nJawaban: B — $\\frac{1}{3125}$."
+    "pembahasan": "**Langkah 1: Tentukan $a$ dan $b$**\n\nKalikan kedua persamaan:\n\n$$\n(ab)\\left(\\frac{a}{b}\\right) = 3125 \\cdot \\frac{1}{5}\n$$\n\n$$\na^2 = 625 \\Rightarrow a = 25\n$$\n\nMaka $b = 3125/25 = 125$.\n\n**Langkah 2: Hitung $1/(ab)$**\n\n$$\n\\frac{1}{ab} = \\frac{1}{3125}\n$$\n\n**Kesimpulan:** Jadi, $\\frac{1}{ab} = \\mathbf{\\frac{1}{3125}}$ (Jawaban: **B**)."
   },
   {
     "id": 13,
@@ -179,49 +107,31 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nDari (1), $9A=45$, sehingga $A=5$.\n\nLangkah 2\nDari (2), $3A+A=20$, sehingga $A=5$.\n\nLangkah 3\nMasing-masing cukup.\n\nKesimpulan: pilihan D."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$f(2) = A \\cdot 3^2 = 9A = 45 \\Rightarrow A = 5$.\n\n**CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$f(1) + f(0) = 3A + A = 4A = 20 \\Rightarrow A = 5$.\n\n**CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan masing-masing cukup (Jawaban: **D**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Dua mesin berkapasitas awal 112 dan 7. Kapasitas masing-masing dikalikan 2 dan 4 per tahap. Berapa rasio kapasitas pertama terhadap kedua pada satu tahap sebelum keduanya sama?",
-    "pilihan": [
-      "$4$",
-      "$1$",
-      "$2$",
-      "$3$",
-      "$0$"
-    ],
+    "pilihan": ["$4$", "$1$", "$2$", "$3$", "$0$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nRasio pertama terhadap kedua setelah $n$ periode = $16(\\frac{1}{2})^n$.\n\nLangkah 2\nRasio awal $16$ sama dengan $(2)^{4}$, jadi kedua nilai sama pada tahap 4.\n\nLangkah 3\nSatu tahap sebelum sama, rasio pertama terhadap kedua adalah 2.\n\nJawaban: C — $2$."
+    "pembahasan": "**Langkah 1: Model kedua kapasitas**\n\n$$\nK_1(n) = 112 \\cdot 2^n\n$$\n\n$$\nK_2(n) = 7 \\cdot 4^n = 7 \\cdot 2^{2n}\n$$\n\n**Langkah 2: Cari saat keduanya sama**\n\n$$\n\\begin{aligned}\n112 \\cdot 2^n &= 7 \\cdot 2^{2n} \\\\\n16 &= 2^n \\\\\nn &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Rasio pada satu tahap sebelum sama ($n = 3$)**\n\n$$\n\\frac{K_1(3)}{K_2(3)} = \\frac{112 \\cdot 2^3}{7 \\cdot 4^3} = \\frac{112 \\cdot 8}{7 \\cdot 64} = \\frac{896}{448} = 2\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$2$** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat tidak nol $-6\\le x\\le4$, diketahui $2^{x \\left(x + 4\\right)}\\le2^{x}$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$1$",
-      "$-2$",
-      "$-3$",
-      "$-1$",
-      "$0$"
-    ],
+    "pilihan": ["$1$", "$-2$", "$-3$", "$-1$", "$0$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nBasis sama dan meningkat, jadi $x \\left(x + 4\\right)\\le x$.\n\nLangkah 2\nKurangi dengan $x$: $x \\left(x + 3\\right)\\le0$. Solusi di antara akar; nol dikeluarkan. Bilangan bulat yang memenuhi: -3, -2, -1.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $-1$.\n\nJawaban: D — $-1$."
+    "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $2 > 1$:\n\n$$\nx(x + 4) \\le x\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\nx^2 + 4x &\\le x \\\\\nx^2 + 3x &\\le 0 \\\\\nx(x + 3) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $-3 \\le x \\le 0$.\n\n**Langkah 3: Daftarkan bilangan bulat tidak nol dalam rentang $-6 \\le x \\le 4$**\n\nBilangan bulat tidak nol yang memenuhi: $x = -3, -2, -1$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $-1$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$-1$** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Selesaikan $5^{|x-1|}=5^{3}$. Berapa selisih nilai terbesar dan terkecil $x$?",
-    "pilihan": [
-      "$5$",
-      "$4$",
-      "$6$",
-      "$8$",
-      "$7$"
-    ],
+    "pilihan": ["$5$", "$4$", "$6$", "$8$", "$7$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nBasis positif lebih dari 1, sehingga eksponen sama: $|x-1|=3$.\n\nLangkah 2\nPisahkan nilai mutlak menjadi dua cabang. Akar $-2$, $4$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $6$.\n\nJawaban: C — $6$."
+    "pembahasan": "**Langkah 1: Samakan eksponen**\n\nBasis $5 > 1$:\n\n$$\n|x - 1| = 3\n$$\n\n**Langkah 2: Pisahkan nilai mutlak**\n\n$$\nx - 1 = 3 \\quad \\text{atau} \\quad x - 1 = -3\n$$\n\n$$\nx = 4 \\quad \\text{atau} \\quad x = -2\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\n4 - (-2) = 6\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$6$** (Jawaban: **C**)."
   },
   {
     "id": 17,
@@ -235,48 +145,30 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nPernyataan (1) mengizinkan $x=2$ dan ${}^{2}\\log 3$ yang bukan bulat.\n\nLangkah 2\nPernyataan (2) mengizinkan bilangan bulat dan bukan bulat.\n\nLangkah 3\nKedua contoh tadi memenuhi kedua pernyataan, sehingga tidak cukup.\n\nKesimpulan: pilihan E."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$2^x$ bilangan bulat positif: bisa $x = 2$ (bulat) atau $x = {}^{2}\\log 3 \\approx 1{,}58$ (tidak bulat). **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$1 < x < 4$: banyak nilai, bulat dan tidak bulat. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\n$x = 2$ memenuhi kedua pernyataan (bulat), dan $x = {}^{2}\\log 3 \\approx 1{,}58$ juga memenuhi kedua pernyataan (tidak bulat). Jadi tetap tidak dapat dipastikan.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama tidak cukup (Jawaban: **E**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $f(x)=5^{x}+7$ dan $g(x)=f(x+1)-7$. Hitung $f(2)+g(1)$.",
-    "pilihan": [
-      "$64$",
-      "$50$",
-      "$43$",
-      "$57$",
-      "$71$"
-    ],
+    "pilihan": ["$64$", "$50$", "$43$", "$57$", "$71$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nSubstitusi pada fungsi kedua: $g(x)=5^{x+1}$.\n\nLangkah 2\nGunakan aturan pangkat dan masukan yang diberikan: $f(x)=5^{x}+7$, $g(x)=5^{x+1}$.\n\nLangkah 3\nSetelah substitusi ke ekspresi, hasilnya $57$.\n\nJawaban: D — $57$."
+    "pembahasan": "**Langkah 1: Sederhanakan $g(x)$**\n\n$$\ng(x) = f(x + 1) - 7 = (5^{x+1} + 7) - 7 = 5^{x+1}\n$$\n\n**Langkah 2: Hitung $f(2)$ dan $g(1)$**\n\n$$\nf(2) = 5^2 + 7 = 25 + 7 = 32\n$$\n\n$$\ng(1) = 5^{1+1} = 5^2 = 25\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\nf(2) + g(1) = 32 + 25 = 57\n$$\n\n**Kesimpulan:** Jadi, $f(2) + g(1) = \\mathbf{57}$ (Jawaban: **D**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\frac{5^{x}-1}{5^{x}+3}=\\frac{1}{2}$, tentukan nilai $x^2$.",
-    "pilihan": [
-      "$-1$",
-      "$3$",
-      "$0$",
-      "$2$",
-      "$1$"
-    ],
+    "pilihan": ["$-1$", "$3$", "$0$", "$2$", "$1$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nPenyebut selalu positif. Ambil $t=5^{x}$, lalu kalikan silang.\n\nLangkah 2\nPersamaan linear pada $t$ menghasilkan $t=5$, maka $x=1$.\n\nLangkah 3\nBesaran yang ditanyakan bernilai $1$.\n\nJawaban: E — $1$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 5^x$**\n\n$$\n\\frac{t - 1}{t + 3} = \\frac{1}{2}\n$$\n\n**Langkah 2: Kalikan silang**\n\n$$\n\\begin{aligned}\n2(t - 1) &= t + 3 \\\\\n2t - 2 &= t + 3 \\\\\nt &= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n5^x = 5 = 5^1 \\Rightarrow x = 1\n$$\n\n**Langkah 4: Hitung $x^2$**\n\n$$\nx^2 = 1^2 = 1\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{1}$ (Jawaban: **E**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $-7\\le x\\le8$, $f(x)=\\frac{1}{{}^{5}\\log (x+2)}$ terdefinisi. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$7$",
-      "$6$",
-      "$10$"
-    ],
+    "pilihan": ["$8$", "$9$", "$7$", "$6$", "$10$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nLog harus terdefinisi: $x>-2$. Penyebut juga tidak boleh nol.\n\nLangkah 2\nLog nol saat numerus 1, yaitu $x=-1$, sehingga nilai itu dikeluarkan. Bilangan bulat yang memenuhi: 0, 1, 2, 3, 4, 5, 6, 7, 8.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $8$.\n\nJawaban: A — $8$."
+    "pembahasan": "**Langkah 1: Syarat numerus logaritma**\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\n**Langkah 2: Syarat penyebut tidak nol**\n\n$$\n{}^{5}\\log(x + 2) \\ne 0 \\Rightarrow x + 2 \\ne 1 \\Rightarrow x \\ne -1\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-7 \\le x \\le 8$**\n\nDengan $x > -2$ dan $x \\ne -1$: $x = 0, 1, 2, 3, 4, 5, 6, 7, 8$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $8$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$8$** (Jawaban: **A**)."
   }
 ]
