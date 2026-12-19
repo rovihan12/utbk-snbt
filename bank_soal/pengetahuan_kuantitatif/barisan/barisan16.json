@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Jika $T_m=\\sum_{n=1}^{m}1/[n(n+1)]$, berapa nilai $m$ bulat positif yang memenuhi $T_{2m}-T_m=3/28$?",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$4$",
-      "$3$",
-      "$6$"
-    ],
+    "pilihan": ["$1$", "$2$", "$4$", "$3$", "$6$"],
     "jawaban": "D",
-    "pembahasan": "Dengan teleskopik $T_m=1-1/(m+1)$. Selisihnya $m/[(m+1)(2m+1)]=3/28$. Kalikan silang: $6m^2-19m+3=0=(m-3)(6m-1)$. Akar bulat positif adalah 3.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Sederhanakan $T_m$ secara teleskopik**\n\n$$\n\\frac{1}{n(n+1)} = \\frac{1}{n} - \\frac{1}{n+1}\n$$\n\nMaka:\n\n$$\n\\begin{aligned}\nT_m &= \\sum_{n=1}^{m} \\left(\\frac{1}{n} - \\frac{1}{n+1}\\right) \\\\\n&= 1 - \\frac{1}{m+1} \\\\\n&= \\frac{m}{m+1}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $T_{2m} - T_m$**\n\n$$\n\\begin{aligned}\nT_{2m} - T_m &= \\frac{2m}{2m+1} - \\frac{m}{m+1} \\\\\n&= \\frac{2m(m+1) - m(2m+1)}{(2m+1)(m+1)} \\\\\n&= \\frac{2m^2 + 2m - 2m^2 - m}{(2m+1)(m+1)} \\\\\n&= \\frac{m}{(2m+1)(m+1)}\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n\\frac{m}{(2m+1)(m+1)} &= \\frac{3}{28} \\\\\n28m &= 3(2m+1)(m+1) \\\\\n28m &= 3(2m^2 + 3m + 1) \\\\\n28m &= 6m^2 + 9m + 3 \\\\\n6m^2 - 19m + 3 &= 0 \\\\\n(m - 3)(6m - 1) &= 0\n\\end{aligned}\n$$\n\nAkar bulat positif: $m = 3$.\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **3** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Hitung $\\sum_{n=1}^{20}2/[n(n+2)]$.",
-    "pilihan": [
-      "$\\frac{89}{77}$",
-      "$\\frac{296}{231}$",
-      "$\\frac{118}{77}$",
-      "$\\frac{383}{231}$",
-      "$\\frac{325}{231}$"
-    ],
+    "pilihan": ["$\\frac{89}{77}$", "$\\frac{296}{231}$", "$\\frac{118}{77}$", "$\\frac{383}{231}$", "$\\frac{325}{231}$"],
     "jawaban": "E",
-    "pembahasan": "Uraikan menjadi $1/n-1/(n+2)$. Semua suku interior hilang; tersisa $1+1/2-1/21-1/22$.\n\nJadi, hasilnya adalah $\\frac{325}{231}$."
+    "pembahasan": "**Langkah 1: Uraikan pecahan menjadi pecahan parsial**\n\n$$\n\\frac{2}{n(n+2)} = \\frac{1}{n} - \\frac{1}{n+2}\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{20} \\left(\\frac{1}{n} - \\frac{1}{n+2}\\right) &= \\left(1 + \\frac{1}{2} + \\frac{1}{3} + \\cdots + \\frac{1}{20}\\right) - \\left(\\frac{1}{3} + \\frac{1}{4} + \\cdots + \\frac{1}{22}\\right) \\\\\n&= 1 + \\frac{1}{2} - \\frac{1}{21} - \\frac{1}{22}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\n&= \\frac{3}{2} - \\frac{1}{21} - \\frac{1}{22} \\\\\n&= \\frac{3 \\cdot 231 - 22 - 21}{462} \\\\\n&= \\frac{693 - 43}{462} \\\\\n&= \\frac{650}{462} \\\\\n&= \\frac{325}{231}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{325}{231}$** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Jika $T_m=\\sum_{n=1}^{m}1/[(2n-1)(2n+1)]$, tentukan nilai $1/(1-2T_{10})+1/(1-2T_{15})$.",
-    "pilihan": [
-      "$46$",
-      "$52$",
-      "$49$",
-      "$55$",
-      "$58$"
-    ],
+    "pilihan": ["$46$", "$52$", "$49$", "$55$", "$58$"],
     "jawaban": "B",
-    "pembahasan": "Uraikan pecahan menjadi $\\frac12(1/(2n-1)-1/(2n+1))$. Maka $T_m=(1-1/(2m+1))/2$ dan $1/(1-2T_m)=2m+1$. Jumlah untuk 10 dan 15 adalah 21+31.\n\nJadi, hasilnya adalah $52$."
+    "pembahasan": "**Langkah 1: Uraikan pecahan**\n\n$$\n\\frac{1}{(2n-1)(2n+1)} = \\frac{1}{2}\\left(\\frac{1}{2n-1} - \\frac{1}{2n+1}\\right)\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\nT_m &= \\frac{1}{2}\\left(1 - \\frac{1}{2m+1}\\right) \\\\\n&= \\frac{m}{2m+1}\n\\end{aligned}\n$$\n\n**Langkah 3: Sederhanakan $1 - 2T_m$**\n\n$$\n\\begin{aligned}\n1 - 2T_m &= 1 - \\frac{2m}{2m+1} \\\\\n&= \\frac{2m+1 - 2m}{2m+1} \\\\\n&= \\frac{1}{2m+1}\n\\end{aligned}\n$$\n\nMaka $\\frac{1}{1-2T_m} = 2m + 1$.\n\n**Langkah 4: Hitung untuk $m = 10$ dan $m = 15$**\n\n$$\n\\begin{aligned}\n\\frac{1}{1-2T_{10}} &= 2(10) + 1 = 21 \\\\\n\\frac{1}{1-2T_{15}} &= 2(15) + 1 = 31\n\\end{aligned}\n$$\n\nJumlah: $21 + 31 = 52$.\n\n**Kesimpulan:** Jadi, hasilnya adalah **52** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $\\sum_{n=4}^{15}(\\sqrt{n+1}-\\sqrt n)$ dibagi $\\sum_{n=1}^{3}(\\sqrt{n+1}-\\sqrt n)$.",
-    "pilihan": [
-      "$2$",
-      "$0$",
-      "$1$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$2$", "$0$", "$1$", "$3$", "$4$"],
     "jawaban": "A",
-    "pembahasan": "Kedua jumlah berteleskop. Pembilang $\\sqrt{16}-\\sqrt4=2$; penyebut $\\sqrt4-\\sqrt1=1$.\n\nJadi, hasilnya adalah $2$."
+    "pembahasan": "**Langkah 1: Hitung pembilang secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=4}^{15}(\\sqrt{n+1}-\\sqrt{n}) &= \\sqrt{16} - \\sqrt{4} \\\\\n&= 4 - 2 \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung penyebut secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{3}(\\sqrt{n+1}-\\sqrt{n}) &= \\sqrt{4} - \\sqrt{1} \\\\\n&= 2 - 1 \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung hasil bagi**\n\n$$\n\\frac{2}{1} = 2\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **2** (Jawaban: **A**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan hasil kali $\\prod_{n=2}^{12}(1-1/n^2)$.",
-    "pilihan": [
-      "$\\frac{1}{12}$",
-      "$\\frac{11}{24}$",
-      "$\\frac{13}{24}$",
-      "$\\frac{12}{13}$",
-      "$\\frac{13}{12}$"
-    ],
+    "pilihan": ["$\\frac{1}{12}$", "$\\frac{11}{24}$", "$\\frac{13}{24}$", "$\\frac{12}{13}$", "$\\frac{13}{12}$"],
     "jawaban": "C",
-    "pembahasan": "Faktorkan menjadi $(n-1)/n$ kali $(n+1)/n$. Hasil kali pertama $1/12$, kedua $13/2$.\n\nJadi, hasilnya adalah $\\frac{13}{24}$."
+    "pembahasan": "**Langkah 1: Faktorkan setiap suku**\n\n$$\n1 - \\frac{1}{n^2} = \\frac{n^2 - 1}{n^2} = \\frac{(n-1)(n+1)}{n \\cdot n}\n$$\n\n**Langkah 2: Tulis hasil kali dan hitung secara teleskopik**\n\n$$\n\\begin{aligned}\n\\prod_{n=2}^{12} \\frac{(n-1)(n+1)}{n \\cdot n} &= \\left(\\prod_{n=2}^{12} \\frac{n-1}{n}\\right) \\left(\\prod_{n=2}^{12} \\frac{n+1}{n}\\right) \\\\\n&= \\left(\\frac{1}{12}\\right) \\left(\\frac{13}{2}\\right) \\\\\n&= \\frac{13}{24}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{13}{24}$** (Jawaban: **C**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Hitung $\\sum_{n=1}^{9}\\log_2((n+1)/n)$. Jika hasilnya $\\log_2 k$, tentukan $k$.",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$11$",
-      "$12$",
-      "$10$"
-    ],
+    "pilihan": ["$8$", "$9$", "$11$", "$12$", "$10$"],
     "jawaban": "E",
-    "pembahasan": "Sifat logaritma mengubah jumlah menjadi logaritma hasil kali $(2/1)(3/2)\\cdots(10/9)=10$.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n\\sum_{n=1}^{9} \\log_2 \\frac{n+1}{n} = \\log_2 \\prod_{n=1}^{9} \\frac{n+1}{n}\n$$\n\n**Langkah 2: Hitung hasil kali secara teleskopik**\n\n$$\n\\begin{aligned}\n\\prod_{n=1}^{9} \\frac{n+1}{n} &= \\frac{2}{1} \\cdot \\frac{3}{2} \\cdot \\frac{4}{3} \\cdots \\frac{10}{9} \\\\\n&= 10\n\\end{aligned}\n$$\n\nMaka hasilnya $\\log_2 10$, sehingga $k = 10$.\n\n**Kesimpulan:** Jadi, $k$ adalah **10** (Jawaban: **E**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Jika $T_n=\\sum_{k=1}^{n}1/[k(k+1)]$, berapakah indeks minimum dengan $T_n>0,98$?",
-    "pilihan": [
-      "$48$",
-      "$50$",
-      "$49$",
-      "$51$",
-      "$52$"
-    ],
+    "pilihan": ["$48$", "$50$", "$49$", "$51$", "$52$"],
     "jawaban": "B",
-    "pembahasan": "Jumlah berteleskop $T_n=1-1/(n+1)$. Ketaksamaan memberi $n+1>50$, sehingga $n\\ge50$.\n\nJadi, hasilnya adalah $50$."
+    "pembahasan": "**Langkah 1: Sederhanakan $T_n$ secara teleskopik**\n\n$$\n\\begin{aligned}\nT_n &= \\sum_{k=1}^{n} \\left(\\frac{1}{k} - \\frac{1}{k+1}\\right) \\\\\n&= 1 - \\frac{1}{n+1}\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan ketidaksamaan**\n\n$$\n\\begin{aligned}\n1 - \\frac{1}{n+1} &> 0{,}98 \\\\\n\\frac{1}{n+1} &< 0{,}02 \\\\\nn + 1 &> \\frac{1}{0{,}02} = 50 \\\\\nn &> 49\n\\end{aligned}\n$$\n\nIndeks minimum: $n = 50$.\n\n**Kesimpulan:** Jadi, indeks minimumnya adalah **50** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Hitung $\\sum_{k=1}^{20}k(k+1)-\\sum_{k=1}^{17}(k+2)(k+3)$.",
-    "pilihan": [
-      "$376$",
-      "$428$",
-      "$402$",
-      "$454$",
-      "$480$"
-    ],
+    "pilihan": ["$376$", "$428$", "$402$", "$454$", "$480$"],
     "jawaban": "B",
-    "pembahasan": "Jumlah pertama memuat indeks 1 sampai 20, sedangkan jumlah kedua memuat indeks 3 sampai 19. Setelah dikurangi, tersisa suku indeks 1, 2, dan 20.\n\nJadi, hasilnya adalah $428$."
+    "pembahasan": "**Langkah 1: Ubah indeks jumlah kedua**\n\nMisalkan $j = k + 2$, maka $k = 1$ → $j = 3$, $k = 17$ → $j = 19$. Suku $(k+2)(k+3) = j(j+1)$.\n\nJadi jumlah kedua $= \\sum_{j=3}^{19} j(j+1)$.\n\n**Langkah 2: Kurangkan kedua jumlah**\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{20} k(k+1) - \\sum_{j=3}^{19} j(j+1) &= \\sum_{k=1}^{2} k(k+1) + \\sum_{k=20}^{20} k(k+1) \\\\\n&= 1(2) + 2(3) + 20(21) \\\\\n&= 2 + 6 + 420 \\\\\n&= 428\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **428** (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika $P_m=\\prod_{k=1}^{m}(2k+2)/(2k)$, berapa $m$ bulat positif yang memenuhi $P_{2m}-P_m^2=-49$?",
-    "pilihan": [
-      "$7$",
-      "$5$",
-      "$6$",
-      "$8$",
-      "$9$"
-    ],
+    "pilihan": ["$7$", "$5$", "$6$", "$8$", "$9$"],
     "jawaban": "A",
-    "pembahasan": "Faktor menyederhana menjadi $(k+1)/k$, maka $P_m=m+1$. Persamaan $(2m+1)-(m+1)^2=-m^2=-49$, sehingga $m=7$.\n\nJadi, hasilnya adalah $7$."
+    "pembahasan": "**Langkah 1: Sederhanakan $P_m$**\n\n$$\n\\frac{2k+2}{2k} = \\frac{k+1}{k}\n$$\n\nMaka:\n\n$$\n\\begin{aligned}\nP_m &= \\prod_{k=1}^{m} \\frac{k+1}{k} \\\\\n&= \\frac{2}{1} \\cdot \\frac{3}{2} \\cdots \\frac{m+1}{m} \\\\\n&= m + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi ke persamaan**\n\n$$\n\\begin{aligned}\nP_{2m} - P_m^2 &= (2m + 1) - (m + 1)^2 \\\\\n&= 2m + 1 - (m^2 + 2m + 1) \\\\\n&= -m^2\n\\end{aligned}\n$$\n\nMaka $-m^2 = -49 \\Rightarrow m = 7$.\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **7** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $T_m=\\sum_{k=1}^{m}1/(\\sqrt{k+1}+\\sqrt k)$, berapa $m$ sehingga $T_m=4$?",
-    "pilihan": [
-      "$22$",
-      "$24$",
-      "$23$",
-      "$25$",
-      "$26$"
-    ],
+    "pilihan": ["$22$", "$24$", "$23$", "$25$", "$26$"],
     "jawaban": "B",
-    "pembahasan": "Rasionalkan penyebut; suku menjadi $\\sqrt{k+1}-\\sqrt k$. Jumlahnya $\\sqrt{m+1}-1=4$. Jadi $m+1=25$.\n\nJadi, hasilnya adalah $24$."
+    "pembahasan": "**Langkah 1: Rasionalkan penyebut**\n\n$$\n\\begin{aligned}\n\\frac{1}{\\sqrt{k+1} + \\sqrt{k}} &= \\frac{\\sqrt{k+1} - \\sqrt{k}}{(\\sqrt{k+1})^2 - (\\sqrt{k})^2} \\\\\n&= \\sqrt{k+1} - \\sqrt{k}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\nT_m &= \\sum_{k=1}^{m} (\\sqrt{k+1} - \\sqrt{k}) \\\\\n&= \\sqrt{m+1} - \\sqrt{1} \\\\\n&= \\sqrt{m+1} - 1\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan $T_m = 4$**\n\n$$\n\\begin{aligned}\n\\sqrt{m+1} - 1 &= 4 \\\\\n\\sqrt{m+1} &= 5 \\\\\nm + 1 &= 25 \\\\\nm &= 24\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **24** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Hitung $\\sum_{n=1}^{10}(n^2-(n-1)^2)$ dikurangi jumlah 10 bilangan genap positif pertama.",
-    "pilihan": [
-      "$-12$",
-      "$-11$",
-      "$-10$",
-      "$-9$",
-      "$-8$"
-    ],
+    "pilihan": ["$-12$", "$-11$", "$-10$", "$-9$", "$-8$"],
     "jawaban": "C",
-    "pembahasan": "Selisih kuadrat berteleskop menjadi $10^2$. Jumlah 10 genap pertama $10(11)=110$.\n\nJadi, hasilnya adalah $-10$."
+    "pembahasan": "**Langkah 1: Hitung jumlah pertama secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{10} (n^2 - (n-1)^2) &= 10^2 - 0^2 \\\\\n&= 100\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah 10 bilangan genap positif pertama**\n\nBilangan genap: $2, 4, 6, \\dots, 20$:\n\n$$\n\\begin{aligned}\nS &= \\frac{10}{2}(2 + 20) \\\\\n&= 5 \\times 22 \\\\\n&= 110\n\\end{aligned}\n$$\n\n**Langkah 3: Kurangkan**\n\n$$\n100 - 110 = -10\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **-10** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan $\\sum_{n=1}^{8}1/[n(n+1)(n+2)]$.",
-    "pilihan": [
-      "$\\frac{1}{5}$",
-      "$\\frac{2}{9}$",
-      "$\\frac{4}{15}$",
-      "$\\frac{11}{45}$",
-      "$\\frac{13}{45}$"
-    ],
+    "pilihan": ["$\\frac{1}{5}$", "$\\frac{2}{9}$", "$\\frac{4}{15}$", "$\\frac{11}{45}$", "$\\frac{13}{45}$"],
     "jawaban": "D",
-    "pembahasan": "Uraikan menjadi $\\frac12(1/[n(n+1)]-1/[(n+1)(n+2)])$. Sisa ujung $\\frac12(1/2-1/90)$.\n\nJadi, hasilnya adalah $\\frac{11}{45}$."
+    "pembahasan": "**Langkah 1: Uraikan pecahan**\n\n$$\n\\frac{1}{n(n+1)(n+2)} = \\frac{1}{2}\\left(\\frac{1}{n(n+1)} - \\frac{1}{(n+1)(n+2)}\\right)\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{8} \\frac{1}{n(n+1)(n+2)} &= \\frac{1}{2}\\left(\\frac{1}{1 \\cdot 2} - \\frac{1}{9 \\cdot 10}\\right) \\\\\n&= \\frac{1}{2}\\left(\\frac{1}{2} - \\frac{1}{90}\\right) \\\\\n&= \\frac{1}{2} \\cdot \\frac{45 - 1}{90} \\\\\n&= \\frac{1}{2} \\cdot \\frac{44}{90} \\\\\n&= \\frac{22}{90} \\\\\n&= \\frac{11}{45}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{11}{45}$** (Jawaban: **D**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Hitung $\\sum_{k=1}^{6} (3^k-3^{k-1})/(3^k\\cdot3^{k-1})$.",
-    "pilihan": [
-      "$\\frac{596}{729}$",
-      "$\\frac{662}{729}$",
-      "$\\frac{794}{729}$",
-      "$\\frac{860}{729}$",
-      "$\\frac{728}{729}$"
-    ],
+    "pilihan": ["$\\frac{596}{729}$", "$\\frac{662}{729}$", "$\\frac{794}{729}$", "$\\frac{860}{729}$", "$\\frac{728}{729}$"],
     "jawaban": "E",
-    "pembahasan": "Pecahan sama dengan $1/3^{k-1}-1/3^k$. Jumlah saling menghapus kecuali $1-1/3^6$.\n\nJadi, hasilnya adalah $\\frac{728}{729}$."
+    "pembahasan": "**Langkah 1: Sederhanakan setiap suku**\n\n$$\n\\begin{aligned}\n\\frac{3^k - 3^{k-1}}{3^k \\cdot 3^{k-1}} &= \\frac{3^{k-1}(3 - 1)}{3^k \\cdot 3^{k-1}} \\\\\n&= \\frac{2}{3^k} \\\\\n&= \\frac{1}{3^{k-1}} - \\frac{1}{3^k}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{6} \\left(\\frac{1}{3^{k-1}} - \\frac{1}{3^k}\\right) &= 1 - \\frac{1}{3^6} \\\\\n&= 1 - \\frac{1}{729} \\\\\n&= \\frac{728}{729}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{728}{729}$** (Jawaban: **E**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $s_n=n/(n+3)$. Berapa hasil $\\sum_{n=1}^{12}(s_{n+1}-s_n)$?",
-    "pilihan": [
-      "$\\frac{7}{16}$",
-      "$\\frac{1}{2}$",
-      "$\\frac{5}{8}$",
-      "$\\frac{9}{16}$",
-      "$\\frac{11}{16}$"
-    ],
+    "pilihan": ["$\\frac{7}{16}$", "$\\frac{1}{2}$", "$\\frac{5}{8}$", "$\\frac{9}{16}$", "$\\frac{11}{16}$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah beda berurutan hanya menyisakan $s_{13}-s_1=13/16-1/4$.\n\nJadi, hasilnya adalah $\\frac{9}{16}$."
+    "pembahasan": "**Langkah 1: Gunakan sifat teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{12} (s_{n+1} - s_n) &= s_{13} - s_1\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $s_{13}$ dan $s_1$**\n\n$$\n\\begin{aligned}\ns_{13} &= \\frac{13}{13 + 3} = \\frac{13}{16} \\\\\ns_1 &= \\frac{1}{1 + 3} = \\frac{1}{4} = \\frac{4}{16}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\n\\frac{13}{16} - \\frac{4}{16} = \\frac{9}{16}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{9}{16}$** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Hitung $\\sum_{n=1}^{8} n\\cdot n!$, dengan $n!=1\\cdot2\\cdots n$.",
-    "pilihan": [
-      "$362879$",
-      "$40319$",
-      "$40320$",
-      "$362880$",
-      "$362881$"
-    ],
+    "pilihan": ["$362879$", "$40319$", "$40320$", "$362880$", "$362881$"],
     "jawaban": "A",
-    "pembahasan": "Gunakan $n\\cdot n!=(n+1)!-n!$. Jumlah berteleskop menjadi $9!-1$.\n\nJadi, hasilnya adalah $362879$."
+    "pembahasan": "**Langkah 1: Gunakan identitas teleskopik**\n\n$$\nn \\cdot n! = (n+1)! - n!\n$$\n\n**Langkah 2: Jumlahkan dari $n=1$ sampai $8$**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{8} n \\cdot n! &= \\sum_{n=1}^{8} \\bigl((n+1)! - n!\\bigr) \\\\\n&= 9! - 1! \\\\\n&= 362880 - 1 \\\\\n&= 362879\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **362879** (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Hitung $\\sum_{n=1}^{20} (1/2^n-1/2^{n+2})$ dalam bentuk $a(1-1/2^{20})$. Berapa $a$?",
-    "pilihan": [
-      "$\\frac{1}{4}$",
-      "$\\frac{1}{2}$",
-      "$1$",
-      "$\\frac{5}{4}$",
-      "$\\frac{3}{4}$"
-    ],
+    "pilihan": ["$\\frac{1}{4}$", "$\\frac{1}{2}$", "$1$", "$\\frac{5}{4}$", "$\\frac{3}{4}$"],
     "jawaban": "E",
-    "pembahasan": "Faktorkan setiap suku menjadi $(1-1/4)/2^n$. Jumlah deret $\\sum_{n=1}^{20}1/2^n=1-1/2^{20}$, sehingga koefisiennya $3/4$.\n\nJadi, hasilnya adalah $\\frac{3}{4}$."
+    "pembahasan": "**Langkah 1: Sederhanakan setiap suku**\n\n$$\n\\begin{aligned}\n\\frac{1}{2^n} - \\frac{1}{2^{n+2}} &= \\frac{4}{2^{n+2}} - \\frac{1}{2^{n+2}} \\\\\n&= \\frac{3}{2^{n+2}} \\\\\n&= \\frac{3}{4} \\cdot \\frac{1}{2^n}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{20} \\left(\\frac{1}{2^n} - \\frac{1}{2^{n+2}}\\right) &= \\frac{3}{4} \\sum_{n=1}^{20} \\frac{1}{2^n} \\\\\n&= \\frac{3}{4}\\left(1 - \\frac{1}{2^{20}}\\right)\n\\end{aligned}\n$$\n\nMaka $a = \\frac{3}{4}$.\n\n**Kesimpulan:** Jadi, nilai $a$ adalah **$\\frac{3}{4}$** (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan $\\sum_{n=2}^{12} 1/(n^2-1)$.",
-    "pilihan": [
-      "$\\frac{57}{104}$",
-      "$\\frac{95}{156}$",
-      "$\\frac{19}{26}$",
-      "$\\frac{209}{312}$",
-      "$\\frac{19}{24}$"
-    ],
+    "pilihan": ["$\\frac{57}{104}$", "$\\frac{95}{156}$", "$\\frac{19}{26}$", "$\\frac{209}{312}$", "$\\frac{19}{24}$"],
     "jawaban": "D",
-    "pembahasan": "Pecahan sama dengan $\\frac12(1/(n-1)-1/(n+1))$. Setelah penghapusan, tersisa dua suku dari awal dan dua suku dari akhir.\n\nJadi, hasilnya adalah $\\frac{209}{312}$."
+    "pembahasan": "**Langkah 1: Uraikan pecahan**\n\n$$\n\\frac{1}{n^2 - 1} = \\frac{1}{(n-1)(n+1)} = \\frac{1}{2}\\left(\\frac{1}{n-1} - \\frac{1}{n+1}\\right)\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{n=2}^{12} \\frac{1}{n^2 - 1} &= \\frac{1}{2}\\left(\\frac{1}{1} + \\frac{1}{2} - \\frac{1}{12} - \\frac{1}{13}\\right) \\\\\n&= \\frac{1}{2}\\left(\\frac{3}{2} - \\frac{1}{12} - \\frac{1}{13}\\right)\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\n&= \\frac{1}{2} \\cdot \\frac{3 \\cdot 78 - 13 - 12}{156} \\\\\n&= \\frac{1}{2} \\cdot \\frac{234 - 25}{156} \\\\\n&= \\frac{1}{2} \\cdot \\frac{209}{156} \\\\\n&= \\frac{209}{312}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{209}{312}$** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah deret memenuhi $a_n=\\frac1{n+1}-\\frac1{n+3}$. Tentukan jumlah semua suku dengan indeks ganjil.",
-    "pilihan": [
-      "$1$",
-      "$\\frac{3}{2}$",
-      "$\\frac{1}{2}$",
-      "$2$",
-      "$\\frac{5}{2}$"
-    ],
+    "pilihan": ["$1$", "$\\frac{3}{2}$", "$\\frac{1}{2}$", "$2$", "$\\frac{5}{2}$"],
     "jawaban": "C",
-    "pembahasan": "Untuk indeks ganjil $n=2k-1$, suku menjadi $1/(2k)-1/(2k+2)$. Jumlah parsial $1/2-1/(2k+2)$ mendekati $1/2$.\n\nJadi, hasilnya adalah $\\frac{1}{2}$."
+    "pembahasan": "**Langkah 1: Substitusi indeks ganjil $n = 2k-1$**\n\n$$\n\\begin{aligned}\na_{2k-1} &= \\frac{1}{(2k-1)+1} - \\frac{1}{(2k-1)+3} \\\\\n&= \\frac{1}{2k} - \\frac{1}{2k+2}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{\\infty} \\left(\\frac{1}{2k} - \\frac{1}{2k+2}\\right) &= \\frac{1}{2} - \\lim_{k \\to \\infty} \\frac{1}{2k+2} \\\\\n&= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$\\frac{1}{2}$** (Jawaban: **C**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan hasil kali $\\prod_{k=1}^{7}(4^{k+1}-1)/(4^k-1)$.",
-    "pilihan": [
-      "$19223$",
-      "$20534$",
-      "$21845$",
-      "$23156$",
-      "$24467$"
-    ],
+    "pilihan": ["$19223$", "$20534$", "$21845$", "$23156$", "$24467$"],
     "jawaban": "C",
-    "pembahasan": "Pembilang tiap faktor menghapus penyebut faktor berikutnya, sehingga tinggal $(4^8-1)/(4-1)$.\n\nJadi, hasilnya adalah $21845$."
+    "pembahasan": "**Langkah 1: Gunakan sifat teleskopik**\n\n$$\n\\begin{aligned}\n\\prod_{k=1}^{7} \\frac{4^{k+1} - 1}{4^k - 1} &= \\frac{4^2 - 1}{4^1 - 1} \\cdot \\frac{4^3 - 1}{4^2 - 1} \\cdots \\frac{4^8 - 1}{4^7 - 1} \\\\\n&= \\frac{4^8 - 1}{4 - 1}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\n\\frac{4^8 - 1}{3} &= \\frac{65536 - 1}{3} \\\\\n&= \\frac{65535}{3} \\\\\n&= 21845\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **21845** (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_n=1/n-2/(n+1)+1/(n+2)$, hitung $\\sum_{n=1}^{30} a_n$.",
-    "pilihan": [
-      "$\\frac{495}{992}$",
-      "$\\frac{405}{992}$",
-      "$\\frac{225}{496}$",
-      "$\\frac{135}{248}$",
-      "$\\frac{585}{992}$"
-    ],
+    "pilihan": ["$\\frac{495}{992}$", "$\\frac{405}{992}$", "$\\frac{225}{496}$", "$\\frac{135}{248}$", "$\\frac{585}{992}$"],
     "jawaban": "A",
-    "pembahasan": "Kelompokkan $a_n=(1/n-1/(n+1))-(1/(n+1)-1/(n+2))$. Jumlahnya $(1-1/31)-(1/2-1/32)$.\n\nJadi, hasilnya adalah $\\frac{495}{992}$."
+    "pembahasan": "**Langkah 1: Kelompokkan menjadi dua teleskopik**\n\n$$\n\\begin{aligned}\na_n &= \\left(\\frac{1}{n} - \\frac{1}{n+1}\\right) - \\left(\\frac{1}{n+1} - \\frac{1}{n+2}\\right)\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan dari $n=1$ sampai $30$**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{30} a_n &= \\sum_{n=1}^{30} \\left(\\frac{1}{n} - \\frac{1}{n+1}\\right) - \\sum_{n=1}^{30} \\left(\\frac{1}{n+1} - \\frac{1}{n+2}\\right) \\\\\n&= \\left(1 - \\frac{1}{31}\\right) - \\left(\\frac{1}{2} - \\frac{1}{32}\\right) \\\\\n&= \\frac{30}{31} - \\frac{15}{32} \\\\\n&= \\frac{960 - 465}{992} \\\\\n&= \\frac{495}{992}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{495}{992}$** (Jawaban: **A**)."
   }
 ]
