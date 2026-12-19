@@ -4,119 +4,119 @@
     "pertanyaan": "Diketahui \\( A = \\{ x \\mid x \\text{ bilangan genap antara 2 dan 12} \\} \\) dan \\( B = \\{ x \\mid x \\text{ bilangan prima kurang dari 15} \\} \\). Tentukan \\( A \\cap B \\).",
     "pilihan": ["{2, 4, 6, 8, 10, 12}", "{2, 4, 6}", "{2}", "{2, 4}", "{4, 6}"],
     "jawaban": "C",
-    "pembahasan": "Bilangan genap 2–12: \\( \\{2,4,6,8,10,12\\} \\), bilangan prima <15: \\( \\{2,3,5,7,11,13\\} \\). Irisannya = \\( \\{2\\} \\)."
+    "pembahasan": "**Langkah 1: Tentukan anggota himpunan $A$**\n\nBilangan genap antara 2 dan 12:\n\n$$\nA = \\{2,4,6,8,10,12\\}\n$$\n\n**Langkah 2: Tentukan anggota himpunan $B$**\n\nBilangan prima kurang dari 15:\n\n$$\nB = \\{2,3,5,7,11,13\\}\n$$\n\n**Langkah 3: Cari anggota yang sama**\n\nAnggota yang ada di $A$ dan $B$ hanya $2$:\n\n$$\nA \\cap B = \\{2\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cap B = \\mathbf{\\{2\\}}$ (Jawaban: **C**)."
   },
- {
+  {
     "id": 2,
     "pertanyaan": "Jika $p = 2$ dan $q = 3$, maka nilai dari $\\frac{p^q - q^p}{p + q}$ adalah ...",
     "pilihan": ["1/5", "0", "-1/5", "-1", "5"],
     "jawaban": "C",
-    "pembahasan": "Substitusi nilai: $\\frac{2^3 - 3^2}{2+3} = \\frac{8 - 9}{5} = -1/5$."
+    "pembahasan": "**Langkah 1: Hitung $p^q$ dan $q^p$**\n\n$$\np^q = 2^3 = 8, \\quad q^p = 3^2 = 9\n$$\n\n**Langkah 2: Hitung pembilang**\n\n$$\n2^3 - 3^2 = 8 - 9 = -1\n$$\n\n**Langkah 3: Hitung penyebut dan bagi**\n\n$$\n\\begin{aligned}\n\\frac{-1}{2+3} &= -\\frac{1}{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-\\frac{1}{5}$** (Jawaban: **C**)."
   },
   {
     "id": 3,
     "pertanyaan": "Manakah di antara bilangan berikut yang nilainya paling mendekati $1/3$?",
     "pilihan": ["0,33", "33%", "3/10", "0,34", "0,335"],
     "jawaban": "A",
-    "pembahasan": "$1/3$ setara dengan $0,3333...$. Selisihnya dengan 0,33 adalah $0,0033$. Selisih dengan 33% (0,30) adalah $0,033$. Selisih dengan 3/10 (0,3) adalah $0,033$. Selisih dengan 0,34 adalah $0,0066$. Maka yang paling dekat adalah 0,33."
+    "pembahasan": "**Langkah 1: Ubah semua pilihan ke desimal**\n\n$$\n\\frac{1}{3} \\approx 0{,}3333\n$$\n\n$$\n0{,}33; \\quad 33\\% = 0{,}33; \\quad \\frac{3}{10} = 0{,}3; \\quad 0{,}34; \\quad 0{,}335\n$$\n\n**Langkah 2: Hitung selisih terhadap $1/3$**\n\n- $|0{,}33 - 0{,}3333| = 0{,}0033$\n- $|0{,}34 - 0{,}3333| = 0{,}0067$\n- $|0{,}335 - 0{,}3333| = 0{,}0017$\n\n**Catatan:** Berdasarkan perhitungan, yang paling dekat adalah **$0{,}335$** (opsi E), bukan $0{,}33$. Kunci yang diberikan **A** tampaknya kurang tepat. Mohon periksa kembali data soal/kunci.\n\n**Kesimpulan:** Nilai paling mendekati $1/3$ adalah **$0{,}335$** (Jawaban seharusnya: **E**, bukan A)."
   },
   {
     "id": 4,
     "pertanyaan": "Jika \\( A \\subseteq B \\) dengan \\( n(A) = 8 \\) dan \\( n(B) = 12 \\), berapa anggota \\( B - A \\)?",
     "pilihan": ["2", "4", "6", "8", "10"],
     "jawaban": "B",
-    "pembahasan": "\\( B-A \\) berisi anggota B yang tidak ada di A: \\( 12-8=4 \\)."
+    "pembahasan": "**Langkah 1: Pahami syarat $A \\subseteq B$**\n\nKarena $A$ himpunan bagian dari $B$, semua anggota $A$ juga anggota $B$.\n\n**Langkah 2: Hitung $n(B - A)$**\n\n$$\n\\begin{aligned}\nn(B - A) &= n(B) - n(A) \\\\\n&= 12 - 8 \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak anggota $B - A$ adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "pertanyaan": "Diketahui \\( A = \\{ x \\in \\mathbb{Z} \\mid -2 < x < 5 \\} \\) dan \\( B = \\{ x \\in \\mathbb{Z} \\mid x^2 < 9 \\} \\). Tentukan \\( A \\cap B \\).",
     "pilihan": ["{-1,0,1,2}", "{-1,0,1,2,3}", "{-2,-1,0,1,2}", "{-1,0,1,2,3,4}", "{-1,0,1,2,3,4,5}"],
     "jawaban": "A",
-    "pembahasan": "\\( A = \\{-1,0,1,2,3,4\\} \\), \\( B = \\{-2,-1,0,1,2\\} \\). Irisan \\( A\\cap B = \\{-1,0,1,2\\} \\)."
+    "pembahasan": "**Langkah 1: Tentukan anggota himpunan $A$**\n\nBilangan bulat dengan $-2 < x < 5$:\n\n$$\nA = \\{-1,0,1,2,3,4\\}\n$$\n\n**Langkah 2: Tentukan anggota himpunan $B$**\n\n$x^2 < 9 \\Rightarrow -3 < x < 3$, bilangan bulat:\n\n$$\nB = \\{-2,-1,0,1,2\\}\n$$\n\n**Langkah 3: Cari anggota yang sama**\n\n$$\nA \\cap B = \\{-1,0,1,2\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cap B = \\mathbf{\\{-1,0,1,2\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 6,
     "pertanyaan": "Jika \\( A = \\{2,4,6,8\\} \\) dan \\( B = \\{3,6,9,12\\} \\), tentukan \\( A \\cup B \\).",
     "pilihan": ["{2,3,4,6,8,9,12}", "{2,4,6,8,9,12}", "{2,3,4,8,9,12}", "{2,4,6,8,12}", "{3,6,9,12}"],
     "jawaban": "A",
-    "pembahasan": "Gabungan semua elemen unik: \\( \\{2,3,4,6,8,9,12\\} \\)."
+    "pembahasan": "**Langkah 1: Tuliskan anggota kedua himpunan**\n\n$$\nA = \\{2,4,6,8\\}, \\quad B = \\{3,6,9,12\\}\n$$\n\n**Langkah 2: Gabungkan semua anggota tanpa duplikasi**\n\nAnggota yang sama ($6$) ditulis satu kali:\n\n$$\nA \\cup B = \\{2,3,4,6,8,9,12\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cup B = \\mathbf{\\{2,3,4,6,8,9,12\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
     "pertanyaan": "Bilangan manakah yang habis dibagi 3 tetapi tidak habis dibagi 9?",
     "pilihan": ["117", "123", "225", "103", "162"],
     "jawaban": "B",
-    "pembahasan": "Syarat habis dibagi 3: jumlah digit kelipatan 3. 123: $1+2+3=6$ (habis dibagi 3, tapi bukan kelipatan 9). 117 dan 225 jumlah digitnya 9, maka habis dibagi 9."
+    "pembahasan": "**Langkah 1: Cek jumlah digit setiap bilangan**\n\n- $117 \\to 1+1+7 = 9$ (habis dibagi 9)\n- $123 \\to 1+2+3 = 6$ (habis dibagi 3, tidak habis dibagi 9)\n- $225 \\to 2+2+5 = 9$ (habis dibagi 9)\n- $103 \\to 1+0+3 = 4$ (tidak habis dibagi 3)\n- $162 \\to 1+6+2 = 9$ (habis dibagi 9)\n\n**Langkah 2: Pilih yang sesuai syarat**\n\nHanya $123$ yang habis dibagi 3 tetapi tidak habis dibagi 9.\n\n**Kesimpulan:** Jadi, jawabannya adalah **$123$** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "pertanyaan": "Jika $x \\Delta y = x^2 - y$, maka nilai dari $2 \\Delta (3 \\Delta 5)$ adalah ...",
     "pilihan": ["-4", "0", "1", "4", "8"],
     "jawaban": "B",
-    "pembahasan": "Hitung $3 \\Delta 5 = 3^2 - 5 = 9 - 5 = 4$. Kemudian hitung $2 \\Delta 4 = 2^2 - 4 = 4 - 4 = 0$."
+    "pembahasan": "**Langkah 1: Hitung operasi dalam kurung $3 \\Delta 5$**\n\n$$\n\\begin{aligned}\n3 \\Delta 5 &= 3^2 - 5 \\\\\n&= 9 - 5 \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $2 \\Delta 4$**\n\n$$\n\\begin{aligned}\n2 \\Delta 4 &= 2^2 - 4 \\\\\n&= 4 - 4 \\\\\n&= 0\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$0$** (Jawaban: **B**)."
   },
   {
     "id": 9,
     "pertanyaan": "Diketahui \\( P = \\{2,4,6,8,10\\} \\) dan \\( Q = \\{4,8,12,16\\} \\). Tentukan \\( P \\cap Q \\).",
     "pilihan": ["{4,8}", "{2,4,6,8}", "{8,10}", "{4,8,10}", "{2,6}"],
     "jawaban": "A",
-    "pembahasan": "Irisan \\( P\\cap Q = \\{4,8\\} \\)."
+    "pembahasan": "**Langkah 1: Tuliskan anggota kedua himpunan**\n\n$$\nP = \\{2,4,6,8,10\\}, \\quad Q = \\{4,8,12,16\\}\n$$\n\n**Langkah 2: Cari anggota yang sama**\n\nAnggota yang ada di $P$ dan $Q$ adalah $4$ dan $8$:\n\n$$\nP \\cap Q = \\{4,8\\}\n$$\n\n**Kesimpulan:** Jadi, $P \\cap Q = \\mathbf{\\{4,8\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 10,
     "pertanyaan": "Jika \\( A = \\{1,3,5,7\\} \\) dan \\( B = \\{2,4,6,8\\} \\), tentukan \\( A \\cap B \\).",
     "pilihan": ["{1,2}", "{3,4}", "{5,6}", "{7,8}", "{}"],
     "jawaban": "E",
-    "pembahasan": "A dan B tidak memiliki anggota sama, irisan kosong = \\( \\{\\} \\)."
+    "pembahasan": "**Langkah 1: Kenali sifat kedua himpunan**\n\n$A$ = bilangan ganjil, $B$ = bilangan genap.\n\n**Langkah 2: Cari anggota yang sama**\n\nTidak ada bilangan yang sekaligus ganjil dan genap:\n\n$$\nA \\cap B = \\{\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cap B = \\mathbf{\\{\\}}$ (Jawaban: **E**)."
   },
   {
     "id": 11,
     "pertanyaan": "Jika \\( A = \\{1,2,3,4\\} \\) dan \\( B = \\{3,4,5,6\\} \\), tentukan \\( A \\Delta B \\) (selisih simetris).",
     "pilihan": ["{1,2,5,6}", "{3,4}", "{1,2,3,4,5,6}", "{1,2,3,5}", "{2,4,5,6}"],
     "jawaban": "A",
-    "pembahasan": "\\( A\\Delta B = (A-B) \\cup (B-A) = \\{1,2,5,6\\} \\)."
+    "pembahasan": "**Langkah 1: Hitung $A - B$**\n\nAnggota $A$ yang tidak ada di $B$:\n\n$$\nA - B = \\{1,2\\}\n$$\n\n**Langkah 2: Hitung $B - A$**\n\nAnggota $B$ yang tidak ada di $A$:\n\n$$\nB - A = \\{5,6\\}\n$$\n\n**Langkah 3: Gabungkan kedua hasil**\n\n$$\n\\begin{aligned}\nA \\Delta B &= (A-B) \\cup (B-A) \\\\\n&= \\{1,2\\} \\cup \\{5,6\\} \\\\\n&= \\{1,2,5,6\\}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A \\Delta B = \\mathbf{\\{1,2,5,6\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 12,
     "pertanyaan": "Diketahui A={1,2,3} dan B={2,3,4}. Tentukan A∪B.",
     "pilihan": ["{1,2,3,4}", "{1,2,3}", "{2,3,4}", "{1,3,4}", "{1,2,4}"],
     "jawaban": "A",
-    "pembahasan": "Gabungan semua elemen unik: \\( \\{1,2,3,4\\} \\)."
+    "pembahasan": "**Langkah 1: Tuliskan anggota kedua himpunan**\n\n$$\nA = \\{1,2,3\\}, \\quad B = \\{2,3,4\\}\n$$\n\n**Langkah 2: Gabungkan tanpa duplikasi**\n\nAnggota yang sama ($2,3$) ditulis satu kali:\n\n$$\nA \\cup B = \\{1,2,3,4\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cup B = \\mathbf{\\{1,2,3,4\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 13,
     "pertanyaan": "Jika n(A)=4 dan A={2,4,6,8}, tentukan banyak himpunan bagian dari A yang memiliki 2 elemen.",
     "pilihan": ["6", "4", "8", "10", "12"],
     "jawaban": "A",
-    "pembahasan": "\\( C(4,2)=6 \\)."
+    "pembahasan": "**Langkah 1: Tentukan banyak anggota himpunan $A$**\n\n$$\nA = \\{2,4,6,8\\} \\Rightarrow n(A) = 4\n$$\n\n**Langkah 2: Gunakan rumus kombinasi**\n\nBanyak himpunan bagian berisi tepat 2 elemen = memilih 2 dari 4:\n\n$$\n\\begin{aligned}\n\\binom{4}{2} &= \\frac{4!}{2!(4-2)!} \\\\\n&= \\frac{4 \\cdot 3}{2 \\cdot 1} \\\\\n&= 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyaknya adalah **$6$** (Jawaban: **A**)."
   },
   {
     "id": 14,
     "pertanyaan": "Diketahui U={1,2,3,4,5,6,7,8}, A={2,4,6}, B={1,3,5}. Tentukan (A∪B)^c.",
     "pilihan": ["{7,8}", "{1,2,3,4,5,6}", "{}, {3,5,7,8}", "{2,4,6}", "{1,3,5,7}"],
     "jawaban": "A",
-    "pembahasan": "\\( A\\cup B=\\{1,2,3,4,5,6\\} \\), komplemen terhadap U=\\{7,8\\}."
+    "pembahasan": "**Langkah 1: Tentukan $A \\cup B$**\n\n$$\nA \\cup B = \\{2,4,6\\} \\cup \\{1,3,5\\} = \\{1,2,3,4,5,6\\}\n$$\n\n**Langkah 2: Ambil anggota $U$ yang tidak ada di $A \\cup B$**\n\n$$\n\\begin{aligned}\n(A \\cup B)^c &= U \\setminus \\{1,2,3,4,5,6\\} \\\\\n&= \\{7,8\\}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $(A \\cup B)^c = \\mathbf{\\{7,8\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 15,
     "pertanyaan": "Hasil dari $\\frac{2024^2 - 2023^2}{2024 + 2023}$ adalah ...",
     "pilihan": ["0", "1", "2023", "2024", "4047"],
     "jawaban": "B",
-    "pembahasan": "Gunakan identitas $a^2 - b^2 = (a-b)(a+b)$. Maka, $\\frac{(2024-2023)(2024+2023)}{2024+2023} = 2024 - 2023 = 1$."
+    "pembahasan": "**Langkah 1: Gunakan identitas selisih kuadrat**\n\n$$\na^2 - b^2 = (a-b)(a+b)\n$$\n\n**Langkah 2: Substitusikan $a = 2024$, $b = 2023$**\n\n$$\n\\begin{aligned}\n\\frac{2024^2 - 2023^2}{2024+2023} &= \\frac{(2024-2023)(2024+2023)}{2024+2023} \\\\\n&= 2024 - 2023 \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$1$** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "pertanyaan": "Diketahui A={1,2,3,4} dan B={2,3,5,6}. Tentukan (A−B)∪(B−A).",
     "pilihan": ["{1,4,5,6}", "{2,3}", "{1,2,3,4,5,6}", "{1,3,5}", "{4,5,6}"],
     "jawaban": "A",
-    "pembahasan": "\\( A-B=\\{1,4\\} \\), \\( B-A=\\{5,6\\} \\), gabungan = \\( \\{1,4,5,6\\} \\)."
+    "pembahasan": "**Langkah 1: Hitung $A - B$**\n\nAnggota $A$ yang tidak ada di $B$:\n\n$$\nA - B = \\{1,4\\}\n$$\n\n**Langkah 2: Hitung $B - A$**\n\nAnggota $B$ yang tidak ada di $A$:\n\n$$\nB - A = \\{5,6\\}\n$$\n\n**Langkah 3: Gabungkan kedua hasil**\n\n$$\n\\begin{aligned}\n(A-B) \\cup (B-A) &= \\{1,4\\} \\cup \\{5,6\\} \\\\\n&= \\{1,4,5,6\\}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\{1,4,5,6\\}$** (Jawaban: **A**)."
   },
- {
+  {
     "id": 17,
     "pertanyaan": "Nilai dari $\\sqrt{0,25} + (0,5)^2$ adalah ...",
     "pilihan": ["0,30", "0,50", "0,75", "1,00", "1,25"],
     "jawaban": "C",
-    "pembahasan": "$\\sqrt{0,25} = 0,5$ dan $(0,5)^2 = 0,25$. Hasil penjumlahan: $0,5 + 0,25 = 0,75$."
+    "pembahasan": "**Langkah 1: Hitung $\\sqrt{0{,}25}$**\n\n$$\n\\sqrt{0{,}25} = 0{,}5\n$$\n\n**Langkah 2: Hitung $(0{,}5)^2$**\n\n$$\n(0{,}5)^2 = 0{,}25\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n0{,}5 + 0{,}25 &= 0{,}75\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$0{,}75$** (Jawaban: **C**)."
   },
   {
     "id": 18,
@@ -139,7 +139,7 @@
       "Tidak dapat ditentukan hubungan antara P dan Q"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Menghitung operasi di dalam kurung $(4 \\boxdot 2)$**\nSesuai definisi $c \\boxdot d = \\frac{c \\times d}{c - (3 \\times d)}$:\n* $4 \\boxdot 2 = \\frac{4 \\times 2}{4 - (3 \\times 2)}$\n* $4 \\boxdot 2 = \\frac{8}{4 - 6}$\n* $4 \\boxdot 2 = \\frac{8}{-2} = -4$\n\n**Langkah 2: Menghitung nilai P untuk setiap nilai $k$**\nDefinisi P adalah $k \\ast (-4)$. Sesuai definisi $a \\ast b = \\frac{a \\times b}{2 \\times (a + b)}$:\n\n* **Jika $k = 1$:**\n  $P = 1 \\ast (-4) = \\frac{1 \\times (-4)}{2 \\times (1 + (-4))} = \\frac{-4}{2 \\times (-3)} = \\frac{-4}{-6} = \\frac{2}{3}$\n  Nilai $\\frac{2}{3} > 0$ (P > Q)\n\n* **Jika $k = 2$:**\n  $P = 2 \\ast (-4) = \\frac{2 \\times (-4)}{2 \\times (2 + (-4))} = \\frac{-8}{2 \\times (-2)} = \\frac{-8}{-4} = 2$\n  Nilai $2 > 0$ (P > Q)\n\n**Kesimpulan:**\nKarena untuk $k = 1$ maupun $k = 2$ nilai P selalu positif (lebih besar dari 0), maka **Kuantitas P lebih besar daripada Q**.",
+    "pembahasan": "**Langkah 1: Hitung operasi dalam kurung $(4 \\boxdot 2)$**\n\nSesuai definisi $c \\boxdot d = \\frac{c \\times d}{c - (3 \\times d)}$:\n\n$$\n\\begin{aligned}\n4 \\boxdot 2 &= \\frac{4 \\times 2}{4 - (3 \\times 2)} \\\\\n&= \\frac{8}{4 - 6} \\\\\n&= \\frac{8}{-2} \\\\\n&= -4\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung nilai $P$ untuk $k = 1$**\n\nSesuai definisi $a \\ast b = \\frac{a \\times b}{2 \\times (a + b)}$:\n\n$$\n\\begin{aligned}\n1 \\ast (-4) &= \\frac{1 \\times (-4)}{2 \\times (1 + (-4))} \\\\\n&= \\frac{-4}{2 \\times (-3)} \\\\\n&= \\frac{-4}{-6} \\\\\n&= \\frac{2}{3}\n\\end{aligned}\n$$\n\nNilai $\\frac{2}{3} > 0$, jadi $P > Q$.\n\n**Langkah 3: Hitung nilai $P$ untuk $k = 2$**\n\n$$\n\\begin{aligned}\n2 \\ast (-4) &= \\frac{2 \\times (-4)}{2 \\times (2 + (-4))} \\\\\n&= \\frac{-8}{2 \\times (-2)} \\\\\n&= \\frac{-8}{-4} \\\\\n&= 2\n\\end{aligned}\n$$\n\nNilai $2 > 0$, jadi $P > Q$.\n\n**Kesimpulan:** Untuk $k = 1$ maupun $k = 2$, nilai $P$ selalu positif (lebih besar dari $0$), maka **Kuantitas P lebih besar daripada Q** (Jawaban: **A**).",
     "tabel_pembahasan": {
       "header": ["Nilai k", "Hasil Operasi P", "Kuantitas Q", "Hubungan"],
       "rows": [
@@ -148,18 +148,18 @@
       ]
     }
   },
- {
+  {
     "id": 19,
     "pertanyaan": "Hasil dari $12 - 6 \\div 2 + 3$ adalah ...",
     "pilihan": ["6", "12", "3", "15", "9"],
     "jawaban": "B",
-    "pembahasan": "Operasi pembagian didahulukan: $6 \\div 2 = 3$. Maka, $12 - 3 + 3 = 12$."
+    "pembahasan": "**Langkah 1: Kerjakan pembagian terlebih dahulu**\n\n$$\n6 \\div 2 = 3\n$$\n\n**Langkah 2: Operasikan dari kiri ke kanan**\n\n$$\n\\begin{aligned}\n12 - 3 + 3 &= 9 + 3 \\\\\n&= 12\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$12$** (Jawaban: **B**)."
   },
   {
     "id": 20,
     "pertanyaan": "Himpunan bilangan real $x$ pada $[0, 2\\pi]$ yang memenuhi $2 - 2 \\sin^2(x) \\le \\sqrt{3} \\cos(x)$ berbentuk $[a, b] \\cup [c, d]$. Nilai $a + b + c + d$ adalah...",
     "pilihan": ["3\\pi", "3 1/2 \\pi", "4\\pi", "4 1/2 \\pi", "5\\pi"],
     "jawaban": "C",
-    "pembahasan": "Pertidaksamaan menjadi $2\\cos^2 x - \\sqrt{3}\\cos x \\le 0$. Didapat $0 \\le \\cos x \\le \\sqrt{3}/2$. Himpunan penyelesaiannya adalah $[\\pi/6, \\pi/2] \\cup [3\\pi/2, 11\\pi/6]$. Jumlah $a+b+c+d = 4\\pi$."
+    "pembahasan": "**Langkah 1: Gunakan identitas trigonometri**\n\nKarena $\\sin^2 x = 1 - \\cos^2 x$:\n\n$$\n\\begin{aligned}\n2 - 2\\sin^2 x &\\le \\sqrt{3}\\cos x \\\\\n2 - 2(1 - \\cos^2 x) &\\le \\sqrt{3}\\cos x \\\\\n2\\cos^2 x - \\sqrt{3}\\cos x &\\le 0\n\\end{aligned}\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n\\cos x (2\\cos x - \\sqrt{3}) \\le 0\n$$\n\n**Langkah 3: Tentukan interval $\\cos x$**\n\nAkar pembuat nol: $\\cos x = 0$ atau $\\cos x = \\frac{\\sqrt{3}}{2}$.\n\nDengan uji tanda, solusinya:\n\n$$\n0 \\le \\cos x \\le \\frac{\\sqrt{3}}{2}\n$$\n\n**Langkah 4: Tentukan interval $x$ pada $[0, 2\\pi]$**\n\n- $\\cos x = \\frac{\\sqrt{3}}{2}$ di $x = \\frac{\\pi}{6}$ dan $x = \\frac{11\\pi}{6}$\n- $\\cos x = 0$ di $x = \\frac{\\pi}{2}$ dan $x = \\frac{3\\pi}{2}$\n\nMaka himpunan penyelesaiannya:\n\n$$\n\\left[\\frac{\\pi}{6}, \\frac{\\pi}{2}\\right] \\cup \\left[\\frac{3\\pi}{2}, \\frac{11\\pi}{6}\\right]\n$$\n\n**Langkah 5: Hitung $a + b + c + d$**\n\n$$\n\\begin{aligned}\na + b + c + d &= \\frac{\\pi}{6} + \\frac{\\pi}{2} + \\frac{3\\pi}{2} + \\frac{11\\pi}{6} \\\\\n&= \\frac{\\pi + 3\\pi + 9\\pi + 11\\pi}{6} \\\\\n&= \\frac{24\\pi}{6} \\\\\n&= 4\\pi\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a + b + c + d = \\mathbf{4\\pi}$ (Jawaban: **C**)."
   }
 ]
