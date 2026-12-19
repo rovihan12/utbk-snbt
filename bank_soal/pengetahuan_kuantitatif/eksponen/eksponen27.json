@@ -3,29 +3,17 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)={}^{\\frac{1}{2}}\\log (\\left(x + 2\\right)^{2} + 16)$ untuk seluruh real $x$. Tentukan jumlah nilai maksimum dan f(-2).",
-    "pilihan": [
-      "$-8$",
-      "$-6$",
-      "$-10$",
-      "$-7$",
-      "$-9$"
-    ],
+    "pilihan": ["$-8$", "$-6$", "$-10$", "$-7$", "$-9$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nNumerus selalu positif, minimum $16$ ketika $x=-2$.\n\nLangkah 2\nBasis kurang dari 1, sehingga log justru maksimum ketika argumennya minimum. Nilai maksimum ${}^{\\frac{1}{2}}\\log 16=-4$.\n\nLangkah 3\nBesaran yang diminta $-8$.\n\nJawaban: A — $-8$."
+    "pembahasan": "**Langkah 1: Analisis numerus**\n\nNumerus $(x + 2)^2 + 16$ selalu positif dan minimum saat $x = -2$, yaitu $16$.\n\n**Langkah 2: Tentukan nilai maksimum $f$**\n\nBasis $\\frac{1}{2} < 1$, fungsi log **menurun**. Nilai maksimum tercapai saat numerus minimum:\n\n$$\nf(-2) = {}^{1/2}\\log 16 = {}^{1/2}\\log 2^4 = -4\n$$\n\n**Langkah 3: Jumlahkan nilai maksimum dan $f(-2)$**\n\nKarena nilai maksimum = $f(-2) = -4$, maka jumlahnya:\n\n$$\n-4 + (-4) = -8\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$-8$** (Jawaban: **A**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Server mulai dengan kapasitas 20, lalu meningkat 5 kali tiap periode. Berapa banyak periode bulat nonnegatif dengan kapasitas lebih kecil daripada 2500?",
-    "pilihan": [
-      "$4$",
-      "$3$",
-      "$5$",
-      "$2$",
-      "$1$"
-    ],
+    "pilihan": ["$4$", "$3$", "$5$", "$2$", "$1$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nModel kapasitas/perubahan $N(n)=20\\cdot 5^{n}$.\n\nLangkah 2\nBatas $2500=20\\cdot 5^{3}$. Fungsi meningkat terhadap periode.\n\nLangkah 3\nPeriode yang memenuhi adalah 0 hingga 2, total 3.\n\nJawaban: B — $3$."
+    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(n) = 20 \\cdot 5^n\n$$\n\n**Langkah 2: Cari saat $N(n) < 2500$**\n\n$$\n\\begin{aligned}\n20 \\cdot 5^n &< 2500 \\\\\n5^n &< 125 \\\\\n5^n &< 5^3 \\\\\nn &< 3\n\\end{aligned}\n$$\n\n**Langkah 3: Daftarkan periode bulat nonnegatif**\n\n$n = 0, 1, 2$ → total $3$ periode.\n\nVerifikasi: $N(2) = 20 \\cdot 25 = 500 < 2500$ ✓; $N(3) = 20 \\cdot 125 = 2500$ (tidak kurang dari).\n\n**Kesimpulan:** Jadi, banyak periode adalah **$3$** (Jawaban: **B**)."
   },
   {
     "id": 3,
@@ -39,49 +27,31 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nPernyataan (1) memberi $x+y=2$.\n\nLangkah 2\nPernyataan (2) memberi $2x+2y=4$, informasi sama.\n\nLangkah 3\nPasangan $(1,1)$ dan $(0,2)$ memenuhi keduanya, tetapi keputusan berbeda.\n\nKesimpulan: pilihan E."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$5^{x+y} = 25 = 5^2 \\Rightarrow x + y = 2$. Ini tidak menentukan apakah $x = y$. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$5^{2x+2y} = 625 = 5^4 \\Rightarrow 2x + 2y = 4 \\Rightarrow x + y = 2$. Informasi sama dengan (1). **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\nKedua pernyataan memberi $x + y = 2$. Pasangan $(1,1)$ memenuhi $x = y$, tetapi $(0,2)$ tidak. **TIDAK CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama tidak cukup (Jawaban: **E**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)=\\frac{8}{2^{x}+8}$ didefinisikan pada $2\\le x\\le5$. Berapa hasil kali maksimum dan minimum?",
-    "pilihan": [
-      "$\\frac{1}{5}$",
-      "$0$",
-      "$\\frac{1}{15}$",
-      "$\\frac{2}{15}$",
-      "$\\frac{4}{15}$"
-    ],
+    "pilihan": ["$\\frac{1}{5}$", "$0$", "$\\frac{1}{15}$", "$\\frac{2}{15}$", "$\\frac{4}{15}$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nPembilang positif dan tetap, sedangkan penyebut meningkat terhadap $x$. Maka fungsi menurun.\n\nLangkah 2\nNilai terbesar pada $x=2$ ialah $\\frac{2}{3}$ dan nilai terkecil pada $x=5$ ialah $\\frac{1}{5}$.\n\nLangkah 3\nGunakan nilai batas tersebut, sehingga hasil $\\frac{2}{15}$.\n\nJawaban: D — $\\frac{2}{15}$."
+    "pembahasan": "**Langkah 1: Analisis kemonotonan**\n\nPembilang tetap $8$, penyebut $2^x + 8$ meningkat terhadap $x$. Maka $f(x)$ **menurun**.\n\n**Langkah 2: Hitung nilai maksimum dan minimum**\n\n$$\nf(2) = \\frac{8}{2^2 + 8} = \\frac{8}{12} = \\frac{2}{3} \\quad (\\text{maksimum})\n$$\n\n$$\nf(5) = \\frac{8}{2^5 + 8} = \\frac{8}{40} = \\frac{1}{5} \\quad (\\text{minimum})\n$$\n\n**Langkah 3: Hasil kali**\n\n$$\n\\frac{2}{3} \\cdot \\frac{1}{5} = \\frac{2}{15}\n$$\n\n**Kesimpulan:** Jadi, hasil kalinya adalah **$\\frac{2}{15}$** (Jawaban: **D**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai ${}^{2}\\log \\sqrt{2^{7}}$.",
-    "pilihan": [
-      "$\\frac{7}{2}$",
-      "$3$",
-      "$\\frac{9}{2}$",
-      "$\\frac{5}{2}$",
-      "$4$"
-    ],
+    "pilihan": ["$\\frac{7}{2}$", "$3$", "$\\frac{9}{2}$", "$\\frac{5}{2}$", "$4$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nUbah semua bilangan menjadi pangkat dari basis 2.\n\nLangkah 2\nGunakan aturan ${}^{2}\\log 2^{z}=z$ dan aturan akar/pangkat untuk menyederhanakan.\n\nLangkah 3\nHasilnya $\\frac{7}{2}$.\n\nJawaban: A — $\\frac{7}{2}$."
+    "pembahasan": "**Langkah 1: Sederhanakan numerus**\n\n$$\n\\sqrt{2^7} = 2^{7/2}\n$$\n\n**Langkah 2: Gunakan sifat ${}^{2}\\log 2^z = z$**\n\n$$\n{}^{2}\\log 2^{7/2} = \\frac{7}{2}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{7}{2}$** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{2}\\log (x^{2} - 2 x - 1)=1$ dan $x>1$, tentukan $x+1/x$.",
-    "pilihan": [
-      "$\\frac{10}{3}$",
-      "$4$",
-      "$\\frac{11}{3}$",
-      "$\\frac{8}{3}$",
-      "$3$"
-    ],
+    "pilihan": ["$\\frac{10}{3}$", "$4$", "$\\frac{11}{3}$", "$\\frac{8}{3}$", "$3$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nUbah dari logaritma ke eksponensial, sehingga $x^{2} - 2 x - 1=2$.\n\nLangkah 2\nFaktorkan $\\left(x - 3\\right) \\left(x + 1\\right)=0$. Akar $-1$, $3$. Syarat tambahan hanya mengizinkan $3$.\n\nLangkah 3\nHasil substitusi ke target adalah $\\frac{10}{3}$.\n\nJawaban: A — $\\frac{10}{3}$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx^2 - 2x - 1 = 2^1 = 2\n$$\n\n**Langkah 2: Selesaikan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - 2x - 3 &= 0 \\\\\n(x - 3)(x + 1) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 3$ atau $x = -1$.\n\n**Langkah 3: Cek syarat $x > 1$**\n\n- $x = 3$: memenuhi ✓\n- $x = -1$: tidak memenuhi ✗\n\n**Langkah 4: Hitung $x + 1/x$**\n\n$$\nx + \\frac{1}{x} = 3 + \\frac{1}{3} = \\frac{10}{3}\n$$\n\n**Kesimpulan:** Jadi, $x + 1/x = \\mathbf{\\frac{10}{3}}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -95,188 +65,110 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nDari (1), kuadrat $x$ lebih dari 4, jadi numerus positif.\n\nLangkah 2\nDari (2), langsung diperoleh $x^2-4>0$.\n\nLangkah 3\nKeduanya secara terpisah cukup.\n\nKesimpulan: pilihan D."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$|x| > 2 \\Rightarrow x^2 > 4 \\Rightarrow x^2 - 4 > 0$. Numerus positif, log terdefinisi. **CUKUP** (menjawab \"ya\").\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x^2 > 4 \\Rightarrow x^2 - 4 > 0$. Numerus positif, log terdefinisi. **CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan masing-masing cukup (Jawaban: **D**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $f(x)=5^{x}+625\\cdot 5^{-x}$ dengan $2\\le x\\le4$ bulat. Berapa jumlah f(x) di kedua batas interval?",
-    "pilihan": [
-      "$844$",
-      "$760$",
-      "$508$",
-      "$676$",
-      "$592$"
-    ],
+    "pilihan": ["$844$", "$760$", "$508$", "$676$", "$592$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nTetapkan $t=5^{x}>0$. Bentuk $t+625/t$ mencapai minimum bebas pada $t=25$.\n\nLangkah 2\nKarena batas harus dipenuhi, evaluasi tiap masukan bulat: $f(2)=50$, $f(3)=130$, $f(4)=626$.\n\nLangkah 3\nBandingkan nilai yang sesuai dengan pertanyaan. Hasilnya $676$.\n\nJawaban: D — $676$."
+    "pembahasan": "**Langkah 1: Hitung $f(2)$**\n\n$$\nf(2) = 5^2 + 625 \\cdot 5^{-2} = 25 + 625 \\cdot \\frac{1}{25} = 25 + 25 = 50\n$$\n\n**Langkah 2: Hitung $f(4)$**\n\n$$\nf(4) = 5^4 + 625 \\cdot 5^{-4} = 625 + \\frac{625}{625} = 625 + 1 = 626\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\nf(2) + f(4) = 50 + 626 = 676\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$676$** (Jawaban: **D**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{2}\\log (x-2)+{}^{2}\\log (x-2)=2$, tentukan $x+1/x$.",
-    "pilihan": [
-      "$\\frac{19}{4}$",
-      "$\\frac{15}{4}$",
-      "$4$",
-      "$\\frac{9}{2}$",
-      "$\\frac{17}{4}$"
-    ],
+    "pilihan": ["$\\frac{19}{4}$", "$\\frac{15}{4}$", "$4$", "$\\frac{9}{2}$", "$\\frac{17}{4}$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nSyarat kedua numerus positif. Karena $x>2$ memastikan keduanya positif, titik ini menjadi batas domain.\n\nLangkah 2\nGabungkan logaritma: $(x-2)(x-2)=4$. Letakkan $t=x-2$; akar $2$ atau $-2$.\n\nLangkah 3\nHanya akar positif sah. Jadi $x=4$ dan target bernilai $\\frac{17}{4}$.\n\nJawaban: E — $\\frac{17}{4}$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 2 > 0 \\Rightarrow x > 2\n$$\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n\\begin{aligned}\n{}^{2}\\log((x - 2)^2) &= 2 \\\\\n(x - 2)^2 &= 2^2 = 4 \\\\\nx - 2 &= \\pm 2\n\\end{aligned}\n$$\n\n- $x - 2 = 2 \\Rightarrow x = 4$ ✓\n- $x - 2 = -2 \\Rightarrow x = 0$ ✗ (tidak memenuhi $x > 2$)\n\n**Langkah 3: Hitung $x + 1/x$**\n\n$$\nx + \\frac{1}{x} = 4 + \\frac{1}{4} = \\frac{17}{4}\n$$\n\n**Kesimpulan:** Jadi, $x + 1/x = \\mathbf{\\frac{17}{4}}$ (Jawaban: **E**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui bilangan bulat $x$ memenuhi $5^{-1}<5^{x}\\le5^{3}$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$12$",
-      "$16$",
-      "$14$",
-      "$15$",
-      "$13$"
-    ],
+    "pilihan": ["$12$", "$16$", "$14$", "$15$", "$13$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nBasis lebih dari 1; fungsi eksponen meningkat.\n\nLangkah 2\nMaka $-1<x\\le3$. Bilangan bulat yang memenuhi: 0, 1, 2, 3.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $14$.\n\nJawaban: C — $14$."
+    "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $5 > 1$, fungsi eksponen meningkat:\n\n$$\n-1 < x \\le 3\n$$\n\n**Langkah 2: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = 0, 1, 2, 3$.\n\n**Langkah 3: Jumlah kuadrat**\n\n$$\n0^2 + 1^2 + 2^2 + 3^2 = 0 + 1 + 4 + 9 = 14\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$14$** (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $-5\\le x\\le6$, fungsi $f(x)={}^{2}\\log ({}^{2}\\log \\frac{x+1}{x-2})$ terdefinisi jika kedua numerus positif. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$66$",
-      "$96$",
-      "$86$",
-      "$106$",
-      "$76$"
-    ],
+    "pilihan": ["$66$", "$96$", "$86$", "$106$", "$76$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nSyarat penyebut bukan nol dan rasio positif. Log luar memerlukan log dalam positif, sehingga (basis meningkat) rasio harus lebih dari 1.\n\nLangkah 2\nPertidaksamaan $\\frac{x+1}{x-2}>1$ berarti $\\frac{3}{x-2}>0$. Pembilang positif sehingga $x>2$. Bilangan bulat yang memenuhi: 3, 4, 5, 6.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $86$.\n\nJawaban: C — $86$."
+    "pembahasan": "**Langkah 1: Syarat logaritma dalam**\n\nNumerus $\\frac{x + 1}{x - 2}$ harus positif dan penyebut tidak nol ($x \\ne 2$):\n\n$$\n\\frac{x + 1}{x - 2} > 0\n$$\n\nAkar: $x = -1$ dan $x = 2$. Solusi: $x < -1$ atau $x > 2$.\n\n**Langkah 2: Syarat logaritma luar**\n\n${}^{2}\\log\\left(\\frac{x + 1}{x - 2}\\right)$ harus positif:\n\n$$\n\\frac{x + 1}{x - 2} > 1\n$$\n\n$$\n\\begin{aligned}\n\\frac{x + 1 - (x - 2)}{x - 2} &> 0 \\\\\n\\frac{3}{x - 2} &> 0\n\\end{aligned}\n$$\n\nKarena pembilang $3 > 0$, maka $x - 2 > 0 \\Rightarrow x > 2$.\n\n**Langkah 3: Iriskan dengan rentang $-5 \\le x \\le 6$**\n\n$$\n2 < x \\le 6\n$$\n\nBilangan bulat yang memenuhi: $x = 3, 4, 5, 6$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n3^2 + 4^2 + 5^2 + 6^2 = 9 + 16 + 25 + 36 = 86\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$86$** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan ${}^{2}\\log (x^{2} - 3 x - 5)={}^{2}\\log x$ terpenuhi. Tentukan $1/x$.",
-    "pilihan": [
-      "$\\frac{2}{5}$",
-      "$0$",
-      "$- \\frac{1}{5}$",
-      "$\\frac{3}{5}$",
-      "$\\frac{1}{5}$"
-    ],
+    "pilihan": ["$\\frac{2}{5}$", "$0$", "$- \\frac{1}{5}$", "$\\frac{3}{5}$", "$\\frac{1}{5}$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nSyarat dari ruas kanan $x>0$. Karena basis sama, samakan kedua argumen.\n\nLangkah 2\nDidapat $\\left(x - 5\\right) \\left(x + 1\\right)=0$, sehingga akar $5$, $-1$. Hanya $5$ positif, dan argumen kedua ruas sama positif.\n\nLangkah 3\nNilai $1/x$ adalah $\\frac{1}{5}$.\n\nJawaban: E — $\\frac{1}{5}$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\nx^2 - 3x - 5 > 0\n$$\n\n**Langkah 2: Samakan argumen**\n\n$$\n\\begin{aligned}\nx^2 - 3x - 5 &= x \\\\\nx^2 - 4x - 5 &= 0 \\\\\n(x - 5)(x + 1) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 5$ atau $x = -1$.\n\n**Langkah 3: Cek syarat**\n\n- $x = 5$: memenuhi $x > 0$ ✓\n- $x = -1$: tidak memenuhi ✗\n\n**Langkah 4: Hitung $1/x$**\n\n$$\n\\frac{1}{x} = \\frac{1}{5}\n$$\n\n**Kesimpulan:** Jadi, $1/x = \\mathbf{\\frac{1}{5}}$ (Jawaban: **E**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $f(x)=- 2^{2x} + 16 \\cdot 2^{x} + 6$, tentukan selisih maksimum terhadap f(0).",
-    "pilihan": [
-      "$55$",
-      "$43$",
-      "$37$",
-      "$61$",
-      "$49$"
-    ],
+    "pilihan": ["$55$", "$43$", "$37$", "$61$", "$49$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nGanti $t=2^{x}$ sehingga bentuk kuadrat menjadi $70 - \\left(t - 8\\right)^{2}$.\n\nLangkah 2\nKuadrat selalu nonnegatif. Karena koefisiennya negatif, nilai terbesar $70$ tercapai pada $t=8$, yakni $x=3$.\n\nLangkah 3\nSesuai target, hasilnya $49$.\n\nJawaban: E — $49$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\nf(x) = -t^2 + 16t + 6 = 70 - (t - 8)^2\n$$\n\n**Langkah 2: Tentukan nilai maksimum**\n\nNilai maksimum $70$ tercapai saat $t = 8$, yaitu $2^x = 8 \\Rightarrow x = 3$.\n\n**Langkah 3: Hitung $f(0)$**\n\n$$\nf(0) = -2^0 + 16 \\cdot 2^0 + 6 = -1 + 16 + 6 = 21\n$$\n\n**Langkah 4: Hitung selisih**\n\n$$\nf_{\\max} - f(0) = 70 - 21 = 49\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$49$** (Jawaban: **E**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)=2^{x+4}$. Tentukan $f^{-1}(8)-f^{-1}(2)$.",
-    "pilihan": [
-      "$1$",
-      "$4$",
-      "$2$",
-      "$0$",
-      "$3$"
-    ],
+    "pilihan": ["$1$", "$4$", "$2$", "$0$", "$3$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nInvers dapat dicari dengan menyamakan keluaran $2^{r}$ dengan $2^{x+4}$.\n\nLangkah 2\nDiperoleh $x=r-4$. Jadi $f^{-1}(2^{r})=r-4$.\n\nLangkah 3\nTerapkan aturan pada setiap masukan dalam pertanyaan. Hasil $2$.\n\nJawaban: C — $2$."
+    "pembahasan": "**Langkah 1: Tentukan invers $f$**\n\n$$\ny = 2^{x+4} \\Rightarrow x + 4 = {}^{2}\\log y \\Rightarrow x = {}^{2}\\log y - 4\n$$\n\nJadi, $f^{-1}(y) = {}^{2}\\log y - 4$.\n\n**Langkah 2: Hitung $f^{-1}(8)$ dan $f^{-1}(2)$**\n\n$$\nf^{-1}(8) = {}^{2}\\log 8 - 4 = 3 - 4 = -1\n$$\n\n$$\nf^{-1}(2) = {}^{2}\\log 2 - 4 = 1 - 4 = -3\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\nf^{-1}(8) - f^{-1}(2) = -1 - (-3) = 2\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$2$** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $-3\\le x\\le5$, berlaku $5^{2x} - 26 \\cdot 5^{x} + 25>0$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$48$",
-      "$64$",
-      "$72$",
-      "$80$",
-      "$56$"
-    ],
+    "pilihan": ["$48$", "$64$", "$72$", "$80$", "$56$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nAmbil $t=5^{x}>0$. Pertidaksamaan menjadi $\\left(t - 25\\right) \\left(t - 1\\right)>0$.\n\nLangkah 2\nTanda positif di luar akar: $t<1\\text{ atau }t>25$. Maka $x<0\\text{ atau }x>2$. Bilangan bulat yang memenuhi: -3, -2, -1, 3, 4, 5.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $64$.\n\nJawaban: B — $64$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 5^x > 0$**\n\n$$\nt^2 - 26t + 25 > 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 25)(t - 1) > 0\n$$\n\nSolusi: $t < 1$ atau $t > 25$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t < 1 \\Rightarrow 5^x < 5^0 \\Rightarrow x < 0$\n- $t > 25 \\Rightarrow 5^x > 5^2 \\Rightarrow x > 2$\n\n**Langkah 4: Daftarkan bilangan bulat dalam rentang $-3 \\le x \\le 5$**\n\n$x < 0$: $x = -3, -2, -1$.\n\n$x > 2$: $x = 3, 4, 5$.\n\n**Langkah 5: Jumlah kuadrat**\n\n$$\n(-3)^2 + (-2)^2 + (-1)^2 + 3^2 + 4^2 + 5^2 = 9 + 4 + 1 + 9 + 16 + 25 = 64\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$64$** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Jika $2^{\\left(x + 2\\right)^{2}}=2^{25}$, tentukan jumlah kuadrat seluruh nilai $x$.",
-    "pilihan": [
-      "$51$",
-      "$44$",
-      "$58$",
-      "$65$",
-      "$72$"
-    ],
+    "pilihan": ["$51$", "$44$", "$58$", "$65$", "$72$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nSamakan eksponen karena basis sama: $\\left(x + 2\\right)^{2}=25$.\n\nLangkah 2\nAkar persamaan adalah $x=-2\\pm 5$, yaitu $-7$, $3$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $58$.\n\nJawaban: C — $58$."
+    "pembahasan": "**Langkah 1: Samakan eksponen**\n\nBasis $2 > 1$:\n\n$$\n(x + 2)^2 = 25\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\nx + 2 = \\pm 5\n$$\n\n$$\nx = 3 \\quad \\text{atau} \\quad x = -7\n$$\n\n**Langkah 3: Jumlah kuadrat**\n\n$$\n3^2 + (-7)^2 = 9 + 49 = 58\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$58$** (Jawaban: **C**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $a=\\frac{1}{2}$ dan $c=16$. Berapa $a^{{}^{c}\\log 2}$?",
-    "pilihan": [
-      "$\\frac{2^{\\frac{3}{4}}}{2} + 1$",
-      "$2^{\\frac{3}{4}}$",
-      "$-1 + \\frac{2^{\\frac{3}{4}}}{2}$",
-      "$\\frac{2^{\\frac{3}{4}}}{2}$",
-      "$\\frac{2^{\\frac{3}{4}}}{4}$"
-    ],
+    "pilihan": ["$\\frac{2^{\\frac{3}{4}}}{2} + 1$", "$2^{\\frac{3}{4}}$", "$-1 + \\frac{2^{\\frac{3}{4}}}{2}$", "$\\frac{2^{\\frac{3}{4}}}{2}$", "$\\frac{2^{\\frac{3}{4}}}{4}$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nNyatakan $a=2^{-1}$, $c=2^{4}$.\n\nLangkah 2\nSetiap log dengan basis pangkat dari 2 dapat dihitung dari rasio eksponen.\n\nLangkah 3\nTerapkan aturan pangkat dan hasilnya $\\frac{2^{\\frac{3}{4}}}{2}$.\n\nJawaban: D — $\\frac{2^{\\frac{3}{4}}}{2}$."
+    "pembahasan": "**Langkah 1: Hitung ${}^{c}\\log 2$**\n\n$$\n{}^{16}\\log 2 = {}^{2^4}\\log 2^1 = \\frac{1}{4}\n$$\n\n**Langkah 2: Hitung $a^{{}^{c}\\log 2}$**\n\n$$\na^{{}^{c}\\log 2} = \\left(\\frac{1}{2}\\right)^{1/4} = 2^{-1/4}\n$$\n\n**Langkah 3: Nyatakan dalam bentuk opsi**\n\n$$\n2^{-1/4} = \\frac{2^{3/4}}{2^{1}} = \\frac{2^{3/4}}{2}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{2^{3/4}}{2}$** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui ${}^{4}\\log (x-3)=2$. Tentukan $x+1$.",
-    "pilihan": [
-      "$16$",
-      "$20$",
-      "$22$",
-      "$24$",
-      "$18$"
-    ],
+    "pilihan": ["$16$", "$20$", "$22$", "$24$", "$18$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nKarena basis $4$ adalah $2^{2}$, perubahan basis memberikan setengah dari log berbasis 2.\n\nLangkah 2\nMaka ${}^{2}\\log (x-3)=4$, sehingga $x-3=16$ dan $x=19$.\n\nLangkah 3\nNilai yang ditanya $20$.\n\nJawaban: B — $20$."
+    "pembahasan": "**Langkah 1: Gunakan definisi logaritma**\n\n$$\n{}^{4}\\log(x - 3) = 2 \\Rightarrow x - 3 = 4^2 = 16\n$$\n\n**Langkah 2: Tentukan $x$**\n\n$$\nx = 16 + 3 = 19\n$$\n\n**Langkah 3: Hitung $x + 1$**\n\n$$\nx + 1 = 19 + 1 = 20\n$$\n\n**Kesimpulan:** Jadi, $x + 1 = \\mathbf{20}$ (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)=2^{-\\left(x - 3\\right)^{2}}$ dibatasi pada $1\\le x\\le5$ bulat. Tentukan rasio maksimum terhadap minimum.",
-    "pilihan": [
-      "$16$",
-      "$12$",
-      "$14$",
-      "$18$",
-      "$20$"
-    ],
+    "pilihan": ["$16$", "$12$", "$14$", "$18$", "$20$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nEksponen $-\\left(x - 3\\right)^{2}$ paling besar saat jarak ke $3$ terkecil dan paling kecil saat jarak terbesar.\n\nLangkah 2\nNilai terbesar $1$; nilai terkecil $\\frac{1}{16}$ pada ujung interval terjauh.\n\nLangkah 3\nDengan kedua batas tersebut, hasil yang diminta adalah $16$.\n\nJawaban: A — $16$."
+    "pembahasan": "**Langkah 1: Analisis eksponen**\n\nEksponen $-(x - 3)^2$ paling besar saat $(x - 3)^2$ paling kecil, yaitu $x = 3$ (eksponen $= 0$):\n\n$$\nf(3) = 2^0 = 1 \\quad (\\text{maksimum})\n$$\n\n**Langkah 2: Cari nilai minimum**\n\nNilai minimum saat eksponen paling kecil, yaitu pada $x = 1$ atau $x = 5$ (jarak terjauh dari $3$):\n\n$$\n-(1 - 3)^2 = -4 \\Rightarrow f(1) = 2^{-4} = \\frac{1}{16}\n$$\n\n**Langkah 3: Hitung rasio**\n\n$$\n\\frac{f_{\\max}}{f_{\\min}} = \\frac{1}{1/16} = 16\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$16$** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui ${}^{a}\\log b=p$ dan ${}^{b}\\log c=q$, dengan $a,b,c>1$. Tentukan ${}^{bc}\\log a^2$ dalam $p,q$.",
-    "pilihan": [
-      "$\\frac{p \\left(q + 1\\right) + 2}{p \\left(q + 1\\right)}$",
-      "$\\frac{2}{p \\left(q + 1\\right)}$",
-      "$\\frac{4}{p \\left(q + 1\\right)}$",
-      "$\\frac{1}{p \\left(q + 1\\right)}$",
-      "$\\frac{- p \\left(q + 1\\right) + 2}{p \\left(q + 1\\right)}$"
-    ],
+    "pilihan": ["$\\frac{p \\left(q + 1\\right) + 2}{p \\left(q + 1\\right)}$", "$\\frac{2}{p \\left(q + 1\\right)}$", "$\\frac{4}{p \\left(q + 1\\right)}$", "$\\frac{1}{p \\left(q + 1\\right)}$", "$\\frac{- p \\left(q + 1\\right) + 2}{p \\left(q + 1\\right)}$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nDari rantai perubahan basis, ${}^{a}\\log c=pq$.\n\nLangkah 2\nNyatakan seluruh log dari argumen dan basis yang diminta dalam basis $a$; gunakan perkalian, pangkat, dan pembagian.\n\nLangkah 3\nRasionya memberi $\\frac{2}{p \\left(q + 1\\right)}$.\n\nJawaban: B — $\\frac{2}{p \\left(q + 1\\right)}$."
+    "pembahasan": "**Langkah 1: Nyatakan ${}^{a}\\log c$**\n\n$$\n{}^{a}\\log c = {}^{a}\\log b \\cdot {}^{b}\\log c = pq\n$$\n\n**Langkah 2: Gunakan perubahan basis**\n\n$$\n{}^{bc}\\log a^2 = \\frac{{}^{a}\\log a^2}{{}^{a}\\log(bc)} = \\frac{2}{{}^{a}\\log b + {}^{a}\\log c}\n$$\n\n$$\n= \\frac{2}{p + pq} = \\frac{2}{p(1 + q)}\n$$\n\n**Kesimpulan:** Jadi, ${}^{bc}\\log a^2 = \\mathbf{\\frac{2}{p(q + 1)}}$ (Jawaban: **B**)."
   }
 ]
