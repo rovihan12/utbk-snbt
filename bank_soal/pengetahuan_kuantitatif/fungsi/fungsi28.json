@@ -11,7 +11,7 @@
       "38"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUntuk $1\\le n\\le50$, A berbiaya $20000+800n$ dan B Rp50.000. Syarat B lebih murah memberi $n>37,5$.\n\n**Langkah 2:**\n\nMaka lembar terkecil adalah 38, masih berada di cabang pertama. Cabang kedua tidak dapat menghasilkan $n$ yang lebih kecil.\n\n**Langkah 3:**\n\nCek $A(38)=50400$ dan $B(38)=50000$; jawaban 38.\n\n**Kesimpulan:** 38."
+    "pembahasan": "**Langkah 1: Uji cabang pertama ($1 \\le n \\le 50$)**\n\nBiaya paket A adalah $20.000 + 800n$, sedangkan biaya paket B adalah $50.000$. Syarat B lebih murah daripada A:\n\n$$\n\\begin{aligned}\n50.000 &< 20.000 + 800n \\\\\n30.000 &< 800n \\\\\nn &> \\frac{30.000}{800} = 37{,}5\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan bilangan bulat terkecil**\n\nBilangan bulat terkecil yang lebih besar dari $37{,}5$ adalah $n = 38$, dan nilai ini masih berada di cabang pertama ($1 \\le n \\le 50$).\n\n**Langkah 3: Verifikasi biaya untuk $n = 38$**\n\n$$\n\\begin{aligned}\nA(38) &= 20.000 + 800(38) = 50.400 \\\\\nB(38) &= 50.000\n\\end{aligned}\n$$\n\nKarena $B(38) < A(38)$, maka $n = 38$ memenuhi.\n\n**Kesimpulan:** Jadi, jumlah lembar bulat terkecilnya adalah **$38$** (Jawaban: **E**)."
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
       "504"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPendapatan $100n-2n^2$, biaya $20n+200$. Laba $-2n^2+80n-200$.\n\n**Langkah 2:**\n\nLengkapi kuadrat $-2(n-20)^2+600$.\n\n**Langkah 3:**\n\nJumlah $n=20$ memenuhi batas harga dan bilangan bulat. Laba maksimum 600 ribu.\n\n**Kesimpulan:** 600."
+    "pembahasan": "**Langkah 1: Susun fungsi laba dalam ribu rupiah**\n\n- Pendapatan: $n(100 - 2n) = 100n - 2n^2$\n- Total biaya: $20n + 200$\n\n$$\n\\begin{aligned}\nL(n) &= (100n - 2n^2) - (20n + 200) \\\\\n&= -2n^2 + 80n - 200\n\\end{aligned}\n$$\n\n**Langkah 2: Lengkapi kuadrat untuk mencari nilai maksimum**\n\n$$\n\\begin{aligned}\nL(n) &= -2(n^2 - 40n) - 200 \\\\\n&= -2((n - 20)^2 - 400) - 200 \\\\\n&= -2(n - 20)^2 + 600\n\\end{aligned}\n$$\n\n**Langkah 3: Cek syarat domain**\n\nMaksimum tercapai saat $n = 20$ (bulat nonnegatif dan harga $100 - 2(20) = 60 \\ge 0$), dengan laba maksimum $600$ ribu rupiah.\n\n**Kesimpulan:** Jadi, laba maksimumnya adalah **$600$** ribu rupiah (Jawaban: **C**)."
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
       "2"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJumlah gula awal $12\\cdot0,25=3$ liter. Untuk kadar 15%, volume akhir sebelum pengambilan $3/0,15=20$.\n\n**Langkah 2:**\n\nPengambilan 4 liter homogen menyisakan 16 liter dengan kadar tetap 15%.\n\n**Langkah 3:**\n\nGula tersisa $16\\cdot0,15=2,4=12/5$ liter.\n\n**Kesimpulan:** $\\frac{12}{5}$."
+    "pembahasan": "**Langkah 1: Hitung jumlah gula awal dan volume setelah pengenceran**\n\n$$\n\\text{Gula awal} = 12 \\cdot 0{,}25 = 3\\text{ liter}\n$$\n\nSetelah air ditambahkan hingga kadar gula menjadi $15\\%$, volume total campuran menjadi:\n\n$$\nV = \\frac{3}{0{,}15} = 20\\text{ liter}\n$$\n\n**Langkah 2: Hitung sisa volume setelah diambil 4 liter**\n\n$$\nV_{\\text{sisa}} = 20 - 4 = 16\\text{ liter}\n$$\n\nKarena larutan homogen, kadar gula tetap $15\\%$.\n\n**Langkah 3: Hitung gula murni yang tersisa**\n\n$$\n\\text{Gula tersisa} = 16 \\cdot 0{,}15 = 2{,}4 = \\frac{12}{5}\\text{ liter}\n$$\n\n**Kesimpulan:** Jadi, gula murni yang tersisa adalah **$\\frac{12}{5}$** liter (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -53,7 +53,7 @@
       "5"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJika lebar $w$, panjang $30-w$ dengan $w\\le15$. Syarat luas $w(30-w)\\ge216$.\n\n**Langkah 2:**\n\nFaktorkan $(w-12)(w-18)\\le0$, sehingga $12\\le w\\le15$.\n\n**Langkah 3:**\n\nSelisih $30-2w$ paling besar saat $w=12$, yaitu 6 m.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Nyatakan panjang dalam lebar $w$**\n\nDari keliling $2(p + w) = 60$, diperoleh $p + w = 30 \\Rightarrow p = 30 - w$. Karena $p \\ge w$, maka $w \\le 15$.\n\n**Langkah 2: Selesaikan pertidaksamaan luas**\n\n$$\n\\begin{aligned}\nw(30 - w) &\\ge 216 \\\\\n30w - w^2 &\\ge 216 \\\\\nw^2 - 30w + 216 &\\le 0 \\\\\n(w - 12)(w - 18) &\\le 0\n\\end{aligned}\n$$\n\nDiperoleh $12 \\le w \\le 18$. Diiris dengan $w \\le 15$, menjadi $12 \\le w \\le 15$.\n\n**Langkah 3: Cari selisih maksimum $p - w$**\n\n$$\np - w = (30 - w) - w = 30 - 2w\n$$\n\nSelisih paling besar saat $w$ minimum ($w = 12$):\n\n$$\n30 - 2(12) = 6\\text{ m}\n$$\n\n**Kesimpulan:** Jadi, selisih maksimum panjang dan lebarnya adalah **$6$** m (Jawaban: **C**)."
   },
   {
     "id": 5,
@@ -67,7 +67,7 @@
       "1252"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBatas $3a+2b\\le60$ dan $a+3b\\le48$. Titik potong real $a=12,b=12$.\n\n**Langkah 2:**\n\nTitik sudut lainnya $(0,0),(20,0),(0,16)$. Nilai laba di empat sudut adalah 0,800,1080,800.\n\n**Langkah 3:**\n\nTitik $(12,12)$ bulat dan sah, maka maksimum 1080.\n\n**Kesimpulan:** 1080."
+    "pembahasan": "**Langkah 1: Susun sistem pertidaksamaan dan fungsi objektif**\n\n- Bahan X: $3a + 2b \\le 60$\n- Bahan Y: $a + 3b \\le 48$\n- Nonnegatif: $a \\ge 0$ dan $b \\ge 0$\n- Fungsi laba (ribu rupiah): $Z = 40a + 50b$\n\n**Langkah 2: Cari titik potong kedua garis batas**\n\nDari $a + 3b = 48$, diperoleh $a = 48 - 3b$. Substitusi ke $3a + 2b = 60$:\n\n$$\n\\begin{aligned}\n3(48 - 3b) + 2b &= 60 \\\\\n144 - 7b &= 60 \\\\\n7b &= 84 \\Rightarrow b = 12\n\\end{aligned}\n$$\n\nMaka $a = 48 - 3(12) = 12$, sehingga titik potongnya adalah $(12, 12)$.\n\n**Langkah 3: Uji nilai laba pada keempat titik sudut**\n\n- $(0, 0) \\Rightarrow Z = 0$\n- $(20, 0) \\Rightarrow Z = 40(20) = 800$\n- $(0, 16) \\Rightarrow Z = 50(16) = 800$\n- $(12, 12) \\Rightarrow Z = 40(12) + 50(12) = 480 + 600 = 1080$\n\nTitik $(12, 12)$ berupa bilangan bulat dan memenuhi semua kendala.\n\n**Kesimpulan:** Jadi, laba maksimumnya adalah **$1080$** ribu rupiah (Jawaban: **B**)."
   },
   {
     "id": 6,
@@ -81,7 +81,7 @@
       "$\\frac{45}{2}$"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPada 5 menit pertama, volume $12\\cdot5=60$ liter.\n\n**Langkah 2:**\n\nSisa kapasitas 140 liter; debit bersih setelah bocor adalah $12-4=8$ liter/menit.\n\n**Langkah 3:**\n\nWaktu tambahan $140/8=17,5$ menit, total 22,5 menit.\n\n**Kesimpulan:** $\\frac{45}{2}$."
+    "pembahasan": "**Langkah 1: Hitung volume terisi pada 5 menit pertama**\n\n$$\nV_1 = 12 \\cdot 5 = 60\\text{ liter}\n$$\n\n**Langkah 2: Hitung sisa kapasitas dan debit bersih**\n\n- Sisa kapasitas: $200 - 60 = 140$ liter\n- Debit bersih setelah bocor: $12 - 4 = 8$ liter/menit\n\n**Langkah 3: Hitung waktu tambahan dan total waktu**\n\n$$\n\\begin{aligned}\nt_{\\text{tambahan}} &= \\frac{140}{8} = \\frac{35}{2} = 17{,}5\\text{ menit} \\\\\nt_{\\text{total}} &= 5 + \\frac{35}{2} = \\frac{45}{2}\\text{ menit}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total waktu yang diperlukan adalah **$\\frac{45}{2}$** menit (Jawaban: **E**)."
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
       "184"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan harga awal $p$ ribu. A berbiaya $0,9p$, B $0,8(p+25)$.\n\n**Langkah 2:**\n\nSamakan: $0,9p=0,8p+20$.\n\n**Langkah 3:**\n\nMaka $p=200$ ribu rupiah.\n\n**Kesimpulan:** 200."
+    "pembahasan": "**Langkah 1: Nyatakan harga akhir kedua paket dalam $p$ (ribu rupiah)**\n\n- Paket A (diskon $10\\%$): $0{,}9p$\n- Paket B (diskon $20\\%$ setelah ditambah $25$): $0{,}8(p + 25)$\n\n**Langkah 2: Samakan kedua harga akhir**\n\n$$\n\\begin{aligned}\n0{,}9p &= 0{,}8(p + 25) \\\\\n0{,}9p &= 0{,}8p + 20 \\\\\n0{,}1p &= 20 \\\\\np &= 200\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, harga awalnya adalah **$200$** ribu rupiah (Jawaban: **D**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "14"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan jumlah kelompok ketiga $n$. Total nilai $12(75)+18(80)+90n=2340+90n$.\n\n**Langkah 2:**\n\nRata-rata gabungan memberi $2340+90n=82(30+n)$.\n\n**Langkah 3:**\n\nDiperoleh $8n=120$, jadi $n=15$.\n\n**Kesimpulan:** 15."
+    "pembahasan": "**Langkah 1: Hitung total nilai ketiga kelompok**\n\nMisalkan banyak siswa kelompok ketiga adalah $n$.\n\n$$\n\\begin{aligned}\n\\text{Total nilai} &= 12(75) + 18(80) + 90n \\\\\n&= 900 + 1440 + 90n \\\\\n&= 2340 + 90n\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus rata-rata gabungan**\n\n$$\n\\begin{aligned}\n2340 + 90n &= 82(12 + 18 + n) \\\\\n2340 + 90n &= 82(30 + n) \\\\\n2340 + 90n &= 2460 + 82n \\\\\n8n &= 120 \\\\\nn &= 15\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak siswa kelompok ketiga adalah **$15$** orang (Jawaban: **B**)."
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
       "11"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nAmbil pusat horizontal sebagai $x=0$. Model $y=12-ax^2$.\n\n**Langkah 2:**\n\nData $8=12-16a$ memberi $a=1/4$. Saat $y=3$, $x^2=36$.\n\n**Langkah 3:**\n\nPosisi tepi pada $x=-6$ dan 6. Lebarnya 12 m.\n\n**Kesimpulan:** 12."
+    "pembahasan": "**Langkah 1: Susun model parabola simetris**\n\nAmbil titik tengah jembatan sebagai $x = 0$, sehingga puncaknya di $(0, 12)$ dan persamaannya:\n\n$$y = 12 - ax^2$$\n\n**Langkah 2: Cari nilai $a$ dari titik $(4, 8)$**\n\n$$\n\\begin{aligned}\n8 &= 12 - a(4^2) \\\\\n16a &= 4 \\Rightarrow a = \\frac{1}{4}\n\\end{aligned}\n$$\n\n**Langkah 3: Cari nilai $x$ pada ketinggian $y = 3$ m**\n\n$$\n\\begin{aligned}\n3 &= 12 - \\frac{1}{4}x^2 \\\\\n\\frac{1}{4}x^2 &= 9 \\\\\nx^2 &= 36 \\Rightarrow x = \\pm 6\n\\end{aligned}\n$$\n\nLebar jembatan adalah jarak dari $x = -6$ ke $x = 6$, yaitu $6 - (-6) = 12$ m.\n\n**Kesimpulan:** Jadi, lebar jembatan pada ketinggian 3 m adalah **$12$** m (Jawaban: **C**)."
   },
   {
     "id": 10,
@@ -137,7 +137,7 @@
       "28"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan $n>5$ peserta. Dalam ribuan, $1500/(n-5)-1500/n=10$.\n\n**Langkah 2:**\n\nGabungkan: $7500/[n(n-5)]=10$, jadi $n^2-5n-750=0$.\n\n**Langkah 3:**\n\nFaktorkan $(n-30)(n+25)=0$. Karena $n>5$, maka $n=30$.\n\n**Kesimpulan:** 30."
+    "pembahasan": "**Langkah 1: Susun persamaan dalam ribuan rupiah**\n\nMisalkan jumlah peserta semula adalah $n$ ($n > 5$):\n\n$$\n\\frac{1500}{n - 5} - \\frac{1500}{n} = 10\n$$\n\n**Langkah 2: Samakan penyebut dan sederhanakan**\n\n$$\n\\begin{aligned}\n\\frac{1500n - 1500(n - 5)}{n(n - 5)} &= 10 \\\\\n\\frac{7500}{n(n - 5)} &= 10 \\\\\nn(n - 5) &= 750 \\\\\nn^2 - 5n - 750 &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Faktorkan persamaan kuadrat**\n\n$$\n(n - 30)(n + 25) = 0\n$$\n\nKarena $n > 5$, dipilih $n = 30$.\n\n**Kesimpulan:** Jadi, jumlah peserta semula adalah **$30$** orang (Jawaban: **A**)."
   },
   {
     "id": 11,
@@ -151,7 +151,7 @@
       "16"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan jumlah koin Rp500 adalah $a$ dan Rp1.000 adalah $b$. Dalam ribuan rupiah, $0,5a+b=25$.\n\n**Langkah 2:**\n\nSetelah pergantian, $b+5=2(a-5)$, sehingga $b=2a-15$.\n\n**Langkah 3:**\n\nSubstitusi menghasilkan $2,5a=40$, jadi $a=16$ dan $b=17$.\n\n**Kesimpulan:** 17."
+    "pembahasan": "**Langkah 1: Susun persamaan dalam ribuan rupiah**\n\nMisalkan banyak koin Rp500 adalah $a$ dan koin Rp1.000 adalah $b$.\n- Total nilai: $0{,}5a + b = 25$\n- Setelah pergantian: $b + 5 = 2(a - 5) \\Rightarrow b = 2a - 15$\n\n**Langkah 2: Substitusi $b = 2a - 15$ ke persamaan pertama**\n\n$$\n\\begin{aligned}\n0{,}5a + (2a - 15) &= 25 \\\\\n2{,}5a &= 40 \\\\\na &= 16\n\\end{aligned}\n$$\n\n**Langkah 3: Cari nilai $b$**\n\n$$\nb = 2(16) - 15 = 32 - 15 = 17\n$$\n\n**Kesimpulan:** Jadi, banyak koin Rp1.000 semula adalah **$17$** keping (Jawaban: **A**)."
   },
   {
     "id": 12,
@@ -165,7 +165,7 @@
       "24"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nWaktu dalam jam $5/2$. Persamaan $6/v+6/(v+2)=5/2$.\n\n**Langkah 2:**\n\nKalikan dengan $2v(v+2)$: $24(v+1)=5v(v+2)$. Susun $(v-4)(5v+6)=0$.\n\n**Langkah 3:**\n\nKecepatan positif memberi $v=4$, maka $v(v+2)=24$.\n\n**Kesimpulan:** 24."
+    "pembahasan": "**Langkah 1: Susun persamaan waktu dalam jam**\n\nTotal waktu $150$ menit $= \\frac{5}{2}$ jam, dengan masing-masing segmen berjarak $6$ km:\n\n$$\n\\frac{6}{v} + \\frac{6}{v + 2} = \\frac{5}{2}\n$$\n\n**Langkah 2: Kalikan kedua ruas dengan $2v(v + 2)$**\n\n$$\n\\begin{aligned}\n12(v + 2) + 12v &= 5v(v + 2) \\\\\n24v + 24 &= 5v^2 + 10v \\\\\n5v^2 - 14v - 24 &= 0 \\\\\n(v - 4)(5v + 6) &= 0\n\\end{aligned}\n$$\n\nKarena kecepatan positif ($v > 0$), maka $v = 4$.\n\n**Langkah 3: Hitung $v(v + 2)$**\n\n$$\nv(v + 2) = 4(4 + 2) = 4 \\cdot 6 = 24\n$$\n\n**Kesimpulan:** Jadi, nilai $v(v + 2) = \\mathbf{24}$ (Jawaban: **E**)."
   },
   {
     "id": 13,
@@ -179,7 +179,7 @@
       "69"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nAwalnya jarak kaki ke tembok $\\sqrt{13^2-5^2}=12$ m.\n\n**Langkah 2:**\n\nSesudah digeser, jarak menjadi 10 m. Gunakan Pythagoras.\n\n**Langkah 3:**\n\nKuadrat tinggi baru $13^2-10^2=69$.\n\n**Kesimpulan:** 69."
+    "pembahasan": "**Langkah 1: Cari jarak kaki tangga awal ke tembok**\n\nDengan teorema Pythagoras:\n\n$$\nd_1 = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ m}\n$$\n\n**Langkah 2: Hitung jarak setelah digeser 2 m mendekati tembok**\n\n$$\nd_2 = 12 - 2 = 10\\text{ m}\n$$\n\n**Langkah 3: Hitung kuadrat tinggi baru ujung tangga**\n\n$$\n\\begin{aligned}\nh_2^2 &= 13^2 - 10^2 \\\\\n&= 169 - 100 = 69\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, kuadrat tinggi ujung tangga setelah pergeseran adalah **$69$** (Jawaban: **E**)."
   },
   {
     "id": 14,
@@ -193,7 +193,7 @@
       "3"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUntuk berat $w>2$, layanan pertama berbiaya $12+4(w-2)=4w+4$ ribu.\n\n**Langkah 2:**\n\nPesaing berbiaya $5w$ ribu. Samakan $4w+4=5w$.\n\n**Langkah 3:**\n\nDiperoleh $w=4$, memenuhi cabang.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Susun persamaan biaya dalam ribu rupiah untuk $w > 2$**\n\n- Perusahaan pertama: $12 + 4(w - 2) = 4w + 4$\n- Pesaing: $5w$\n\n**Langkah 2: Samakan kedua biaya**\n\n$$\n\\begin{aligned}\n4w + 4 &= 5w \\\\\nw &= 4\n\\end{aligned}\n$$\n\nNilai $w = 4$ kg memenuhi syarat cabang $w > 2$.\n\n**Kesimpulan:** Jadi, kedua biaya tepat sama pada berat **$4$** kg (Jawaban: **D**)."
   },
   {
     "id": 15,
@@ -207,7 +207,7 @@
       "14"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan modal $M>0$. Harga sebelum diskon $1,25M$.\n\n**Langkah 2:**\n\nHarga akhir $1,25M(1-d/100)=1,10M$. Bagi dengan $1,25M$, diperoleh $1-d/100=0,88$.\n\n**Langkah 3:**\n\nJadi $d=12$.\n\n**Kesimpulan:** 12."
+    "pembahasan": "**Langkah 1: Nyatakan harga akhir terhadap modal $M$**\n\nHarga sebelum diskon adalah $1{,}25M$. Setelah didiskon $d\\%$, harga akhir harus sama dengan $1{,}10M$ (laba $10\\%$):\n\n$$\n1{,}25M\\left(1 - \\frac{d}{100}\\right) = 1{,}10M\n$$\n\n**Langkah 2: Bagi kedua ruas dengan $1{,}25M$**\n\n$$\n\\begin{aligned}\n1 - \\frac{d}{100} &= \\frac{1{,}10}{1{,}25} = 0{,}88 \\\\\n\\frac{d}{100} &= 0{,}12 \\\\\nd &= 12\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $d = \\mathbf{12}$ (Jawaban: **B**)."
   },
   {
     "id": 16,
@@ -221,7 +221,7 @@
       "9"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan benar $b$, salah $s$. Skor memberi $4b-2s=92$, sehingga $s=2b-46$.\n\n**Langkah 2:**\n\nBanyak dijawab $b+s=3b-46$ berada pada $[30,40]$, maka $26\\le b\\le28$.\n\n**Langkah 3:**\n\nMaksimum salah saat $b=28$, yaitu 10.\n\n**Kesimpulan:** 10."
+    "pembahasan": "**Langkah 1: Nyatakan banyak salah ($s$) dalam benar ($b$)**\n\n$$\n\\begin{aligned}\n4b - 2s &= 92 \\\\\n2b - s &= 46 \\\\\ns &= 2b - 46\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan batas banyak soal yang dijawab ($30 \\le b + s \\le 40$)**\n\n$$\n\\begin{aligned}\n30 &\\le b + (2b - 46) \\le 40 \\\\\n30 &\\le 3b - 46 \\le 40 \\\\\n76 &\\le 3b \\le 86\n\\end{aligned}\n$$\n\nKarena $b$ bilangan bulat, maka $26 \\le b \\le 28$.\n\n**Langkah 3: Cari jumlah maksimum jawaban salah**\n\nNilai $s = 2b - 46$ paling besar saat $b = 28$:\n\n$$\ns = 2(28) - 46 = 56 - 46 = 10\n$$\n\n**Kesimpulan:** Jadi, jumlah maksimum jawaban salah adalah **$10$** (Jawaban: **D**)."
   },
   {
     "id": 17,
@@ -235,7 +235,7 @@
       "7"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSyarat $-t^2+14t\\ge40$ setara $t^2-14t+40\\le0$.\n\n**Langkah 2:**\n\nFaktorkan $(t-4)(t-10)\\le0$, maka $4\\le t\\le10$.\n\n**Langkah 3:**\n\nDurasi adalah $10-4=6$ detik.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Susun dan selesaikan pertidaksamaan ketinggian**\n\n$$\n\\begin{aligned}\n-t^2 + 14t &\\ge 40 \\\\\nt^2 - 14t + 40 &\\le 0 \\\\\n(t - 4)(t - 10) &\\le 0\n\\end{aligned}\n$$\n\nDiperoleh interval $4 \\le t \\le 10$ (seluruhnya berada dalam $0 \\le t \\le 14$).\n\n**Langkah 2: Hitung durasi waktu**\n\n$$\n10 - 4 = 6\\text{ detik}\n$$\n\n**Kesimpulan:** Jadi, drone berada pada ketinggian minimal 40 meter selama **$6$** detik (Jawaban: **A**)."
   },
   {
     "id": 18,
@@ -249,7 +249,7 @@
       "20"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan dua sisi tegak lurus tembok masing-masing $w$. Sisi sejajar $44-2w$.\n\n**Langkah 2:**\n\nLuas $A=w(44-2w)=-2(w-11)^2+242$.\n\n**Langkah 3:**\n\nMaksimum pada $w=11$, sehingga sisi sejajar $44-22=22$ m.\n\n**Kesimpulan:** 22."
+    "pembahasan": "**Langkah 1: Susun fungsi luas terhadap sisi tegak lurus tembok ($w$)**\n\nSisi sejajar tembok memiliki panjang $44 - 2w$, sehingga luasnya:\n\n$$\n\\begin{aligned}\nL(w) &= w(44 - 2w) \\\\\n&= -2w^2 + 44w \\\\\n&= -2(w - 11)^2 + 242\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung panjang sisi sejajar tembok saat luas maksimum**\n\nLuas maksimum tercapai saat $w = 11$ m, maka panjang sisi sejajar tembok adalah:\n\n$$\n44 - 2(11) = 44 - 22 = 22\\text{ m}\n$$\n\n**Kesimpulan:** Jadi, panjang sisi sejajar tembok adalah **$22$** m (Jawaban: **A**)."
   },
   {
     "id": 19,
@@ -263,7 +263,7 @@
       "272"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan barang murah $x$, lainnya $36-x$. Biaya $18x+24(36-x)=756$.\n\n**Langkah 2:**\n\nDiperoleh $864-6x=756$, maka $x=18$ dan barang mahal juga 18.\n\n**Langkah 3:**\n\nLaba $18(25-18)+18(30-24)=234$ ribu.\n\n**Kesimpulan:** 234."
+    "pembahasan": "**Langkah 1: Cari banyak masing-masing jenis barang**\n\nMisalkan banyak barang murah adalah $x$, maka barang mahal sebanyak $36 - x$:\n\n$$\n\\begin{aligned}\n18x + 24(36 - x) &= 756 \\\\\n18x + 864 - 24x &= 756 \\\\\n-6x &= -108 \\Rightarrow x = 18\n\\end{aligned}\n$$\n\nJadi terdapat $18$ barang murah dan $18$ barang mahal.\n\n**Langkah 2: Hitung laba total dalam ribu rupiah**\n\n$$\n\\begin{aligned}\n\\text{Laba} &= 18(25 - 18) + 18(30 - 24) \\\\\n&= 18(7) + 18(6) \\\\\n&= 126 + 108 = 234\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, laba totalnya adalah **$234$** ribu rupiah (Jawaban: **C**)."
   },
   {
     "id": 20,
@@ -277,6 +277,6 @@
       "8"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nLaju A $1/8$ dan B $1/12$ kolam per jam. Dalam 2 jam, terisi $2(1/8+1/12)=5/12$.\n\n**Langkah 2:**\n\nSisa $7/12$ diisi oleh A, perlu $(7/12)/(1/8)=14/3$ jam.\n\n**Langkah 3:**\n\nTotal $2+14/3=20/3$ jam.\n\n**Kesimpulan:** $\\frac{20}{3}$."
+    "pembahasan": "**Langkah 1: Hitung bagian kolam yang terisi selama 2 jam pertama**\n\nLaju keran A adalah $\\frac{1}{8}$ dan B adalah $\\frac{1}{12}$ kolam per jam:\n\n$$\n\\begin{aligned}\n\\text{Terisi} &= 2\\left(\\frac{1}{8} + \\frac{1}{12}\\right) \\\\\n&= 2\\left(\\frac{3 + 2}{24}\\right) = \\frac{5}{12}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung waktu keran A mengisi sisanya**\n\nSisa kolam yang belum terisi adalah $1 - \\frac{5}{12} = \\frac{7}{12}$:\n\n$$\nt_{\\text{sisa}} = \\frac{\\frac{7}{12}}{\\frac{1}{8}} = \\frac{7}{12} \\cdot 8 = \\frac{14}{3}\\text{ jam}\n$$\n\n**Langkah 3: Hitung total waktu**\n\n$$\nt_{\\text{total}} = 2 + \\frac{14}{3} = \\frac{6 + 14}{3} = \\frac{20}{3}\\text{ jam}\n$$\n\n**Kesimpulan:** Jadi, total waktu yang diperlukan adalah **$\\frac{20}{3}$** jam (Jawaban: **D**)."
   }
 ]
