@@ -1,282 +1,162 @@
 [
   {
     "id": 1,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $2x + 3y = 12$ dan $x - 2y = -1$, tentukan nilai dari $x + y$.",
-    "pilihan": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
-    ],
+    "pilihan": ["3", "4", "5", "6", "7"],
     "jawaban": "C",
-    "pembahasan": "Gunakan eliminasi/substitusi. Dari $x - 2y = -1$, didapat $x = 2y - 1$. Substitusikan ke $2x + 3y = 12$: $2(2y - 1) + 3y = 12 \\Rightarrow 4y - 2 + 3y = 12 \\Rightarrow 7y = 14 \\Rightarrow y = 2$. Maka $x = 2(2) - 1 = 3$. Nilai $x + y = 3 + 2 = 5$."
+    "pembahasan": "**Langkah 1: Nyatakan $x$ dari persamaan kedua**\n\n$$\nx - 2y = -1 \\Rightarrow x = 2y - 1\n$$\n\n**Langkah 2: Substitusi ke persamaan pertama**\n\n$$\n\\begin{aligned}\n2(2y - 1) + 3y &= 12 \\\\\n4y - 2 + 3y &= 12 \\\\\n7y &= 14 \\\\\ny &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Cari nilai $x$**\n\n$$\nx = 2(2) - 1 = 3\n$$\n\n**Langkah 4: Hitung $x + y$**\n\n$$\nx + y = 3 + 2 = 5\n$$\n\n**Kesimpulan:** Jadi, $x + y = \\mathbf{5}$ (Jawaban: **C**)."
   },
   {
     "id": 2,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = x^2 - 1$ dan $g(x) = 2x + 3$, tentukan $(f \\circ g)(x)$.",
-    "pilihan": [
-      "$2x^2 + 1$",
-      "$4x^2 + 12x + 8$",
-      "$4x^2 + 8x + 3$",
-      "$2x^2 + 2x + 1$",
-      "$x^2 + 2x - 1$"
-    ],
+    "pilihan": ["$2x^2 + 1$", "$4x^2 + 12x + 8$", "$4x^2 + 8x + 3$", "$2x^2 + 2x + 1$", "$x^2 + 2x - 1$"],
     "jawaban": "B",
-    "pembahasan": "$(f \\circ g)(x) = f(g(x)) = f(2x+3) = (2x+3)^2 - 1 = (4x^2 + 12x + 9) - 1 = 4x^2 + 12x + 8$."
+    "pembahasan": "**Langkah 1: Tuliskan definisi komposisi**\n\n$$\n(f \\circ g)(x) = f(g(x)) = f(2x + 3)\n$$\n\n**Langkah 2: Substitusi ke $f(x)$**\n\n$$\n\\begin{aligned}\nf(2x + 3) &= (2x + 3)^2 - 1 \\\\\n&= (4x^2 + 12x + 9) - 1 \\\\\n&= 4x^2 + 12x + 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $(f \\circ g)(x) = \\mathbf{4x^2 + 12x + 8}$ (Jawaban: **B**)."
   },
   {
     "id": 3,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan penyelesaian dari pertidaksamaan $\\frac{x - 2}{x + 3} \\ge 0$.",
-    "pilihan": [
-      "$x < -3$ atau $x \\ge 2$",
-      "$x \\le -3$ atau $x \\ge 2$",
-      "$-3 < x \\le 2$",
-      "$-3 \\le x \\le 2$",
-      "$x < 2$"
-    ],
+    "pilihan": ["$x < -3$ atau $x \\ge 2$", "$x \\le -3$ atau $x \\ge 2$", "$-3 < x \\le 2$", "$-3 \\le x \\le 2$", "$x < 2$"],
     "jawaban": "A",
-    "pembahasan": "Pembuat nol: Pembilang $x=2$, Penyebut $x=-3$. Syarat $x \\ne -3$. Uji titik pada garis bilangan, didapat daerah positif/nol saat $x < -3$ atau $x \\ge 2$."
+    "pembahasan": "**Langkah 1: Tentukan titik kritis**\n\n- Pembilang nol: $x = 2$\n- Penyebut nol: $x = -3$ (tidak boleh, sehingga $x \\ne -3$)\n\n**Langkah 2: Uji interval**\n\n- $x < -3$: $(−)/(−) = (+)$ → **memenuhi** ✓\n- $-3 < x < 2$: $(−)/(+) = (−)$ → tidak memenuhi\n- $x \\ge 2$: $(+)/(+) = (+)$ → **memenuhi** ✓\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$x < -3$ atau $x \\ge 2$** (Jawaban: **A**)."
   },
   {
     "id": 4,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $x_1$ dan $x_2$ adalah akar-akar dari persamaan kuadrat $2x^2 - 6x + 5 = 0$, tentukan nilai dari $x_1 + x_2$.",
-    "pilihan": [
-      "-3",
-      "-5/2",
-      "3/2",
-      "3",
-      "5"
-    ],
+    "pilihan": ["-3", "-5/2", "3/2", "3", "5"],
     "jawaban": "D",
-    "pembahasan": "Menggunakan rumus Vieta, jumlah akar $x_1 + x_2 = -b/a$. Dari $2x^2 - 6x + 5 = 0$, didapat $a=2, b=-6$. Maka $x_1 + x_2 = -(-6)/2 = 6/2 = 3$."
+    "pembahasan": "**Langkah 1: Gunakan rumus Vieta**\n\nUntuk $ax^2 + bx + c = 0$, jumlah akar:\n\n$$\nx_1 + x_2 = -\\frac{b}{a}\n$$\n\n**Langkah 2: Substitusi nilai $a = 2$, $b = -6$**\n\n$$\n\\begin{aligned}\nx_1 + x_2 &= -\\frac{-6}{2} \\\\\n&= \\frac{6}{2} \\\\\n&= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x_1 + x_2 = \\mathbf{3}$ (Jawaban: **D**)."
   },
   {
     "id": 5,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $x$ yang memenuhi persamaan $3^{x^2 - 3x - 10} = 1$.",
-    "pilihan": [
-      "2 dan -5",
-      "-2 dan 5",
-      "1 dan 10",
-      "-1 dan 10",
-      "3 dan -10"
-    ],
+    "pilihan": ["2 dan -5", "-2 dan 5", "1 dan 10", "-1 dan 10", "3 dan -10"],
     "jawaban": "B",
-    "pembahasan": "Karena $1 = 3^0$, maka eksponen harus sama dengan nol: $x^2 - 3x - 10 = 0$. Faktorkan: $(x - 5)(x + 2) = 0$. Maka $x = 5$ atau $x = -2$."
+    "pembahasan": "**Langkah 1: Ubah 1 menjadi pangkat 3**\n\n$$\n3^{x^2 - 3x - 10} = 3^0\n$$\n\n**Langkah 2: Samakan eksponen**\n\n$$\nx^2 - 3x - 10 = 0\n$$\n\n**Langkah 3: Faktorkan**\n\n$$\n\\begin{aligned}\n(x - 5)(x + 2) &= 0 \\\\\nx = 5 &\\text{ atau } x = -2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x = \\mathbf{-2}$ atau $x = \\mathbf{5}$ (Jawaban: **B**)."
   },
   {
     "id": 6,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = 5x - 3$, tentukan fungsi inversnya, $f^{-1}(x)$.",
-    "pilihan": [
-      "$5x + 3$",
-      "$\\frac{x-3}{5}$",
-      "$\\frac{x}{5} + 3$",
-      "$\\frac{x+3}{5}$",
-      "$3x + 5$"
-    ],
+    "pilihan": ["$5x + 3$", "$\\frac{x-3}{5}$", "$\\frac{x}{5} + 3$", "$\\frac{x+3}{5}$", "$3x + 5$"],
     "jawaban": "D",
-    "pembahasan": "Misalkan $y = 5x - 3$. Tukar $x$ dan $y$: $x = 5y - 3$. Kemudian selesaikan untuk $y$: $x + 3 = 5y \\Rightarrow y = \\frac{x+3}{5}$. Jadi $f^{-1}(x) = \\frac{x+3}{5}$."
+    "pembahasan": "**Langkah 1: Misalkan $y = f(x)$**\n\n$$\ny = 5x - 3\n$$\n\n**Langkah 2: Selesaikan untuk $x$**\n\n$$\n\\begin{aligned}\ny + 3 &= 5x \\\\\nx &= \\frac{y + 3}{5}\n\\end{aligned}\n$$\n\n**Langkah 3: Ganti $y$ dengan $x$**\n\n$$\nf^{-1}(x) = \\frac{x + 3}{5}\n$$\n\n**Kesimpulan:** Jadi, $f^{-1}(x) = \\mathbf{\\frac{x+3}{5}}$ (Jawaban: **D**)."
   },
   {
     "id": 7,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Selesaikan pertidaksamaan $|2x - 1| \\le 5$.",
-    "pilihan": [
-      "$-2 \\le x \\le 3$",
-      "$-3 \\le x \\le 2$",
-      "$x \\le -2$ atau $x \\ge 3$",
-      "$x \\le -3$ atau $x \\ge 2$",
-      "$-5 \\le x \\le 5$"
-    ],
+    "pilihan": ["$-2 \\le x \\le 3$", "$-3 \\le x \\le 2$", "$x \\le -2$ atau $x \\ge 3$", "$x \\le -3$ atau $x \\ge 2$", "$-5 \\le x \\le 5$"],
     "jawaban": "A",
-    "pembahasan": "Pertidaksamaan $|2x - 1| \\le 5$ ekuivalen dengan $-5 \\le 2x - 1 \\le 5$. Tambahkan 1 ke semua bagian: $-4 \\le 2x \\le 6$. Bagi 2: $-2 \\le x \\le 3$."
+    "pembahasan": "**Langkah 1: Gunakan sifat nilai mutlak**\n\n$|2x - 1| \\le 5$ ekuivalen dengan:\n\n$$\n-5 \\le 2x - 1 \\le 5\n$$\n\n**Langkah 2: Tambahkan 1 ke ketiga ruas**\n\n$$\n-4 \\le 2x \\le 6\n$$\n\n**Langkah 3: Bagi ketiga ruas dengan 2**\n\n$$\n-2 \\le x \\le 3\n$$\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$-2 \\le x \\le 3$** (Jawaban: **A**)."
   },
   {
     "id": 8,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan domain (daerah asal) dari fungsi $f(x) = \\sqrt{4 - x^2}$.",
-    "pilihan": [
-      "$x \\ge 2$",
-      "$x \\le -2$",
-      "$-2 < x < 2$",
-      "$-2 \\le x \\le 2$",
-      "$x \\in \\mathbb{R}$"
-    ],
+    "pilihan": ["$x \\ge 2$", "$x \\le -2$", "$-2 < x < 2$", "$-2 \\le x \\le 2$", "$x \\in \\mathbb{R}$"],
     "jawaban": "D",
-    "pembahasan": "Syarat domain akar kuadrat adalah isi akar harus non-negatif: $4 - x^2 \\ge 0 \\Rightarrow x^2 - 4 \\le 0 \\Rightarrow (x-2)(x+2) \\le 0$. Solusinya adalah $-2 \\le x \\le 2$."
+    "pembahasan": "**Langkah 1: Syarat fungsi akar terdefinisi**\n\nIsi akar harus non-negatif:\n\n$$\n4 - x^2 \\ge 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n\\begin{aligned}\n4 - x^2 &\\ge 0 \\\\\nx^2 - 4 &\\le 0 \\\\\n(x - 2)(x + 2) &\\le 0\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan interval penyelesaian**\n\nKarena koefisien $x^2$ positif dan tanda $\\le 0$, daerah penyelesaian berada di antara kedua akar:\n\n$$\n-2 \\le x \\le 2\n$$\n\n**Kesimpulan:** Jadi, domain $f(x)$ adalah **$-2 \\le x \\le 2$** (Jawaban: **D**)."
   },
   {
     "id": 9,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $x$ yang memenuhi persamaan ${}^{2}\\log(x) + {}^{2}\\log(x - 2) = 3$.",
-    "pilihan": [
-      "-2",
-      "4",
-      "4 dan -2",
-      "6",
-      "8"
-    ],
+    "pilihan": ["-2", "4", "4 dan -2", "6", "8"],
     "jawaban": "B",
-    "pembahasan": "Syarat domain: $x > 0$ dan $x-2 > 0 \\Rightarrow x > 2$. Persamaan: ${}^{2}\\log(x(x-2)) = 3 \\Rightarrow x^2 - 2x = 2^3 = 8$. $x^2 - 2x - 8 = 0 \\Rightarrow (x-4)(x+2) = 0$. Akar $x=4$ (memenuhi syarat) dan $x=-2$ (tidak memenuhi syarat). Solusinya hanya $x=4$."
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nNumerus harus positif:\n\n$$\nx > 0 \\quad \\text{dan} \\quad x - 2 > 0 \\Rightarrow x > 2\n$$\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{2}\\log(x(x - 2)) = 3\n$$\n\n**Langkah 3: Ubah ke bentuk eksponen**\n\n$$\n\\begin{aligned}\nx(x - 2) &= 2^3 \\\\\nx^2 - 2x &= 8 \\\\\nx^2 - 2x - 8 &= 0 \\\\\n(x - 4)(x + 2) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 4$ atau $x = -2$.\n\n**Langkah 4: Cek syarat domain**\n\n- $x = 4$: memenuhi $x > 2$ ✓\n- $x = -2$: tidak memenuhi $x > 2$ ✗\n\n**Kesimpulan:** Jadi, solusinya adalah **$x = 4$** (Jawaban: **B**)."
   },
   {
     "id": 10,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai minimum dari fungsi kuadrat $f(x) = x^2 - 4x + 7$.",
-    "pilihan": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
-    ],
+    "pilihan": ["3", "4", "5", "6", "7"],
     "jawaban": "A",
-    "pembahasan": "Nilai minimum terjadi pada $x = -b/(2a) = -(-4)/(2\\cdot1) = 2$. Nilai minimum: $f(2) = 2^2 - 4(2) + 7 = 4 - 8 + 7 = 3$."
+    "pembahasan": "**Langkah 1: Tentukan absis titik minimum**\n\n$$\nx = -\\frac{b}{2a} = -\\frac{-4}{2(1)} = 2\n$$\n\n**Langkah 2: Hitung nilai minimum**\n\n$$\n\\begin{aligned}\nf(2) &= 2^2 - 4(2) + 7 \\\\\n&= 4 - 8 + 7 \\\\\n&= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$3$** (Jawaban: **A**)."
   },
   {
     "id": 11,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $g(x) = x^2$ dan $(g \\circ f)(x) = x^2 - 2x + 1$, tentukan fungsi $f(x)$.",
-    "pilihan": [
-      "$x-1$",
-      "$x+1$",
-      "$x^2 - 2$",
-      "$2x-1$",
-      "$x^2+1$"
-    ],
+    "pilihan": ["$x-1$", "$x+1$", "$x^2 - 2$", "$2x-1$", "$x^2+1$"],
     "jawaban": "A",
-    "pembahasan": "Karena $g(x) = x^2$, maka $(g \\circ f)(x) = (f(x))^2$. Jadi $(f(x))^2 = x^2 - 2x + 1 = (x-1)^2$. Maka $f(x) = x - 1$."
+    "pembahasan": "**Langkah 1: Tuliskan definisi komposisi**\n\n$$\n(g \\circ f)(x) = g(f(x)) = (f(x))^2 = x^2 - 2x + 1\n$$\n\n**Langkah 2: Kenali bentuk kuadrat sempurna**\n\n$$\nx^2 - 2x + 1 = (x - 1)^2\n$$\n\n**Langkah 3: Ambil akar**\n\n$$\nf(x) = x - 1\n$$\n\n**Kesimpulan:** Jadi, $f(x) = \\mathbf{x - 1}$ (Jawaban: **A**)."
   },
   {
     "id": 12,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $p$ dan $q$ adalah akar-akar dari $x^2 - 5x + 3 = 0$, tentukan nilai dari $p^2 + q^2$.",
-    "pilihan": [
-      "19",
-      "21",
-      "23",
-      "25",
-      "31"
-    ],
+    "pilihan": ["19", "21", "23", "25", "31"],
     "jawaban": "A",
-    "pembahasan": "Dari Vieta: $p + q = 5$ dan $pq = 3$. $p^2 + q^2 = (p + q)^2 - 2pq = (5)^2 - 2(3) = 25 - 6 = 19$."
+    "pembahasan": "**Langkah 1: Gunakan hubungan akar dan koefisien**\n\nDari $x^2 - 5x + 3 = 0$:\n\n$$\np + q = 5, \\quad pq = 3\n$$\n\n**Langkah 2: Gunakan identitas $p^2 + q^2 = (p+q)^2 - 2pq$**\n\n$$\n\\begin{aligned}\np^2 + q^2 &= (5)^2 - 2(3) \\\\\n&= 25 - 6 \\\\\n&= 19\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $p^2 + q^2 = \\mathbf{19}$ (Jawaban: **A**)."
   },
   {
     "id": 13,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = 3x - 1$ dan $f(g(x)) = 9x^2 - 3x + 2$, tentukan $g(x)$.",
-    "pilihan": [
-      "$3x^2 - x + 1$",
-      "$3x^2 + x - 1$",
-      "$9x^2 - 3x + 3$",
-      "$3x^2 + 1$",
-      "$3x^2 - x + 3$"
-    ],
+    "pilihan": ["$3x^2 - x + 1$", "$3x^2 + x - 1$", "$9x^2 - 3x + 3$", "$3x^2 + 1$", "$3x^2 - x + 3$"],
     "jawaban": "A",
-    "pembahasan": "$f(g(x)) = 3g(x) - 1$. Jadi $3g(x) - 1 = 9x^2 - 3x + 2$. $3g(x) = 9x^2 - 3x + 3$. Bagi 3: $g(x) = 3x^2 - x + 1$."
+    "pembahasan": "**Langkah 1: Tuliskan definisi komposisi**\n\n$$\nf(g(x)) = 3g(x) - 1 = 9x^2 - 3x + 2\n$$\n\n**Langkah 2: Selesaikan untuk $g(x)$**\n\n$$\n\\begin{aligned}\n3g(x) &= 9x^2 - 3x + 2 + 1 \\\\\n3g(x) &= 9x^2 - 3x + 3 \\\\\ng(x) &= 3x^2 - x + 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $g(x) = \\mathbf{3x^2 - x + 1}$ (Jawaban: **A**)."
   },
   {
     "id": 14,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan jumlah semua solusi bulat dari $|x - 5| = 2$.",
-    "pilihan": [
-      "7",
-      "8",
-      "10",
-      "12",
-      "15"
-    ],
+    "pilihan": ["7", "8", "10", "12", "15"],
     "jawaban": "C",
-    "pembahasan": "Kasus 1: $x - 5 = 2 \\Rightarrow x = 7$. Kasus 2: $x - 5 = -2 \\Rightarrow x = 3$. Jumlah semua solusi: $7 + 3 = 10$."
+    "pembahasan": "**Langkah 1: Gunakan sifat nilai mutlak**\n\n$|x - 5| = 2$ berarti:\n\n$$\nx - 5 = 2 \\quad \\text{atau} \\quad x - 5 = -2\n$$\n\n**Langkah 2: Selesaikan kasus pertama**\n\n$$\nx = 7\n$$\n\n**Langkah 3: Selesaikan kasus kedua**\n\n$$\nx = 3\n$$\n\n**Langkah 4: Jumlahkan semua solusi**\n\n$$\n7 + 3 = 10\n$$\n\n**Kesimpulan:** Jadi, jumlah semua solusi adalah **$10$** (Jawaban: **C**)."
   },
   {
     "id": 15,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan penyelesaian dari pertidaksamaan $x^2 - 5x + 4 < 0$.",
-    "pilihan": [
-      "$x < 1$ atau $x > 4$",
-      "$1 < x < 4$",
-      "$x < -4$ atau $x > -1$",
-      "$-4 < x < -1$",
-      "$x \\in \\mathbb{R}$"
-    ],
+    "pilihan": ["$x < 1$ atau $x > 4$", "$1 < x < 4$", "$x < -4$ atau $x > -1$", "$-4 < x < -1$", "$x \\in \\mathbb{R}$"],
     "jawaban": "B",
-    "pembahasan": "Faktorkan: $(x - 1)(x - 4) < 0$. Solusinya berada di antara akar-akar: $1 < x < 4$."
+    "pembahasan": "**Langkah 1: Faktorkan bentuk kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - 5x + 4 &< 0 \\\\\n(x - 1)(x - 4) &< 0\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan interval penyelesaian**\n\nKarena koefisien $x^2$ positif dan tanda $< 0$, daerah penyelesaian berada di antara kedua akar:\n\n$$\n1 < x < 4\n$$\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$1 < x < 4$** (Jawaban: **B**)."
   },
   {
     "id": 16,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $3^{2x} = 81$, maka nilai dari $x^2 + 1$ adalah...",
-    "pilihan": [
-      "3",
-      "5",
-      "7",
-      "9",
-      "17"
-    ],
+    "pilihan": ["3", "5", "7", "9", "17"],
     "jawaban": "B",
-    "pembahasan": "Ubah ke basis yang sama: $3^{2x} = 3^4$, sehingga $2x = 4 \\Rightarrow x = 2$. Nilai $x^2 + 1 = 2^2 + 1 = 5$."
+    "pembahasan": "**Langkah 1: Ubah 81 menjadi pangkat 3**\n\n$$\n3^{2x} = 81 = 3^4\n$$\n\n**Langkah 2: Samakan eksponen**\n\n$$\n\\begin{aligned}\n2x &= 4 \\\\\nx &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x^2 + 1$**\n\n$$\n\\begin{aligned}\nx^2 + 1 &= 2^2 + 1 \\\\\n&= 4 + 1 \\\\\n&= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x^2 + 1 = \\mathbf{5}$ (Jawaban: **B**)."
   },
   {
     "id": 17,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan range (daerah hasil) dari fungsi kuadrat $f(x) = x^2 + 6x + 10$.",
-    "pilihan": [
-      "$y \\ge 1$",
-      "$y \\ge -1$",
-      "$y \\le 1$",
-      "$y \\ge 0$",
-      "$y \\le 0$"
-    ],
+    "pilihan": ["$y \\ge 1$", "$y \\ge -1$", "$y \\le 1$", "$y \\ge 0$", "$y \\le 0$"],
     "jawaban": "A",
-    "pembahasan": "Nilai minimum $y_{min}$ terjadi pada $x = -b/(2a) = -6/2 = -3$. $y_{min} = f(-3) = (-3)^2 + 6(-3) + 10 = 9 - 18 + 10 = 1$. Range-nya adalah $y \\ge 1$."
+    "pembahasan": "**Langkah 1: Tentukan absis titik minimum**\n\n$$\nx = -\\frac{b}{2a} = -\\frac{6}{2(1)} = -3\n$$\n\n**Langkah 2: Hitung nilai minimum**\n\n$$\n\\begin{aligned}\nf(-3) &= (-3)^2 + 6(-3) + 10 \\\\\n&= 9 - 18 + 10 \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan range**\n\nKarena parabola terbuka ke atas ($a > 0$), nilai $y$ selalu $\\ge$ nilai minimum:\n\n$$\ny \\ge 1\n$$\n\n**Kesimpulan:** Jadi, range-nya adalah **$y \\ge 1$** (Jawaban: **A**)."
   },
   {
     "id": 18,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $x, y$ adalah solusi dari sistem persamaan $2x - y = 7$ dan $x + 3y = 7$, tentukan nilai dari $x \\cdot y$.",
-    "pilihan": [
-      "-12",
-      "-6",
-      "4",
-      "6",
-      "8"
-    ],
+    "pilihan": ["-12", "-6", "4", "6", "8"],
     "jawaban": "C",
-    "pembahasan": "Dari $2x - y = 7$, kalikan 3: $6x - 3y = 21$. Tambahkan dengan $x + 3y = 7$: $7x = 28 \\Rightarrow x = 4$. Substitusi $x=4$ ke $x + 3y = 7$: $4 + 3y = 7 \\Rightarrow 3y = 3 \\Rightarrow y = 1$. Nilai $x \\cdot y = 4 \\cdot 1 = 4$."
+    "pembahasan": "**Langkah 1: Eliminasi $y$**\n\nKalikan persamaan pertama dengan 3:\n\n$$\n6x - 3y = 21\n$$\n\nTambahkan dengan persamaan kedua:\n\n$$\n\\begin{aligned}\n(6x - 3y) + (x + 3y) &= 21 + 7 \\\\\n7x &= 28 \\\\\nx &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $y$**\n\nSubstitusi $x = 4$ ke $x + 3y = 7$:\n\n$$\n\\begin{aligned}\n4 + 3y &= 7 \\\\\n3y &= 3 \\\\\ny &= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x \\cdot y$**\n\n$$\nx \\cdot y = 4 \\cdot 1 = 4\n$$\n\n**Kesimpulan:** Jadi, $x \\cdot y = \\mathbf{4}$ (Jawaban: **C**)."
   },
   {
     "id": 19,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $x = {}^{2}\\log(8) + {}^{3}\\log(9)$, tentukan nilai dari $x$.",
-    "pilihan": [
-      "3",
-      "4",
-      "5",
-      "6",
-      "7"
-    ],
+    "pilihan": ["3", "4", "5", "6", "7"],
     "jawaban": "C",
-    "pembahasan": "Hitung setiap bagian: ${}^{2}\\log(8) = 3$ dan ${}^{3}\\log(9) = 2$. Maka $x = 3 + 2 = 5$."
+    "pembahasan": "**Langkah 1: Hitung masing-masing logaritma**\n\n$$\n{}^{2}\\log(8) = 3 \\quad (\\text{karena } 2^3 = 8)\n$$\n\n$$\n{}^{3}\\log(9) = 2 \\quad (\\text{karena } 3^2 = 9)\n$$\n\n**Langkah 2: Jumlahkan**\n\n$$\nx = 3 + 2 = 5\n$$\n\n**Kesimpulan:** Jadi, $x = \\mathbf{5}$ (Jawaban: **C**)."
   },
   {
     "id": 20,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Sebuah fungsi didefinisikan sebagai $h(x) = (x+2)^2$. Tentukan $h(x-1)$.",
-    "pilihan": [
-      "$x^2 + 4x + 4$",
-      "$x^2 + 2x + 1$",
-      "$x^2 + 6x + 9$",
-      "$x^2 + 2x + 4$",
-      "$x^2 + 6x + 1$"
-    ],
+    "pilihan": ["$x^2 + 4x + 4$", "$x^2 + 2x + 1$", "$x^2 + 6x + 9$", "$x^2 + 2x + 4$", "$x^2 + 6x + 1$"],
     "jawaban": "B",
-    "pembahasan": "Ganti $x$ dengan $(x-1)$: $h(x-1) = ((x-1) + 2)^2 = (x + 1)^2$. Uraikan: $(x + 1)^2 = x^2 + 2x + 1$."
+    "pembahasan": "**Langkah 1: Substitusikan $x - 1$ ke dalam fungsi**\n\n$$\nh(x - 1) = ((x - 1) + 2)^2 = (x + 1)^2\n$$\n\n**Langkah 2: Uraikan**\n\n$$\n\\begin{aligned}\n(x + 1)^2 &= x^2 + 2x + 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $h(x - 1) = \\mathbf{x^2 + 2x + 1}$ (Jawaban: **B**)."
   }
 ]
