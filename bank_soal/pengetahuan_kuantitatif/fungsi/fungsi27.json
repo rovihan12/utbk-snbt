@@ -11,12 +11,12 @@
       "-1"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSamakan: $x^2-6x+5-c=0$.\n\n**Langkah 2:**\n\nJarak akar monik adalah akar diskriminan, yaitu $\\sqrt{36-4(5-c)}$.\n\n**Langkah 3:**\n\nSamakan kuadrat jarak 16, sehingga $16+4c=16$ dan $c=0$.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Samakan kedua persamaan**\n\n$$\n\\begin{aligned}\nx^2 - 4x + 5 &= 2x + c \\\\\nx^2 - 6x + (5 - c) &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus jarak kedua akar monik**\n\nUntuk persamaan kuadrat monik ($a = 1$), jarak kedua akar adalah $\\sqrt{D}$:\n\n$$\n\\begin{aligned}\nD &= (-6)^2 - 4(1)(5 - c) \\\\\n&= 36 - 20 + 4c \\\\\n&= 16 + 4c\n\\end{aligned}\n$$\n\n**Langkah 3: Samakan kuadrat jarak dengan $4^2 = 16$**\n\n$$\n\\begin{aligned}\n16 + 4c &= 16 \\\\\n4c &= 0 \\\\\nc &= 0\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $c = \\mathbf{0}$ (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Parabola $y=ax^2+bx+c$ melalui titik $(0,3),(2,3),(4,11)$. Berapa nilai minimum fungsi tersebut?",
+    "pertanyaan": "Parabola $y=ax^2+bx+c$ melalui titik $(0, 3)$, $(2, 3)$, dan $(4, 11)$. Berapa nilai minimum fungsi tersebut?",
     "pilihan": [
       "0",
       "1",
@@ -25,7 +25,7 @@
       "4"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari titik pertama, $c=3$. Titik kedua memberi $4a+2b=0$, jadi $b=-2a$.\n\n**Langkah 2:**\n\nTitik ketiga memberi $16a+4b=8$. Substitusi menghasilkan $a=1,b=-2$.\n\n**Langkah 3:**\n\nBentuknya $(x-1)^2+2$ dengan minimum 2.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Substitusi ketiga titik ke persamaan parabola**\n\n- Titik $(0, 3)$: $c = 3$\n- Titik $(2, 3)$:\n\n$$\n\\begin{aligned}\n4a + 2b + 3 &= 3 \\\\\n4a + 2b &= 0 \\Rightarrow b = -2a\n\\end{aligned}\n$$\n\n- Titik $(4, 11)$:\n\n$$\n\\begin{aligned}\n16a + 4b + 3 &= 11 \\\\\n16a + 4b &= 8\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi $b = -2a$ ke persamaan ketiga**\n\n$$\n\\begin{aligned}\n16a + 4(-2a) &= 8 \\\\\n8a &= 8 \\Rightarrow a = 1\n\\end{aligned}\n$$\n\nMaka $b = -2(1) = -2$, sehingga $y = x^2 - 2x + 3$.\n\n**Langkah 3: Ubah ke bentuk titik puncak**\n\n$$\ny = (x - 1)^2 + 2\n$$\n\nKarena $(x - 1)^2 \\ge 0$, nilai minimumnya adalah $2$.\n\n**Kesimpulan:** Jadi, nilai minimum fungsi tersebut adalah **$2$** (Jawaban: **D**)."
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
       "5"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPotongan garis miring dengan sumbu $x$ adalah $(8,0)$. Garis vertikal memotong sumbu $x$ di $(4,0)$.\n\n**Langkah 2:**\n\nPada $x=4$, garis miring memberi $y=3$. Panjang alas 4 dan tinggi 3.\n\n**Langkah 3:**\n\nLuas $4\\cdot3/2=6$.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Cari titik potong kedua garis dengan sumbu $x$**\n\n- Garis $3x + 4y = 24$ memotong sumbu $x$ ($y = 0$) di $x = 8$, yaitu $(8, 0)$.\n- Garis $x = 4$ memotong sumbu $x$ di $(4, 0)$.\n\nPanjang alas segitiga adalah $8 - 4 = 4$.\n\n**Langkah 2: Cari tinggi segitiga di perpotongan kedua garis**\n\nSubstitusi $x = 4$ ke $3x + 4y = 24$:\n\n$$\n\\begin{aligned}\n3(4) + 4y &= 24 \\\\\n4y &= 12 \\Rightarrow y = 3\n\\end{aligned}\n$$\n\nTinggi segitiga adalah $3$.\n\n**Langkah 3: Hitung luas segitiga**\n\n$$\n\\text{Luas} = \\frac{4 \\cdot 3}{2} = 6\n$$\n\n**Kesimpulan:** Jadi, luas segitiga tersebut adalah **$6$** (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -53,7 +53,7 @@
       "80"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSamakan: $2x^2-8x=0$, sehingga absis 0 dan 4.\n\n**Langkah 2:**\n\nOrdinat pada $f$ adalah -3 dan 5. Selisih absis 4, ordinat 8.\n\n**Langkah 3:**\n\nKuadrat jarak $4^2+8^2=80$.\n\n**Kesimpulan:** 80."
+    "pembahasan": "**Langkah 1: Samakan $f(x) = g(x)$ untuk mencari absis titik potong**\n\n$$\n\\begin{aligned}\nx^2 - 2x - 3 &= -x^2 + 6x - 3 \\\\\n2x^2 - 8x &= 0 \\\\\n2x(x - 4) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 0$ atau $x = 4$.\n\n**Langkah 2: Cari ordinat masing-masing titik potong**\n\n- Untuk $x = 0$: $f(0) = -3$, titik potong $(0, -3)$.\n- Untuk $x = 4$: $f(4) = 4^2 - 2(4) - 3 = 5$, titik potong $(4, 5)$.\n\n**Langkah 3: Hitung kuadrat jarak kedua titik**\n\n$$\n\\begin{aligned}\nd^2 &= (4 - 0)^2 + (5 - (-3))^2 \\\\\n&= 4^2 + 8^2 \\\\\n&= 16 + 64 = 80\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, kuadrat jaraknya adalah **$80$** (Jawaban: **E**)."
   },
   {
     "id": 5,
@@ -67,7 +67,7 @@
       "18"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPencerminan terhadap $x=3$ menghubungkan absis lama $6-x$.\n\n**Langkah 2:**\n\nFungsi baru $g(x)=(6-x-1)^2+2=(x-5)^2+2$.\n\n**Langkah 3:**\n\nPada $x=1$, hasil $16+2=18$.\n\n**Kesimpulan:** 18."
+    "pembahasan": "**Langkah 1: Tentukan rumus pencerminan terhadap $x = 3$**\n\nPencerminan terhadap garis vertikal $x = 3$ menggantikan $x$ dengan $2(3) - x = 6 - x$:\n\n$$\n\\begin{aligned}\ng(x) &= ((6 - x) - 1)^2 + 2 \\\\\n&= (5 - x)^2 + 2 \\\\\n&= (x - 5)^2 + 2\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung ordinat pada $x = 1$**\n\n$$\n\\begin{aligned}\ng(1) &= (1 - 5)^2 + 2 \\\\\n&= (-4)^2 + 2 \\\\\n&= 16 + 2 = 18\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ordinatnya adalah **$18$** (Jawaban: **E**)."
   },
   {
     "id": 6,
@@ -81,12 +81,12 @@
       "85"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSamakan garis: $3x-1=-x+7$, jadi pusat $(2,5)$. Persamaan lingkaran $(x-2)^2+(y-5)^2=25$.\n\n**Langkah 2:**\n\nUntuk sumbu $y$, $x=0$, sehingga $(y-5)^2=21$. Ordinat adalah $5\\pm\\sqrt{21}$.\n\n**Langkah 3:**\n\nJumlah kuadrat keduanya $2(25+21)=92$.\n\n**Kesimpulan:** 92."
+    "pembahasan": "**Langkah 1: Cari pusat lingkaran dari perpotongan kedua garis**\n\n$$\n\\begin{aligned}\n3x - 1 &= -x + 7 \\\\\n4x &= 8 \\Rightarrow x = 2\n\\end{aligned}\n$$\n\nMaka $y = -2 + 7 = 5$, sehingga pusat lingkaran adalah $(2, 5)$ dan persamaannya:\n\n$$\n(x - 2)^2 + (y - 5)^2 = 5^2 = 25\n$$\n\n**Langkah 2: Cari ordinat titik potong dengan sumbu $y$ ($x = 0$)**\n\n$$\n\\begin{aligned}\n(0 - 2)^2 + (y - 5)^2 &= 25 \\\\\n4 + (y - 5)^2 &= 25 \\\\\n(y - 5)^2 &= 21\n\\end{aligned}\n$$\n\nDiperoleh $y = 5 + \\sqrt{21}$ dan $y = 5 - \\sqrt{21}$.\n\n**Langkah 3: Hitung jumlah kuadrat kedua ordinat**\n\n$$\n\\begin{aligned}\n(5 + \\sqrt{21})^2 + (5 - \\sqrt{21})^2 &= 2(5^2 + (\\sqrt{21})^2) \\\\\n&= 2(25 + 21) \\\\\n&= 2(46) = 92\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadrat ordinatnya adalah **$92$** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Parabola $y=x^2-6x+5$ dipotong pada titik-titik dengan ordinat -3. Berapa panjang ruas horizontal di antara titik tersebut?",
+    "pertanyaan": "Parabola $y=x^2-6x+5$ dipotong pada titik-titik dengan ordinat $-3$. Berapa panjang ruas horizontal di antara titik tersebut?",
     "pilihan": [
       "0",
       "4",
@@ -95,12 +95,12 @@
       "2"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBentuk puncak $y=(x-3)^2-4$.\n\n**Langkah 2:**\n\nUntuk $y=-3$, diperoleh $(x-3)^2=1$, jadi $x=2$ atau 4.\n\n**Langkah 3:**\n\nJarak horizontal kedua titik $4-2=2$.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk titik puncak**\n\n$$\n\\begin{aligned}\ny &= (x^2 - 6x + 9) - 9 + 5 \\\\\n&= (x - 3)^2 - 4\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi $y = -3$**\n\n$$\n\\begin{aligned}\n(x - 3)^2 - 4 &= -3 \\\\\n(x - 3)^2 &= 1 \\\\\nx - 3 &= \\pm 1\n\\end{aligned}\n$$\n\nDiperoleh $x = 2$ atau $x = 4$.\n\n**Langkah 3: Hitung panjang ruas horizontal**\n\n$$\n4 - 2 = 2\n$$\n\n**Kesimpulan:** Jadi, panjang ruas horizontalnya adalah **$2$** (Jawaban: **E**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Garis melalui $(1,3)$ dan $(5,11)$. Parabola $y=x^2+bx+3$ melalui kedua titik tersebut. Berapa banyak nilai real $b$ yang memenuhi kedua syarat?",
+    "pertanyaan": "Garis melalui $(1, 3)$ dan $(5, 11)$. Parabola $y=x^2+bx+3$ melalui kedua titik tersebut. Berapa banyak nilai real $b$ yang memenuhi kedua syarat?",
     "pilihan": [
       "3",
       "0",
@@ -109,7 +109,7 @@
       "2"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUntuk titik $(1,3)$, fungsi kuadrat memberi $1+b+3=3$, jadi $b=-1$.\n\n**Langkah 2:**\n\nUntuk titik $(5,11)$, dapat $25+5b+3=11$, jadi $b=-17/5$.\n\n**Langkah 3:**\n\nKedua nilai berbeda, sehingga tidak ada $b$ yang memenuhi sekaligus.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Substitusi titik $(1, 3)$ ke parabola**\n\n$$\n\\begin{aligned}\n1^2 + b(1) + 3 &= 3 \\\\\n4 + b &= 3 \\Rightarrow b = -1\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi titik $(5, 11)$ ke parabola**\n\n$$\n\\begin{aligned}\n5^2 + b(5) + 3 &= 11 \\\\\n28 + 5b &= 11 \\\\\n5b &= -17 \\Rightarrow b = -\\frac{17}{5}\n\\end{aligned}\n$$\n\n**Langkah 3: Bandingkan kedua nilai $b$**\n\nKarena $-1 \\ne -\\frac{17}{5}$, tidak ada nilai real $b$ yang memenuhi kedua titik sekaligus.\n\n**Kesimpulan:** Jadi, banyak nilai real $b$ yang memenuhi adalah **$0$** (Jawaban: **B**)."
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
       "2"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTulis garis baru $y=-x+c$ dengan $c>0$. Potong kedua sumbu pada nilai $c$.\n\n**Langkah 2:**\n\nLuas $c^2/2=18$, sehingga $c=6$.\n\n**Langkah 3:**\n\nOrdinat potong turun dari 10 ke 6, berarti pergeseran 4.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Tulis persamaan garis baru**\n\nSetelah digeser vertikal, garis menjadi $y = -x + c$ dengan $c > 0$. Garis ini memotong kedua sumbu koordinat di $(c, 0)$ dan $(0, c)$.\n\n**Langkah 2: Gunakan rumus luas segitiga sama dengan $18$**\n\n$$\n\\begin{aligned}\n\\frac{c \\cdot c}{2} &= 18 \\\\\nc^2 &= 36 \\Rightarrow c = 6\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung besar pergeseran ke bawah**\n\nPotongan sumbu $y$ turun dari $10$ ke $6$:\n\n$$\n10 - 6 = 4\n$$\n\n**Kesimpulan:** Jadi, besar pergeseran ke bawah adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 10,
@@ -137,7 +137,7 @@
       "3"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBersinggungan berarti diskriminan nol: $a^2-16=0$.\n\n**Langkah 2:**\n\nPuncak $x=-a/2>0$, jadi $a=-4$.\n\n**Langkah 3:**\n\nFungsi $f(x)=(x-2)^2$, maka $f(3)=1$.\n\n**Kesimpulan:** 1."
+    "pembahasan": "**Langkah 1: Gunakan syarat bersinggungan ($D = 0$)**\n\n$$\n\\begin{aligned}\na^2 - 4(1)(4) &= 0 \\\\\na^2 &= 16 \\Rightarrow a = \\pm 4\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan syarat absis titik singgung (puncak) positif**\n\n$$\nx_p = -\\frac{a}{2} > 0 \\Rightarrow a < 0\n$$\n\nMaka dipilih $a = -4$, sehingga $f(x) = x^2 - 4x + 4 = (x - 2)^2$.\n\n**Langkah 3: Hitung $f(3)$**\n\n$$\nf(3) = (3 - 2)^2 = 1\n$$\n\n**Kesimpulan:** Jadi, nilai $f(3) = \\mathbf{1}$ (Jawaban: **C**)."
   },
   {
     "id": 11,
@@ -151,7 +151,7 @@
       "2"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSamakan: $(4-m)x=6$. Karena $x$ positif, $4-m>0$.\n\n**Langkah 2:**\n\nDengan $x=6/(4-m)$ dan $2\\le x\\le4$, diperoleh $3/2\\le4-m\\le3$, yaitu $1\\le m\\le5/2$.\n\n**Langkah 3:**\n\nNilai bulat $m=1,2$. Jumlah 3.\n\n**Kesimpulan:** 3."
+    "pembahasan": "**Langkah 1: Cari absis titik potong**\n\n$$\n\\begin{aligned}\nmx + 1 &= 4x - 5 \\\\\n(4 - m)x &= 6 \\\\\nx &= \\frac{6}{4 - m}\n\\end{aligned}\n$$\n\nKarena $x > 0$, maka $4 - m > 0$.\n\n**Langkah 2: Terapkan batas $2 \\le x \\le 4$**\n\n$$\n\\begin{aligned}\n2 &\\le \\frac{6}{4 - m} \\le 4 \\\\\n\\frac{6}{4} &\\le 4 - m \\le \\frac{6}{2} \\\\\n\\frac{3}{2} &\\le 4 - m \\le 3\n\\end{aligned}\n$$\n\nKurangkan $4$ lalu kalikan $-1$:\n\n$$\n1 \\le m \\le \\frac{5}{2}\n$$\n\n**Langkah 3: Jumlahkan semua nilai bulat $m$**\n\nNilai bulat yang memenuhi adalah $m = 1$ dan $m = 2$:\n\n$$\n1 + 2 = 3\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $m$ yang mungkin adalah **$3$** (Jawaban: **D**)."
   },
   {
     "id": 12,
@@ -165,7 +165,7 @@
       "-4"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSamakan $x^2-4x+2=x-2$, sehingga $x^2-5x+4=0$.\n\n**Langkah 2:**\n\nAkar absis 1 dan 4. Pada garis, ordinatnya -1 dan 2.\n\n**Langkah 3:**\n\nProduk kedua ordinat -2.\n\n**Kesimpulan:** -2."
+    "pembahasan": "**Langkah 1: Cari absis titik potong**\n\n$$\n\\begin{aligned}\nx^2 - 4x + 2 &= x - 2 \\\\\nx^2 - 5x + 4 &= 0 \\\\\n(x - 1)(x - 4) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 1$ atau $x = 4$.\n\n**Langkah 2: Hitung ordinat pada garis $y = x - 2$**\n\n- Untuk $x = 1$: $y = 1 - 2 = -1$\n- Untuk $x = 4$: $y = 4 - 2 = 2$\n\n**Langkah 3: Kalikan kedua ordinat**\n\n$$\n(-1) \\cdot 2 = -2\n$$\n\n**Kesimpulan:** Jadi, hasil kali kedua ordinatnya adalah **$-2$** (Jawaban: **C**)."
   },
   {
     "id": 13,
@@ -179,7 +179,7 @@
       "6"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nRuas kanan harus nonnegatif. Cabang positif $2x-4=x+2$ memberi $x=6$.\n\n**Langkah 2:**\n\nCabang negatif $-2x+4=x+2$ memberi $x=2/3$. Kedua akar sesuai cabang.\n\n**Langkah 3:**\n\nSelisih $6-2/3=16/3$.\n\n**Kesimpulan:** $\\frac{16}{3}$."
+    "pembahasan": "**Langkah 1: Pecah nilai mutlak menjadi dua cabang**\n\n- Cabang positif ($x \\ge 2$):\n\n$$\n\\begin{aligned}\n2x - 4 &= x + 2 \\\\\nx &= 6\n\\end{aligned}\n$$\n\n- Cabang negatif ($x < 2$):\n\n$$\n\\begin{aligned}\n-(2x - 4) &= x + 2 \\\\\n-2x + 4 &= x + 2 \\\\\n3x &= 2 \\Rightarrow x = \\frac{2}{3}\n\\end{aligned}\n$$\n\n**Langkah 2: Verifikasi dan hitung selisih absis**\n\nKedua akar sesuai dengan domain cabangnya masing-masing. Selisihnya:\n\n$$\n6 - \\frac{2}{3} = \\frac{18}{3} - \\frac{2}{3} = \\frac{16}{3}\n$$\n\n**Kesimpulan:** Jadi, selisih absis kedua titik potong adalah **$\\frac{16}{3}$** (Jawaban: **B**)."
   },
   {
     "id": 14,
@@ -193,7 +193,7 @@
       "2"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPencerminan terhadap $y=x$ menukar koordinat. Persamaan bayangan $x=2y+4$.\n\n**Langkah 2:**\n\nUntuk potongan sumbu $x$, ordinatnya nol.\n\n**Langkah 3:**\n\nMaka absis $x=4$.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Tukar $x$ dan $y$**\n\nPencerminan terhadap garis $y = x$ menukar posisi $x$ dan $y$, sehingga persamaan bayangannya adalah:\n\n$$\nx = 2y + 4\n$$\n\n**Langkah 2: Substitusi $y = 0$ untuk memotong sumbu $x$**\n\n$$\nx = 2(0) + 4 = 4\n$$\n\n**Kesimpulan:** Jadi, absis titik potongnya adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 15,
@@ -207,7 +207,7 @@
       "11"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBentuk puncak $y=2(x-2)^2-5$. Karena simetris, absis kedua titik masing-masing 3 satuan dari 2.\n\n**Langkah 2:**\n\nPada titik potong berlaku $(x-2)^2=9$.\n\n**Langkah 3:**\n\nOrdinat $2(9)-5=13$, jadi $k=13$.\n\n**Kesimpulan:** 13."
+    "pembahasan": "**Langkah 1: Ubah parabola ke bentuk titik puncak**\n\n$$\n\\begin{aligned}\ny &= 2(x^2 - 4x + 4) - 8 + 3 \\\\\n&= 2(x - 2)^2 - 5\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan sifat simetri parabola**\n\nKarena jarak horizontal kedua titik adalah $6$, masing-masing titik berjarak $\\frac{6}{2} = 3$ satuan dari sumbu simetri $x = 2$, sehingga:\n\n$$\n|x - 2| = 3 \\Rightarrow (x - 2)^2 = 9\n$$\n\n**Langkah 3: Hitung ordinat $k$**\n\n$$\n\\begin{aligned}\nk &= 2(9) - 5 \\\\\n&= 18 - 5 = 13\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $k = \\mathbf{13}$ (Jawaban: **D**)."
   },
   {
     "id": 16,
@@ -221,7 +221,7 @@
       "0"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGaris pertama memotong $y=1$ pada $x=2$; garis kedua pada $x=4$. Alas horizontal panjang 2.\n\n**Langkah 2:**\n\nPerpotongan kedua garis miring: $x=3,y=3$, tinggi terhadap alas 2.\n\n**Langkah 3:**\n\nLuas $2\\cdot2/2=2$.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Cari titik potong kedua garis miring dengan alas $y = 1$**\n\n- $2x - 3 = 1 \\Rightarrow 2x = 4 \\Rightarrow x = 2$\n- $-2x + 9 = 1 \\Rightarrow 2x = 8 \\Rightarrow x = 4$\n\nPanjang alas horizontal adalah $4 - 2 = 2$.\n\n**Langkah 2: Cari titik potong kedua garis miring**\n\n$$\n\\begin{aligned}\n2x - 3 &= -2x + 9 \\\\\n4x &= 12 \\Rightarrow x = 3\n\\end{aligned}\n$$\n\nMaka $y = 2(3) - 3 = 3$. Tinggi segitiga terhadap alas $y = 1$ adalah $3 - 1 = 2$.\n\n**Langkah 3: Hitung luas segitiga**\n\n$$\n\\text{Luas} = \\frac{2 \\cdot 2}{2} = 2\n$$\n\n**Kesimpulan:** Jadi, luas segitiga tersebut adalah **$2$** (Jawaban: **D**)."
   },
   {
     "id": 17,
@@ -235,7 +235,7 @@
       "27"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPuncak $f$ adalah $(-1,4)$ karena $f(x)=(x+1)^2+4$.\n\n**Langkah 2:**\n\nTransformasi menggeser 4 ke kanan dan 3 ke bawah, sehingga puncak $g=(3,1)$.\n\n**Langkah 3:**\n\nKuadrat jarak $4^2+(-3)^2=25$.\n\n**Kesimpulan:** 25."
+    "pembahasan": "**Langkah 1: Tentukan titik puncak $f$**\n\n$$\nf(x) = (x + 1)^2 + 4\n$$\n\nTitik puncak $f$ adalah $(-1, 4)$.\n\n**Langkah 2: Tentukan titik puncak $g$ akibat translasi**\n\nTransformasi $f(x - 4) - 3$ menggeser grafik $4$ satuan ke kanan dan $3$ satuan ke bawah:\n\n$$\n\\text{Puncak } g = (-1 + 4,\\; 4 - 3) = (3, 1)\n$$\n\n**Langkah 3: Hitung kuadrat jarak antarpuncak**\n\n$$\n\\begin{aligned}\nd^2 &= 4^2 + (-3)^2 \\\\\n&= 16 + 9 = 25\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, kuadrat jarak antarpuncaknya adalah **$25$** (Jawaban: **A**)."
   },
   {
     "id": 18,
@@ -249,7 +249,7 @@
       "$\\frac{33}{4}$"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGaris pertama membentuk segitiga dengan potongan sumbu 9 dan 6, luas $9\\cdot6/2=27$.\n\n**Langkah 2:**\n\nGaris kedua memiliki potongan sumbu $15/2$ dan 5, luas $15/2\\cdot5/2=75/4$.\n\n**Langkah 3:**\n\nDaerah di antara garis adalah selisih segitiga, $27-75/4=33/4$.\n\n**Kesimpulan:** $\\frac{33}{4}$."
+    "pembahasan": "**Langkah 1: Hitung luas segitiga garis pertama ($2x + 3y = 18$)**\n\nPotongan sumbu $x$ di $(9, 0)$ dan sumbu $y$ di $(0, 6)$:\n\n$$\nL_1 = \\frac{9 \\cdot 6}{2} = 27\n$$\n\n**Langkah 2: Hitung luas segitiga garis kedua ($4x + 6y = 30$)**\n\nPotongan sumbu $x$ di $\\left(\\frac{15}{2}, 0\\right)$ dan sumbu $y$ di $(0, 5)$:\n\n$$\nL_2 = \\frac{\\frac{15}{2} \\cdot 5}{2} = \\frac{75}{4}\n$$\n\n**Langkah 3: Hitung selisih luas**\n\n$$\n\\begin{aligned}\nL_1 - L_2 &= 27 - \\frac{75}{4} \\\\\n&= \\frac{108 - 75}{4} = \\frac{33}{4}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, luas daerah di antara kedua garis tersebut adalah **$\\frac{33}{4}$** (Jawaban: **E**)."
   },
   {
     "id": 19,
@@ -263,7 +263,7 @@
       "2"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nFaktorkan $(x-1)(x-3)=0$, sehingga A dan B mempunyai absis 1 dan 3.\n\n**Langkah 2:**\n\nPanjang alas 2. Potongan sumbu $y$ adalah $(0,3)$, jadi tinggi 3.\n\n**Langkah 3:**\n\nLuas $2\\cdot3/2=3$.\n\n**Kesimpulan:** 3."
+    "pembahasan": "**Langkah 1: Cari titik potong dengan sumbu $x$ (A dan B)**\n\n$$\n\\begin{aligned}\nx^2 - 4x + 3 &= 0 \\\\\n(x - 1)(x - 3) &= 0\n\\end{aligned}\n$$\n\nAbsis titik A dan B adalah $1$ dan $3$, sehingga panjang alas $AB = 3 - 1 = 2$.\n\n**Langkah 2: Cari titik potong dengan sumbu $y$**\n\nUntuk $x = 0$, diperoleh $y = 3$, sehingga tinggi segitiga adalah $3$.\n\n**Langkah 3: Hitung luas segitiga**\n\n$$\n\\text{Luas} = \\frac{2 \\cdot 3}{2} = 3\n$$\n\n**Kesimpulan:** Jadi, luas segitiga tersebut adalah **$3$** (Jawaban: **A**)."
   },
   {
     "id": 20,
@@ -277,6 +277,6 @@
       "7"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSamakan $f(x)=4-f(x)$, sehingga $f(x)=2$.\n\n**Langkah 2:**\n\nMaka $(x-1)^2=2$; akar $1\\pm\\sqrt2$.\n\n**Langkah 3:**\n\nJumlah kuadrat $2(1^2+2)=6$.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Samakan $f(x) = g(x)$**\n\n$$\n\\begin{aligned}\nf(x) &= 4 - f(x) \\\\\n2f(x) &= 4 \\Rightarrow f(x) = 2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari absis kedua titik potong**\n\nKarena $f(x) = (x - 1)^2$:\n\n$$\n\\begin{aligned}\n(x - 1)^2 &= 2 \\\\\nx &= 1 \\pm \\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah kuadrat kedua absis**\n\n$$\n\\begin{aligned}\n(1 + \\sqrt{2})^2 + (1 - \\sqrt{2})^2 &= 2(1^2 + (\\sqrt{2})^2) \\\\\n&= 2(1 + 2) = 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadrat absis kedua titik potong adalah **$6$** (Jawaban: **A**)."
   }
 ]
