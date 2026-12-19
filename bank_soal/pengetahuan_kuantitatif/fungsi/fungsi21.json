@@ -11,7 +11,7 @@
       "7"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan $t=2x+1$, sehingga $x=(t-1)/2$.\n\n**Langkah 2:**\n\nMaka $f(t)=3t-8$. Untuk keluaran 4, masukan yang tepat adalah $t=4$, jadi $f^{-1}(4)=4$.\n\n**Langkah 3:**\n\nNilai $f(4)=4$. Jumlah kedua nilai adalah 8.\n\n**Kesimpulan:** 8."
+    "pembahasan": "**Langkah 1: Tentukan rumus fungsi $f(t)$**\n\nMisalkan $t = 2x + 1$, sehingga $x = \\frac{t - 1}{2}$. Substitusi ke persamaan:\n\n$$\n\\begin{aligned}\nf(t) &= 6\\left(\\frac{t - 1}{2}\\right) - 5 \\\\\n&= 3(t - 1) - 5 \\\\\n&= 3t - 8\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $f^{-1}(4)$ dan $f(4)$**\n\nUntuk $f^{-1}(4)$, cari nilai $t$ saat $f(t) = 4$:\n\n$$\n\\begin{aligned}\n3t - 8 &= 4 \\\\\n3t &= 12 \\Rightarrow t = 4\n\\end{aligned}\n$$\n\nMaka $f^{-1}(4) = 4$. Untuk $f(4)$:\n\n$$\nf(4) = 3(4) - 8 = 4\n$$\n\n**Langkah 3: Jumlahkan kedua nilai**\n\n$$\nf^{-1}(4) + f(4) = 4 + 4 = 8\n$$\n\n**Kesimpulan:** Jadi, $f^{-1}(4) + f(4) = \\mathbf{8}$ (Jawaban: **B**)."
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
       "-5"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena $f^{-1}(t)=-2$, maka $t=f(-2)=27$.\n\n**Langkah 2:**\n\nBentuk puncak $f(x)=(x-3)^2+2$. Invers pada cabang kiri ialah $3-\\sqrt{t-2}$.\n\n**Langkah 3:**\n\nUntuk masukan $t+11=38$, hasilnya $3-\\sqrt{36}=-3$.\n\n**Kesimpulan:** -3."
+    "pembahasan": "**Langkah 1: Cari nilai $t$**\n\nKarena $f^{-1}(t) = -2$, maka $t = f(-2)$:\n\n$$\n\\begin{aligned}\nt &= (-2)^2 - 6(-2) + 11 \\\\\n&= 4 + 12 + 11 = 27\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan rumus fungsi invers $f^{-1}(y)$**\n\nUbah $f(x)$ ke bentuk titik puncak:\n\n$$\nf(x) = (x - 3)^2 + 2\n$$\n\nKarena dibatasi pada cabang kiri ($x \\le 3$), maka inversnya adalah:\n\n$$\nf^{-1}(y) = 3 - \\sqrt{y - 2}\n$$\n\n**Langkah 3: Hitung $f^{-1}(t + 11)$**\n\nUntuk masukan $t + 11 = 27 + 11 = 38$:\n\n$$\n\\begin{aligned}\nf^{-1}(38) &= 3 - \\sqrt{38 - 2} \\\\\n&= 3 - \\sqrt{36} \\\\\n&= 3 - 6 = -3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $f^{-1}(t + 11) = \\mathbf{-3}$ (Jawaban: **B**)."
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
       "30"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari $f(0)=3$ diperoleh $b=3$.\n\n**Langkah 2:**\n\nKarena $f(3)=12$, maka $3a+3=12$, jadi $a=3$.\n\n**Langkah 3:**\n\nHitung $f(2)=9$, lalu $f(9)=30$.\n\n**Kesimpulan:** 30."
+    "pembahasan": "**Langkah 1: Cari nilai $b$**\n\nDari $f(0) = 3$, diperoleh:\n\n$$\na(0) + b = 3 \\Rightarrow b = 3\n$$\n\n**Langkah 2: Cari nilai $a$**\n\nKarena $f(f(0)) = f(3) = 12$:\n\n$$\n\\begin{aligned}\n3a + 3 &= 12 \\\\\n3a &= 9 \\\\\na &= 3\n\\end{aligned}\n$$\n\nSehingga $f(x) = 3x + 3$.\n\n**Langkah 3: Hitung $f(f(2))$**\n\n$$\n\\begin{aligned}\nf(2) &= 3(2) + 3 = 9 \\\\\nf(9) &= 3(9) + 3 = 30\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $f(f(2)) = \\mathbf{30}$ (Jawaban: **E**)."
   },
   {
     "id": 4,
@@ -53,7 +53,7 @@
       "0"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nInvers diperoleh dari $y(x-2)=x+2$, yaitu $f^{-1}(y)=2(y+1)/(y-1)$.\n\n**Langkah 2:**\n\nSamakan $(x+2)/(x-2)=2(x+1)/(x-1)$ dengan $x\\ne1,2$. Kalikan silang dan susun $x^2-3x-2=0$.\n\n**Langkah 3:**\n\nDiskriminan 17 positif dan 1 maupun 2 bukan akar, sehingga ada dua solusi.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Tentukan rumus $f^{-1}(x)$**\n\nMisalkan $y = \\frac{x + 2}{x - 2}$:\n\n$$\n\\begin{aligned}\ny(x - 2) &= x + 2 \\\\\nxy - x &= 2y + 2 \\\\\nx(y - 1) &= 2(y + 1) \\\\\nx &= \\frac{2(y + 1)}{y - 1}\n\\end{aligned}\n$$\n\nSehingga $f^{-1}(x) = \\frac{2(x + 1)}{x - 1}$ dengan syarat $x \\ne 1$ dan $x \\ne 2$.\n\n**Langkah 2: Samakan $f(x) = f^{-1}(x)$**\n\n$$\n\\begin{aligned}\n\\frac{x + 2}{x - 2} &= \\frac{2(x + 1)}{x - 1} \\\\\n(x + 2)(x - 1) &= 2(x + 1)(x - 2) \\\\\nx^2 + x - 2 &= 2x^2 - 2x - 4 \\\\\nx^2 - 3x - 2 &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung diskriminan dan cek syarat domain**\n\n$$\n\\begin{aligned}\nD &= (-3)^2 - 4(1)(-2) \\\\\n&= 9 + 8 = 17 > 0\n\\end{aligned}\n$$\n\nKarena $D > 0$ serta $x = 1$ dan $x = 2$ bukan akar dari $x^2 - 3x - 2 = 0$, terdapat tepat $2$ solusi real.\n\n**Kesimpulan:** Jadi, banyak nilai real $x$ yang memenuhi adalah **$2$** (Jawaban: **D**)."
   },
   {
     "id": 5,
@@ -67,7 +67,7 @@
       "-9"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGanti $x$ dengan $-x$: $h(-x)+2h(x)=-3x+6$.\n\n**Langkah 2:**\n\nKalikan persamaan kedua dengan 2, lalu kurangi persamaan pertama. Diperoleh $3h(x)=-9x+6$.\n\n**Langkah 3:**\n\nJadi $h(x)=2-3x$ dan $h(4)=-10$.\n\n**Kesimpulan:** -10."
+    "pembahasan": "**Langkah 1: Bentuk persamaan kedua dengan mengganti $x$ menjadi $-x$**\n\n$$\nh(-x) + 2h(x) = -3x + 6\n$$\n\n**Langkah 2: Eliminasi $h(-x)$**\n\nKalikan persamaan kedua dengan $2$, lalu kurangkan persamaan pertama:\n\n$$\n\\begin{aligned}\n[4h(x) + 2h(-x)] - [h(x) + 2h(-x)] &= (-6x + 12) - (3x + 6) \\\\\n3h(x) &= -9x + 6 \\\\\nh(x) &= 2 - 3x\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $h(4)$**\n\n$$\n\\begin{aligned}\nh(4) &= 2 - 3(4) \\\\\n&= 2 - 12 = -10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $h(4) = \\mathbf{-10}$ (Jawaban: **C**)."
   },
   {
     "id": 6,
@@ -81,7 +81,7 @@
       "4"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBalik aturan menjadi $f(x)=(f(x+1)-3)/2$.\n\n**Langkah 2:**\n\nDiperoleh $f(3)=21$ dan $f(2)=9$.\n\n**Langkah 3:**\n\nMaka $f(1)=(9-3)/2=3$.\n\n**Kesimpulan:** 3."
+    "pembahasan": "**Langkah 1: Balik aturan rekurensi**\n\n$$\nf(x) = \\frac{f(x + 1) - 3}{2}\n$$\n\n**Langkah 2: Hitung mundur dari $f(4) = 45$**\n\n$$\n\\begin{aligned}\nf(3) &= \\frac{45 - 3}{2} = \\frac{42}{2} = 21 \\\\\nf(2) &= \\frac{21 - 3}{2} = \\frac{18}{2} = 9\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $f(1)$**\n\n$$\nf(1) = \\frac{9 - 3}{2} = \\frac{6}{2} = 3\n$$\n\n**Kesimpulan:** Jadi, $f(1) = \\mathbf{3}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
       "-1"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nHitung $f(2)=2/3$.\n\n**Langkah 2:**\n\nKomposisi berikutnya $f(2/3)=(2/3)/(5/3)=2/5$.\n\n**Langkah 3:**\n\nSelisih kebalikan adalah $5/2-3/2=1$.\n\n**Kesimpulan:** 1."
+    "pembahasan": "**Langkah 1: Hitung $f(2)$**\n\n$$\nf(2) = \\frac{2}{1 + 2} = \\frac{2}{3}\n$$\n\n**Langkah 2: Hitung $f(f(2)) = f\\left(\\frac{2}{3}\\right)$**\n\n$$\n\\begin{aligned}\nf\\left(\\frac{2}{3}\\right) &= \\frac{\\frac{2}{3}}{1 + \\frac{2}{3}} \\\\\n&= \\frac{\\frac{2}{3}}{\\frac{5}{3}} = \\frac{2}{5}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung selisih kebalikannya**\n\n$$\n\\begin{aligned}\n\\frac{1}{f(f(2))} - \\frac{1}{f(2)} &= \\frac{5}{2} - \\frac{3}{2} \\\\\n&= \\frac{2}{2} = 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$1$** (Jawaban: **C**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "16"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKesamaan nilai pada 1 dan 5 menunjukkan sumbu simetri $x=3$, sehingga $a=-6$.\n\n**Langkah 2:**\n\nSubstitusi $f(1)=1-6+b=8$ memberi $b=13$. Pengecekan $f(2)=4-12+13=5$.\n\n**Langkah 3:**\n\nHitung $f(0)=13$ dan $f(3)=4$, sehingga jumlah 17.\n\n**Kesimpulan:** 17."
+    "pembahasan": "**Langkah 1: Cari nilai $a$ dari sumbu simetri**\n\nKarena $f(1) = f(5)$, sumbu simetri berada di tengah-tengah $1$ dan $5$, yaitu $x_p = 3$:\n\n$$\n-\\frac{a}{2} = 3 \\Rightarrow a = -6\n$$\n\n**Langkah 2: Cari nilai $b$**\n\nSubstitusi $f(1) = 8$:\n\n$$\n\\begin{aligned}\n1^2 - 6(1) + b &= 8 \\\\\n-5 + b &= 8 \\\\\nb &= 13\n\\end{aligned}\n$$\n\nCek: $f(2) = 2^2 - 6(2) + 13 = 4 - 12 + 13 = 5$ (sesuai).\n\n**Langkah 3: Hitung $f(0) + f(3)$**\n\n$$\n\\begin{aligned}\nf(0) &= 13 \\\\\nf(3) &= 3^2 - 6(3) + 13 = 4 \\\\\nf(0) + f(3) &= 13 + 4 = 17\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $f(0) + f(3) = \\mathbf{17}$ (Jawaban: **A**)."
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
       "-5"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKomposisi pertama memerlukan $8-x^2\\ge1$, jadi $-\\sqrt7\\le x\\le\\sqrt7$.\n\n**Langkah 2:**\n\nKomposisi kedua memerlukan $x\\ge1$.\n\n**Langkah 3:**\n\nBilangan bulat yang hanya memenuhi domain pertama ialah -2,-1,0. Jumlahnya -3.\n\n**Kesimpulan:** -3."
+    "pembahasan": "**Langkah 1: Tentukan domain $(f \\circ g)(x)$**\n\n$$\n(f \\circ g)(x) = \\sqrt{(8 - x^2) - 1} = \\sqrt{7 - x^2}\n$$\n\nAgar terdefinisi:\n\n$$\n7 - x^2 \\ge 0 \\Rightarrow -\\sqrt{7} \\le x \\le \\sqrt{7}\n$$\n\n**Langkah 2: Tentukan domain $(g \\circ f)(x)$**\n\n$$\n(g \\circ f)(x) = 8 - (\\sqrt{x - 1})^2\n$$\n\nAgar $f(x)$ terdefinisi, maka $x - 1 \\ge 0 \\Rightarrow x \\ge 1$.\n\n**Langkah 3: Jumlahkan bilangan bulat yang hanya memenuhi domain $(f \\circ g)$**\n\nKarena $\\sqrt{7} \\approx 2{,}65$, bilangan bulat pada $-\\sqrt{7} \\le x < 1$ adalah $-2, -1, 0$. Jumlahnya:\n\n$$\n-2 + (-1) + 0 = -3\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat tersebut adalah **$-3$** (Jawaban: **A**)."
   },
   {
     "id": 10,
@@ -137,7 +137,7 @@
       "0"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nRuas kiri $2x^2-3$. Invers $f^{-1}(x)=(x-1)/2$.\n\n**Langkah 2:**\n\nRuas kanan $(x-1)^2/2-4$. Samakan, kalikan 2, dan susun $3x^2+2x+1=0$.\n\n**Langkah 3:**\n\nDiskriminan $4-12=-8$ negatif, sehingga tidak ada akar real.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Tentukan ruas kiri dan invers $f$**\n\n$$\n\\begin{aligned}\n(f \\circ g)(x) &= 2(x^2 - 2) + 1 = 2x^2 - 3 \\\\\nf^{-1}(x) &= \\frac{x - 1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan ruas kanan dan samakan**\n\n$$\n\\begin{aligned}\n2g(f^{-1}(x)) &= 2\\left[\\left(\\frac{x - 1}{2}\\right)^2 - 2\\right] \\\\\n&= \\frac{(x - 1)^2}{2} - 4\n\\end{aligned}\n$$\n\nSamakan kedua ruas lalu kalikan dengan $2$:\n\n$$\n\\begin{aligned}\n4x^2 - 6 &= (x - 1)^2 - 8 \\\\\n4x^2 - 6 &= x^2 - 2x - 7 \\\\\n3x^2 + 2x + 1 &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Cek diskriminan $D$**\n\n$$\n\\begin{aligned}\nD &= 2^2 - 4(3)(1) \\\\\n&= 4 - 12 = -8 < 0\n\\end{aligned}\n$$\n\nKarena $D < 0$, tidak ada akar real yang memenuhi.\n\n**Kesimpulan:** Jadi, banyak nilai real $x$ yang memenuhi adalah **$0$** (Jawaban: **E**)."
   },
   {
     "id": 11,
@@ -151,7 +151,7 @@
       "-6"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPersamaan menjadi $||x+2|-1|=2$.\n\n**Langkah 2:**\n\nMaka $|x+2|=3$ atau $|x+2|=-1$. Cabang negatif mustahil.\n\n**Langkah 3:**\n\nDari cabang positif, $x=1$ atau $x=-5$. Jumlahnya -4.\n\n**Kesimpulan:** -4."
+    "pembahasan": "**Langkah 1: Bentuk persamaan komposisi**\n\n$$\n||x + 2| - 1| = 2\n$$\n\n**Langkah 2: Pecah nilai mutlak luar**\n\n$$\n|x + 2| - 1 = 2 \\quad \\text{atau} \\quad |x + 2| - 1 = -2\n$$\n\nDiperoleh $|x + 2| = 3$ atau $|x + 2| = -1$. Cabang negatif tidak mungkin karena nilai mutlak taknegatif.\n\n**Langkah 3: Selesaikan $|x + 2| = 3$ dan jumlahkan akar**\n\n$$\n\\begin{aligned}\nx + 2 = 3 &\\Rightarrow x = 1 \\\\\nx + 2 = -3 &\\Rightarrow x = -5\n\\end{aligned}\n$$\n\nJumlah seluruh nilai $x$: $1 + (-5) = -4$.\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai real $x$ adalah **$-4$** (Jawaban: **B**)."
   },
   {
     "id": 12,
@@ -165,7 +165,7 @@
       "-3"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena invers sama, $f(f(x))=x$. Maka $a^2=1$.\n\n**Langkah 2:**\n\nSyarat $a<0$ memberi $a=-1$. Dari $-2+b=7$ diperoleh $b=9$.\n\n**Langkah 3:**\n\nHitung $f(10)=-10+9=-1$.\n\n**Kesimpulan:** -1."
+    "pembahasan": "**Langkah 1: Gunakan sifat $f(f(x)) = x$**\n\n$$\n\\begin{aligned}\na(ax + b) + b &= x \\\\\na^2x + ab + b &= x\n\\end{aligned}\n$$\n\nDiperoleh $a^2 = 1$. Karena syarat $a < 0$, maka $a = -1$.\n\n**Langkah 2: Cari nilai $b$ dari $f(2) = 7$**\n\n$$\n\\begin{aligned}\n-1(2) + b &= 7 \\\\\nb &= 9\n\\end{aligned}\n$$\n\nSehingga $f(x) = -x + 9$.\n\n**Langkah 3: Hitung $f(10)$**\n\n$$\nf(10) = -10 + 9 = -1\n$$\n\n**Kesimpulan:** Jadi, $f(10) = \\mathbf{-1}$ (Jawaban: **D**)."
   },
   {
     "id": 13,
@@ -179,7 +179,7 @@
       "50"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMasukan $t=x-2$ memberi $x=t+2$.\n\n**Langkah 2:**\n\nMaka $f(t)=(t+2)^2+2(t+2)=t^2+6t+8$.\n\n**Langkah 3:**\n\nSelisih $f(x)-f(-x)=12x$. Pada $x=5$, hasilnya 60.\n\n**Kesimpulan:** 60."
+    "pembahasan": "**Langkah 1: Tentukan rumus $f(t)$**\n\nMisalkan $t = x - 2$, maka $x = t + 2$. Substitusi:\n\n$$\n\\begin{aligned}\nf(t) &= (t + 2)^2 + 2(t + 2) \\\\\n&= (t^2 + 4t + 4) + 2t + 4 \\\\\n&= t^2 + 6t + 8\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan rumus $g(x) = f(x) - f(-x)$**\n\n$$\n\\begin{aligned}\ng(x) &= (x^2 + 6x + 8) - (x^2 - 6x + 8) \\\\\n&= 12x\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $g(5)$**\n\n$$\ng(5) = 12(5) = 60\n$$\n\n**Kesimpulan:** Jadi, $g(5) = \\mathbf{60}$ (Jawaban: **C**)."
   },
   {
     "id": 14,
@@ -193,7 +193,7 @@
       "14"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nHitung $f(7)=4/10=2/5$, lalu tambah $1/5$ menjadi $3/5$.\n\n**Langkah 2:**\n\nCari $t$ dengan $(t-3)/(t+3)=3/5$.\n\n**Langkah 3:**\n\nKalikan silang: $5t-15=3t+9$, jadi $t=12$.\n\n**Kesimpulan:** 12."
+    "pembahasan": "**Langkah 1: Hitung nilai masukan invers**\n\n$$\n\\begin{aligned}\nf(7) &= \\frac{7 - 3}{7 + 3} = \\frac{4}{10} = \\frac{2}{5} \\\\\nf(7) + \\frac{1}{5} &= \\frac{2}{5} + \\frac{1}{5} = \\frac{3}{5}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $t$ sehingga $f(t) = \\frac{3}{5}$**\n\n$$\n\\begin{aligned}\n\\frac{t - 3}{t + 3} &= \\frac{3}{5} \\\\\n5(t - 3) &= 3(t + 3) \\\\\n5t - 15 &= 3t + 9\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan untuk $t$**\n\n$$\n\\begin{aligned}\n2t &= 24 \\\\\nt &= 12\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $f^{-1}\\left(f(7) + \\frac{1}{5}\\right) = \\mathbf{12}$ (Jawaban: **C**)."
   },
   {
     "id": 15,
@@ -207,7 +207,7 @@
       "7"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nNilai minimum -4 tercapai saat $x=0$; maksimum 5 saat $x=-3$.\n\n**Langkah 2:**\n\nDaerah hasilnya $[-4,5]$ karena fungsi kontinu. Irisan dengan domain adalah $[-3,2]$.\n\n**Langkah 3:**\n\nAda enam bilangan bulat, dari -3 hingga 2.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Tentukan daerah hasil $f$ pada $-3 \\le x \\le 2$**\n\n- Nilai minimum tercapai di titik puncak $x = 0$: $f(0) = 0^2 - 4 = -4$\n- Nilai maksimum tercapai di ujung terjauh $x = -3$: $f(-3) = (-3)^2 - 4 = 5$\n\nKarena fungsi kontinu, daerah hasilnya adalah $[-4, 5]$.\n\n**Langkah 2: Cari irisan daerah hasil dan domain**\n\n$$\n[-4, 5] \\cap [-3, 2] = [-3, 2]\n$$\n\n**Langkah 3: Hitung banyaknya bilangan bulat**\n\nBilangan bulat pada $[-3, 2]$ adalah $-3, -2, -1, 0, 1, 2$, yaitu sebanyak $6$ bilangan.\n\n**Kesimpulan:** Jadi, banyak bilangan bulatnya adalah **$6$** (Jawaban: **D**)."
   },
   {
     "id": 16,
@@ -221,7 +221,7 @@
       "11"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nHitung $f(1)=2$ dan $f(2)=3$ dengan aturan cabang masing-masing.\n\n**Langkah 2:**\n\nKomposisi pertama $f(2)=3$.\n\n**Langkah 3:**\n\nKomposisi kedua $f(3)=8$. Jumlahnya 11.\n\n**Kesimpulan:** 11."
+    "pembahasan": "**Langkah 1: Hitung $f(1)$ dan $f(2)$**\n\n$$\n\\begin{aligned}\nf(1) &= 1 + 1 = 2 \\quad (\\text{karena } 1 < 2) \\\\\nf(2) &= 2^2 - 1 = 3 \\quad (\\text{karena } 2 \\ge 2)\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung masing-masing komposisi**\n\n$$\n\\begin{aligned}\nf(f(1)) &= f(2) = 2^2 - 1 = 3 \\\\\nf(f(2)) &= f(3) = 3^2 - 1 = 8\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan kedua nilai**\n\n$$\nf(f(1)) + f(f(2)) = 3 + 8 = 11\n$$\n\n**Kesimpulan:** Jadi, $f(f(1)) + f(f(2)) = \\mathbf{11}$ (Jawaban: **E**)."
   },
   {
     "id": 17,
@@ -235,7 +235,7 @@
       "3"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari $f(1)=4$, diperoleh $a+b=4$. Karena $f(0)=b$, maka $f(f(0))=ab^2+b=4$.\n\n**Langkah 2:**\n\nKurangkan kedua persamaan: $a(b^2-1)=0$. Karena $a>0$ dan $b>0$, diperoleh $b=1$.\n\n**Langkah 3:**\n\nSubstitusi ke $a+b=4$, maka $a=3$.\n\n**Kesimpulan:** 3."
+    "pembahasan": "**Langkah 1: Susun dua persamaan**\n\nDari $f(1) = 4$, diperoleh $a + b = 4$. Karena $f(0) = b$, maka dari $f(f(0)) = 4$ diperoleh:\n\n$$\nf(b) = ab^2 + b = 4\n$$\n\n**Langkah 2: Eliminasi $b$**\n\nKurangkan persamaan pertama dari persamaan kedua:\n\n$$\n\\begin{aligned}\n(ab^2 + b) - (a + b) &= 4 - 4 \\\\\na(b^2 - 1) &= 0\n\\end{aligned}\n$$\n\nKarena $a > 0$ dan $b > 0$, maka $b^2 = 1 \\Rightarrow b = 1$.\n\n**Langkah 3: Cari nilai $a$**\n\nSubstitusi $b = 1$ ke $a + b = 4$:\n\n$$\na + 1 = 4 \\Rightarrow a = 3\n$$\n\n**Kesimpulan:** Jadi, $a = \\mathbf{3}$ (Jawaban: **E**)."
   },
   {
     "id": 18,
@@ -249,7 +249,7 @@
       "$\\frac{11}{2}$"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nHitung selisih komposisi: $2ax+2b+3-(2ax+3a+b)=b+3-3a$.\n\n**Langkah 2:**\n\nMaka $b-3a=4$ dan $a+b=6$. Eliminasi memberi $4a=2$, jadi $a=1/2$, $b=11/2$.\n\n**Langkah 3:**\n\nNilai $g(4)=2+11/2=15/2$.\n\n**Kesimpulan:** $\\frac{15}{2}$."
+    "pembahasan": "**Langkah 1: Hitung selisih komposisi**\n\n$$\n\\begin{aligned}\nf(g(x)) - g(f(x)) &= [2(ax + b) + 3] - [a(2x + 3) + b] \\\\\n&= (2ax + 2b + 3) - (2ax + 3a + b) \\\\\n&= b - 3a + 3\n\\end{aligned}\n$$\n\nKarena sama dengan $7$, maka:\n\n$$\nb - 3a + 3 = 7 \\Rightarrow b - 3a = 4\n$$\n\n**Langkah 2: Eliminasi $b$ dengan $g(1) = a + b = 6$**\n\n$$\n\\begin{aligned}\n(a + b) - (b - 3a) &= 6 - 4 \\\\\n4a &= 2 \\Rightarrow a = \\frac{1}{2}\n\\end{aligned}\n$$\n\nSubstitusi ke $a + b = 6$ diperoleh $b = 6 - \\frac{1}{2} = \\frac{11}{2}$.\n\n**Langkah 3: Hitung $g(4)$**\n\n$$\n\\begin{aligned}\ng(4) &= \\frac{1}{2}(4) + \\frac{11}{2} \\\\\n&= 2 + \\frac{11}{2} = \\frac{15}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $g(4) = \\mathbf{\\frac{15}{2}}$ (Jawaban: **D**)."
   },
   {
     "id": 19,
@@ -263,12 +263,12 @@
       "$\\frac{29}{4}$"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain adalah $0\\le x\\le4$.\n\n**Langkah 2:**\n\nKuadratkan nilai fungsi: $4-(x-2)^2+x=-x^2+5x$.\n\n**Langkah 3:**\n\nBentuk puncak $25/4-(x-5/2)^2$ mencapai maksimum $25/4$ karena puncak berada di domain.\n\n**Kesimpulan:** $\\frac{25}{4}$."
+    "pembahasan": "**Langkah 1: Tentukan domain $f$**\n\n$$\n\\begin{aligned}\n4 - (x - 2)^2 &\\ge 0 \\\\\n(x - 2)^2 &\\le 4 \\\\\n-2 &\\le x - 2 \\le 2 \\\\\n0 &\\le x \\le 4\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan fungsi tujuan dan lengkapi kuadrat**\n\n$$\n\\begin{aligned}\nf(x)^2 + x &= 4 - (x - 2)^2 + x \\\\\n&= 4 - (x^2 - 4x + 4) + x \\\\\n&= -x^2 + 5x \\\\\n&= \\frac{25}{4} - \\left(x - \\frac{5}{2}\\right)^2\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan nilai maksimum**\n\nKarena $x = \\frac{5}{2} = 2{,}5$ berada di dalam domain $0 \\le x \\le 4$, nilai maksimumnya adalah $\\frac{25}{4}$.\n\n**Kesimpulan:** Jadi, nilai maksimumnya adalah **$\\frac{25}{4}$** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $f(x)=\\frac{2x}{x+1}$ dan $g(x)=\\frac{x}{2-x}$ merupakan invers satu sama lain, berapa banyak bilangan bulat $x$ dari -4 sampai 4 yang membuat kedua komposisi terdefinisi?",
+    "pertanyaan": "Jika $f(x)=\\frac{2x}{x+1}$ dan $g(x)=\\frac{x}{2-x}$ merupakan invers satu sama lain, berapa banyak bilangan bulat $x$ dari $-4$ sampai $4$ yang membuat kedua komposisi terdefinisi?",
     "pilihan": [
       "9",
       "7",
@@ -277,6 +277,6 @@
       "5"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUntuk $f(g(x))$, syarat awal $x\\ne2$ dan $g(x)\\ne-1$. Syarat kedua selalu terpenuhi jika $x\\ne2$.\n\n**Langkah 2:**\n\nUntuk $g(f(x))$, perlu $x\\ne-1$ dan $f(x)\\ne2$. Syarat terakhir selalu terpenuhi.\n\n**Langkah 3:**\n\nDari sembilan bilangan bulat, keluarkan -1 dan 2. Tersisa tujuh.\n\n**Kesimpulan:** 7."
+    "pembahasan": "**Langkah 1: Tentukan syarat domain $f(g(x))$**\n\nPenyebut $g(x)$ tidak boleh nol ($x \\ne 2$) dan $g(x) \\ne -1$. Periksa:\n\n$$\n\\frac{x}{2 - x} = -1 \\Rightarrow x = x - 2 \\quad (\\text{tidak mungkin})\n$$\n\nSehingga syaratnya hanya $x \\ne 2$.\n\n**Langkah 2: Tentukan syarat domain $g(f(x))$**\n\nPenyebut $f(x)$ tidak boleh nol ($x \\ne -1$) dan $f(x) \\ne 2$. Periksa:\n\n$$\n\\frac{2x}{x + 1} = 2 \\Rightarrow 2x = 2x + 2 \\quad (\\text{tidak mungkin})\n$$\n\nSehingga syaratnya hanya $x \\ne -1$.\n\n**Langkah 3: Hitung banyaknya bilangan bulat dari $-4$ sampai $4$**\n\nTotal ada $9$ bilangan bulat ($-4, -3, -2, -1, 0, 1, 2, 3, 4$). Keluarkan $x = -1$ dan $x = 2$, sehingga tersisa $9 - 2 = 7$ bilangan bulat.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$7$** (Jawaban: **B**)."
   }
 ]
