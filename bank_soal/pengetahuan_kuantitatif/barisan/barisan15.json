@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $a_1=5$ dan $a_{n+1}=2a_n+3$. Tentukan nilai $a_{12}+3$ dibagi $a_5+3$.",
-    "pilihan": [
-      "$112$",
-      "$120$",
-      "$136$",
-      "$144$",
-      "$128$"
-    ],
+    "pilihan": ["$112$", "$120$", "$136$", "$144$", "$128$"],
     "jawaban": "E",
-    "pembahasan": "Geser barisan dengan $b_n=a_n+3$. Maka $b_{n+1}=2b_n$. Rasio dua suku yang indeksnya berselisih 7 adalah $2^7$.\n\nJadi, hasilnya adalah $128$."
+    "pembahasan": "**Langkah 1: Definisikan barisan baru $b_n = a_n + 3$**\n\n$$\n\\begin{aligned}\nb_{n+1} &= a_{n+1} + 3 \\\\\n&= (2a_n + 3) + 3 \\\\\n&= 2a_n + 6 \\\\\n&= 2(a_n + 3) \\\\\n&= 2b_n\n\\end{aligned}\n$$\n\nJadi $b_n$ adalah barisan geometri dengan rasio $2$.\n\n**Langkah 2: Hitung rasio yang diminta**\n\n$$\n\\frac{a_{12}+3}{a_5+3} = \\frac{b_{12}}{b_5} = 2^{12-5} = 2^7 = 128\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **128** (Jawaban: **E**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=2$ dan $a_{n+1}=a_n+2n-1$. Tentukan banyak indeks positif yang memenuhi $a_n<100$.",
-    "pilihan": [
-      "$10$",
-      "$8$",
-      "$9$",
-      "$11$",
-      "$12$"
-    ],
+    "pilihan": ["$10$", "$8$", "$9$", "$11$", "$12$"],
     "jawaban": "A",
-    "pembahasan": "Menjumlah beda ganjil menghasilkan $a_n=2+(n-1)^2$. Syarat $(n-1)^2<98$ memberi indeks 1 sampai 10.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Cari rumus $a_n$**\n\nBeda $a_{n+1} - a_n = 2n - 1$ adalah bilangan ganjil. Jumlahkan dari $n=1$ sampai $n-1$:\n\n$$\n\\begin{aligned}\na_n &= a_1 + \\sum_{k=1}^{n-1} (2k-1) \\\\\n&= 2 + (n-1)^2\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan syarat $a_n < 100$**\n\n$$\n\\begin{aligned}\n2 + (n-1)^2 &< 100 \\\\\n(n-1)^2 &< 98 \\\\\nn-1 &\\le 9 \\\\\nn &\\le 10\n\\end{aligned}\n$$\n\nIndeks positif yang memenuhi: $n = 1, 2, \\dots, 10$ → 10 indeks.\n\n**Kesimpulan:** Jadi, banyak indeks adalah **10** (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $a_1=3,a_2=7$, dan $a_{n+2}=a_{n+1}-a_n$. Berapa jumlah 2027 suku pertama?",
-    "pilihan": [
-      "$4$",
-      "$-4$",
-      "$-3$",
-      "$0$",
-      "$7$"
-    ],
+    "pilihan": ["$4$", "$-4$", "$-3$", "$0$", "$7$"],
     "jawaban": "A",
-    "pembahasan": "Enam suku pertama 3,7,4,-3,-7,-4, kemudian kembali ke 3,7. Jumlah satu siklus nol. Sisa pembagian 2027 oleh 6 adalah 5.\n\nJadi, hasilnya adalah $4$."
+    "pembahasan": "**Langkah 1: Hitung beberapa suku untuk melihat pola**\n\n$$\n\\begin{aligned}\na_1 &= 3 \\\\\na_2 &= 7 \\\\\na_3 &= a_2 - a_1 = 7 - 3 = 4 \\\\\na_4 &= a_3 - a_2 = 4 - 7 = -3 \\\\\na_5 &= a_4 - a_3 = -3 - 4 = -7 \\\\\na_6 &= a_5 - a_4 = -7 - (-3) = -4 \\\\\na_7 &= a_6 - a_5 = -4 - (-7) = 3\n\\end{aligned}\n$$\n\nBarisan berulang setiap 6 suku: $3, 7, 4, -3, -7, -4$.\n\n**Langkah 2: Jumlah satu siklus**\n\n$$\n3 + 7 + 4 + (-3) + (-7) + (-4) = 0\n$$\n\n**Langkah 3: Bagi 2027 dengan 6**\n\n$$\n2027 = 6 \\times 337 + 5\n$$\n\nSisa 5 suku pertama: $3 + 7 + 4 + (-3) + (-7) = 4$.\n\n**Kesimpulan:** Jadi, jumlahnya adalah **4** (Jawaban: **A**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $b_1=4$ dan $b_{n+1}=10-b_n$. Jika $S_n$ jumlah $n$ suku awal, berapa $S_{101}-S_{50}$?",
-    "pilihan": [
-      "$224$",
-      "$239$",
-      "$254$",
-      "$269$",
-      "$284$"
-    ],
+    "pilihan": ["$224$", "$239$", "$254$", "$269$", "$284$"],
     "jawaban": "C",
-    "pembahasan": "Barisan bergantian 4,6. Indeks 51 sampai 101 memuat 25 pasangan 4 dan 6 serta satu suku 4.\n\nJadi, hasilnya adalah $254$."
+    "pembahasan": "**Langkah 1: Identifikasi pola barisan**\n\n$$\n\\begin{aligned}\nb_1 &= 4 \\\\\nb_2 &= 10 - 4 = 6 \\\\\nb_3 &= 10 - 6 = 4 \\\\\nb_4 &= 10 - 4 = 6\n\\end{aligned}\n$$\n\nBarisan bergantian: $4, 6, 4, 6, \\dots$\n\n**Langkah 2: Hitung $S_{101} - S_{50}$**\n\nIni adalah jumlah suku ke-51 sampai ke-101 (51 suku).\n\nIndeks ganjil bernilai 4, indeks genap bernilai 6. Dari 51 sampai 101 ada 51 suku: 26 suku ganjil (bernilai 4) dan 25 suku genap (bernilai 6).\n\n$$\n\\begin{aligned}\nS_{101} - S_{50} &= 26(4) + 25(6) \\\\\n&= 104 + 150 \\\\\n&= 254\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $S_{101} - S_{50}$ adalah **254** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $u_1=1$, $u_{n+1}=2u_n+n$. Jika $v_n=u_n+n+1$, berapa $v_9$?",
-    "pilihan": [
-      "$192$",
-      "$384$",
-      "$768$",
-      "$512$",
-      "$1536$"
-    ],
+    "pilihan": ["$192$", "$384$", "$768$", "$512$", "$1536$"],
     "jawaban": "C",
-    "pembahasan": "Substitusi $v_{n+1}=u_{n+1}+n+2=2u_n+2n+2=2v_n$. Suku awal $v_1=3$.\n\nJadi, hasilnya adalah $768$."
+    "pembahasan": "**Langkah 1: Cari relasi untuk $v_n$**\n\n$$\n\\begin{aligned}\nv_{n+1} &= u_{n+1} + (n+1) + 1 \\\\\n&= (2u_n + n) + n + 2 \\\\\n&= 2u_n + 2n + 2 \\\\\n&= 2(u_n + n + 1) \\\\\n&= 2v_n\n\\end{aligned}\n$$\n\nJadi $v_n$ adalah barisan geometri dengan rasio 2.\n\n**Langkah 2: Cari $v_1$**\n\n$$\nv_1 = u_1 + 1 + 1 = 1 + 2 = 3\n$$\n\n**Langkah 3: Hitung $v_9$**\n\n$$\n\\begin{aligned}\nv_9 &= v_1 \\cdot 2^{8} \\\\\n&= 3 \\times 256 \\\\\n&= 768\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $v_9$ adalah **768** (Jawaban: **C**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $x_1=3$ dan $x_{n+1}=x_n/(1+2x_n)$. Berapakah $1/x_{21}$?",
-    "pilihan": [
-      "$33$",
-      "$\\frac{110}{3}$",
-      "$44$",
-      "$\\frac{121}{3}$",
-      "$\\frac{143}{3}$"
-    ],
+    "pilihan": ["$33$", "$\\frac{110}{3}$", "$44$", "$\\frac{121}{3}$", "$\\frac{143}{3}$"],
     "jawaban": "D",
-    "pembahasan": "Balik persamaan: $1/x_{n+1}=1/x_n+2$. Kebalikan membentuk aritmetika dengan suku awal $1/3$.\n\nJadi, hasilnya adalah $\\frac{121}{3}$."
+    "pembahasan": "**Langkah 1: Balik persamaan rekursif**\n\n$$\n\\begin{aligned}\n\\frac{1}{x_{n+1}} &= \\frac{1 + 2x_n}{x_n} \\\\\n&= \\frac{1}{x_n} + 2\n\\end{aligned}\n$$\n\nJadi $y_n = \\frac{1}{x_n}$ adalah barisan aritmetika dengan beda 2.\n\n**Langkah 2: Cari $y_1$**\n\n$$\ny_1 = \\frac{1}{x_1} = \\frac{1}{3}\n$$\n\n**Langkah 3: Hitung $y_{21}$**\n\n$$\n\\begin{aligned}\ny_{21} &= y_1 + 20(2) \\\\\n&= \\frac{1}{3} + 40 \\\\\n&= \\frac{1 + 120}{3} \\\\\n&= \\frac{121}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $1/x_{21}$ adalah **$\\frac{121}{3}$** (Jawaban: **D**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $a_1=2$ dan $a_{n+1}=a_n(n+2)/(n+1)$. Berapa jumlah 20 suku awal?",
-    "pilihan": [
-      "$202$",
-      "$216$",
-      "$230$",
-      "$244$",
-      "$258$"
-    ],
+    "pilihan": ["$202$", "$216$", "$230$", "$244$", "$258$"],
     "jawaban": "C",
-    "pembahasan": "Perhatikan $a_{n+1}/(n+2)=a_n/(n+1)$. Nilai tetap $a_1/2=1$, sehingga $a_n=n+1$. Jumlahkan.\n\nJadi, hasilnya adalah $230$."
+    "pembahasan": "**Langkah 1: Cari pola barisan**\n\nPerhatikan:\n\n$$\n\\frac{a_{n+1}}{n+2} = \\frac{a_n}{n+1}\n$$\n\nNilai ini konstan untuk semua $n$. Untuk $n=1$:\n\n$$\n\\frac{a_1}{2} = \\frac{2}{2} = 1\n$$\n\nMaka $\\frac{a_n}{n+1} = 1 \\Rightarrow a_n = n + 1$.\n\n**Langkah 2: Hitung jumlah 20 suku**\n\n$$\n\\begin{aligned}\nS_{20} &= \\sum_{n=1}^{20} (n+1) \\\\\n&= \\sum_{n=1}^{20} n + 20 \\\\\n&= \\frac{20 \\times 21}{2} + 20 \\\\\n&= 210 + 20 \\\\\n&= 230\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **230** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $x_1=1,x_2=4$ dan $x_{n+2}=2x_{n+1}-x_n+2$. Berapakah $x_{15}-x_{10}$?",
-    "pilihan": [
-      "$109$",
-      "$117$",
-      "$133$",
-      "$125$",
-      "$141$"
-    ],
+    "pilihan": ["$109$", "$117$", "$133$", "$125$", "$141$"],
     "jawaban": "D",
-    "pembahasan": "Beda pertama mula-mula 3 dan bertambah 2 setiap langkah. Karena $1,4,9,16,\\ldots$ memenuhi rekurensi dan kondisi awal, $x_n=n^2$.\n\nJadi, hasilnya adalah $125$."
+    "pembahasan": "**Langkah 1: Kenali pola barisan**\n\nCek apakah $x_n = n^2$ memenuhi:\n\n$$\n\\begin{aligned}\nx_1 &= 1^2 = 1 \\;\\checkmark \\\\\nx_2 &= 2^2 = 4 \\;\\checkmark\n\\end{aligned}\n$$\n\nRekurensi: $2(n+1)^2 - n^2 + 2 = 2(n^2 + 2n + 1) - n^2 + 2 = n^2 + 4n + 4 = (n+2)^2$ → **memenuhi**.\n\nJadi $x_n = n^2$.\n\n**Langkah 2: Hitung $x_{15} - x_{10}$**\n\n$$\n\\begin{aligned}\nx_{15} - x_{10} &= 15^2 - 10^2 \\\\\n&= 225 - 100 \\\\\n&= 125\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **125** (Jawaban: **D**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a_1=3$ dan $a_{n+1}=(-1)^n a_n$, berapa jumlah 2027 suku awal?",
-    "pilihan": [
-      "$-6$",
-      "$0$",
-      "$3$",
-      "$-3$",
-      "$6$"
-    ],
+    "pilihan": ["$-6$", "$0$", "$3$", "$-3$", "$6$"],
     "jawaban": "D",
-    "pembahasan": "Tanda berulang setiap 4 suku: 3,-3,-3,3. Setiap blok berjumlah nol. Ambil sisa tiga suku.\n\nJadi, hasilnya adalah $-3$."
+    "pembahasan": "**Langkah 1: Hitung beberapa suku**\n\n$$\n\\begin{aligned}\na_1 &= 3 \\\\\na_2 &= (-1)^1 \\cdot 3 = -3 \\\\\na_3 &= (-1)^2 \\cdot (-3) = -3 \\\\\na_4 &= (-1)^3 \\cdot (-3) = 3 \\\\\na_5 &= (-1)^4 \\cdot 3 = 3\n\\end{aligned}\n$$\n\nPola berulang setiap 4 suku: $3, -3, -3, 3$.\n\n**Langkah 2: Jumlah satu siklus**\n\n$$\n3 + (-3) + (-3) + 3 = 0\n$$\n\n**Langkah 3: Bagi 2027 dengan 4**\n\n$$\n2027 = 4 \\times 506 + 3\n$$\n\nSisa 3 suku pertama: $3 + (-3) + (-3) = -3$.\n\n**Kesimpulan:** Jadi, jumlahnya adalah **-3** (Jawaban: **D**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=2$ dan $a_{n+1}=a_n+3$ jika $a_n$ genap, tetapi $a_{n+1}=a_n+1$ jika ganjil. Berapa $a_{100}$?",
-    "pilihan": [
-      "$177$",
-      "$189$",
-      "$213$",
-      "$225$",
-      "$201$"
-    ],
+    "pilihan": ["$177$", "$189$", "$213$", "$225$", "$201$"],
     "jawaban": "E",
-    "pembahasan": "Setiap pasangan langkah menaikkan nilai genap sebanyak 4: 2,5,6,9,10,... . Indeks ke-99 adalah $2+49(4)$, lalu tambahkan 3.\n\nJadi, hasilnya adalah $201$."
+    "pembahasan": "**Langkah 1: Hitung beberapa suku untuk melihat pola**\n\n$$\n\\begin{aligned}\na_1 &= 2 \\text{ (genap)} \\\\\na_2 &= 2 + 3 = 5 \\text{ (ganjil)} \\\\\na_3 &= 5 + 1 = 6 \\text{ (genap)} \\\\\na_4 &= 6 + 3 = 9 \\text{ (ganjil)} \\\\\na_5 &= 9 + 1 = 10 \\text{ (genap)}\n\\end{aligned}\n$$\n\nSetiap dua langkah, nilai genap naik 4: $2, 6, 10, \\dots$\n\n**Langkah 2: Cari rumus suku genap**\n\nSuku genap: $a_{2k-1} = 2 + 4(k-1)$.\n\nUntuk $k = 50$: $a_{99} = 2 + 4(49) = 2 + 196 = 198$ (genap).\n\n**Langkah 3: Hitung $a_{100}$**\n\nKarena $a_{99}$ genap, maka $a_{100} = a_{99} + 3 = 198 + 3 = 201$.\n\n**Kesimpulan:** Jadi, $a_{100}$ adalah **201** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $u_1=2,u_2=3$ dan $u_{n+2}=u_{n+1}+u_n$. Berapa $\\sum_{n=1}^8 u_n$?",
-    "pilihan": [
-      "$141$",
-      "$86$",
-      "$89$",
-      "$139$",
-      "$144$"
-    ],
+    "pilihan": ["$141$", "$86$", "$89$", "$139$", "$144$"],
     "jawaban": "A",
-    "pembahasan": "Gunakan $u_n=u_{n+2}-u_{n+1}$, sehingga jumlah berteleskop menjadi $u_{10}-u_2$. Suku-suku adalah 2,3,5,8,13,21,34,55,89,144. Jadi $u_{10}=144$.\n\nJadi, hasilnya adalah $141$."
+    "pembahasan": "**Langkah 1: Gunakan sifat teleskopik**\n\nDari $u_{n+2} = u_{n+1} + u_n$, diperoleh $u_n = u_{n+2} - u_{n+1}$. Maka:\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^8 u_n &= \\sum_{n=1}^8 (u_{n+2} - u_{n+1}) \\\\\n&= u_{10} - u_2\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung suku-suku hingga $u_{10}$**\n\n$$\n\\begin{aligned}\nu_1 &= 2 \\\\\nu_2 &= 3 \\\\\nu_3 &= 5 \\\\\nu_4 &= 8 \\\\\nu_5 &= 13 \\\\\nu_6 &= 21 \\\\\nu_7 &= 34 \\\\\nu_8 &= 55 \\\\\nu_9 &= 89 \\\\\nu_{10} &= 144\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah**\n\n$$\n\\sum_{n=1}^8 u_n = 144 - 3 = 141\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **141** (Jawaban: **A**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $x_1=1$ dan $x_{n+1}=3x_n$ untuk $n$ ganjil, sedangkan $x_{n+1}=x_n+2$ untuk $n$ genap. Berapa $x_9$?",
-    "pilihan": [
-      "$141$",
-      "$161$",
-      "$151$",
-      "$171$",
-      "$181$"
-    ],
+    "pilihan": ["$141$", "$161$", "$151$", "$171$", "$181$"],
     "jawaban": "B",
-    "pembahasan": "Untuk indeks ganjil $y_k=x_{2k-1}$, berlaku $y_{k+1}=3y_k+2$ sehingga $y_{k+1}+1=3(y_k+1)$. Karena $y_1=1$, $x_9=y_5=2(3^4)-1$.\n\nJadi, hasilnya adalah $161$."
+    "pembahasan": "**Langkah 1: Definisikan $y_k = x_{2k-1}$ (suku indeks ganjil)**\n\nDari $x_{2k-1}$ ke $x_{2k}$ (n ganjil): $x_{2k} = 3x_{2k-1}$.\n\nDari $x_{2k}$ ke $x_{2k+1}$ (n genap): $x_{2k+1} = x_{2k} + 2$.\n\nMaka:\n\n$$\ny_{k+1} = 3y_k + 2\n$$\n\n**Langkah 2: Cari bentuk tertutup**\n\nTambahkan 1: $y_{k+1} + 1 = 3(y_k + 1)$. Dengan $y_1 = x_1 = 1$:\n\n$$\n\\begin{aligned}\ny_k + 1 &= (y_1 + 1) \\cdot 3^{k-1} \\\\\n&= 2 \\cdot 3^{k-1} \\\\\ny_k &= 2 \\cdot 3^{k-1} - 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x_9 = y_5$**\n\n$$\n\\begin{aligned}\nx_9 &= y_5 \\\\\n&= 2 \\cdot 3^4 - 1 \\\\\n&= 2 \\cdot 81 - 1 \\\\\n&= 162 - 1 \\\\\n&= 161\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x_9$ adalah **161** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_{n+1}=a_n/2+3$ mempunyai $S_{10}=60$. Berapa $a_{27}$?",
-    "pilihan": [
-      "$4$",
-      "$6$",
-      "$5$",
-      "$7$",
-      "$8$"
-    ],
+    "pilihan": ["$4$", "$6$", "$5$", "$7$", "$8$"],
     "jawaban": "B",
-    "pembahasan": "Selisih $b_n=a_n-6$ memenuhi $b_{n+1}=b_n/2$. Jumlah 10 selisih nol, sehingga $b_1(1+1/2+\\cdots+1/2^9)=0$. Faktor dalam kurung positif, maka $b_1=0$ dan semua suku asli 6.\n\nJadi, hasilnya adalah $6$."
+    "pembahasan": "**Langkah 1: Cari titik tetap barisan**\n\nMisalkan titik tetap $L = L/2 + 3 \\Rightarrow L = 6$.\n\nDefinisikan $b_n = a_n - 6$:\n\n$$\n\\begin{aligned}\nb_{n+1} &= a_{n+1} - 6 \\\\\n&= \\frac{a_n}{2} + 3 - 6 \\\\\n&= \\frac{a_n}{2} - 3 \\\\\n&= \\frac{a_n - 6}{2} \\\\\n&= \\frac{b_n}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan $S_{10} = 60$**\n\n$$\n\\begin{aligned}\nS_{10} &= \\sum_{n=1}^{10} a_n \\\\\n&= \\sum_{n=1}^{10} (b_n + 6) \\\\\n&= \\sum_{n=1}^{10} b_n + 60\n\\end{aligned}\n$$\n\nKarena $S_{10} = 60$, maka $\\sum_{n=1}^{10} b_n = 0$.\n\n**Langkah 3: Selesaikan untuk $b_1$**\n\n$$\n\\sum_{n=1}^{10} b_n = b_1\\left(1 + \\frac{1}{2} + \\cdots + \\frac{1}{2^9}\\right) = 0\n$$\n\nFaktor dalam kurung positif, maka $b_1 = 0$, sehingga $a_1 = 6$ dan semua suku $a_n = 6$.\n\n**Kesimpulan:** Jadi, $a_{27}$ adalah **6** (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $u_1=1$ dan $u_{n+1}=u_n+2^n$. Tentukan nilai $u_{15}-2u_{14}$.",
-    "pilihan": [
-      "$0$",
-      "$2$",
-      "$3$",
-      "$1$",
-      "$4$"
-    ],
+    "pilihan": ["$0$", "$2$", "$3$", "$1$", "$4$"],
     "jawaban": "D",
-    "pembahasan": "Dengan menjumlah deret geometri $u_n=1+(2^n-2)=2^n-1$. Selisih $u_{15}-2u_{14}$ adalah 1.\n\nJadi, hasilnya adalah $1$."
+    "pembahasan": "**Langkah 1: Cari rumus $u_n$**\n\n$$\n\\begin{aligned}\nu_n &= u_1 + \\sum_{k=1}^{n-1} 2^k \\\\\n&= 1 + (2^n - 2) \\\\\n&= 2^n - 1\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $u_{15} - 2u_{14}$**\n\n$$\n\\begin{aligned}\nu_{15} - 2u_{14} &= (2^{15} - 1) - 2(2^{14} - 1) \\\\\n&= 2^{15} - 1 - 2^{15} + 2 \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **1** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=5,a_2=8$ dan $a_{n+2}=a_{n+1}+a_n$ hanya diamati angka satuannya. Berapa angka satuan $a_{15}$?",
-    "pilihan": [
-      "$0$",
-      "$1$",
-      "$3$",
-      "$4$",
-      "$7$"
-    ],
+    "pilihan": ["$0$", "$1$", "$3$", "$4$", "$7$"],
     "jawaban": "B",
-    "pembahasan": "Hitung angka satuan secara berurutan modulo 10: 5,8,3,1,4,5,9,4,3,7,0,7,7,4,1. Angka satuan suku 15 adalah 1.\n\nJadi, hasilnya adalah $1$."
+    "pembahasan": "**Langkah 1: Hitung angka satuan secara berurutan (modulo 10)**\n\n$$\n\\begin{aligned}\na_1 &\\equiv 5 \\\\\na_2 &\\equiv 8 \\\\\na_3 &\\equiv 5 + 8 = 13 \\equiv 3 \\\\\na_4 &\\equiv 8 + 3 = 11 \\equiv 1 \\\\\na_5 &\\equiv 3 + 1 = 4 \\\\\na_6 &\\equiv 1 + 4 = 5 \\\\\na_7 &\\equiv 4 + 5 = 9 \\\\\na_8 &\\equiv 5 + 9 = 14 \\equiv 4 \\\\\na_9 &\\equiv 9 + 4 = 13 \\equiv 3 \\\\\na_{10} &\\equiv 4 + 3 = 7 \\\\\na_{11} &\\equiv 3 + 7 = 10 \\equiv 0 \\\\\na_{12} &\\equiv 7 + 0 = 7 \\\\\na_{13} &\\equiv 0 + 7 = 7 \\\\\na_{14} &\\equiv 7 + 7 = 14 \\equiv 4 \\\\\na_{15} &\\equiv 7 + 4 = 11 \\equiv 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, angka satuan $a_{15}$ adalah **1** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan memenuhi $x_1=12$ dan $x_{n+1}=x_n/3$ jika $n$ ganjil, serta $x_{n+1}=2x_n$ jika $n$ genap. Berapa jumlah 6 suku pertama?",
-    "pilihan": [
-      "$\\frac{250}{9}$",
-      "$\\frac{277}{9}$",
-      "$\\frac{331}{9}$",
-      "$\\frac{358}{9}$",
-      "$\\frac{304}{9}$"
-    ],
+    "pilihan": ["$\\frac{250}{9}$", "$\\frac{277}{9}$", "$\\frac{331}{9}$", "$\\frac{358}{9}$", "$\\frac{304}{9}$"],
     "jawaban": "E",
-    "pembahasan": "Kelompok dua suku memiliki jumlah awal 16 dan rasio $2/3$. Ada tiga kelompok, sehingga jumlah $16(1+2/3+4/9)$.\n\nJadi, hasilnya adalah $\\frac{304}{9}$."
+    "pembahasan": "**Langkah 1: Hitung suku-suku**\n\n$$\n\\begin{aligned}\nx_1 &= 12 \\\\\nx_2 &= \\frac{12}{3} = 4 \\quad (n=1 \\text{ ganjil}) \\\\\nx_3 &= 2(4) = 8 \\quad (n=2 \\text{ genap}) \\\\\nx_4 &= \\frac{8}{3} \\quad (n=3 \\text{ ganjil}) \\\\\nx_5 &= 2 \\cdot \\frac{8}{3} = \\frac{16}{3} \\quad (n=4 \\text{ genap}) \\\\\nx_6 &= \\frac{16}{3} \\div 3 = \\frac{16}{9} \\quad (n=5 \\text{ ganjil})\n\\end{aligned}\n$$\n\n**Langkah 2: Kelompokkan per dua suku**\n\nPasangan: $(12, 4)$, $(8, \\frac{8}{3})$, $(\\frac{16}{3}, \\frac{16}{9})$\n\nJumlah pasangan: $16$, $\\frac{32}{3}$, $\\frac{64}{9}$ — deret geometri dengan rasio $\\frac{2}{3}$.\n\n**Langkah 3: Jumlahkan tiga pasangan**\n\n$$\n\\begin{aligned}\nS_6 &= 16\\left(1 + \\frac{2}{3} + \\frac{4}{9}\\right) \\\\\n&= 16 \\cdot \\frac{9 + 6 + 4}{9} \\\\\n&= 16 \\cdot \\frac{19}{9} \\\\\n&= \\frac{304}{9}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$\\frac{304}{9}$** (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_n$ memenuhi $a_1=4$ dan $a_{n+1}-a_n=3n^2-3n+1$. Berapa $a_{11}$?",
-    "pilihan": [
-      "$884$",
-      "$944$",
-      "$1064$",
-      "$1124$",
-      "$1004$"
-    ],
+    "pilihan": ["$884$", "$944$", "$1064$", "$1124$", "$1004$"],
     "jawaban": "E",
-    "pembahasan": "Beda tersebut sama dengan $n^3-(n-1)^3$. Saat dijumlahkan dari 1 sampai 10, tersisa $10^3$. Tambahkan 4.\n\nJadi, hasilnya adalah $1004$."
+    "pembahasan": "**Langkah 1: Kenali bentuk beda**\n\nPerhatikan bahwa:\n\n$$\n3n^2 - 3n + 1 = n^3 - (n-1)^3\n$$\n\n**Langkah 2: Jumlahkan secara teleskopik**\n\n$$\n\\begin{aligned}\na_{11} - a_1 &= \\sum_{n=1}^{10} \\bigl(n^3 - (n-1)^3\\bigr) \\\\\n&= 10^3 - 0^3 \\\\\n&= 1000\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $a_{11}$**\n\n$$\n\\begin{aligned}\na_{11} &= a_1 + 1000 \\\\\n&= 4 + 1000 \\\\\n&= 1004\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_{11}$ adalah **1004** (Jawaban: **E**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=2,a_2=6$ dan $a_{n+2}a_n=a_{n+1}^2$ dengan semua suku positif. Berapa nilai $a_9/a_4$?",
-    "pilihan": [
-      "$213$",
-      "$243$",
-      "$228$",
-      "$258$",
-      "$273$"
-    ],
+    "pilihan": ["$213$", "$243$", "$228$", "$258$", "$273$"],
     "jawaban": "B",
-    "pembahasan": "Bagi dengan $a_{n+1}a_n$ sehingga rasio berurutan selalu sama. Rasio awal 3, selisih indeks 5.\n\nJadi, hasilnya adalah $243$."
+    "pembahasan": "**Langkah 1: Kenali barisan geometri**\n\nRekurensi $a_{n+2}a_n = a_{n+1}^2$ adalah syarat barisan geometri. Maka rasio:\n\n$$\nr = \\frac{a_2}{a_1} = \\frac{6}{2} = 3\n$$\n\n**Langkah 2: Hitung $a_9/a_4$**\n\n$$\n\\frac{a_9}{a_4} = r^{9-4} = 3^5 = 243\n$$\n\n**Kesimpulan:** Jadi, $a_9/a_4$ adalah **243** (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_1=10$ dan $a_{n+1}=a_n+(-1)^n n$. Tentukan $a_{101}$.",
-    "pilihan": [
-      "$52$",
-      "$56$",
-      "$60$",
-      "$64$",
-      "$68$"
-    ],
+    "pilihan": ["$52$", "$56$", "$60$", "$64$", "$68$"],
     "jawaban": "C",
-    "pembahasan": "Pasangkan perubahan $-1+2,-3+4,\\ldots,-99+100$. Ada 50 pasangan masing-masing bernilai 1. Tambahkan pada nilai awal.\n\nJadi, hasilnya adalah $60$."
+    "pembahasan": "**Langkah 1: Tulis perubahan tiap langkah**\n\n$$\n\\begin{aligned}\na_{101} - a_1 &= \\sum_{n=1}^{100} (-1)^n n \\\\\n&= (-1 + 2) + (-3 + 4) + \\cdots + (-99 + 100)\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah pasangan**\n\nAda 50 pasangan, masing-masing bernilai 1:\n\n$$\n\\sum_{n=1}^{100} (-1)^n n = 50 \\times 1 = 50\n$$\n\n**Langkah 3: Hitung $a_{101}$**\n\n$$\n\\begin{aligned}\na_{101} &= a_1 + 50 \\\\\n&= 10 + 50 \\\\\n&= 60\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_{101}$ adalah **60** (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $a_1=8$ dan $a_{n+1}=(a_n+4)/2$. Berapa indeks terkecil yang membuat $a_n-4<1/100$?",
-    "pilihan": [
-      "$10$",
-      "$8$",
-      "$9$",
-      "$11$",
-      "$12$"
-    ],
+    "pilihan": ["$10$", "$8$", "$9$", "$11$", "$12$"],
     "jawaban": "A",
-    "pembahasan": "Selisih dari titik tetap 4 dibagi dua setiap langkah, yakni $a_n-4=4/2^{n-1}$. Syarat $2^{n-1}>400$ pertama kali dipenuhi saat $n-1=9$.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Cari titik tetap dan bentuk selisih**\n\nTitik tetap: $L = (L+4)/2 \\Rightarrow L = 4$.\n\nDefinisikan $b_n = a_n - 4$:\n\n$$\n\\begin{aligned}\nb_{n+1} &= a_{n+1} - 4 \\\\\n&= \\frac{a_n + 4}{2} - 4 \\\\\n&= \\frac{a_n - 4}{2} \\\\\n&= \\frac{b_n}{2}\n\\end{aligned}\n$$\n\nMaka $b_n = b_1 \\left(\\frac{1}{2}\\right)^{n-1} = 4 \\cdot 2^{-(n-1)} = \\frac{4}{2^{n-1}}$.\n\n**Langkah 2: Terapkan syarat**\n\n$$\n\\begin{aligned}\n\\frac{4}{2^{n-1}} &< \\frac{1}{100} \\\\\n2^{n-1} &> 400\n\\end{aligned}\n$$\n\nKarena $2^8 = 256 < 400$ dan $2^9 = 512 > 400$, maka $n - 1 \\ge 9 \\Rightarrow n \\ge 10$.\n\n**Kesimpulan:** Jadi, indeks terkecil adalah **10** (Jawaban: **A**)."
   }
 ]
