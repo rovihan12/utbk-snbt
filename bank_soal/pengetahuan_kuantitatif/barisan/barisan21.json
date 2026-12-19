@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika naik terdiri dari 15 bilangan bulat positif. Median 42 dan jangkauan 56. Berapa banyak suku yang habis dibagi 6?",
-    "pilihan": [
-      "$5$",
-      "$7$",
-      "$6$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$5$", "$7$", "$6$", "$3$", "$4$"],
     "jawaban": "A",
-    "pembahasan": "Median adalah suku ke-8. Jangkauan $14d=56$ memberi $d=4$, sehingga $U_n=42+4(n-8)$. Agar habis dibagi 6, $n-8$ kelipatan 3. Indeks yang memenuhi 2,5,8,11,14.\n\nJadi, hasilnya adalah $5$."
+    "pembahasan": "**Langkah 1: Tentukan beda ($d$)**\n\nUntuk 15 suku, median adalah $U_8 = 42$. Jangkauan $= U_{15} - U_1 = 14d = 56$:\n\n$$\n\\begin{aligned}\n14d &= 56 \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Tulis rumus suku**\n\n$$\nU_n = 42 + 4(n - 8) = 4n + 10\n$$\n\n**Langkah 3: Syarat habis dibagi 6**\n\n$$\n\\begin{aligned}\n4n + 10 &\\equiv 0 \\pmod{6} \\\\\n2n + 5 &\\equiv 0 \\pmod{3} \\\\\n2n &\\equiv 1 \\pmod{3} \\\\\nn &\\equiv 2 \\pmod{3}\n\\end{aligned}\n$$\n\nJadi $n - 8$ kelipatan 3. Indeks dalam $1 \\le n \\le 15$: $n = 2, 5, 8, 11, 14$ → **5 suku**.\n\n**Kesimpulan:** Jadi, banyaknya adalah **5** (Jawaban: **A**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika dengan beda 4 memiliki jumlah 9 suku pertama 117. Jika seluruh suku negatif dihapus dari 9 suku itu, berapa rata-rata suku yang tersisa?",
-    "pilihan": [
-      "$16$",
-      "$13$",
-      "$17$",
-      "$14$",
-      "$15$"
-    ],
+    "pilihan": ["$16$", "$13$", "$17$", "$14$", "$15$"],
     "jawaban": "E",
-    "pembahasan": "Rata-rata semula adalah 13, yaitu $U_5$. Suku pertama -3 dan suku berikutnya 1. Hanya -3 yang dibuang, sehingga jumlah baru 120 dan banyak suku 8.\n\nJadi, hasilnya adalah $15$."
+    "pembahasan": "**Langkah 1: Cari suku tengah**\n\nRata-rata 9 suku $= \\frac{117}{9} = 13$, yaitu $U_5$.\n\n**Langkah 2: Cari suku pertama**\n\n$$\n\\begin{aligned}\nU_5 &= a + 4d \\\\\n13 &= a + 4(4) \\\\\na &= 13 - 16 = -3\n\\end{aligned}\n$$\n\nSuku-suku: $-3, 1, 5, 9, 13, 17, 21, 25, 29$.\n\n**Langkah 3: Hapus suku negatif dan hitung rata-rata**\n\nHanya $-3$ yang negatif. Sisa 8 suku dengan jumlah $117 - (-3) = 120$.\n\n$$\n\\text{Rata-rata} = \\frac{120}{8} = 15\n$$\n\n**Kesimpulan:** Jadi, rata-ratanya adalah **15** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah 4 suku awal pada suatu barisan aritmetika adalah 30; jumlah empat suku terakhir dari barisan berhingga itu 94. Jika beda 2, berapa banyak suku dalam barisan?",
-    "pilihan": [
-      "$14$",
-      "$11$",
-      "$13$",
-      "$12$",
-      "$10$"
-    ],
+    "pilihan": ["$14$", "$11$", "$13$", "$12$", "$10$"],
     "jawaban": "D",
-    "pembahasan": "Rata-rata empat awal 7,5 dan empat akhir 23,5. Selisih rata-rata 16 sama dengan $(n-4)d$, sehingga $n-4=8$.\n\nJadi, hasilnya adalah $12$."
+    "pembahasan": "**Langkah 1: Tentukan rata-rata empat suku awal dan akhir**\n\n- Rata-rata 4 awal $= \\frac{30}{4} = 7{,}5$ (berpusat di indeks $2{,}5$)\n- Rata-rata 4 akhir $= \\frac{94}{4} = 23{,}5$ (berpusat di indeks $n - 1{,}5$)\n\n**Langkah 2: Gunakan selisih rata-rata**\n\nSelisih rata-rata $= 23{,}5 - 7{,}5 = 16$.\n\nSelisih indeks $= (n - 1{,}5) - 2{,}5 = n - 4$.\n\nDengan beda $d = 2$:\n\n$$\n\\begin{aligned}\n(n - 4) \\times 2 &= 16 \\\\\nn - 4 &= 8 \\\\\nn &= 12\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak suku adalah **12** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Pada barisan aritmetika $U_n=5n-31$, berapa indeks minimum $m$ sehingga jumlah $m$ suku awal lebih besar daripada $U_{2m}$?",
-    "pilihan": [
-      "$16$",
-      "$17$",
-      "$15$",
-      "$14$",
-      "$13$"
-    ],
+    "pilihan": ["$16$", "$17$", "$15$", "$14$", "$13$"],
     "jawaban": "C",
-    "pembahasan": "Jumlah awal adalah $m(5m-57)/2$ dan $U_{2m}=10m-31$. Ketaksamaan setara $5m^2-77m+62>0$. Untuk $m=1$ nilainya -10, $m=14$ nilainya -36, $m=15$ nilainya 32. Karena fungsi kuadrat cembung, semua indeks 1–14 tidak memenuhi.\n\nJadi, hasilnya adalah $15$."
+    "pembahasan": "**Langkah 1: Tulis $S_m$ dan $U_{2m}$**\n\n$a = U_1 = -26$, $d = 5$.\n\n$$\n\\begin{aligned}\nS_m &= \\frac{m}{2}\\bigl(2(-26) + (m-1)5\\bigr) \\\\\n&= \\frac{m}{2}(5m - 57) \\\\\nU_{2m} &= 5(2m) - 31 = 10m - 31\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan ketidaksamaan**\n\n$$\n\\begin{aligned}\n\\frac{m(5m - 57)}{2} &> 10m - 31 \\\\\n5m^2 - 57m &> 20m - 62 \\\\\n5m^2 - 77m + 62 &> 0\n\\end{aligned}\n$$\n\n**Langkah 3: Uji nilai $m$**\n\n- $m = 14$: $5(196) - 77(14) + 62 = 980 - 1078 + 62 = -36 < 0$\n- $m = 15$: $5(225) - 77(15) + 62 = 1125 - 1155 + 62 = 32 > 0$\n\nKarena fungsi kuadrat cembung dan akar-akarnya sekitar $1$ dan $14{,}4$, semua $m \\le 14$ tidak memenuhi. Indeks minimum $m = 15$.\n\n**Kesimpulan:** Jadi, indeks minimumnya adalah **15** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Tiga suku suatu barisan aritmetika berindeks 2,5,9 mempunyai jumlah 104. Jika jumlah dua suku berindeks 2 dan 9 adalah 72, berapa suku ke-12?",
-    "pilihan": [
-      "$80$",
-      "$72$",
-      "$88$",
-      "$104$",
-      "$96$"
-    ],
+    "pilihan": ["$80$", "$72$", "$88$", "$104$", "$96$"],
     "jawaban": "C",
-    "pembahasan": "Suku ke-5 adalah 32. Karena $U_2=32-3d$ dan $U_9=32+4d$, jumlahnya $64+d=72$, jadi $d=8$. Maka $U_{12}=32+7(8)$.\n\nJadi, hasilnya adalah $88$."
+    "pembahasan": "**Langkah 1: Cari $U_5$**\n\n$$\nU_2 + U_5 + U_9 = 104\n$$\n\nDiketahui $U_2 + U_9 = 72$, maka:\n\n$$\nU_5 = 104 - 72 = 32\n$$\n\n**Langkah 2: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nU_2 &= 32 - 3d \\\\\nU_9 &= 32 + 4d \\\\\nU_2 + U_9 &= 64 + d = 72 \\\\\nd &= 8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $U_{12}$**\n\n$$\n\\begin{aligned}\nU_{12} &= U_5 + 7d \\\\\n&= 32 + 7(8) \\\\\n&= 32 + 56 \\\\\n&= 88\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-12 adalah **88** (Jawaban: **C**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika naik berisi 11 suku. Jumlah lima suku di sebelah kiri median 65 dan jumlah lima di sebelah kanan 185. Berapa hasil kali suku terendah dan tertinggi?",
-    "pilihan": [
-      "$125$",
-      "$225$",
-      "$525$",
-      "$200$",
-      "$250$"
-    ],
+    "pilihan": ["$125$", "$225$", "$525$", "$200$", "$250$"],
     "jawaban": "B",
-    "pembahasan": "Rata-rata kedua bagian 13 dan 37, terletak di indeks 3 dan 9, jadi $d=4$. Median 25, kedua ujung 5 dan 45. Hasil kali 225.\n\nJadi, hasilnya adalah $225$."
+    "pembahasan": "**Langkah 1: Tentukan rata-rata kedua bagian**\n\n- Lima suku kiri ($U_1$–$U_5$): rata-rata $\\frac{65}{5} = 13$, berpusat di indeks 3.\n- Lima suku kanan ($U_7$–$U_{11}$): rata-rata $\\frac{185}{5} = 37$, berpusat di indeks 9.\n\n**Langkah 2: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\n(9 - 3)d &= 37 - 13 \\\\\n6d &= 24 \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Cari median dan suku ujung**\n\nMedian $U_6 = 13 + 3(4) = 25$.\n\n$$\n\\begin{aligned}\nU_1 &= 25 - 5(4) = 5 \\\\\nU_{11} &= 25 + 5(4) = 45\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung hasil kali**\n\n$$\nU_1 \\cdot U_{11} = 5 \\times 45 = 225\n$$\n\n**Kesimpulan:** Jadi, hasil kalinya adalah **225** (Jawaban: **B**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $S_n=n(2n-35)$ untuk deret aritmetika. Tentukan banyak indeks positif $n$ dengan $S_n<0$ tetapi $U_n>0$.",
-    "pilihan": [
-      "$6$",
-      "$8$",
-      "$7$",
-      "$9$",
-      "$10$"
-    ],
+    "pilihan": ["$6$", "$8$", "$7$", "$9$", "$10$"],
     "jawaban": "B",
-    "pembahasan": "Suku $U_n=S_n-S_{n-1}=4n-37$. Syarat pertama memberi $n<17,5$, syarat kedua $n>9,25$. Indeks 10 sampai 17.\n\nJadi, hasilnya adalah $8$."
+    "pembahasan": "**Langkah 1: Cari rumus $U_n$**\n\n$$\n\\begin{aligned}\nU_n &= S_n - S_{n-1} \\\\\n&= n(2n-35) - (n-1)(2(n-1)-35) \\\\\n&= (2n^2 - 35n) - (2n^2 - 39n + 37) \\\\\n&= 4n - 37\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan syarat $S_n < 0$**\n\n$$\n\\begin{aligned}\nn(2n - 35) &< 0 \\\\\n2n - 35 &< 0 \\quad (n > 0) \\\\\nn &< 17{,}5\n\\end{aligned}\n$$\n\n**Langkah 3: Terapkan syarat $U_n > 0$**\n\n$$\n\\begin{aligned}\n4n - 37 &> 0 \\\\\nn &> 9{,}25\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung banyak indeks**\n\nIndeks yang memenuhi: $n = 10, 11, 12, 13, 14, 15, 16, 17$ → **8 indeks**.\n\n**Kesimpulan:** Jadi, banyaknya adalah **8** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Dalam barisan aritmetika bilangan bulat, $U_4=16$ dan $U_8$ berada di antara 27 dan 34 secara ketat. Berapa jumlah semua nilai yang mungkin bagi $U_{12}$?",
-    "pilihan": [
-      "$88$",
-      "$80$",
-      "$48$",
-      "$40$",
-      "$96$"
-    ],
+    "pilihan": ["$88$", "$80$", "$48$", "$40$", "$96$"],
     "jawaban": "A",
-    "pembahasan": "Karena $U_8=16+4d$, diperoleh $11<4d<18$, sehingga $d=3$ atau 4. Suku ke-12 adalah $16+8d$, yaitu 40 atau 48.\n\nJadi, hasilnya adalah $88$."
+    "pembahasan": "**Langkah 1: Nyatakan $U_8$ dalam $d$**\n\n$$\nU_8 = U_4 + 4d = 16 + 4d\n$$\n\n**Langkah 2: Terapkan syarat**\n\n$$\n\\begin{aligned}\n27 &< 16 + 4d < 34 \\\\\n11 &< 4d < 18 \\\\\n2{,}75 &< d < 4{,}5\n\\end{aligned}\n$$\n\nKarena $d$ bilangan bulat: $d = 3$ atau $d = 4$.\n\n**Langkah 3: Hitung kemungkinan $U_{12}$**\n\n$$\n\\begin{aligned}\nU_{12} &= U_4 + 8d \\\\\n&= 16 + 8d\n\\end{aligned}\n$$\n\n- $d = 3$: $U_{12} = 16 + 24 = 40$\n- $d = 4$: $U_{12} = 16 + 32 = 48$\n\n**Langkah 4: Jumlahkan semua kemungkinan**\n\n$$\n40 + 48 = 88\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **88** (Jawaban: **A**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Sebanyak 12 bilangan membentuk barisan aritmetika dengan jumlah 300. Suku ke-3 dan ke-10 ditukar. Jika jumlah enam suku awal setelah pertukaran adalah 117, berapa beda awal barisan?",
-    "pilihan": [
-      "$3$",
-      "$1$",
-      "$5$",
-      "$2$",
-      "$4$"
-    ],
+    "pilihan": ["$3$", "$1$", "$5$", "$2$", "$4$"],
     "jawaban": "A",
-    "pembahasan": "Sebelum ditukar, rata-rata enam awal berada di indeks 3,5, sedangkan rata-rata seluruhnya 25 di indeks 6,5. Jadi jumlah enam awal $6(25-3d)=150-18d$. Menukar suku 3 dan 10 menambah $7d$, sehingga $150-11d=117$ dan $d=3$.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Tentukan rata-rata seluruh suku**\n\n$$\n\\bar{U} = \\frac{300}{12} = 25\n$$\n\nRata-rata ini terletak di indeks $6{,}5$.\n\n**Langkah 2: Hitung jumlah enam suku awal sebelum pertukaran**\n\nRata-rata enam awal berpusat di indeks $3{,}5$, berjarak 3 dari $6{,}5$:\n\n$$\n\\bar{S}_6 = 25 - 3d\n$$\n\nJumlahnya $= 6(25 - 3d) = 150 - 18d$.\n\n**Langkah 3: Efek pertukaran $U_3$ dan $U_{10}$**\n\nSelisih $U_{10} - U_3 = 7d$. Setelah pertukaran, jumlah enam awal bertambah $7d$:\n\n$$\n\\begin{aligned}\n150 - 18d + 7d &= 117 \\\\\n150 - 11d &= 117 \\\\\n11d &= 33 \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda barisan adalah **3** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan aritmetika naik memenuhi $U_2+U_6=28$. Apabila jumlah kuadrat selisih masing-masing $U_2,U_6$ terhadap $U_4$ adalah 128, tentukan $U_9$.",
-    "pilihan": [
-      "$36$",
-      "$38$",
-      "$32$",
-      "$30$",
-      "$34$"
-    ],
+    "pilihan": ["$36$", "$38$", "$32$", "$30$", "$34$"],
     "jawaban": "E",
-    "pembahasan": "Suku tengah $U_4=14$. Selisih dari $U_4$ adalah $-2d$ dan $2d$. Jadi $8d^2=128$, sehingga $d=4$. Suku ke-9 adalah $14+5(4)$.\n\nJadi, hasilnya adalah $34$."
+    "pembahasan": "**Langkah 1: Tentukan $U_4$**\n\nKarena $2 + 6 = 4 + 4$, suku tengah $U_4$ adalah rata-rata $U_2$ dan $U_6$:\n\n$$\nU_4 = \\frac{U_2 + U_6}{2} = \\frac{28}{2} = 14\n$$\n\n**Langkah 2: Nyatakan selisih dalam $d$**\n\n$$\n\\begin{aligned}\nU_2 - U_4 &= -2d \\\\\nU_6 - U_4 &= 2d\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan jumlah kuadrat selisih**\n\n$$\n\\begin{aligned}\n(-2d)^2 + (2d)^2 &= 128 \\\\\n4d^2 + 4d^2 &= 128 \\\\\n8d^2 &= 128 \\\\\nd^2 &= 16 \\\\\nd &= 4 \\quad (\\text{barisan naik})\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung $U_9$**\n\n$$\n\\begin{aligned}\nU_9 &= U_4 + 5d \\\\\n&= 14 + 5(4) \\\\\n&= 14 + 20 \\\\\n&= 34\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_9$ adalah **34** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Pada barisan aritmetika $U_n=7n+2$, suku berindeks kelipatan 3 diberi tanda negatif, sisanya positif. Berapa jumlah bertanda 30 suku pertama?",
-    "pilihan": [
-      "$965$",
-      "$2140$",
-      "$3315$",
-      "$4490$",
-      "$1175$"
-    ],
+    "pilihan": ["$965$", "$2140$", "$3315$", "$4490$", "$1175$"],
     "jawaban": "A",
-    "pembahasan": "Jumlah tanpa perubahan $30(9+212)/2=3315$. Jumlah suku kelipatan indeks 3 adalah $23+44+\\cdots+212=1175$. Karena tanda kelompok itu dibalik, kurangi dua kali 1175.\n\nJadi, hasilnya adalah $965$."
+    "pembahasan": "**Langkah 1: Hitung jumlah 30 suku tanpa perubahan tanda**\n\n$a = U_1 = 9$, $U_{30} = 7(30) + 2 = 212$.\n\n$$\n\\begin{aligned}\nS_{30} &= \\frac{30}{2}(9 + 212) \\\\\n&= 15 \\times 221 \\\\\n&= 3315\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah suku berindeks kelipatan 3**\n\nIndeks: $3, 6, 9, \\dots, 30$ (10 suku).\n\n$$\n\\begin{aligned}\nU_3 &= 23 \\\\\nU_{30} &= 212\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\nS_{\\text{kel3}} &= \\frac{10}{2}(23 + 212) \\\\\n&= 5 \\times 235 \\\\\n&= 1175\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah bertanda**\n\nKarena kelompok kelipatan 3 dibalik tandanya, kurangi dua kali jumlahnya:\n\n$$\n\\begin{aligned}\nS_{\\text{bertanda}} &= 3315 - 2(1175) \\\\\n&= 3315 - 2350 \\\\\n&= 965\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah bertandanya adalah **965** (Jawaban: **A**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah 20 suku suatu barisan aritmetika adalah 600. Setelah 5 suku terkecil dihapus, rata-rata 15 suku sisanya 35. Berapa jumlah 5 suku terbesar?",
-    "pilihan": [
-      "$250$",
-      "$150$",
-      "$200$",
-      "$225$",
-      "$75$"
-    ],
+    "pilihan": ["$250$", "$150$", "$200$", "$225$", "$75$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah lima terkecil $600-15(35)=75$, rata-rata 15. Rata-rata keseluruhan 30 berada di antara rata-rata blok pertama dan terakhir, sehingga rata-rata lima terbesar 45. Jumlahnya 225.\n\nJadi, hasilnya adalah $225$."
+    "pembahasan": "**Langkah 1: Hitung jumlah 5 suku terkecil**\n\nJumlah 15 suku sisa $= 15 \\times 35 = 525$.\n\n$$\nS_5 = 600 - 525 = 75\n$$\n\n**Langkah 2: Gunakan simetri rata-rata**\n\nRata-rata keseluruhan $= \\frac{600}{20} = 30$, berpusat di indeks $10{,}5$.\n\nRata-rata 5 suku terkecil $= \\frac{75}{5} = 15$, berpusat di indeks $3$.\n\nJarak indeks dari $3$ ke $10{,}5$ adalah $7{,}5$; dari $10{,}5$ ke pusat 5 suku terbesar (indeks $18$) juga $7{,}5$. Maka rata-rata 5 suku terbesar:\n\n$$\n30 + (30 - 15) = 45\n$$\n\n**Langkah 3: Hitung jumlah 5 suku terbesar**\n\n$$\n5 \\times 45 = 225\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **225** (Jawaban: **D**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret aritmetika memiliki $S_7=84$. Setelah ditambah delapan suku berikutnya jumlah menjadi 420. Jika setiap suku digeser naik sebesar 3, berapa banyak dari 15 suku baru yang melebihi 31?",
-    "pilihan": [
-      "$6$",
-      "$5$",
-      "$8$",
-      "$7$",
-      "$9$"
-    ],
+    "pilihan": ["$6$", "$5$", "$8$", "$7$", "$9$"],
     "jawaban": "D",
-    "pembahasan": "Dari rata-rata tujuh awal, $U_4=12$. Rata-rata lima belas awal $U_8=28$, sehingga $d=4$ dan $U_1=0$. Suku baru adalah $4(n-1)+3$. Ketaksamaan $4(n-1)+3>31$ memberi $n>8$, sehingga ada 7 suku (9–15).\n\nJadi, hasilnya adalah $7$."
+    "pembahasan": "**Langkah 1: Cari $U_4$ dan $U_8$**\n\n- Rata-rata 7 suku awal $= \\frac{84}{7} = 12$, yaitu $U_4$.\n- Rata-rata 15 suku $= \\frac{420}{15} = 28$, yaitu $U_8$.\n\n**Langkah 2: Cari beda ($d$) dan suku pertama**\n\n$$\n\\begin{aligned}\n(8 - 4)d &= 28 - 12 \\\\\n4d &= 16 \\\\\nd &= 4\n\\end{aligned}\n$$\n\n$$\n\\begin{aligned}\nU_1 &= U_4 - 3d \\\\\n&= 12 - 12 = 0\n\\end{aligned}\n$$\n\n**Langkah 3: Suku baru setelah digeser naik 3**\n\n$$\nU_n' = 4(n - 1) + 3 = 4n - 1\n$$\n\n**Langkah 4: Syarat melebihi 31**\n\n$$\n\\begin{aligned}\n4n - 1 &> 31 \\\\\n4n &> 32 \\\\\nn &> 8\n\\end{aligned}\n$$\n\nIndeks $n = 9, 10, \\dots, 15$ → **7 suku**.\n\n**Kesimpulan:** Jadi, banyaknya adalah **7** (Jawaban: **D**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan jumlah seluruh suku barisan $34,29,24,\\ldots$ dari suku pertama hingga suku terakhir yang masih lebih besar daripada -20, tetapi abaikan suku dengan nilai positif kelipatan 3.",
-    "pilihan": [
-      "$62$",
-      "$70$",
-      "$66$",
-      "$74$",
-      "$58$"
-    ],
+    "pilihan": ["$62$", "$70$", "$66$", "$74$", "$58$"],
     "jawaban": "C",
-    "pembahasan": "Daftar suku sampai -16 ialah 34,29,24,19,14,9,4,-1,-6,-11,-16. Jumlah biasa $11(34-16)/2=99$. Buang 24 dan 9.\n\nJadi, hasilnya adalah $66$."
+    "pembahasan": "**Langkah 1: Daftar suku sampai > -20**\n\nBarisan: $34, 29, 24, 19, 14, 9, 4, -1, -6, -11, -16$ (11 suku, beda $-5$).\n\n**Langkah 2: Hitung jumlah biasa**\n\n$$\n\\begin{aligned}\nS_{11} &= \\frac{11}{2}(34 + (-16)) \\\\\n&= \\frac{11}{2} \\times 18 \\\\\n&= 99\n\\end{aligned}\n$$\n\n**Langkah 3: Buang suku positif kelipatan 3**\n\nSuku positif kelipatan 3 dalam daftar: $24$ dan $9$.\n\n$$\n99 - 24 - 9 = 66\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **66** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret aritmetika memiliki suku pertama 10 dan beda positif. Jumlah 6 suku pertamanya sama dengan empat kali suku ke-10. Berapa jumlah 3 suku awal?",
-    "pilihan": [
-      "$\\frac{100}{3}$",
-      "$\\frac{250}{7}$",
-      "$\\frac{240}{7}$",
-      "$\\frac{220}{7}$",
-      "$\\frac{230}{7}$"
-    ],
+    "pilihan": ["$\\frac{100}{3}$", "$\\frac{250}{7}$", "$\\frac{240}{7}$", "$\\frac{220}{7}$", "$\\frac{230}{7}$"],
     "jawaban": "E",
-    "pembahasan": "Persamaan $60+15d=4(10+9d)$ memberi $d=20/21$. Jumlah tiga suku awal $30+3d$.\n\nJadi, hasilnya adalah $\\frac{230}{7}$."
+    "pembahasan": "**Langkah 1: Tulis persamaan**\n\n$S_6 = 4U_{10}$ dengan $a = 10$:\n\n$$\n\\begin{aligned}\n\\frac{6}{2}(2(10) + 5d) &= 4(10 + 9d) \\\\\n3(20 + 5d) &= 40 + 36d \\\\\n60 + 15d &= 40 + 36d \\\\\n20 &= 21d \\\\\nd &= \\frac{20}{21}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $S_3$**\n\n$$\n\\begin{aligned}\nS_3 &= 3a + 3d \\\\\n&= 30 + 3\\left(\\frac{20}{21}\\right) \\\\\n&= 30 + \\frac{20}{7} \\\\\n&= \\frac{210 + 20}{7} \\\\\n&= \\frac{230}{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah 3 suku awal adalah **$\\frac{230}{7}$** (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Untuk barisan aritmetika dengan $U_7=20$ dan $U_{13}=44$, tiga suku berurutan memiliki jumlah 96. Berapa indeks suku terakhir dari tiga suku tersebut?",
-    "pilihan": [
-      "$12$",
-      "$11$",
-      "$10$",
-      "$9$",
-      "$13$"
-    ],
+    "pilihan": ["$12$", "$11$", "$10$", "$9$", "$13$"],
     "jawaban": "B",
-    "pembahasan": "Beda 4. Rata-rata tiga suku adalah 32, yaitu $U_{10}=20+3(4)$. Jadi tiga indeksnya 9,10,11.\n\nJadi, hasilnya adalah $11$."
+    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nU_{13} - U_7 &= 6d \\\\\n44 - 20 &= 6d \\\\\n24 &= 6d \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan suku tengah tiga suku berurutan**\n\nRata-rata tiga suku berurutan $= \\frac{96}{3} = 32$, yaitu suku tengahnya.\n\nCari indeks dengan nilai 32. Dari $U_7 = 20$:\n\n$$\n\\begin{aligned}\nU_k &= 20 + (k - 7)4 = 32 \\\\\n(k - 7)4 &= 12 \\\\\nk - 7 &= 3 \\\\\nk &= 10\n\\end{aligned}\n$$\n\nJadi tiga suku berurutan tersebut berindeks $9, 10, 11$.\n\n**Kesimpulan:** Jadi, indeks suku terakhirnya adalah **11** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah deret aritmetika memiliki $S_{10}=135$. Jumlah 10 suku awal berindeks ganjil dari barisan itu adalah 240. Berapa beda barisan?",
-    "pilihan": [
-      "$4$",
-      "$2$",
-      "$\\frac{7}{3}$",
-      "$3$",
-      "$\\frac{5}{3}$"
-    ],
+    "pilihan": ["$4$", "$2$", "$\\frac{7}{3}$", "$3$", "$\\frac{5}{3}$"],
     "jawaban": "C",
-    "pembahasan": "Rata-rata kelompok pertama 13,5, berpusat di indeks 5,5. Kelompok kedua berpusat pada indeks 10 dan rata-rata 24. Selisih 10,5 terjadi dalam 4,5 indeks, sehingga $d=10,5/4,5$.\n\nJadi, hasilnya adalah $\\frac{7}{3}$."
+    "pembahasan": "**Langkah 1: Tentukan pusat kelompok pertama**\n\n$S_{10} = 135$ → rata-rata $= \\frac{135}{10} = 13{,}5$, berpusat di indeks $5{,}5$.\n\n**Langkah 2: Tentukan pusat kelompok kedua**\n\n\"10 suku awal berindeks ganjil\" adalah $U_1, U_3, \\dots, U_{19}$ (10 suku), rata-rata $= \\frac{240}{10} = 24$, berpusat di indeks $10$.\n\n**Langkah 3: Hitung beda ($d$)**\n\nSelisih rata-rata $= 24 - 13{,}5 = 10{,}5$. Selisih indeks $= 10 - 5{,}5 = 4{,}5$.\n\n$$\n\\begin{aligned}\nd &= \\frac{10{,}5}{4{,}5} \\\\\n&= \\frac{21}{9} \\\\\n&= \\frac{7}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda barisan adalah **$\\frac{7}{3}$** (Jawaban: **C**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Untuk barisan aritmetika $U_n=4n+3$, misalkan $T_n$ jumlah $n$ suku pertama. Berapa bilangan bulat positif terkecil $n$ sehingga $T_n$ melebihi 10 kali suku terakhir?",
-    "pilihan": [
-      "$18$",
-      "$17$",
-      "$21$",
-      "$20$",
-      "$19$"
-    ],
+    "pilihan": ["$18$", "$17$", "$21$", "$20$", "$19$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah $T_n=n(2n+5)$. Syarat menjadi $2n^2-35n-30>0$. Pada 18 nilainya -12 dan pada 19 nilainya 27; fungsi kuadrat memiliki satu akar positif. Indeks minimum 19.\n\nJadi, hasilnya adalah $19$."
+    "pembahasan": "**Langkah 1: Tulis $T_n$ dan $U_n$**\n\n$a = 7$, $d = 4$:\n\n$$\n\\begin{aligned}\nT_n &= \\frac{n}{2}\\bigl(2(7) + (n-1)4\\bigr) \\\\\n&= \\frac{n}{2}(14 + 4n - 4) \\\\\n&= \\frac{n}{2}(4n + 10) \\\\\n&= n(2n + 5)\n\\end{aligned}\n$$\n\n$U_n = 4n + 3$.\n\n**Langkah 2: Terapkan syarat $T_n > 10U_n$**\n\n$$\n\\begin{aligned}\nn(2n + 5) &> 10(4n + 3) \\\\\n2n^2 + 5n &> 40n + 30 \\\\\n2n^2 - 35n - 30 &> 0\n\\end{aligned}\n$$\n\n**Langkah 3: Uji nilai $n$**\n\n- $n = 18$: $2(324) - 35(18) - 30 = 648 - 630 - 30 = -12 < 0$\n- $n = 19$: $2(361) - 35(19) - 30 = 722 - 665 - 30 = 27 > 0$\n\nIndeks minimum $n = 19$.\n\n**Kesimpulan:** Jadi, nilai $n$ adalah **19** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Barisan aritmetika sebanyak 14 suku mempunyai suku pertama 5 dan beda 3. Jika dua suku yang bersebelahan dihapus sehingga rata-rata 12 suku sisanya adalah 26, berapakah jumlah indeks kedua suku yang dihapus?",
-    "pilihan": [
-      "$10$",
-      "$11$",
-      "$8$",
-      "$9$",
-      "$7$"
-    ],
+    "pilihan": ["$10$", "$11$", "$8$", "$9$", "$7$"],
     "jawaban": "D",
-    "pembahasan": "Jumlah asli $14(5+44)/2=343$, jumlah sisa 312. Dua suku yang dibuang berjumlah 31. Dengan $U_i=3i+2$, berlaku $3(i+j)+4=31$, sehingga $i+j=9$.\n\nJadi, hasilnya adalah $9$."
+    "pembahasan": "**Langkah 1: Hitung jumlah 14 suku asli**\n\n$U_{14} = 5 + 13(3) = 44$.\n\n$$\n\\begin{aligned}\nS_{14} &= \\frac{14}{2}(5 + 44) \\\\\n&= 7 \\times 49 \\\\\n&= 343\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah dua suku yang dihapus**\n\nJumlah 12 suku sisa $= 12 \\times 26 = 312$.\n\n$$\nS_{\\text{dihapus}} = 343 - 312 = 31\n$$\n\n**Langkah 3: Cari jumlah indeks**\n\nRumus suku: $U_i = 5 + 3(i - 1) = 3i + 2$.\n\n$$\n\\begin{aligned}\nU_i + U_j &= 31 \\\\\n(3i + 2) + (3j + 2) &= 31 \\\\\n3(i + j) + 4 &= 31 \\\\\n3(i + j) &= 27 \\\\\ni + j &= 9\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah indeksnya adalah **9** (Jawaban: **D**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $S_{2n}=4S_n+18n$ untuk semua $n$ positif pada suatu deret aritmetika. Jika $U_4=9$, berapakah $U_1$?",
-    "pilihan": [
-      "$-7$",
-      "$-\\frac{45}{7}$",
-      "$-\\frac{37}{7}$",
-      "$-\\frac{53}{7}$",
-      "$-\\frac{41}{7}$"
-    ],
+    "pilihan": ["$-7$", "$-\\frac{45}{7}$", "$-\\frac{37}{7}$", "$-\\frac{53}{7}$", "$-\\frac{41}{7}$"],
     "jawaban": "B",
-    "pembahasan": "Tuliskan $S_n=n[a+(n-1)d/2]$. Maka $S_{2n}-4S_n=n(d-2a)=18n$. Selain itu $a+3d=9$. Substitusikan $d=18+2a$ sehingga $7a=-45$.\n\nJadi, hasilnya adalah $-\\frac{45}{7}$."
+    "pembahasan": "**Langkah 1: Nyatakan $S_n$ dan $S_{2n}$**\n\n$$\n\\begin{aligned}\nS_n &= \\frac{n}{2}\\bigl(2a + (n-1)d\\bigr) \\\\\nS_{2n} &= \\frac{2n}{2}\\bigl(2a + (2n-1)d\\bigr) = n(2a + 2nd - d)\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi ke persamaan**\n\n$$\n\\begin{aligned}\nS_{2n} - 4S_n &= 18n \\\\\nn(2a + 2nd - d) - 2n(2a + nd - d) &= 18n \\\\\n(2a + 2nd - d) - 2(2a + nd - d) &= 18 \\\\\n2a + 2nd - d - 4a - 2nd + 2d &= 18 \\\\\n-2a + d &= 18 \\\\\nd &= 18 + 2a\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan $U_4 = 9$**\n\n$$\n\\begin{aligned}\na + 3d &= 9 \\\\\na + 3(18 + 2a) &= 9 \\\\\na + 54 + 6a &= 9 \\\\\n7a &= -45 \\\\\na &= -\\frac{45}{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_1 = a$ adalah **$-\\frac{45}{7}$** (Jawaban: **B**)."
   }
 ]
