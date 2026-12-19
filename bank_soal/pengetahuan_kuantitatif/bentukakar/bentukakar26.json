@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $|\\sqrt{x - 2}-8|=2$. Tentukan rata-rata seluruh solusi.",
+    "pilihan": [
+      "$81$",
+      "$70$",
+      "$92$",
+      "$59$",
+      "$48$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\nx - 2 \\geq 0\n$$\n\nDengan demikian, syaratnya $2 \\leq x$.\n\n**Langkah 2: Buka dua cabang nilai mutlak**\n\n$$\n\\begin{aligned}\n\\sqrt{x - 2} - 8=2 \\\\\n\\sqrt{x - 2} - 8=-2\n\\end{aligned}\n$$\n\n**Langkah 3: Kuadratkan nilai akar yang tidak negatif**\n\n$$\n\\begin{aligned}\nx - 2=100 \\\\\nx - 2=36\n\\end{aligned}\n$$\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $38$, $102$.\n\n$x=38$: kedua ruas bernilai $2$ (memenuhi).\n\n$x=102$: kedua ruas bernilai $2$ (memenuhi).\n\n**Langkah 5: Hitung yang ditanyakan**\n\n$$\n\\frac{(38)+(102)}{2}=70\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$70$** (Jawaban: **B**)."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-9\\le x\\le19$, berlaku $\\sqrt{\\frac{x + 1}{x - 2}}\\le3$. Tentukan jumlah seluruh bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$165$",
+      "$119$",
+      "$96$",
+      "$142$",
+      "$188$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\n\\begin{aligned}\nx - 2 \\neq 0 \\\\\n\\frac{x + 1}{x - 2} \\geq 0\n\\end{aligned}\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Pangkatkan kedua ruas (akar monoton pada domainnya; untuk pangkat genap kedua ruas di sini tidak negatif):\n\n$$\n\\begin{aligned}\n\\sqrt{\\frac{x + 1}{x - 2}} \\leq 3 \\\\\n\\frac{x + 1}{x - 2} \\leq 9\n\\end{aligned}\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left[-9, -1\\right] \\cup \\left[\\frac{19}{8}, 19\\right]\n$$\n\nDengan memeriksa bilangan bulat dari $-9$ sampai $19$, yang lolos seluruh syarat adalah:\n\n$$\n\\begin{aligned}\n-9\\le x\\le -1 \\\\\n3\\le x\\le 19\n\\end{aligned}\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\n\\frac{9(-9+-1)}{2}+\\frac{17(3+19)}{2}=142\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$142$** (Jawaban: **D**)."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Dalam model simulasi, waktu $T=4\\sqrt{s}$ untuk jarak positif s. Jarak semula 125 satuan. Tentukan jarak jika T menjadi tiga kali nilai semula.",
+    "pilihan": [
+      "$938$",
+      "$1125$",
+      "$751$",
+      "$1499$",
+      "$1312$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Hitung waktu awal**\n\n$$\nT_0=4\\sqrt{125}=20 \\sqrt{5}\n$$\n\n**Langkah 2: Gunakan hubungan waktu dan jarak**\n\nKarena $T$ sebanding dengan $\\sqrt{s}$, faktor perubahan waktu adalah akar faktor perubahan jarak.\n\n$$\ns_1=3^2s_0=9(125)=1125\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$1125$** (Jawaban: **B**)."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Diberikan $f(x)=\\sqrt{\\left(x - 2\\right)^{2} + 11}$ pada $-5\\le x\\le5$. Tentukan hasil kali nilai pada kedua ekstrem.",
+    "pilihan": [
+      "$1 + 2 \\sqrt{165}$",
+      "$\\sqrt{165}$",
+      "$2 \\sqrt{165}$",
+      "$4 \\sqrt{165}$",
+      "$- 2 \\sqrt{165}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Tentukan titik puncak radikan**\n\nKarena akar kuadrat meningkat terhadap radikannya, bandingkan nilai radikan. Lengkapi kuadrat:\n\n$$\n\\left(x - 2\\right)^{2} + 11=\\left(x - 2\\right)^{2} + 11\n$$\n\nInterval yang sah adalah $-5\\le x\\le 5$. Karena $(x-(2))^2$ paling kecil pada nol, titik puncaknya berada di $x = 2$. Bandingkan dengan kedua ujung interval yang sah.\n\n**Langkah 2: Evaluasi pada titik kandidat**\n\n$$\n\\begin{aligned}\nf(-5)=2 \\sqrt{15} \\\\\nf(2)=\\sqrt{11} \\\\\nf(5)=2 \\sqrt{5}\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan besaran yang ditanyakan**\n\n$$\n2 \\sqrt{15}\\cdot \\sqrt{11}=2 \\sqrt{165}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$2 \\sqrt{165}$** (Jawaban: **C**)."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Diberikan $A=\\sqrt{3} + 4$ dan $B=4 - \\sqrt{3}$. Hitung $\\frac{A^2-B^2}{A+B}$.",
+    "pilihan": [
+      "$- 2 \\sqrt{3}$",
+      "$\\sqrt{3}$",
+      "$4 \\sqrt{3}$",
+      "$1 + 2 \\sqrt{3}$",
+      "$2 \\sqrt{3}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Hitung nilai dan hubungan dasar**\n\n$$\n\\begin{aligned}\nA &= \\sqrt{3} + 4 \\\\\nB &= 4 - \\sqrt{3} \\\\\nA+B &= 8 \\\\\nAB &= 13\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan bentuk aljabar**\n\nSamakan penyebut dan terapkan identitas aljabar pada bentuk yang ditanyakan.\n\n$$\n\\begin{aligned}\nE &= \\frac{A^{2} - B^{2}}{A + B} \\\\\nE &= A - B\n\\end{aligned}\n$$\n\n**Langkah 3: Substitusikan dan hitung pembilang serta penyebut**\n\n$$\n\\begin{aligned}\nN &= \\left(\\sqrt{3} + 4\\right) - \\left(4 - \\sqrt{3}\\right) \\\\\nN &= 2 \\sqrt{3} \\\\\nD &= 1\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\nE &= \\frac{2 \\sqrt{3}}{1} \\\\\nE &= 2 \\sqrt{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$2 \\sqrt{3}$** (Jawaban: **E**)."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\sqrt{2 x^{2} - 3 x - 10}=x$. Tentukan nilai $x+1$.",
+    "pilihan": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$5$",
+      "$7$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\n\\begin{aligned}\n2 x^{2} - 3 x - 10 \\geq 0 \\\\\nx \\geq 0\n\\end{aligned}\n$$\n\nDengan demikian, syaratnya $\\frac{3}{4} + \\frac{\\sqrt{89}}{4} \\leq x$.\n\n**Langkah 2: Pangkatkan kedua ruas**\n\nUntuk akar genap, ruas yang sama dengan akar harus nonnegatif. \n\n$$\n\\begin{aligned}\n\\sqrt{2 x^{2} - 3 x - 10}=x \\\\\n2 x^{2} - 3 x - 10=x^{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan persamaan hasil penyederhanaan**\n\n$$\n\\begin{aligned}\nx^{2} - 3 x - 10=0 \\\\\n\\left(x - 5\\right) \\left(x + 2\\right)=0\n\\end{aligned}\n$$\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $-2$, $5$.\n\n$x=-2$: tidak memenuhi domain atau persamaan asal, sehingga ditolak.\n\n$x=5$: kedua ruas bernilai $5$ (memenuhi).\n\n**Langkah 5: Substitusikan ke bentuk yang ditanyakan**\n\n$$\nx + 1=\\left(5\\right) + 1=6\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$6$** (Jawaban: **B**)."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\sqrt{x + 2}=x$. Tentukan nilai x.",
+    "pilihan": [
+      "$4$",
+      "$1$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\n\\begin{aligned}\nx + 2 \\geq 0 \\\\\nx \\geq 0\n\\end{aligned}\n$$\n\nDengan demikian, syaratnya $0 \\leq x$.\n\n**Langkah 2: Pangkatkan kedua ruas**\n\nUntuk akar genap, ruas yang sama dengan akar harus nonnegatif. \n\n$$\n\\begin{aligned}\n\\sqrt{x + 2}=x \\\\\nx + 2=x^{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan persamaan hasil penyederhanaan**\n\n$$\n\\begin{aligned}\n- x^{2} + x + 2=0 \\\\\n- \\left(x - 2\\right) \\left(x + 1\\right)=0\n\\end{aligned}\n$$\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $-1$, $2$.\n\n$x=-1$: tidak memenuhi domain atau persamaan asal, sehingga ditolak.\n\n$x=2$: kedua ruas bernilai $2$ (memenuhi).\n\n**Langkah 5: Hitung yang ditanyakan**\n\n$$\nx=2\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$2$** (Jawaban: **E**)."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk n bilangan bulat positif, apakah $\\sqrt n$ bilangan bulat?\n\n(1) $n=49$.\n\n(2) $n$ ganjil.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Evaluasi pernyataan (1) secara terpisah**\n\n$\\sqrt{49}=7$ bilangan bulat.\n\n**Langkah 2: Evaluasi pernyataan (2) secara terpisah**\n\nBilangan ganjil bisa 9 atau 3; akar pertama bulat, yang kedua tidak.\n\n**Langkah 3: Tentukan kecukupan kedua pernyataan**\n\nHanya (1) cukup.\n\n**Kesimpulan:** Jadi, jawaban yang tepat adalah **A**."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk x real, berapakah $x^2+x$?\n\n(1) $\\sqrt{x^2}=4$.\n\n(2) $x\\ne0$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Evaluasi pernyataan (1) secara terpisah**\n\n$|x|=4$ memberi $x=4$ atau $x=-4$, hasil 20 dan 12.\n\n**Langkah 2: Evaluasi pernyataan (2) secara terpisah**\n\n$x\\ne0$ tidak menetapkan nilai.\n\n**Langkah 3: Tentukan kecukupan kedua pernyataan**\n\nKedua kandidat ±4 tetap memenuhi (2), sehingga tidak cukup.\n\n**Kesimpulan:** Jadi, jawaban yang tepat adalah **E**."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Misalkan $A=\\sqrt[3]{3}$ dan $B=\\sqrt[3]{11}$. Tentukan $(A^2+AB+B^2)(A-B)$.",
+    "pilihan": [
+      "$-9$",
+      "$-6$",
+      "$-8$",
+      "$-10$",
+      "$-7$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Gunakan definisi akar kubik**\n\n$$\n\\begin{aligned}\nA^3 &= 3 \\\\\nB^3 &= 11\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan identitas pangkat dan kumpulkan suku**\n\n$$\n\\begin{aligned}\nE &= \\left(A - B\\right) \\left(A^{2} + A B + B^{2}\\right) \\\\\nE &= A^{3} - B^{3}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung hasilnya**\n\n$$\n\\begin{aligned}\nE &= 3 - 11 \\\\\nE &= -8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-8$** (Jawaban: **C**)."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sqrt[4]{132 \\sqrt{2} + 193}+\\sqrt[4]{193 - 132 \\sqrt{2}}$.",
+    "pilihan": [
+      "$4$",
+      "$8$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Sederhanakan akar bertingkat**\n\nPeriksa bahwa bentuk di bawah akar adalah pangkat sempurna dan pilih hasil akar yang tidak negatif.\n\n$$\n\\begin{aligned}\n\\left(\\sqrt{2} + 3\\right)^{4}=132 \\sqrt{2} + 193 \\\\\n\\sqrt[4]{132 \\sqrt{2} + 193}=\\sqrt{2} + 3\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan akar bertingkat**\n\nPeriksa bahwa bentuk di bawah akar adalah pangkat sempurna dan pilih hasil akar yang tidak negatif.\n\n$$\n\\begin{aligned}\n\\left(3 - \\sqrt{2}\\right)^{4}=193 - 132 \\sqrt{2} \\\\\n\\sqrt[4]{193 - 132 \\sqrt{2}}=3 - \\sqrt{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Substitusikan bentuk akar yang telah disederhanakan**\n\n$$\n\\begin{aligned}\nE &= \\sqrt[4]{193 - 132 \\sqrt{2}} + \\sqrt[4]{132 \\sqrt{2} + 193} \\\\\nE &= \\left(3 - \\sqrt{2}\\right) + \\left(\\sqrt{2} + 3\\right)\n\\end{aligned}\n$$\n\n**Langkah 4: Operasikan sesuai urutan aljabar**\n\n$$\n\\begin{aligned}\nE &= \\left(3 - \\sqrt{2}\\right) + \\left(\\sqrt{2} + 3\\right) \\\\\nE &= 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$6$** (Jawaban: **D**)."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $f(x)=1+2\\sqrt{x - 6}$ dengan $x\\ge6$, tentukan $f^{-1}(13)f^{-1}(15)$.",
+    "pilihan": [
+      "$1925$",
+      "$2695$",
+      "$1540$",
+      "$3080$",
+      "$2310$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Isolasi akar dari y=f(x)**\n\n$$\n\\begin{aligned}\ny &= 2 \\sqrt{x - 6} + 1 \\\\\n\\sqrt{x - 6} &= \\frac{y}{2} - \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan dan tentukan invers**\n\nKarena koefisien akar positif dan $y\\ge 1$, invers tunggal.\n\n$$\nf^{-1}(y)=\\left(\\frac{y}{2} - \\frac{1}{2}\\right)^{2} + 6\n$$\n\n**Langkah 3: Substitusikan masukan invers**\n\n$$\n\\begin{aligned}\nf^{-1}(13)=42 \\\\\nf^{-1}(15)=55\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung operasi yang diminta**\n\n$$\n(42)(55)=2310\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$2310$** (Jawaban: **E**)."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\sqrt{x + 1}+\\sqrt{x + 12}=11$. Tentukan nilai $2x-3$.",
+    "pilihan": [
+      "$31$",
+      "$59$",
+      "$52$",
+      "$45$",
+      "$38$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\n\\begin{aligned}\nx + 1 \\geq 0 \\\\\nx + 12 \\geq 0\n\\end{aligned}\n$$\n\nDengan demikian, syaratnya $-1 \\leq x$.\n\n**Langkah 2: Gunakan selisih kuadrat kedua akar**\n\nMisalkan $U=\\sqrt{x + 1}$ dan $V=\\sqrt{x + 12}$.\n\n$$\n\\begin{aligned}\nU+V &= 11 \\\\\nU^2-V^2 &= -11 \\\\\nU-V &= -1\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan sistem dan kuadratkan**\n\n$$\n\\begin{aligned}\nU &= 5 \\\\\nV &= 6 \\\\\nx + 1 &= 25\n\\end{aligned}\n$$\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $24$.\n\n$x=24$: kedua ruas bernilai $11$ (memenuhi).\n\n**Langkah 5: Substitusikan ke bentuk yang ditanyakan**\n\n$$\n2 x - 3=2 \\left(24\\right) - 3=45\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$45$** (Jawaban: **D**)."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $A=\\sqrt[3]{7}$ dan $B=\\sqrt[3]{3}$, sederhanakan $\\frac{B}{A+B}$ dengan penyebut rasional.",
+    "pilihan": [
+      "$- \\frac{\\sqrt[3]{63}}{10} + \\frac{3}{10} + \\frac{\\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{10}$",
+      "$- \\frac{\\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{10} + \\frac{3}{10} + \\frac{\\sqrt[3]{63}}{10}$",
+      "$- \\frac{\\sqrt[3]{63}}{5} + \\frac{3}{10} + \\frac{\\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{5}$",
+      "$- \\frac{\\sqrt[3]{63}}{20} + \\frac{\\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{20} + \\frac{3}{10}$",
+      "$- \\frac{\\sqrt[3]{63}}{10} + \\frac{\\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{10} + \\frac{13}{10}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Gunakan definisi akar kubik**\n\n$$\n\\begin{aligned}\nA^3 &= 7 \\\\\nB^3 &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Pilih faktor rasionalisasi akar kubik**\n\n$$\n\\begin{aligned}\n(A+B)(A^2-AB+B^2) \\\\\n=A^3+B^3 \\\\\n=10\n\\end{aligned}\n$$\n\n**Langkah 3: Kalikan pembilang dan penyebut**\n\n$$\n\\begin{aligned}\nE &= \\frac{B(A^2-AB+B^2)}{10} \\\\\nE &= \\frac{A^{2} B - A B^{2} + B^{3}}{10}\n\\end{aligned}\n$$\n\n**Langkah 4: Substitusikan nilai pangkat akar**\n\n$$\n\\begin{aligned}\nE &= \\frac{- 3^{\\frac{2}{3}} \\sqrt[3]{7} + 3 + \\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{10} \\\\\nE &= - \\frac{3^{\\frac{2}{3}} \\sqrt[3]{7}}{10} + \\frac{3}{10} + \\frac{\\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{10}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$- \\frac{\\sqrt[3]{63}}{10} + \\frac{3}{10} + \\frac{\\sqrt[3]{3} \\cdot 7^{\\frac{2}{3}}}{10}$** (Jawaban: **A**)."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-10\\le x\\le18$, berlaku $\\sqrt{\\left(x + 2\\right)^{2}}<2$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$1$",
+      "$4$",
+      "$3$",
+      "$5$",
+      "$2$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nTidak ada pembatas tambahan dari bentuk akar ini pada bilangan real.\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Pangkatkan kedua ruas (akar monoton pada domainnya; untuk pangkat genap kedua ruas di sini tidak negatif):\n\n$$\n\\begin{aligned}\n\\left|{x + 2}\\right| < 2 \\\\\n\\left(x + 2\\right)^{2} < 4\n\\end{aligned}\n$$\n\nBuka nilai mutlak menjadi interval menggunakan kedua batas:\n\n$$\n-2 < x + 2 < 2\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left(-4, 0\\right)\n$$\n\nDengan memeriksa bilangan bulat dari $-10$ sampai $18$, yang lolos seluruh syarat adalah:\n\n$$\n-3\\le x\\le -1\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\n(-1-(-3)+1)=3\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$3$** (Jawaban: **C**)."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\sqrt[3]{x}+3=4$. Tentukan nilai $x^2$.",
+    "pilihan": [
+      "$2$",
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$3$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Isolasi akar pangkat tiga**\n\n$$\n\\sqrt[3]{x}=1\n$$\n\n**Langkah 2: Pangkatkan tiga kedua ruas**\n\n$$\n\\begin{aligned}\nx=1 \\\\\nx - 1=0\n\\end{aligned}\n$$\n\n**Langkah 3: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $1$.\n\n$x=1$: kedua ruas bernilai $4$ (memenuhi).\n\n**Langkah 4: Substitusikan ke bentuk yang ditanyakan**\n\n$$\nx^{2}=\\left(1\\right)^{2}=1\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$1$** (Jawaban: **B**)."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-6\\le x\\le22$, fungsi $f(x)=\\frac{1}{\\sqrt{\\left(x - 2\\right)^{2} - 36}}$ terdefinisi. Berapa bilangan bulat terkecil yang memenuhi?",
+    "pilihan": [
+      "$-6$",
+      "$-4$",
+      "$-5$",
+      "$-7$",
+      "$-8$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\n\\begin{aligned}\n\\left(x - 2\\right)^{2} - 36 \\geq 0 \\\\\n\\sqrt{\\left(x - 2\\right)^{2} - 36} \\neq 0\n\\end{aligned}\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nAkar di penyebut harus positif, maka $\\left(x - 2\\right)^{2} - 36 > 0$. Iris dengan batas bilangan bulat soal.\n\nDengan memeriksa bilangan bulat dari $-6$ sampai $22$, yang lolos seluruh syarat adalah:\n\n$$\n\\begin{aligned}\n-6\\le x\\le -5 \\\\\n9\\le x\\le 22\n\\end{aligned}\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\nx_{\\min}=-6\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-6$** (Jawaban: **A**)."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-7\\le x\\le21$, berlaku $\\sqrt[4]{\\left(x - 1\\right)^{2}}\\le2$. Tentukan jumlah kuadrat seluruh bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$80$",
+      "$58$",
+      "$91$",
+      "$69$",
+      "$47$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nTidak ada pembatas tambahan dari bentuk akar ini pada bilangan real.\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Pangkatkan kedua ruas (akar monoton pada domainnya; untuk pangkat genap kedua ruas di sini tidak negatif):\n\n$$\n\\begin{aligned}\n\\sqrt{\\left|{x - 1}\\right|} \\leq 2 \\\\\n\\left|{x - 1}\\right| \\leq 4\n\\end{aligned}\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left[-3, 5\\right]\n$$\n\nDengan memeriksa bilangan bulat dari $-7$ sampai $21$, yang lolos seluruh syarat adalah:\n\n$$\n-3\\le x\\le 5\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\nGunakan rumus $\\sum_{k=1}^{n} k^2=\\frac{n(n+1)(2n+1)}{6}$. Untuk rentang negatif, kuadratkan nilai mutlaknya. \n\n$$\n\\begin{aligned}\nS &= \\sum_{k=-3}^{5}k^2 \\\\\nS &= \\frac{3(3+1)(2\\cdot 3+1)}{6}+\\frac{5(5+1)(2\\cdot 5+1)}{6} \\\\\nS &= 69\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$69$** (Jawaban: **D**)."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $A=4 \\sqrt{5}$, $B=3 \\sqrt{6}$, tentukan $(A+B)^3+(A-B)^3$.",
+    "pilihan": [
+      "$1936 \\sqrt{5}$",
+      "$- 1936 \\sqrt{5}$",
+      "$3872 \\sqrt{5}$",
+      "$968 \\sqrt{5}$",
+      "$1 + 1936 \\sqrt{5}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Hitung nilai dan hubungan dasar**\n\n$$\n\\begin{aligned}\nA &= 4 \\sqrt{5} \\\\\nB &= 3 \\sqrt{6} \\\\\nA+B &= 3 \\sqrt{6} + 4 \\sqrt{5} \\\\\nAB &= 12 \\sqrt{30}\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan bentuk aljabar**\n\nSamakan penyebut dan terapkan identitas aljabar pada bentuk yang ditanyakan.\n\n$$\n\\begin{aligned}\nE &= \\left(A - B\\right)^{3} + \\left(A + B\\right)^{3} \\\\\nE &= 2 A \\left(A^{2} + 3 B^{2}\\right)\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung pangkat yang diperlukan**\n\n$$\n\\begin{aligned}\nA^{3} &= \\left(80\\right)^{1}\\left(4 \\sqrt{5}\\right) \\\\\nA^{3} &= 320 \\sqrt{5} \\\\\nB^{2} &= \\left(3 \\sqrt{6}\\right)^{2} \\\\\nB^{2} &= 54\n\\end{aligned}\n$$\n\n**Langkah 4: Substitusikan dan hitung pembilang serta penyebut**\n\n$$\n\\begin{aligned}\nN &= 2 \\left(4 \\sqrt{5}\\right)^{3} + 6 \\left(4 \\sqrt{5}\\right) \\left(3 \\sqrt{6}\\right)^{2} \\\\\nN &= 1936 \\sqrt{5} \\\\\nD &= 1\n\\end{aligned}\n$$\n\n**Langkah 5: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\nE &= \\frac{1936 \\sqrt{5}}{1} \\\\\nE &= 1936 \\sqrt{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$1936 \\sqrt{5}$** (Jawaban: **A**)."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-8\\le x\\le20$, fungsi $f(x)=\\sqrt{x}-\\sqrt{\\left(x - 6\\right)^{2} - 16}$ terdefinisi. Berapa bilangan bulat terbesar yang memenuhi?",
+    "pilihan": [
+      "$23$",
+      "$14$",
+      "$20$",
+      "$17$",
+      "$26$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\n\\begin{aligned}\nx \\geq 0 \\\\\n\\left(x - 6\\right)^{2} - 16 \\geq 0\n\\end{aligned}\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nIris seluruh syarat domain dengan batas bilangan bulat yang diberikan.\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left[0, 2\\right] \\cup \\left[10, 20\\right]\n$$\n\nDengan memeriksa bilangan bulat dari $-8$ sampai $20$, yang lolos seluruh syarat adalah:\n\n$$\n\\begin{aligned}\n0\\le x\\le 2 \\\\\n10\\le x\\le 20\n\\end{aligned}\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\nx_{\\max}=20\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$20$** (Jawaban: **C**)."
+  }
+]

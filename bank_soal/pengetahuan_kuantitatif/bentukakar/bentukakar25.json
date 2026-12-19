@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $x - 1-4\\sqrt{x - 1}-5=0$. Tentukan nilai $2x-3$.",
+    "pilihan": [
+      "$57$",
+      "$65$",
+      "$49$",
+      "$33$",
+      "$41$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\nx - 1 \\geq 0\n$$\n\nDengan demikian, syaratnya $1 \\leq x$.\n\n**Langkah 2: Substitusi untuk menghilangkan akar**\n\nMisalkan $t=\\sqrt{x - 1}$, dengan $t\\ge0$.\n\n$$\n\\begin{aligned}\nx &= t^{2} + 1 \\\\\nt^{2} - 4 t - 5 &= 0 \\\\\n\\left(t - 5\\right) \\left(t + 1\\right) &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Pilih nilai t yang sah dan kembalikan ke x**\n\nKandidat $t$: $-1$, $5$. Tolak nilai negatif; gunakan hubungan $x=t^{2} + 1$.\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $26$.\n\n$x=26$: kedua ruas bernilai $0$ (memenuhi).\n\n**Langkah 5: Substitusikan ke bentuk yang ditanyakan**\n\n$$\n2 x - 3=2 \\left(26\\right) - 3=49\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$49$** (Jawaban: **C**)."
+  },
+  {
+    "id": 2,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\frac{\\sqrt{x}}{\\sqrt{x + 33}}=\\frac{4}{7}$. Tentukan nilai $x^2$.",
+    "pilihan": [
+      "$340$",
+      "$256$",
+      "$298$",
+      "$172$",
+      "$214$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\n\\begin{aligned}\nx \\geq 0 \\\\\nx + 33 \\geq 0 \\\\\n\\sqrt{x + 33} \\neq 0\n\\end{aligned}\n$$\n\nDengan demikian, syaratnya $0 \\leq x \\wedge -33 < x$.\n\n**Langkah 2: Pangkatkan kedua ruas**\n\nUntuk akar genap, ruas yang sama dengan akar harus nonnegatif. Penyebut juga tidak boleh nol. \n\n$$\n\\begin{aligned}\n\\frac{\\sqrt{x}}{\\sqrt{x + 33}}=\\frac{4}{7} \\\\\n\\frac{x}{x + 33}=\\frac{16}{49}\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan persamaan hasil penyederhanaan**\n\n$$\n\\begin{aligned}\n33 x - 528=0 \\\\\n33 \\left(x - 16\\right)=0\n\\end{aligned}\n$$\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $16$.\n\n$x=16$: kedua ruas bernilai $\\frac{4}{7}$ (memenuhi).\n\n**Langkah 5: Substitusikan ke bentuk yang ditanyakan**\n\n$$\nx^{2}=\\left(16\\right)^{2}=256\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$256$** (Jawaban: **B**)."
+  },
+  {
+    "id": 3,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-8\\le x\\le102$, berlaku $|\\sqrt{x}-6|\\le4$. Berapa bilangan bulat terbesar yang memenuhi?",
+    "pilihan": [
+      "$116$",
+      "$84$",
+      "$132$",
+      "$68$",
+      "$100$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\nx \\geq 0\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Pangkatkan kedua ruas (akar monoton pada domainnya; untuk pangkat genap kedua ruas di sini tidak negatif):\n\n$$\n\\begin{aligned}\n\\left|{\\sqrt{x} - 6}\\right| \\leq 4 \\\\\n\\left(\\sqrt{x} - 6\\right)^{2} \\leq 16\n\\end{aligned}\n$$\n\nBuka nilai mutlak menjadi interval menggunakan kedua batas:\n\n$$\n-4 \\le \\sqrt{x} - 6 \\le 4\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left[4, 100\\right]\n$$\n\nDengan memeriksa bilangan bulat dari $-8$ sampai $102$, yang lolos seluruh syarat adalah:\n\n$$\n4\\le x\\le 100\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\nx_{\\max}=100\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$100$** (Jawaban: **E**)."
+  },
+  {
+    "id": 4,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $A=\\sqrt{7} + 5$, $B=\\sqrt{7} + 6$, berapakah $\\frac{A+B}{A-B}$?",
+    "pilihan": [
+      "$-11 - 2 \\sqrt{7}$",
+      "$-10 - 2 \\sqrt{7}$",
+      "$-11 + 2 \\sqrt{7}$",
+      "$-11 - \\sqrt{7}$",
+      "$-11 - 4 \\sqrt{7}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Hitung nilai dan hubungan dasar**\n\n$$\n\\begin{aligned}\nA &= \\sqrt{7} + 5 \\\\\nB &= \\sqrt{7} + 6 \\\\\nA+B &= 2 \\sqrt{7} + 11 \\\\\nAB &= 11 \\sqrt{7} + 37\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan jumlah dan hasil kali**\n\nMisalkan $J=A+B$ dan $K=AB$. Bentuk simetris pembilang menjadi:\n\n$$\n\\begin{aligned}\nN &= J \\\\\nN &= 2 \\sqrt{7} + 11\n\\end{aligned}\n$$\n\n**Langkah 3: Substitusikan dan hitung pembilang serta penyebut**\n\n$$\n\\begin{aligned}\nN &= \\left(\\sqrt{7} + 5\\right) + \\left(\\sqrt{7} + 6\\right) \\\\\nN &= 2 \\sqrt{7} + 11 \\\\\nD &= \\left(\\sqrt{7} + 5\\right) - \\left(\\sqrt{7} + 6\\right) \\\\\nD &= -1\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\nE &= \\frac{2 \\sqrt{7} + 11}{-1} \\\\\nE &= -11 - 2 \\sqrt{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-11 - 2 \\sqrt{7}$** (Jawaban: **A**)."
+  },
+  {
+    "id": 5,
+    "kategori": "Sulit",
+    "pertanyaan": "Hitung $\\sqrt{43+6}-\\sqrt{29+\\sqrt{43+6}}$.",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$-1$",
+      "$3$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Sederhanakan bentuk akar**\n\n$$\n\\sqrt{6 + 43}=7\n$$\n\n**Langkah 2: Sederhanakan akar bertingkat**\n\n$$\n\\sqrt{\\sqrt{6 + 43} + 29}=6\n$$\n\n**Langkah 3: Substitusikan bentuk akar yang telah disederhanakan**\n\n$$\n\\begin{aligned}\nE &= - \\sqrt{\\sqrt{6 + 43} + 29} + \\sqrt{6 + 43} \\\\\nE &= 7 - 6\n\\end{aligned}\n$$\n\n**Langkah 4: Operasikan sesuai urutan aljabar**\n\n$$\n\\begin{aligned}\nE &= 7 - 6 \\\\\nE &= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$1$** (Jawaban: **A**)."
+  },
+  {
+    "id": 6,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk real x, apakah $\\sqrt{(x-1)(x+1)}$ terdefinisi?\n\n(1) $|x|\\ge1$.\n\n(2) $x^2\\ge1$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Evaluasi pernyataan (1) secara terpisah**\n\n$|x|\\ge1$ memberi $x^2-1\\ge0$.\n\n**Langkah 2: Evaluasi pernyataan (2) secara terpisah**\n\n$x^2\\ge1$ langsung memberi $(x-1)(x+1)\\ge0$.\n\n**Langkah 3: Tentukan kecukupan kedua pernyataan**\n\nMasing-masing menjamin radikan tidak negatif.\n\n**Kesimpulan:** Jadi, jawaban yang tepat adalah **D**."
+  },
+  {
+    "id": 7,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-9\\le x\\le19$, berlaku $\\sqrt{x + 1}<x - 2$. Tentukan jumlah seluruh bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$210$",
+      "$180$",
+      "$240$",
+      "$150$",
+      "$120$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\nx + 1 \\geq 0\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Uji pertidaksamaan berikut hanya pada nilai yang memenuhi domain:\n\n$$\n\\sqrt{x + 1} < x - 2\n$$\n\nJika ruas kanan negatif, akar nonnegatif tidak mungkin lebih kecil atau sama. Pada ruas kanan nonnegatif, kuadratkan kedua ruas.\n\n$$\nx + 1 < x^{2} - 4 x + 4\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left(\\frac{\\sqrt{13}}{2} + \\frac{5}{2}, 19\\right]\n$$\n\nDengan memeriksa bilangan bulat dari $-9$ sampai $19$, yang lolos seluruh syarat adalah:\n\n$$\n5\\le x\\le 19\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\n\\frac{15(5+19)}{2}=180\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$180$** (Jawaban: **B**)."
+  },
+  {
+    "id": 8,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $x + 1-8\\sqrt{x + 1}+15=0$. Tentukan hasil kali seluruh solusi.",
+    "pilihan": [
+      "$224$",
+      "$160$",
+      "$192$",
+      "$128$",
+      "$256$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\nx + 1 \\geq 0\n$$\n\nDengan demikian, syaratnya $-1 \\leq x$.\n\n**Langkah 2: Substitusi untuk menghilangkan akar**\n\nMisalkan $t=\\sqrt{x + 1}$, dengan $t\\ge0$.\n\n$$\n\\begin{aligned}\nx &= t^{2} - 1 \\\\\nt^{2} - 8 t + 15 &= 0 \\\\\n\\left(t - 5\\right) \\left(t - 3\\right) &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Pilih nilai t yang sah dan kembalikan ke x**\n\nKandidat $t$: $3$, $5$. Tolak nilai negatif; gunakan hubungan $x=t^{2} - 1$.\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $8$, $24$.\n\n$x=8$: kedua ruas bernilai $0$ (memenuhi).\n\n$x=24$: kedua ruas bernilai $0$ (memenuhi).\n\n**Langkah 5: Hitung yang ditanyakan**\n\n$$\n(8)\\cdot (24)=192\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$192$** (Jawaban: **C**)."
+  },
+  {
+    "id": 9,
+    "kategori": "Sulit",
+    "pertanyaan": "Fungsi $f(x)=\\sqrt{49 - \\left(x - 2\\right)^{2}}$ didefinisikan pada domain real alaminya. Tentukan selisih maksimum dan minimum.",
+    "pilihan": [
+      "$7$",
+      "$6$",
+      "$5$",
+      "$9$",
+      "$8$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Tentukan titik puncak radikan**\n\nKarena akar kuadrat meningkat terhadap radikannya, bandingkan nilai radikan. Lengkapi kuadrat:\n\n$$\n49 - \\left(x - 2\\right)^{2}=49 - \\left(x - 2\\right)^{2}\n$$\n\nInterval yang sah adalah $-5\\le x\\le 9$. Karena $(x-(2))^2$ paling kecil pada nol, titik puncaknya berada di $x = 2$. Bandingkan dengan kedua ujung interval yang sah.\n\n**Langkah 2: Evaluasi pada titik kandidat**\n\n$$\n\\begin{aligned}\nf(-5)=0 \\\\\nf(2)=7 \\\\\nf(9)=0\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan besaran yang ditanyakan**\n\n$$\n7-(0)=7\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$7$** (Jawaban: **A**)."
+  },
+  {
+    "id": 10,
+    "kategori": "Sulit",
+    "pertanyaan": "Segitiga siku-siku memiliki dua sisi siku-siku $4 \\sqrt{3}$ cm dan $6$ cm. Tentukan luas segitiga.",
+    "pilihan": [
+      "$- 12 \\sqrt{3}$",
+      "$1 + 12 \\sqrt{3}$",
+      "$6 \\sqrt{3}$",
+      "$24 \\sqrt{3}$",
+      "$12 \\sqrt{3}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Tentukan ukuran sisi dan hubungan dasarnya**\n\n$$\n\\begin{aligned}\na &= 4 \\sqrt{3} \\\\\nb &= 6 \\\\\na^2+b^2 &= 84\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus geometri yang relevan**\n\n$$\n\\frac{ab}{2}=24 \\sqrt{3}\\,/\\,2=12 \\sqrt{3}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$12 \\sqrt{3}$** (Jawaban: **E**)."
+  },
+  {
+    "id": 11,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk x,y positif, berapakah $\\sqrt{x}-\\sqrt{y}$?\n\n(1) $x-y=15$.\n\n(2) $\\sqrt{x}+\\sqrt{y}=5$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pilihan": [
+      "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
+      "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
+      "KEDUA pernyataan BERSAMA-SAMA cukup, tetapi masing-masing SAJA tidak cukup.",
+      "Pernyataan (1) SAJA cukup dan pernyataan (2) SAJA cukup.",
+      "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Evaluasi pernyataan (1) secara terpisah**\n\n$x-y=(\\sqrt{x}-\\sqrt{y})(\\sqrt{x}+\\sqrt{y})=15$, tetapi jumlah akar belum pasti. Misalnya pasangan $(16,1)$ dan $(19,4)$ menghasilkan selisih akar yang berbeda.\n\n**Langkah 2: Evaluasi pernyataan (2) secara terpisah**\n\nJumlah akar 5 belum menentukan selisih akar. Misalnya pasangan akar $(1,4)$ dan $(2,3)$.\n\n**Langkah 3: Tentukan kecukupan kedua pernyataan**\n\nBagi identitas selisih kuadrat: $\\sqrt{x}-\\sqrt{y}=15/5=3$.\n\n**Kesimpulan:** Jadi, jawaban yang tepat adalah **C**."
+  },
+  {
+    "id": 12,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\sqrt{2 x^{2} + 6 x - 4}=|x+2|$. Tentukan jumlah seluruh solusi.",
+    "pilihan": [
+      "$-1$",
+      "$-3$",
+      "$0$",
+      "$-2$",
+      "$-4$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\n2 x^{2} + 6 x - 4 \\geq 0\n$$\n\nDengan demikian, syaratnya $x \\leq - \\frac{\\sqrt{17}}{2} - \\frac{3}{2} \\vee - \\frac{3}{2} + \\frac{\\sqrt{17}}{2} \\leq x$.\n\n**Langkah 2: Pangkatkan kedua ruas**\n\nUntuk akar genap, ruas yang sama dengan akar harus nonnegatif. \n\n$$\n\\begin{aligned}\n\\sqrt{2 x^{2} + 6 x - 4}=\\left|{x + 2}\\right| \\\\\n2 x^{2} + 6 x - 4=x^{2} + 4 x + 4\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan persamaan hasil penyederhanaan**\n\n$$\n\\begin{aligned}\nx^{2} + 2 x - 8=0 \\\\\n\\left(x - 2\\right) \\left(x + 4\\right)=0\n\\end{aligned}\n$$\n\n**Langkah 4: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $-4$, $2$.\n\n$x=-4$: kedua ruas bernilai $2$ (memenuhi).\n\n$x=2$: kedua ruas bernilai $4$ (memenuhi).\n\n**Langkah 5: Hitung yang ditanyakan**\n\n$$\n(-4)+(2)=-2\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-2$** (Jawaban: **D**)."
+  },
+  {
+    "id": 13,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-7\\le x\\le21$, berlaku $\\sqrt{- \\left(x - 8\\right) \\left(x + 4\\right)}>2$. Tentukan jumlah kuadrat seluruh bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$104$",
+      "$204$",
+      "$179$",
+      "$154$",
+      "$129$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\n\\left(8 - x\\right) \\left(x + 4\\right) \\geq 0\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Pangkatkan kedua ruas (akar monoton pada domainnya; untuk pangkat genap kedua ruas di sini tidak negatif):\n\n$$\n\\begin{aligned}\n\\sqrt{\\left(8 - x\\right) \\left(x + 4\\right)} > 2 \\\\\n\\left(8 - x\\right) \\left(x + 4\\right) > 4\n\\end{aligned}\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left(2 - 4 \\sqrt{2}, 2 + 4 \\sqrt{2}\\right)\n$$\n\nDengan memeriksa bilangan bulat dari $-7$ sampai $21$, yang lolos seluruh syarat adalah:\n\n$$\n-3\\le x\\le 7\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\nGunakan rumus $\\sum_{k=1}^{n} k^2=\\frac{n(n+1)(2n+1)}{6}$. Untuk rentang negatif, kuadratkan nilai mutlaknya. \n\n$$\n\\begin{aligned}\nS &= \\sum_{k=-3}^{7}k^2 \\\\\nS &= \\frac{3(3+1)(2\\cdot 3+1)}{6}+\\frac{7(7+1)(2\\cdot 7+1)}{6} \\\\\nS &= 154\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$154$** (Jawaban: **D**)."
+  },
+  {
+    "id": 14,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-10\\le x\\le18$, berlaku $\\sqrt{x + 2}\\ge2$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$13$",
+      "$17$",
+      "$21$",
+      "$19$",
+      "$15$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\nx + 2 \\geq 0\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Pangkatkan kedua ruas (akar monoton pada domainnya; untuk pangkat genap kedua ruas di sini tidak negatif):\n\n$$\n\\begin{aligned}\n\\sqrt{x + 2} \\geq 2 \\\\\nx + 2 \\geq 4\n\\end{aligned}\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left[2, 18\\right]\n$$\n\nDengan memeriksa bilangan bulat dari $-10$ sampai $18$, yang lolos seluruh syarat adalah:\n\n$$\n2\\le x\\le 18\n$$\n\nSemua nilai pada rentang tersebut adalah bilangan bulat.\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\n(18-(2)+1)=17\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$17$** (Jawaban: **B**)."
+  },
+  {
+    "id": 15,
+    "kategori": "Sulit",
+    "pertanyaan": "Didefinisikan $P=\\prod_{k=3}^{8}\\sqrt{\\frac{k+1}{k}}$. Tentukan kuadrat P.",
+    "pilihan": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$1$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Gabungkan akar hasil kali**\n\nSemua faktor positif.\n\n$$\nP=\\sqrt{\\frac{4}{3}\\cdot\\frac{5}{4}\\cdots\\frac{9}{8}}\n$$\n\n**Langkah 2: Coret faktor yang sama**\n\n$$\n\\begin{aligned}\nP &= \\sqrt{\\frac{9}{3}} \\\\\nP &= \\sqrt{3}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung operasi yang diminta**\n\n$$\n\\begin{aligned}\nP^2=\\left(\\sqrt{3}\\right)^2 \\\\\nP^2=3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$3$** (Jawaban: **B**)."
+  },
+  {
+    "id": 16,
+    "kategori": "Sulit",
+    "pertanyaan": "Sebuah persegi panjang memiliki sisi $\\sqrt{2} + 3$ cm dan $3 - \\sqrt{2}$ cm. Tentukan panjang diagonal (cm).",
+    "pilihan": [
+      "$\\sqrt{22}$",
+      "$2 \\sqrt{22}$",
+      "$1 + \\sqrt{22}$",
+      "$- \\sqrt{22}$",
+      "$\\frac{\\sqrt{22}}{2}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Tentukan ukuran sisi dan hubungan dasarnya**\n\n$$\n\\begin{aligned}\na &= \\sqrt{2} + 3 \\\\\nb &= 3 - \\sqrt{2} \\\\\na^2+b^2 &= 22\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus geometri yang relevan**\n\n$$\n\\sqrt{a^2+b^2}=\\sqrt{22}=\\sqrt{22}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\sqrt{22}$** (Jawaban: **A**)."
+  },
+  {
+    "id": 17,
+    "kategori": "Sulit",
+    "pertanyaan": "Untuk bilangan bulat $-6\\le x\\le22$, berlaku $\\sqrt{\\left(x - 8\\right) \\left(x + 4\\right)}\\le3$. Berapa bilangan bulat terkecil yang memenuhi?",
+    "pilihan": [
+      "$-5$",
+      "$-2$",
+      "$-3$",
+      "$-4$",
+      "$-6$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\nAkar berpangkat genap harus memiliki radikan tidak negatif, dan penyebut tidak boleh nol. Dari bentuk pada soal diperoleh:\n\n$$\n\\left(x - 8\\right) \\left(x + 4\\right) \\geq 0\n$$\n\n**Langkah 2: Saring bilangan bulat yang memenuhi**\n\nGunakan pertidaksamaan soal untuk menyaring nilai pada domain. Pangkatkan kedua ruas (akar monoton pada domainnya; untuk pangkat genap kedua ruas di sini tidak negatif):\n\n$$\n\\begin{aligned}\n\\sqrt{\\left(x - 8\\right) \\left(x + 4\\right)} \\leq 3 \\\\\n\\left(x - 8\\right) \\left(x + 4\\right) \\leq 9\n\\end{aligned}\n$$\n\nBatas setelah diselesaikan (notasi interval real) adalah:\n\n$$\n\\left[2 - 3 \\sqrt{5}, -4\\right] \\cup \\left[8, 2 + 3 \\sqrt{5}\\right]\n$$\n\nDengan memeriksa bilangan bulat dari $-6$ sampai $22$, yang lolos seluruh syarat adalah:\n\n$$\n\\begin{aligned}\n-4 \\\\\n8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung besaran yang diminta**\n\n$$\nx_{\\min}=-4\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-4$** (Jawaban: **D**)."
+  },
+  {
+    "id": 18,
+    "kategori": "Sulit",
+    "pertanyaan": "Diberikan $A=\\sqrt{2} + 2$ dan $B=2 - \\sqrt{2}$. Tentukan $A^3+B^3$.",
+    "pilihan": [
+      "$46$",
+      "$34$",
+      "$28$",
+      "$52$",
+      "$40$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Hitung nilai dan hubungan dasar**\n\n$$\n\\begin{aligned}\nA &= \\sqrt{2} + 2 \\\\\nB &= 2 - \\sqrt{2} \\\\\nA+B &= 4 \\\\\nAB &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan bentuk aljabar**\n\nSamakan penyebut dan terapkan identitas aljabar pada bentuk yang ditanyakan.\n\n$$\n\\begin{aligned}\nE &= A^{3} + B^{3} \\\\\nE &= \\left(A + B\\right) \\left(A^{2} - A B + B^{2}\\right)\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan identitas jumlah dan hasil kali**\n\nMisalkan $J=A+B$ dan $K=AB$. Pangkat-pangkat simetris dapat dinyatakan melalui J dan K.\n\n$$\n\\begin{aligned}\nJ &= 4 \\\\\nK &= 2 \\\\\nN &= J^{3} - 3 J K \\\\\nN &= \\left(4\\right)^{3} - 3 \\left(4\\right) \\left(2\\right) \\\\\nN &= 40 \\\\\nD &= 1\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\nE &= \\frac{40}{1} \\\\\nE &= 40\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$40$** (Jawaban: **E**)."
+  },
+  {
+    "id": 19,
+    "kategori": "Sulit",
+    "pertanyaan": "Diketahui $\\sqrt{34+\\sqrt{x - 2}}=6$. Tentukan nilai $(x-1)^2$.",
+    "pilihan": [
+      "$33$",
+      "$21$",
+      "$25$",
+      "$29$",
+      "$17$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Tentukan syarat persamaan**\n\nSyarat akar genap: radikan tidak negatif. Penyebut tidak boleh nol.\n\n$$\n\\begin{aligned}\nx - 2 \\geq 0 \\\\\n\\sqrt{x - 2} + 34 \\geq 0\n\\end{aligned}\n$$\n\nDengan demikian, syaratnya $2 \\leq x$.\n\n**Langkah 2: Pangkatkan kedua ruas**\n\nUntuk akar genap, ruas yang sama dengan akar harus nonnegatif. \n\n$$\n\\begin{aligned}\n\\sqrt{\\sqrt{x - 2} + 34}=6 \\\\\n\\sqrt{x - 2} + 34=36\n\\end{aligned}\n$$\n\n**Langkah 3: Isolasi akar yang tersisa**\n\n$$\n\\begin{aligned}\n\\sqrt{x - 2}=2 \\\\\nx - 2=4\n\\end{aligned}\n$$\n\n**Langkah 4: Selesaikan persamaan hasil penyederhanaan**\n\n$$\nx - 6=0\n$$\n\n**Langkah 5: Verifikasi kandidat pada persamaan awal**\n\nKandidat: $6$.\n\n$x=6$: kedua ruas bernilai $6$ (memenuhi).\n\n**Langkah 6: Substitusikan ke bentuk yang ditanyakan**\n\n$$\n\\left(x - 1\\right)^{2}=\\left(\\left(6\\right) - 1\\right)^{2}=25\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$25$** (Jawaban: **C**)."
+  },
+  {
+    "id": 20,
+    "kategori": "Sulit",
+    "pertanyaan": "Jika $A=\\sqrt{5} + 5$, $B=5 - \\sqrt{5}$, berapakah $\\frac{1}{A+B}+\\frac{1}{AB}$?",
+    "pilihan": [
+      "$0.1$",
+      "$0.2$",
+      "$\\frac{3}{40}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{3}{20}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Hitung nilai dan hubungan dasar**\n\n$$\n\\begin{aligned}\nA &= \\sqrt{5} + 5 \\\\\nB &= 5 - \\sqrt{5} \\\\\nA+B &= 10 \\\\\nAB &= 20\n\\end{aligned}\n$$\n\n**Langkah 2: Sederhanakan bentuk aljabar**\n\nSamakan penyebut dan terapkan identitas aljabar pada bentuk yang ditanyakan.\n\n$$\n\\begin{aligned}\nE &= 1 \\frac{1}{A + B} + 1 \\frac{1}{A B} \\\\\nE &= \\frac{A B + A + B}{A B \\left(A + B\\right)}\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan identitas jumlah dan hasil kali**\n\nMisalkan $J=A+B$ dan $K=AB$. Pangkat-pangkat simetris dapat dinyatakan melalui J dan K.\n\n$$\n\\begin{aligned}\nJ &= 10 \\\\\nK &= 20 \\\\\nN &= J + K \\\\\nN &= \\left(10\\right) + \\left(20\\right) \\\\\nN &= 30 \\\\\nD &= J K \\\\\nD &= 200\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung hasil akhir**\n\n$$\n\\begin{aligned}\nE &= \\frac{30}{200} \\\\\nE &= \\frac{3}{20}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\frac{3}{20}$** (Jawaban: **E**)."
+  }
+]
