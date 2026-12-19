@@ -2,7 +2,7 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $p,q$ akar persamaan $x^2-4x-2=0$, tentukan nilai $p^4+q^4$.",
+    "pertanyaan": "Jika $p$ dan $q$ akar persamaan $x^2-4x-2=0$, tentukan nilai $p^4+q^4$.",
     "pilihan": [
       "330",
       "392",
@@ -11,7 +11,7 @@
       "361"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nVieta memberi $p+q=4,pq=-2$. Jadi $p^2+q^2=16+4=20$.\n\n**Langkah 2:**\n\nGunakan $p^4+q^4=(p^2+q^2)^2-2p^2q^2$.\n\n**Langkah 3:**\n\nHitung $400-2(4)=392$.\n\n**Kesimpulan:** 392."
+    "pembahasan": "**Langkah 1: Gunakan rumus Vieta untuk mencari $p^2 + q^2$**\n\n$$\n\\begin{aligned}\np + q &= 4 \\\\\npq &= -2\n\\end{aligned}\n$$\n\nHitung $p^2 + q^2$:\n\n$$\n\\begin{aligned}\np^2 + q^2 &= (p + q)^2 - 2pq \\\\\n&= 4^2 - 2(-2) \\\\\n&= 16 + 4 = 20\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $p^4 + q^4$**\n\n$$\n\\begin{aligned}\np^4 + q^4 &= (p^2 + q^2)^2 - 2(pq)^2 \\\\\n&= 20^2 - 2(-2)^2 \\\\\n&= 400 - 2(4) \\\\\n&= 400 - 8 = 392\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $p^4 + q^4 = \\mathbf{392}$ (Jawaban: **B**)."
   },
   {
     "id": 2,
@@ -25,12 +25,12 @@
       "3"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGanti $x=t+2$, sehingga $t^2-4t+m-12=0$. Kedua akar $t$ harus positif.\n\n**Langkah 2:**\n\nSyarat hasil kali positif $m>12$, jumlah 4 positif, diskriminan $16-4(m-12)>0$ memberi $m<16$.\n\n**Langkah 3:**\n\nMaka $m=13,14,15$, sebanyak tiga.\n\n**Kesimpulan:** 3."
+    "pembahasan": "**Langkah 1: Geser variabel dengan substitusi $x = t + 2$**\n\nAgar kedua akar $x > 2$, kedua akar $t$ harus positif ($t > 0$):\n\n$$\n\\begin{aligned}\n(t + 2)^2 - 8(t + 2) + m &= 0 \\\\\n(t^2 + 4t + 4) - 8t - 16 + m &= 0 \\\\\nt^2 - 4t + (m - 12) &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan syarat dua akar real positif berbeda**\n\n- Jumlah akar positif: $t_1 + t_2 = 4 > 0$ (terpenuhi).\n- Hasil kali akar positif:\n\n$$\nm - 12 > 0 \\Rightarrow m > 12\n$$\n\n- Diskriminan positif:\n\n$$\n\\begin{aligned}\n(-4)^2 - 4(1)(m - 12) &> 0 \\\\\n16 - 4m + 48 &> 0 \\\\\n64 &> 4m \\Rightarrow m < 16\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung banyaknya nilai bulat $m$**\n\nIrisan syarat adalah $12 < m < 16$, sehingga $m \\in \\{13, 14, 15\\}$ (sebanyak $3$ nilai).\n\n**Kesimpulan:** Jadi, banyak nilai bulat $m$ yang memenuhi adalah **$3$** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $p,q$ akar-akar berbeda $x^2-5x+3=0$, berapa $\\frac{p^2-q^2}{p-q}+\\frac{p-q}{p^2-q^2}$?",
+    "pertanyaan": "Untuk $p$ dan $q$ akar-akar berbeda $x^2-5x+3=0$, berapa $\\frac{p^2-q^2}{p-q}+\\frac{p-q}{p^2-q^2}$?",
     "pilihan": [
       "4",
       "$\\frac{32}{5}$",
@@ -39,7 +39,7 @@
       "$\\frac{23}{5}$"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena $p\\ne q$, pecahan pertama dapat disederhanakan menjadi $p+q$.\n\n**Langkah 2:**\n\nVieta memberi $p+q=5$, sehingga pecahan kedua sama dengan $1/5$.\n\n**Langkah 3:**\n\nJumlahnya $5+1/5=26/5$.\n\n**Kesimpulan:** $\\frac{26}{5}$."
+    "pembahasan": "**Langkah 1: Sederhanakan kedua pecahan**\n\nKarena $p \\ne q$, maka $p - q \\ne 0$ dan $p^2 - q^2 = (p - q)(p + q)$:\n\n$$\n\\begin{aligned}\n\\frac{p^2 - q^2}{p - q} &= p + q \\\\\n\\frac{p - q}{p^2 - q^2} &= \\frac{1}{p + q}\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus Vieta**\n\nDari $x^2 - 5x + 3 = 0$, diperoleh $p + q = 5$.\n\n**Langkah 3: Jumlahkan kedua pecahan**\n\n$$\n\\begin{aligned}\n(p + q) + \\frac{1}{p + q} &= 5 + \\frac{1}{5} \\\\\n&= \\frac{25}{5} + \\frac{1}{5} = \\frac{26}{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{26}{5}$** (Jawaban: **D**)."
   },
   {
     "id": 4,
@@ -53,12 +53,12 @@
       "166"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nProduk 9 positif memastikan tanda akar sama jika akar real. Diskriminan $4k^2-36>0$ memberi $|k|>3$.\n\n**Langkah 2:**\n\nNilai $k$ adalah -6,-5,-4,4,5,6.\n\n**Langkah 3:**\n\nJumlah kuadratnya $2(36+25+16)=154$.\n\n**Kesimpulan:** 154."
+    "pembahasan": "**Langkah 1: Terapkan syarat akar real berbeda dan bertanda sama**\n\nHasil kali akar $x_1 x_2 = 9 > 0$ memastikan kedua akar bertanda sama (jika real). Agar real berbeda, diskriminan harus positif:\n\n$$\n\\begin{aligned}\n(-2k)^2 - 4(1)(9) &> 0 \\\\\n4k^2 - 36 &> 0 \\\\\nk^2 &> 9 \\\\\n|k| &> 3\n\\end{aligned}\n$$\n\n**Langkah 2: Daftar semua nilai bulat $k$ pada $|k| \\le 6$**\n\nNilai $k$ yang memenuhi $3 < |k| \\le 6$ adalah:\n\n$$\n-6,\\, -5,\\, -4,\\, 4,\\, 5,\\, 6\n$$\n\n**Langkah 3: Hitung jumlah kuadratnya**\n\n$$\n\\begin{aligned}\n2(6^2 + 5^2 + 4^2) &= 2(36 + 25 + 16) \\\\\n&= 2(77) = 154\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadrat semua nilai $k$ yang mungkin adalah **$154$** (Jawaban: **A**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $p,q$ akar $x^2-6x+5=0$, berapa jumlah kedua akar persamaan baru yang berakar $1/(p+1)$ dan $1/(q+1)$?",
+    "pertanyaan": "Jika $p$ dan $q$ akar $x^2-6x+5=0$, berapa jumlah kedua akar persamaan baru yang berakar $\\frac{1}{p+1}$ dan $\\frac{1}{q+1}$?",
     "pilihan": [
       "$\\frac{1}{3}$",
       "0",
@@ -67,7 +67,7 @@
       "$\\frac{4}{3}$"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nVieta memberi $p+q=6,pq=5$.\n\n**Langkah 2:**\n\nJumlah pecahan adalah $(p+q+2)/[(p+1)(q+1)]$.\n\n**Langkah 3:**\n\nSubstitusi menjadi $8/(5+6+1)=2/3$.\n\n**Kesimpulan:** $\\frac{2}{3}$."
+    "pembahasan": "**Langkah 1: Gunakan rumus Vieta**\n\n$$\n\\begin{aligned}\np + q &= 6 \\\\\npq &= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan kedua akar baru**\n\n$$\n\\begin{aligned}\n\\frac{1}{p + 1} + \\frac{1}{q + 1} &= \\frac{(q + 1) + (p + 1)}{(p + 1)(q + 1)} \\\\\n&= \\frac{p + q + 2}{pq + (p + q) + 1}\n\\end{aligned}\n$$\n\n**Langkah 3: Substitusi nilai $p + q$ dan $pq$**\n\n$$\n\\begin{aligned}\n\\frac{6 + 2}{5 + 6 + 1} &= \\frac{8}{12} \\\\\n&= \\frac{2}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah kedua akar barunya adalah **$\\frac{2}{3}$** (Jawaban: **C**)."
   },
   {
     "id": 6,
@@ -81,12 +81,12 @@
       "32"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPasangan akar positif berjumlah 7 adalah $(1,6),(2,5),(3,4)$.\n\n**Langkah 2:**\n\nProduk masing-masing 6,10,12; produk sama dengan $c$.\n\n**Langkah 3:**\n\nJumlahnya 28.\n\n**Kesimpulan:** 28."
+    "pembahasan": "**Langkah 1: Cari pasangan akar bulat positif berbeda yang berjumlah $7$**\n\nDari rumus Vieta, $x_1 + x_2 = 7$. Pasangan yang mungkin adalah:\n\n$$\n(1, 6),\\quad (2, 5),\\quad (3, 4)\n$$\n\n**Langkah 2: Hitung nilai $c = x_1 x_2$ untuk setiap pasangan**\n\n$$\n\\begin{aligned}\n1 \\cdot 6 &= 6 \\\\\n2 \\cdot 5 &= 10 \\\\\n3 \\cdot 4 &= 12\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan semua nilai $c$**\n\n$$\n6 + 10 + 12 = 28\n$$\n\n**Kesimpulan:** Jadi, jumlah semua nilai bulat $c$ yang mungkin adalah **$28$** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Persamaan $2x^2+(m-4)x+m=0$ memiliki akar -2. Berapa hasil kali akar selain -2 dengan $m$?",
+    "pertanyaan": "Persamaan $2x^2+(m-4)x+m=0$ memiliki akar $-2$. Berapa hasil kali akar selain $-2$ dengan $m$?",
     "pilihan": [
       "-69",
       "-54",
@@ -95,7 +95,7 @@
       "-64"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSubstitusi -2: $8-2(m-4)+m=0$, sehingga $m=16$.\n\n**Langkah 2:**\n\nProduk akar $m/2=8$, maka akar selain -2 adalah -4.\n\n**Langkah 3:**\n\nHasil kali $m$ dengan akar lain ialah -64.\n\n**Kesimpulan:** -64."
+    "pembahasan": "**Langkah 1: Substitusi $x = -2$ untuk mencari $m$**\n\n$$\n\\begin{aligned}\n2(-2)^2 + (m - 4)(-2) + m &= 0 \\\\\n8 - 2m + 8 + m &= 0 \\\\\n16 - m &= 0 \\Rightarrow m = 16\n\\end{aligned}\n$$\n\n**Langkah 2: Cari akar lainnya menggunakan rumus Vieta**\n\n$$\n\\begin{aligned}\nx_1 \\cdot x_2 &= \\frac{m}{2} = \\frac{16}{2} = 8 \\\\\n(-2) \\cdot x_2 &= 8 \\Rightarrow x_2 = -4\n\\end{aligned}\n$$\n\n**Langkah 3: Kalikan akar lainnya dengan $m$**\n\n$$\n(-4) \\cdot 16 = -64\n$$\n\n**Kesimpulan:** Jadi, hasil kalinya adalah **$-64$** (Jawaban: **E**)."
   },
   {
     "id": 8,
@@ -109,12 +109,12 @@
       "-1"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari persamaan, $x^2=3x+1$.\n\n**Langkah 2:**\n\nKuadratkan: $x^4=9x^2+6x+1$.\n\n**Langkah 3:**\n\nEkspresi menjadi $-x^2+3x+1=0$, tepat karena persamaan awal.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Nyatakan $x^2$ dari persamaan awal**\n\n$$\nx^2 = 3x + 1\n$$\n\n**Langkah 2: Kuadratkan kedua ruas untuk memperoleh $x^4$**\n\n$$\n\\begin{aligned}\nx^4 &= (3x + 1)^2 \\\\\n&= 9x^2 + 6x + 1\n\\end{aligned}\n$$\n\n**Langkah 3: Substitusi ke ekspresi yang ditanya**\n\n$$\n\\begin{aligned}\nx^4 - 10x^2 - 3x &= (9x^2 + 6x + 1) - 10x^2 - 3x \\\\\n&= -x^2 + 3x + 1 \\\\\n&= -(x^2 - 3x - 1) = 0\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$0$** (Jawaban: **C**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Jika akar $p,q$ memenuhi $p+q=6$ dan $|p-q|=\\sqrt{20}$, berapa nilai $p^2q+pq^2$?",
+    "pertanyaan": "Jika akar $p$ dan $q$ memenuhi $p+q=6$ dan $|p-q|=\\sqrt{20}$, berapa nilai $p^2q+pq^2$?",
     "pilihan": [
       "22",
       "26",
@@ -123,7 +123,7 @@
       "24"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGunakan $(p-q)^2=(p+q)^2-4pq$.\n\n**Langkah 2:**\n\nMaka $20=36-4pq$, jadi $pq=4$.\n\n**Langkah 3:**\n\nFaktorkan $p^2q+pq^2=pq(p+q)=24$.\n\n**Kesimpulan:** 24."
+    "pembahasan": "**Langkah 1: Gunakan identitas $(p - q)^2 = (p + q)^2 - 4pq$**\n\n$$\n\\begin{aligned}\n(\\sqrt{20})^2 &= 6^2 - 4pq \\\\\n20 &= 36 - 4pq \\\\\n4pq &= 16 \\Rightarrow pq = 4\n\\end{aligned}\n$$\n\n**Langkah 2: Faktorkan dan hitung $p^2q + pq^2$**\n\n$$\n\\begin{aligned}\np^2q + pq^2 &= pq(p + q) \\\\\n&= 4(6) = 24\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $p^2q + pq^2 = \\mathbf{24}$ (Jawaban: **E**)."
   },
   {
     "id": 10,
@@ -137,12 +137,12 @@
       "3"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nFaktorkan $(x-a)(x-2)=0$. Akar 2 sudah di interval.\n\n**Langkah 2:**\n\nSyarat lainnya $1<a<6$ dengan $a\\ne2$.\n\n**Langkah 3:**\n\nBilangan bulat yang mungkin 3,4,5, total tiga.\n\n**Kesimpulan:** 3."
+    "pembahasan": "**Langkah 1: Faktorkan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - (a + 2)x + 2a &= 0 \\\\\n(x - a)(x - 2) &= 0\n\\end{aligned}\n$$\n\nAkar-akarnya adalah $x = 2$ dan $x = a$.\n\n**Langkah 2: Terapkan syarat kedua akar berbeda di $1 < x < 6$**\n\nAkar $x = 2$ sudah berada di dalam interval. Maka syarat untuk $a$ adalah:\n\n$$\n1 < a < 6 \\quad \\text{dan} \\quad a \\ne 2\n$$\n\n**Langkah 3: Hitung banyaknya bilangan bulat $a$**\n\nBilangan bulat yang memenuhi adalah $3, 4, 5$, sebanyak $3$ bilangan.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat $a$ yang memenuhi adalah **$3$** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $p,q$ adalah akar real dari $x^2-4x+1=0$, berapa $p/q+q/p-2(p+q)$?",
+    "pertanyaan": "Jika $p$ dan $q$ adalah akar real dari $x^2-4x+1=0$, berapa $\\frac{p}{q}+\\frac{q}{p}-2(p+q)$?",
     "pilihan": [
       "8",
       "4",
@@ -151,12 +151,12 @@
       "5"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nVieta menghasilkan $p+q=4,pq=1$.\n\n**Langkah 2:**\n\nJumlah rasio adalah $(p^2+q^2)/(pq)=(16-2)/1=14$.\n\n**Langkah 3:**\n\nKurangi $2(p+q)=8$, hasil 6.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Gunakan rumus Vieta**\n\n$$\n\\begin{aligned}\np + q &= 4 \\\\\npq &= 1\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $\\frac{p}{q} + \\frac{q}{p}$**\n\n$$\n\\begin{aligned}\n\\frac{p}{q} + \\frac{q}{p} &= \\frac{p^2 + q^2}{pq} \\\\\n&= \\frac{(p + q)^2 - 2pq}{pq} \\\\\n&= \\frac{4^2 - 2(1)}{1} = 14\n\\end{aligned}\n$$\n\n**Langkah 3: Kurangkan dengan $2(p + q)$**\n\n$$\n14 - 2(4) = 14 - 8 = 6\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$6$** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Suatu persamaan kuadrat monik berakar $r,s$ dengan $r+s=-3$ dan $rs=-4$. Jika persamaan baru berakar $r^2,s^2$, berapa nilai persamaan baru saat $x=2$?",
+    "pertanyaan": "Suatu persamaan kuadrat monik berakar $r$ dan $s$ dengan $r+s=-3$ dan $rs=-4$. Jika persamaan baru berakar $r^2$ dan $s^2$, berapa nilai persamaan baru saat $x=2$?",
     "pilihan": [
       "-15",
       "-14",
@@ -165,7 +165,7 @@
       "-13"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJumlah akar baru $r^2+s^2=9+8=17$, produk 16.\n\n**Langkah 2:**\n\nPersamaan monik baru $P(x)=x^2-17x+16$.\n\n**Langkah 3:**\n\nNilai $P(2)=4-34+16=-14$.\n\n**Kesimpulan:** -14."
+    "pembahasan": "**Langkah 1: Hitung jumlah dan hasil kali akar baru**\n\n$$\n\\begin{aligned}\nr^2 + s^2 &= (r + s)^2 - 2rs \\\\\n&= (-3)^2 - 2(-4) = 9 + 8 = 17 \\\\\nr^2 s^2 &= (rs)^2 = (-4)^2 = 16\n\\end{aligned}\n$$\n\n**Langkah 2: Susun persamaan monik baru**\n\n$$\nP(x) = x^2 - 17x + 16\n$$\n\n**Langkah 3: Hitung nilai $P(2)$**\n\n$$\n\\begin{aligned}\nP(2) &= 2^2 - 17(2) + 16 \\\\\n&= 4 - 34 + 16 = -14\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya saat $x = 2$ adalah **$-14$** (Jawaban: **B**)."
   },
   {
     "id": 13,
@@ -179,7 +179,7 @@
       "3"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKuadrat jarak akar untuk persamaan monik adalah diskriminan $k^2-16$.\n\n**Langkah 2:**\n\nSyarat jarak 3 memberi $k^2-16=9$, jadi $k^2=25$.\n\n**Langkah 3:**\n\nAda dua nilai, -5 dan 5; keduanya memberi diskriminan positif.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Gunakan rumus jarak kedua akar**\n\nUntuk persamaan kuadrat monik $ax^2 + bx + c = 0$ dengan $a = 1$, kuadrat jarak akar adalah diskriminan $D$:\n\n$$\n|x_1 - x_2|^2 = D = k^2 - 16\n$$\n\n**Langkah 2: Substitusi jarak sama dengan $3$**\n\n$$\n\\begin{aligned}\nk^2 - 16 &= 3^2 \\\\\nk^2 - 16 &= 9 \\\\\nk^2 &= 25\n\\end{aligned}\n$$\n\nDiperoleh $k = -5$ atau $k = 5$.\n\n**Langkah 3: Verifikasi diskriminan**\n\nKedua nilai tersebut memberikan $D = 9 > 0$, sehingga keduanya valid.\n\n**Kesimpulan:** Jadi, banyak nilai real $k$ yang memenuhi adalah **$2$** (Jawaban: **A**)."
   },
   {
     "id": 14,
@@ -193,12 +193,12 @@
       "4"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nPersamaan memberi $x(x+2)=4$, sehingga kedua penyebut bukan nol.\n\n**Langkah 2:**\n\nBagi identitas tersebut dengan $x$ dan $x+2$ secara terpisah. Diperoleh $4/x=x+2$ dan $4/(x+2)=x$.\n\n**Langkah 3:**\n\nSelisihnya $(x+2)-x=2$.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Ubah bentuk persamaan awal**\n\n$$\nx^2 + 2x = 4 \\Rightarrow x(x + 2) = 4\n$$\n\nKarena hasil kalinya $4 \\ne 0$, maka $x \\ne 0$ dan $x + 2 \\ne 0$.\n\n**Langkah 2: Nyatakan kedua pecahan**\n\n$$\n\\begin{aligned}\n\\frac{4}{x} &= x + 2 \\\\\n\\frac{4}{x + 2} &= x\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung selisihnya**\n\n$$\n\\frac{4}{x} - \\frac{4}{x + 2} = (x + 2) - x = 2\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$2$** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan $x^2-bx+16=0$ yang berakar $u,v>0$. Jika $u/v+v/u=7$, berapa $b$?",
+    "pertanyaan": "Diberikan $x^2-bx+16=0$ yang berakar $u > 0$ dan $v > 0$. Jika $\\frac{u}{v}+\\frac{v}{u}=7$, berapa $b$?",
     "pilihan": [
       "12",
       "11",
@@ -207,7 +207,7 @@
       "14"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena $uv=16$, jumlah rasio memberi $u^2+v^2=112$.\n\n**Langkah 2:**\n\nMaka $(u+v)^2=112+32=144$.\n\n**Langkah 3:**\n\nJumlah akar positif, jadi $b=u+v=12$.\n\n**Kesimpulan:** 12."
+    "pembahasan": "**Langkah 1: Gunakan rumus Vieta**\n\n$$\n\\begin{aligned}\nu + v &= b \\\\\nuv &= 16\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $u^2 + v^2$**\n\n$$\n\\begin{aligned}\n\\frac{u}{v} + \\frac{v}{u} &= 7 \\\\\n\\frac{u^2 + v^2}{uv} &= 7 \\\\\nu^2 + v^2 &= 7(16) = 112\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung nilai $b = u + v$**\n\n$$\n\\begin{aligned}\n(u + v)^2 &= u^2 + v^2 + 2uv \\\\\n&= 112 + 2(16) = 144\n\\end{aligned}\n$$\n\nKarena $u$ dan $v$ positif, maka $b = u + v = \\sqrt{144} = 12$.\n\n**Kesimpulan:** Jadi, $b = \\mathbf{12}$ (Jawaban: **A**)."
   },
   {
     "id": 16,
@@ -221,7 +221,7 @@
       "7"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nFaktorkan $(x^2-1)(x^2-9)=0$.\n\n**Langkah 2:**\n\nUrutan akar -3,-1,1,3. Dua terbesar 1,3 dan dua terkecil -3,-1.\n\n**Langkah 3:**\n\nJumlah produk $3+3=6$.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Faktorkan persamaan**\n\n$$\n\\begin{aligned}\n(x^2 - 1)(x^2 - 9) &= 0 \\\\\n(x - 1)(x + 1)(x - 3)(x + 3) &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Urutkan keempat akar**\n\nUrutan akar dari terkecil ke terbesar adalah:\n\n$$\n-3,\\; -1,\\; 1,\\; 3\n$$\n\n- Dua akar terbesar: $1$ dan $3$\n- Dua akar terkecil: $-3$ dan $-1$\n\n**Langkah 3: Hitung jumlah kedua hasil kali**\n\n$$\n(1 \\cdot 3) + ((-3) \\cdot (-1)) = 3 + 3 = 6\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$6$** (Jawaban: **D**)."
   },
   {
     "id": 17,
@@ -235,12 +235,12 @@
       "22"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nFaktorkan $(x-3)(x-k)=0$. Akar 3 positif tetapi tidak di atas 4.\n\n**Langkah 2:**\n\nSyarat tepat satu akar di atas 4 berarti $k>4$.\n\n**Langkah 3:**\n\nNilai yang mungkin 5,6,7,8; jumlah 26.\n\n**Kesimpulan:** 26."
+    "pembahasan": "**Langkah 1: Faktorkan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - (k + 3)x + 3k &= 0 \\\\\n(x - 3)(x - k) &= 0\n\\end{aligned}\n$$\n\nAkar-akarnya adalah $x = 3$ dan $x = k$.\n\n**Langkah 2: Terapkan syarat tepat satu akar di atas $4$**\n\nAkar $x = 3$ bernilai positif tetapi tidak di atas $4$. Maka agar tepat satu akar di atas $4$, haruslah $k > 4$.\n\n**Langkah 3: Jumlahkan semua nilai bulat $k$ pada $4 < k \\le 8$**\n\nNilai $k$ yang mungkin adalah $5, 6, 7, 8$:\n\n$$\n5 + 6 + 7 + 8 = 26\n$$\n\n**Kesimpulan:** Jadi, jumlah semua nilai $k$ yang mungkin adalah **$26$** (Jawaban: **C**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Jika akar-akar persamaan kuadrat $x^2+ax+b=0$ adalah 2 dan $-5$, berapa nilai diskriminan persamaan $x^2+2ax+4b=0$?",
+    "pertanyaan": "Jika akar-akar persamaan kuadrat $x^2+ax+b=0$ adalah $2$ dan $-5$, berapa nilai diskriminan persamaan $x^2+2ax+4b=0$?",
     "pilihan": [
       "180",
       "196",
@@ -249,12 +249,12 @@
       "228"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nVieta memberi $a=3$ dan $b=-10$.\n\n**Langkah 2:**\n\nPersamaan baru menjadi $x^2+6x-40=0$.\n\n**Langkah 3:**\n\nDiskriminannya $36+160=196$.\n\n**Kesimpulan:** 196."
+    "pembahasan": "**Langkah 1: Cari nilai $a$ dan $b$ menggunakan Vieta**\n\n$$\n\\begin{aligned}\n-a &= 2 + (-5) = -3 \\Rightarrow a = 3 \\\\\nb &= 2 \\cdot (-5) = -10\n\\end{aligned}\n$$\n\n**Langkah 2: Susun persamaan baru**\n\n$$\n\\begin{aligned}\nx^2 + 2(3)x + 4(-10) &= 0 \\\\\nx^2 + 6x - 40 &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung diskriminan $D$**\n\n$$\n\\begin{aligned}\nD &= 6^2 - 4(1)(-40) \\\\\n&= 36 + 160 = 196\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai diskriminannya adalah **$196$** (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $x^2-5x+1=0$. Berapa nilai $x^2+1/x^2$ untuk setiap akar real $x$?",
+    "pertanyaan": "Diketahui $x^2-5x+1=0$. Berapa nilai $x^2+\\frac{1}{x^2}$ untuk setiap akar real $x$?",
     "pilihan": [
       "19",
       "23",
@@ -263,7 +263,7 @@
       "25"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena produk akar 1, akar tidak nol. Bagi persamaan dengan $x$: $x+1/x=5$.\n\n**Langkah 2:**\n\nKuadratkan: $x^2+2+1/x^2=25$.\n\n**Langkah 3:**\n\nHasil $25-2=23$.\n\n**Kesimpulan:** 23."
+    "pembahasan": "**Langkah 1: Bagi persamaan dengan $x$**\n\nKarena $x = 0$ bukan akar ($1 \\ne 0$), bagi kedua ruas dengan $x$:\n\n$$\n\\begin{aligned}\nx - 5 + \\frac{1}{x} &= 0 \\\\\nx + \\frac{1}{x} &= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas**\n\n$$\n\\begin{aligned}\n\\left(x + \\frac{1}{x}\\right)^2 &= 5^2 \\\\\nx^2 + 2 + \\frac{1}{x^2} &= 25 \\\\\nx^2 + \\frac{1}{x^2} &= 23\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x^2 + \\frac{1}{x^2} = \\mathbf{23}$ (Jawaban: **B**)."
   },
   {
     "id": 20,
@@ -277,6 +277,6 @@
       "9"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nMisalkan akar kecil $t$ dan akar besar $t^2$. Vieta memberi $t+t^2=6$.\n\n**Langkah 2:**\n\nFaktorkan $(t-2)(t+3)=0$, sehingga $t=2$. Akar lainnya 4.\n\n**Langkah 3:**\n\nProduk $m=2\\cdot4=8$.\n\n**Kesimpulan:** 8."
+    "pembahasan": "**Langkah 1: Misalkan kedua akar dan gunakan Vieta**\n\nMisalkan akar yang lebih kecil adalah $t$, maka akar lainnya adalah $t^2$. Dari jumlah akar:\n\n$$\n\\begin{aligned}\nt + t^2 &= 6 \\\\\nt^2 + t - 6 &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Faktorkan untuk mencari $t$**\n\n$$\n(t - 2)(t + 3) = 0\n$$\n\nKarena $t$ bilangan bulat positif, maka $t = 2$ dan akar lainnya adalah $t^2 = 4$.\n\n**Langkah 3: Hitung $m$ sebagai hasil kali akar**\n\n$$\nm = 2 \\cdot 4 = 8\n$$\n\n**Kesimpulan:** Jadi, $m = \\mathbf{8}$ (Jawaban: **D**)."
   }
 ]
