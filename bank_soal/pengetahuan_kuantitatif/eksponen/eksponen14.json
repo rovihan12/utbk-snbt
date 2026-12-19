@@ -11,175 +11,103 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nDari (1), misalkan $t=2^x$. Persamaan $t^2-5t+1=0$ memiliki dua akar positif berbeda. Kuadratnya berbeda.\n\nLangkah 2\nDari (2), $t>1$ tetapi banyak nilai mungkin.\n\nLangkah 3\nBersama-sama, (2) memilih satu akar yang lebih dari 1. Jadi cukup.\n\nKesimpulan: pilihan C."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\nMisalkan $t = 2^x > 0$. Maka $2^{-x} = 1/t$:\n\n$$\nt + \\frac{1}{t} = 5 \\Rightarrow t^2 - 5t + 1 = 0\n$$\n\nAkar: $t = \\frac{5 \\pm \\sqrt{21}}{2}$. Kedua akar positif, menghasilkan dua nilai $2^{2x}$ berbeda. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x > 0$ saja tidak menentukan $2^{2x}$. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan kedua pernyataan**\n\nDengan $x > 0$, $t = 2^x > 1$. Dari dua akar, hanya $t = \\frac{5 + \\sqrt{21}}{2} > 1$ yang memenuhi.\n\nMaka $2^{2x} = t^2$ ditentukan secara unik. **CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama cukup (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah algoritma membagi daftar berisi 32 data menjadi dua bagian sama besar hingga setiap bagian berisi satu data. Berapa tahap pembagian?",
-    "pilihan": [
-      "$5$",
-      "$6$",
-      "$7$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$5$", "$6$", "$7$", "$3$", "$4$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nPerubahan jumlah per tingkat dapat ditulis sebagai pangkat basis 2.\n\nLangkah 2\nPada langkah $n$, faktor perubahan $2^{n}$ (atau kebalikannya untuk pembagian).\n\nLangkah 3\nBanyak tahap sama dengan eksponen pada faktorisasi ukuran awal. Hasil $5$.\n\nJawaban: A — $5$."
+    "pembahasan": "**Langkah 1: Model pembagian**\n\nSetiap tahap membagi ukuran daftar dengan 2. Setelah $n$ tahap, ukuran menjadi $\\frac{32}{2^n}$.\n\n**Langkah 2: Cari saat ukuran = 1**\n\n$$\n\\begin{aligned}\n\\frac{32}{2^n} &= 1 \\\\\n2^n &= 32 \\\\\nn &= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak tahap pembagian adalah **$5$** (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Dalam rentang bulat $-3\\le x\\le9$, fungsi $f(x)=\\sqrt{{}^{2}\\log (x-1)-2}$ terdefinisi. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$3$",
-      "$5$",
-      "$7$",
-      "$6$",
-      "$4$"
-    ],
+    "pilihan": ["$3$", "$5$", "$7$", "$6$", "$4$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nEkspresi dalam akar harus tidak negatif: ${}^{2}\\log (x-1)\\ge2$.\n\nLangkah 2\nBasis meningkat, jadi $x-1\\ge4$; numerus otomatis positif. Bilangan bulat yang memenuhi: 5, 6, 7, 8, 9.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $5$.\n\nJawaban: B — $5$."
+    "pembahasan": "**Langkah 1: Syarat di dalam akar non-negatif**\n\n$$\n{}^{2}\\log(x - 1) - 2 \\ge 0 \\Rightarrow {}^{2}\\log(x - 1) \\ge 2\n$$\n\n**Langkah 2: Selesaikan**\n\nBasis $2 > 1$:\n\n$$\nx - 1 \\ge 2^2 = 4 \\Rightarrow x \\ge 5\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-3 \\le x \\le 9$**\n\nBilangan bulat yang memenuhi: $x = 5, 6, 7, 8, 9$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$5$** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan $2^{2x} - 12 \\cdot 2^{x} + 32=0$ mempunyai dua akar real. Tentukan hasil kali kedua nilai $2^{x}$.",
-    "pilihan": [
-      "$24$",
-      "$32$",
-      "$28$",
-      "$36$",
-      "$40$"
-    ],
+    "pilihan": ["$24$", "$32$", "$28$", "$36$", "$40$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nSubstitusi $t=2^{x}$ sehingga persamaan kuadrat memiliki akar $4$ dan $8$.\n\nLangkah 2\nKeduanya positif, jadi keduanya merupakan nilai $2^{x}$ yang sah.\n\nLangkah 3\nHitung besaran yang diminta dari dua nilai ini: $32$.\n\nJawaban: B — $32$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\nt^2 - 12t + 32 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 4)(t - 8) = 0 \\Rightarrow t = 4 \\text{ atau } t = 8\n$$\n\n**Langkah 3: Hasil kali kedua nilai $t$**\n\n$$\n4 \\cdot 8 = 32\n$$\n\n**Kesimpulan:** Jadi, hasil kalinya adalah **$32$** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan $2^{x}+2^{-x}=\\frac{65}{8}$ berlaku. Tentukan jumlah seluruh nilai $x$.",
-    "pilihan": [
-      "$-2$",
-      "$2$",
-      "$1$",
-      "$0$",
-      "$-1$"
-    ],
+    "pilihan": ["$-2$", "$2$", "$1$", "$0$", "$-1$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nTetapkan $t=2^{x}>0$. Kalikan persamaan dengan $t$ menjadi $t^2-\\frac{65}{8}t+1=0$.\n\nLangkah 2\nPemfaktoran memberi $\\frac{\\left(t - 8\\right) \\left(8 t - 1\\right)}{8}=0$. Jadi $x=3$ atau $x=-3$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $0$.\n\nJawaban: D — $0$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\nt + \\frac{1}{t} = \\frac{65}{8}\n$$\n\n$$\n8t^2 - 65t + 8 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(8t - 1)(t - 8) = 0 \\Rightarrow t = \\frac{1}{8} \\text{ atau } t = 8\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 8 \\Rightarrow 2^x = 8 \\Rightarrow x = 3$\n- $t = 1/8 \\Rightarrow 2^x = 2^{-3} \\Rightarrow x = -3$\n\n**Langkah 4: Jumlahkan**\n\n$$\n3 + (-3) = 0\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ adalah **$0$** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a=8$ dan $b=32$, tentukan ${}^{ab}\\log 2^{2}$.",
-    "pilihan": [
-      "$\\frac{3}{4}$",
-      "$- \\frac{1}{4}$",
-      "$\\frac{1}{4}$",
-      "$0$",
-      "$\\frac{1}{2}$"
-    ],
+    "pilihan": ["$\\frac{3}{4}$", "$- \\frac{1}{4}$", "$\\frac{1}{4}$", "$0$", "$\\frac{1}{2}$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nTuliskan kedua bilangan sebagai pangkat basis bersama 2 yaitu $a=2^{3}$, $b=2^{5}$.\n\nLangkah 2\nGunakan identitas ${}^{2^{p}}\\log 2^{q}=q/p$ apabila $p\\ne0$.\n\nLangkah 3\nSesuaikan eksponen basis dan numerus pada soal. Hasil tepatnya $\\frac{1}{4}$.\n\nJawaban: C — $\\frac{1}{4}$."
+    "pembahasan": "**Langkah 1: Tulis $a$ dan $b$ sebagai pangkat 2**\n\n$$\na = 2^3, \\quad b = 2^5\n$$\n\nMaka $ab = 2^{3+5} = 2^8$.\n\n**Langkah 2: Gunakan identitas ${}^{2^p}\\log 2^q = \\frac{q}{p}$**\n\n$$\n{}^{ab}\\log 2^2 = {}^{2^8}\\log 2^2 = \\frac{2}{8} = \\frac{1}{4}\n$$\n\n**Kesimpulan:** Jadi, ${}^{ab}\\log 2^2 = \\mathbf{\\frac{1}{4}}$ (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Unduhan sebuah aplikasi meningkat 10% per hari terhadap jumlah hari sebelumnya. Mula-mula 2000 unduhan per hari. Berapa unduhan per hari setelah 2 hari jika model berlaku tepat?",
-    "pilihan": [
-      "$2722$",
-      "$3024$",
-      "$1816$",
-      "$2420$",
-      "$2118$"
-    ],
+    "pilihan": ["$2722$", "$3024$", "$1816$", "$2420$", "$2118$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nFaktor perubahan per periode ialah $\\frac{11}{10}$.\n\nLangkah 2\nSetelah 2 periode, faktor kumulatif $(\\frac{11}{10})^{2}$ = $\\frac{121}{100}$.\n\nLangkah 3\nSubstitusi memberikan $2420$.\n\nJawaban: D — $2420$."
+    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(t) = 2000 \\cdot (1{,}1)^t\n$$\n\n**Langkah 2: Hitung untuk $t = 2$**\n\n$$\n\\begin{aligned}\nN(2) &= 2000 \\cdot (1{,}1)^2 \\\\\n&= 2000 \\cdot 1{,}21 \\\\\n&= 2420\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, unduhan setelah 2 hari adalah **$2420$** (Jawaban: **D**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $0\\le x\\le12$ bulat, berlaku ${}^{2}\\log (x-0)-{}^{2}\\log (x-3)<2$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$10$",
-      "$6$",
-      "$9$",
-      "$7$",
-      "$8$"
-    ],
+    "pilihan": ["$10$", "$6$", "$9$", "$7$", "$8$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nDomain $x>3$. Gabungkan sebagai log rasio.\n\nLangkah 2\nRasio $\\frac{x-0}{x-3}<4$. Penyebut positif, jadi kalikan tanpa membalik tanda. Bilangan bulat yang memenuhi: 5, 6, 7, 8, 9, 10, 11, 12.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $8$.\n\nJawaban: E — $8$."
+    "pembahasan": "**Langkah 1: Syarat numerus**\n\n$$\nx > 0 \\quad \\text{dan} \\quad x - 3 > 0 \\Rightarrow x > 3\n$$\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{2}\\log\\left(\\frac{x}{x - 3}\\right) < 2\n$$\n\nBasis $2 > 1$:\n\n$$\n\\frac{x}{x - 3} < 4\n$$\n\nKarena $x > 3$, penyebut positif:\n\n$$\n\\begin{aligned}\nx &< 4(x - 3) \\\\\nx &< 4x - 12 \\\\\n12 &< 3x \\\\\nx &> 4\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan rentang $0 \\le x \\le 12$**\n\n$$\n4 < x \\le 12\n$$\n\nBilangan bulat yang memenuhi: $x = 5, 6, 7, 8, 9, 10, 11, 12$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$8$** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $x$, berlaku $\\frac{2^{x}-16}{2^{x}-4}\\le0$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": [
-      "$4$",
-      "$3$",
-      "$0$",
-      "$1$",
-      "$2$"
-    ],
+    "pilihan": ["$4$", "$3$", "$0$", "$1$", "$2$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nPenyebut tidak boleh nol. Misalkan $t=2^{x}>0$.\n\nLangkah 2\nDari uji tanda pecahan, $4<t\\le16$. Karena basis meningkat, $2<x\\le4$. Bilangan bulat yang memenuhi: 3, 4.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $2$.\n\nJawaban: E — $2$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\n\\frac{t - 16}{t - 4} \\le 0\n$$\n\n**Langkah 2: Uji tanda**\n\nTitik kritis: $t = 16$ dan $t = 4$ (penyebut tidak boleh nol).\n\n- $t < 4$: $(−)/(−) = (+)$ → tidak memenuhi\n- $4 < t \\le 16$: $(−)/(+) = (−)$ → **memenuhi** ✓\n- $t > 16$: $(+)/(+) = (+)$ → tidak memenuhi\n\nSolusi: $4 < t \\le 16$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n4 < 2^x \\le 16 \\Rightarrow 2 < x \\le 4\n$$\n\nBilangan bulat yang memenuhi: $x = 3, 4$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$2$** (Jawaban: **E**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $2^{2x} - 48 \\cdot 2^{x} + 512=0$ dan $x<5$. Berapa $x^2-1$?",
-    "pilihan": [
-      "$15$",
-      "$16$",
-      "$17$",
-      "$13$",
-      "$14$"
-    ],
+    "pilihan": ["$15$", "$16$", "$17$", "$13$", "$14$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nSubstitusi $t=2^{x}$. Faktor persamaan $\\left(t - 32\\right) \\left(t - 16\\right)=0$.\n\nLangkah 2\nAkar $t=16$ atau $t=32$, sehingga $x=4$ atau $x=5$. Batas mengeluarkan akar yang lebih besar.\n\nLangkah 3\nSubstitusi $x=4$ menghasilkan $15$.\n\nJawaban: A — $15$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\nt^2 - 48t + 512 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 16)(t - 32) = 0 \\Rightarrow t = 16 \\text{ atau } t = 32\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 16 \\Rightarrow x = 4$\n- $t = 32 \\Rightarrow x = 5$\n\nDengan syarat $x < 5$, ambil $x = 4$.\n\n**Langkah 4: Hitung $x^2 - 1$**\n\n$$\nx^2 - 1 = 4^2 - 1 = 16 - 1 = 15\n$$\n\n**Kesimpulan:** Jadi, $x^2 - 1 = \\mathbf{15}$ (Jawaban: **A**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan ${}^{x-1}\\log (2 x + 1)=2$ memiliki akar real. Berapa $x$ untuk akar yang sah?",
-    "pilihan": [
-      "$3$",
-      "$2$",
-      "$4$",
-      "$6$",
-      "$5$"
-    ],
+    "pilihan": ["$3$", "$2$", "$4$", "$6$", "$5$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nTetapkan $t=x-1$, dengan $t>0,\\ t\\ne1$.\n\nLangkah 2\nUbah log menjadi $t^2=2t+3$. Faktor $\\left(t - 3\\right) \\left(t + 1\\right)=0$. Akar negatif ditolak, sehingga $t=3$.\n\nLangkah 3\nMaka $x=4$, hasil target $4$.\n\nJawaban: C — $4$."
+    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx - 1 > 0 \\Rightarrow x > 1\n$$\n\n$$\nx - 1 \\ne 1 \\Rightarrow x \\ne 2\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x-1}\\log(2x + 1) = 2 \\Rightarrow (x - 1)^2 = 2x + 1\n$$\n\n$$\n\\begin{aligned}\nx^2 - 2x + 1 &= 2x + 1 \\\\\nx^2 - 4x &= 0 \\\\\nx(x - 4) &= 0\n\\end{aligned}\n$$\n\n**Langkah 3: Cek syarat**\n\n- $x = 0$: tidak memenuhi $x > 1$ ✗\n- $x = 4$: memenuhi $x > 1$ dan $x \\ne 2$ ✓\n\n**Kesimpulan:** Jadi, $x = \\mathbf{4}$ (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{2}\\log (x-3)-{}^{2}\\log (x-4)=1$, tentukan $x$.",
-    "pilihan": [
-      "$5$",
-      "$4$",
-      "$3$",
-      "$6$",
-      "$7$"
-    ],
+    "pilihan": ["$5$", "$4$", "$3$", "$6$", "$7$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nDomain mensyaratkan $x>4$. Gabungkan selisih log sebagai log rasio.\n\nLangkah 2\nDiperoleh $\\frac{x-3}{x-4}=2$. Kalikan silang, lalu selesaikan persamaan linear. Akar $x=5$ sah.\n\nLangkah 3\nSubstitusi ke bentuk yang ditanyakan, hasil $5$.\n\nJawaban: A — $5$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 3 > 0 \\Rightarrow x > 3\n$$\n\n$$\nx - 4 > 0 \\Rightarrow x > 4\n$$\n\nSyarat irisan: $x > 4$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{2}\\log\\left(\\frac{x - 3}{x - 4}\\right) = 1\n$$\n\n$$\n\\frac{x - 3}{x - 4} = 2^1 = 2\n$$\n\n**Langkah 3: Selesaikan**\n\n$$\n\\begin{aligned}\nx - 3 &= 2(x - 4) \\\\\nx - 3 &= 2x - 8 \\\\\nx &= 5\n\\end{aligned}\n$$\n\nMemenuhi syarat $x > 4$ ✓\n\n**Kesimpulan:** Jadi, $x = \\mathbf{5}$ (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{2}\\log (x^{2} - 7 x + 12)=1$, tentukan jumlah seluruh nilai $x$.",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$6$",
-      "$7$",
-      "$5$"
-    ],
+    "pilihan": ["$8$", "$9$", "$6$", "$7$", "$5$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nArgumen log harus positif. Ubah persamaan menjadi $x^{2} - 7 x + 12=2$.\n\nLangkah 2\nKurangi $2$ dan faktorkan $\\left(x - 5\\right) \\left(x - 2\\right)=0$. Akar $2$, $5$, keduanya membuat argumen $2$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $7$.\n\nJawaban: D — $7$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx^2 - 7x + 12 = 2^1 = 2\n$$\n\n**Langkah 2: Selesaikan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - 7x + 10 &= 0 \\\\\n(x - 5)(x - 2) &= 0\n\\end{aligned}\n$$\n\n$$\nx = 5 \\text{ atau } x = 2\n$$\n\n**Langkah 3: Verifikasi numerus**\n\n- $x = 2$: $4 - 14 + 12 = 2 > 0$ ✓\n- $x = 5$: $25 - 35 + 12 = 2 > 0$ ✓\n\n**Langkah 4: Jumlahkan**\n\n$$\n2 + 5 = 7\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ adalah **$7$** (Jawaban: **D**)."
   },
   {
     "id": 14,
@@ -193,90 +121,54 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nPernyataan (1) belum menentukan tanda $x$.\n\nLangkah 2\nPernyataan (2) belum menentukan apakah basis naik atau turun.\n\nLangkah 3\nGabungan menentukan $a>1$ dan $x>0$, sehingga jawabannya ya.\n\nKesimpulan: pilihan C."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$a > 1$ saja: jika $x = 0$, $a^0 = 1$ (tidak $> 1$); jika $x > 0$, $a^x > 1$. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x > 0$ saja: jika $a = 1/2$, $(1/2)^x < 1$. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\nDengan $a > 1$ dan $x > 0$, fungsi eksponen meningkat dan $a^0 = 1$, sehingga $a^x > 1$. **CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama cukup (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Hitung nilai ${}^{2}\\log 3^{4}\\cdot {}^{3}\\log 2^{2}$ tanpa kalkulator.",
-    "pilihan": [
-      "$9$",
-      "$6$",
-      "$7$",
-      "$8$",
-      "$10$"
-    ],
+    "pilihan": ["$9$", "$6$", "$7$", "$8$", "$10$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nGunakan ${}^{a}\\log b\\cdot {}^{b}\\log c={}^{a}\\log c$ dan aturan log pangkat.\n\nLangkah 2\nFaktor bilangan pada pangkat dapat dikeluarkan; log dengan basis dan numerus yang sama bernilai 1.\n\nLangkah 3\nSederhanakan hasil kali atau rasio sesuai ekspresi, diperoleh $8$.\n\nJawaban: D — $8$."
+    "pembahasan": "**Langkah 1: Gunakan sifat logaritma pangkat**\n\n$$\n{}^{2}\\log 3^4 = 4 \\cdot {}^{2}\\log 3\n$$\n\n$$\n{}^{3}\\log 2^2 = 2 \\cdot {}^{3}\\log 2\n$$\n\n**Langkah 2: Gunakan sifat ${}^{a}\\log b \\cdot {}^{b}\\log a = 1$**\n\n$$\n{}^{2}\\log 3 \\cdot {}^{3}\\log 2 = 1\n$$\n\n**Langkah 3: Hitung hasil kali**\n\n$$\n4 \\cdot 2 \\cdot ({}^{2}\\log 3 \\cdot {}^{3}\\log 2) = 8 \\cdot 1 = 8\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$8$** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai minimum x pada himpunan $2^{x^{2} - 4 x + 5}\\le2^{2x}$.",
-    "pilihan": [
-      "$2$",
-      "$1$",
-      "$0$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$2$", "$1$", "$0$", "$3$", "$4$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nBasis lebih dari 1, sehingga cukup membandingkan eksponen.\n\nLangkah 2\nSederhanakan menjadi $\\left(x - 5\\right) \\left(x - 1\\right)\\le0$, jadi $1\\le x\\le5$.\n\nLangkah 3\nDari interval itu diperoleh $1$.\n\nJawaban: B — $1$."
+    "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $2 > 1$, tanda tetap:\n\n$$\nx^2 - 4x + 5 \\le 2x\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\nx^2 - 6x + 5 &\\le 0 \\\\\n(x - 5)(x - 1) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $1 \\le x \\le 5$.\n\n**Langkah 3: Nilai minimum $x$**\n\nNilai minimum $x$ dalam interval tersebut adalah $1$.\n\n**Kesimpulan:** Jadi, nilai minimum $x$ adalah **$1$** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $g(x)={}^{2}\\log (x-1)+2$ dengan domain $x>1$. Tentukan $g(9)$.",
-    "pilihan": [
-      "$4$",
-      "$6$",
-      "$7$",
-      "$3$",
-      "$5$"
-    ],
+    "pilihan": ["$4$", "$6$", "$7$", "$3$", "$5$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nUntuk menghitung fungsi, masukkan $x$ dan ubah argumen menjadi pangkat 2.\n\nLangkah 2\nUntuk invers, persamaan $y={}^{2}\\log (x-1)+2$ memberi $x=1+2^{y-2}$.\n\nLangkah 3\nTerapkan aturan yang diperlukan; hasilnya $5$.\n\nJawaban: E — $5$."
+    "pembahasan": "**Langkah 1: Substitusikan $x = 9$**\n\n$$\ng(9) = {}^{2}\\log(9 - 1) + 2 = {}^{2}\\log 8 + 2\n$$\n\n**Langkah 2: Hitung logaritma**\n\n$$\n{}^{2}\\log 8 = 3 \\quad (\\text{karena } 2^3 = 8)\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\ng(9) = 3 + 2 = 5\n$$\n\n**Kesimpulan:** Jadi, $g(9) = \\mathbf{5}$ (Jawaban: **E**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Untuk bilangan bulat $x,y$, diketahui $2^{2x+y}\\cdot 3^{x-y}=2^{4}\\cdot 3^{5}$. Berapa $x-y$?",
-    "pilihan": [
-      "$5$",
-      "$3$",
-      "$7$",
-      "$4$",
-      "$6$"
-    ],
+    "pilihan": ["$5$", "$3$", "$7$", "$4$", "$6$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nKarena $2,3$ prima berbeda, faktorisasi prima suatu bilangan rasional positif bersifat unik, termasuk pangkat negatif.\n\nLangkah 2\nMaka $2x+y=4$ dan $x-y=5$. Jumlahkan keduanya: $3x=9$, lalu $x=3,\\ y=-2$.\n\nLangkah 3\nNilai $x-y$ sama dengan $5$.\n\nJawaban: A — $5$."
+    "pembahasan": "**Langkah 1: Bandingkan eksponen prima yang bersesuaian**\n\nKarena $2$ dan $3$ prima berbeda, eksponen masing-masing harus sama:\n\n- Untuk basis $2$: $2x + y = 4$\n- Untuk basis $3$: $x - y = 5$\n\n**Langkah 2: Nilai yang ditanyakan**\n\n$x - y$ sudah langsung diketahui dari persamaan kedua, yaitu $5$.\n\n**Kesimpulan:** Jadi, $x - y = \\mathbf{5}$ (Jawaban: **A**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)={}^{2}\\log \\left(\\frac{x}{16}\\right)$ pada $4\\le x\\le16$. Tentukan nilai minimum.",
-    "pilihan": [
-      "$-1$",
-      "$-3$",
-      "$-4$",
-      "$0$",
-      "$-2$"
-    ],
+    "pilihan": ["$-1$", "$-3$", "$-4$", "$0$", "$-2$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nArgumen positif dan meningkat pada interval; basis lebih dari 1, jadi fungsi juga meningkat.\n\nLangkah 2\nBatas bawah: $f(4)=-2$. Batas atas: $f(16)=0$.\n\nLangkah 3\nGunakan kedua nilai batas. Hasilnya $-2$.\n\nJawaban: E — $-2$."
+    "pembahasan": "**Langkah 1: Analisis kemonotonan**\n\nFungsi $f(x) = {}^{2}\\log(x/16) = {}^{2}\\log x - 4$ **meningkat** terhadap $x$ (basis $2 > 1$).\n\n**Langkah 2: Nilai minimum pada $x$ terkecil**\n\n$$\nf(4) = {}^{2}\\log\\left(\\frac{4}{16}\\right) = {}^{2}\\log\\left(\\frac{1}{4}\\right) = {}^{2}\\log 2^{-2} = -2\n$$\n\n**Langkah 3: Verifikasi dengan $x = 16$**\n\n$$\nf(16) = {}^{2}\\log(1) = 0\n$$\n\nNilai minimum $= -2$.\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$-2$** (Jawaban: **E**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $f(x)=2^{2x} - 16 \\cdot 2^{x} + 71$ untuk seluruh real $x$. Tentukan nilai minimum fungsi.",
-    "pilihan": [
-      "$5$",
-      "$7$",
-      "$6$",
-      "$8$",
-      "$9$"
-    ],
+    "pilihan": ["$5$", "$7$", "$6$", "$8$", "$9$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nMisalkan $t=2^{x}>0$. Lengkapi kuadrat: $f(x)=\\left(t - 8\\right)^{2} + 7$.\n\nLangkah 2\nMinimum terjadi saat $t=8$ karena kuadrat nol, sehingga $x=3$ dan $f(3)=7$.\n\nLangkah 3\nGunakan titik minimum atau masukan yang diminta. Hasilnya $7$.\n\nJawaban: B — $7$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\nf(x) = t^2 - 16t + 71\n$$\n\n**Langkah 2: Lengkapi kuadrat sempurna**\n\n$$\n\\begin{aligned}\nt^2 - 16t + 71 &= (t - 8)^2 - 64 + 71 \\\\\n&= (t - 8)^2 + 7\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan nilai minimum**\n\nKarena $(t - 8)^2 \\ge 0$, nilai minimum $7$ tercapai saat $t = 8$, yaitu $2^x = 8 \\Rightarrow x = 3$.\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$7$** (Jawaban: **B**)."
   }
 ]
