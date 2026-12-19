@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Pada suatu pameran, harga tiket hari pertama Rp20.000 dan naik Rp2.000 tiap hari. Seorang pembeli membeli dua tiket pada hari ganjil dan satu pada hari genap, selama 10 hari. Berapa total pembayaran dalam ribu rupiah?",
-    "pilihan": [
-      "$378$",
-      "$404$",
-      "$456$",
-      "$430$",
-      "$482$"
-    ],
+    "pilihan": ["$378$", "$404$", "$456$", "$430$", "$482$"],
     "jawaban": "D",
-    "pembahasan": "Jumlahkan biaya untuk lima hari ganjil dengan harga 20,24,...,36 dikali 2, serta lima hari genap 22,26,...,38 dikali 1.\n\nJadi, hasilnya adalah $430$."
+    "pembahasan": "**Langkah 1: Tentukan harga tiket tiap hari**\n\nHarga tiket hari ke-$n$: $20 + 2(n-1)$ ribu rupiah.\n\n$$\n\\begin{array}{c|cccccccccc}\n\\text{Hari} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\\\ \\hline\n\\text{Harga} & 20 & 22 & 24 & 26 & 28 & 30 & 32 & 34 & 36 & 38\n\\end{array}\n$$\n\n**Langkah 2: Hitung total hari ganjil (2 tiket)**\n\nHari ganjil: 1, 3, 5, 7, 9 dengan harga 20, 24, 28, 32, 36 (barisan aritmetika $a=20$, $d=4$, $n=5$):\n\n$$\n\\begin{aligned}\nS_{\\text{ganjil}} &= \\frac{5}{2}(2(20) + 4(4)) \\\\\n&= \\frac{5}{2}(40 + 16) \\\\\n&= \\frac{5}{2} \\times 56 \\\\\n&= 140\n\\end{aligned}\n$$\n\nDikali 2 tiket: $2 \\times 140 = 280$ ribu.\n\n**Langkah 3: Hitung total hari genap (1 tiket)**\n\nHari genap: 2, 4, 6, 8, 10 dengan harga 22, 26, 30, 34, 38 (barisan aritmetika $a=22$, $d=4$, $n=5$):\n\n$$\n\\begin{aligned}\nS_{\\text{genap}} &= \\frac{5}{2}(2(22) + 4(4)) \\\\\n&= \\frac{5}{2}(44 + 16) \\\\\n&= \\frac{5}{2} \\times 60 \\\\\n&= 150\n\\end{aligned}\n$$\n\nDikali 1 tiket: $150$ ribu.\n\n**Langkah 4: Total pembayaran**\n\n$$\n280 + 150 = 430 \\text{ ribu rupiah}\n$$\n\n**Kesimpulan:** Jadi, total pembayaran adalah **430 ribu rupiah** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah aula mempunyai 20 baris kursi. Baris pertama 12 kursi dan tiap baris berikutnya bertambah 2 kursi. Baris ke-5, ke-10, ke-15, dan ke-20 ditutup. Berapa kursi tersedia?",
-    "pilihan": [
-      "$480$",
-      "$422$",
-      "$451$",
-      "$509$",
-      "$538$"
-    ],
+    "pilihan": ["$480$", "$422$", "$451$", "$509$", "$538$"],
     "jawaban": "A",
-    "pembahasan": "Jumlah seluruh kursi adalah $20(12+50)/2=620$. Kurangi kursi di empat baris tertutup yaitu 20,30,40,50.\n\nJadi, hasilnya adalah $480$."
+    "pembahasan": "**Langkah 1: Hitung total kursi seluruh baris**\n\nBarisan aritmetika dengan $a = 12$, $d = 2$, $n = 20$:\n\n$$\n\\begin{aligned}\nS_{20} &= \\frac{20}{2}\\bigl(2(12) + 19(2)\\bigr) \\\\\n&= 10(24 + 38) \\\\\n&= 10 \\times 62 \\\\\n&= 620\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung kursi di baris yang ditutup**\n\nRumus suku ke-$n$: $U_n = 12 + (n-1)2 = 2n + 10$.\n\n$$\n\\begin{aligned}\nU_5 &= 2(5) + 10 = 20 \\\\\nU_{10} &= 2(10) + 10 = 30 \\\\\nU_{15} &= 2(15) + 10 = 40 \\\\\nU_{20} &= 2(20) + 10 = 50\n\\end{aligned}\n$$\n\nJumlah kursi ditutup: $20 + 30 + 40 + 50 = 140$.\n\n**Langkah 3: Hitung kursi tersedia**\n\n$$\n620 - 140 = 480\n$$\n\n**Kesimpulan:** Jadi, kursi tersedia adalah **480** (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah toko menerima barang 90 unit minggu pertama, lalu setiap minggu turun 5 unit. Mulai minggu ke-7 permintaan tetap 45 unit per minggu, tanpa stok awal pada minggu ke-7. Jika semua permintaan dilayani, berapa stok akhir minggu ke-12?",
-    "pilihan": [
-      "$13$",
-      "$14$",
-      "$15$",
-      "$16$",
-      "$17$"
-    ],
+    "pilihan": ["$13$", "$14$", "$15$", "$16$", "$17$"],
     "jawaban": "C",
-    "pembahasan": "Penerimaan minggu 7–12 adalah 60,55,50,45,40,35. Total 285, sedangkan permintaan 270. Stok berjalan 15,25,30,30,25,15, sehingga permintaan selalu dapat dipenuhi.\n\nJadi, hasilnya adalah $15$."
+    "pembahasan": "**Langkah 1: Tentukan penerimaan minggu 7–12**\n\nPenerimaan minggu ke-$n$: $90 - 5(n-1)$.\n\n$$\n\\begin{array}{c|cccccc}\n\\text{Minggu} & 7 & 8 & 9 & 10 & 11 & 12 \\\\ \\hline\n\\text{Penerimaan} & 60 & 55 & 50 & 45 & 40 & 35\n\\end{array}\n$$\n\n**Langkah 2: Hitung total penerimaan dan permintaan**\n\nTotal penerimaan minggu 7–12:\n\n$$\n60 + 55 + 50 + 45 + 40 + 35 = 285\n$$\n\nTotal permintaan (45 per minggu selama 6 minggu):\n\n$$\n6 \\times 45 = 270\n$$\n\n**Langkah 3: Hitung stok akhir**\n\n$$\n285 - 270 = 15\n$$\n\nVerifikasi stok berjalan: $15, 25, 30, 30, 25, 15$ — selalu non-negatif, sehingga semua permintaan terlayani.\n\n**Kesimpulan:** Jadi, stok akhir minggu ke-12 adalah **15** (Jawaban: **C**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Tim A mengumpulkan 40 poin di ronde pertama dan 5 poin lebih banyak tiap ronde. Tim B memperoleh 60 poin di ronde pertama dan 2 poin lebih sedikit tiap ronde. Pada ronde berapakah total A pertama kali melampaui total B?",
-    "pilihan": [
-      "$5$",
-      "$6$",
-      "$8$",
-      "$7$",
-      "$9$"
-    ],
+    "pilihan": ["$5$", "$6$", "$8$", "$7$", "$9$"],
     "jawaban": "D",
-    "pembahasan": "Selisih kumulatif setelah $n$ ronde adalah $n[-20+7(n-1)/2]$. Positif jika $n-1>40/7$, sehingga $n$ minimum 7.\n\nJadi, hasilnya adalah $7$."
+    "pembahasan": "**Langkah 1: Tulis total kumulatif masing-masing tim**\n\nTim A: $a_A = 40$, $d_A = 5$.\n\n$$\nS_A(n) = \\frac{n}{2}\\bigl(2(40) + (n-1)5\\bigr) = \\frac{n}{2}(80 + 5n - 5) = \\frac{n}{2}(75 + 5n)\n$$\n\nTim B: $a_B = 60$, $d_B = -2$.\n\n$$\nS_B(n) = \\frac{n}{2}\\bigl(2(60) + (n-1)(-2)\\bigr) = \\frac{n}{2}(120 - 2n + 2) = \\frac{n}{2}(122 - 2n)\n$$\n\n**Langkah 2: Cari selisih kumulatif**\n\n$$\n\\begin{aligned}\nS_A(n) - S_B(n) &= \\frac{n}{2}\\bigl((75 + 5n) - (122 - 2n)\\bigr) \\\\\n&= \\frac{n}{2}(7n - 47)\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan $n$ terkecil dengan selisih positif**\n\n$$\n\\begin{aligned}\n7n - 47 &> 0 \\\\\n7n &> 47 \\\\\nn &> 6{,}71\n\\end{aligned}\n$$\n\nNilai bulat terkecil: $n = 7$.\n\n**Kesimpulan:** Jadi, total A pertama kali melampaui B pada ronde **7** (Jawaban: **D**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Produksi sebuah mesin pada hari pertama 120 barang, lalu turun 4 barang per hari. Mesin bekerja 5 hari per minggu dan setiap akhir minggu diservis sehingga pada hari Senin kembali ke 120. Berapa produksi selama 23 hari kerja?",
-    "pilihan": [
-      "$2588$",
-      "$2278$",
-      "$2433$",
-      "$2743$",
-      "$2898$"
-    ],
+    "pilihan": ["$2588$", "$2278$", "$2433$", "$2743$", "$2898$"],
     "jawaban": "A",
-    "pembahasan": "Ada empat minggu penuh dan tiga hari pada minggu kelima. Masing-masing minggu penuh menghasilkan $120+116+112+108+104=560$.\n\nJadi, hasilnya adalah $2588$."
+    "pembahasan": "**Langkah 1: Hitung produksi satu minggu penuh (5 hari)**\n\nProduksi harian dalam satu minggu: $120, 116, 112, 108, 104$.\n\n$$\n\\begin{aligned}\nS_{\\text{minggu}} &= \\frac{5}{2}(2(120) + 4(-4)) \\\\\n&= \\frac{5}{2}(240 - 16) \\\\\n&= \\frac{5}{2} \\times 224 \\\\\n&= 560\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung produksi 23 hari kerja**\n\n23 hari = 4 minggu penuh (20 hari) + 3 hari.\n\n- 4 minggu penuh: $4 \\times 560 = 2240$\n- 3 hari pertama minggu kelima: $120 + 116 + 112 = 348$\n\n**Langkah 3: Total produksi**\n\n$$\n2240 + 348 = 2588\n$$\n\n**Kesimpulan:** Jadi, total produksi adalah **2588 barang** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Seorang penabung menyisihkan Rp10.000 pada minggu pertama. Tiap minggu naik Rp5.000, tetapi setiap minggu kelipatan 4 tidak menabung. Berapa total tabungan setelah 16 minggu, dalam ribu rupiah?",
-    "pilihan": [
-      "$476$",
-      "$508$",
-      "$572$",
-      "$604$",
-      "$540$"
-    ],
+    "pilihan": ["$476$", "$508$", "$572$", "$604$", "$540$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah semua minggu tanpa libur adalah $16(10+85)/2$. Potongan minggu ke-4,8,12,16 berjumlah $25+45+65+85$.\n\nJadi, hasilnya adalah $540$."
+    "pembahasan": "**Langkah 1: Hitung total jika semua minggu menabung**\n\nTabungan minggu ke-$n$: $10 + 5(n-1)$ ribu. Untuk 16 minggu ($a=10$, $d=5$, $n=16$):\n\n$$\n\\begin{aligned}\nS_{16} &= \\frac{16}{2}\\bigl(2(10) + 15(5)\\bigr) \\\\\n&= 8(20 + 75) \\\\\n&= 8 \\times 95 \\\\\n&= 760\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung tabungan minggu kelipatan 4 yang tidak jadi**\n\n$$\n\\begin{aligned}\nU_4 &= 10 + 5(3) = 25 \\\\\nU_8 &= 10 + 5(7) = 45 \\\\\nU_{12} &= 10 + 5(11) = 65 \\\\\nU_{16} &= 10 + 5(15) = 85\n\\end{aligned}\n$$\n\nJumlah: $25 + 45 + 65 + 85 = 220$.\n\n**Langkah 3: Hitung total tabungan sebenarnya**\n\n$$\n760 - 220 = 540\n$$\n\n**Kesimpulan:** Jadi, total tabungan adalah **540 ribu rupiah** (Jawaban: **E**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah proyek memerlukan 600 modul. Tim menyelesaikan 30 modul hari pertama dan meningkatkan hasil sebanyak 10 modul per hari. Pada akhir hari keberapa proyek pertama kali selesai?",
-    "pilihan": [
-      "$7$",
-      "$8$",
-      "$9$",
-      "$10$",
-      "$11$"
-    ],
+    "pilihan": ["$7$", "$8$", "$9$", "$10$", "$11$"],
     "jawaban": "C",
-    "pembahasan": "Jumlah setelah $n$ hari $5n(n+5)$. Pada hari ke-8 hasilnya 520, hari ke-9 hasilnya 630. Maka hari pertama mencapai target adalah ke-9.\n\nJadi, hasilnya adalah $9$."
+    "pembahasan": "**Langkah 1: Tulis jumlah kumulatif setelah $n$ hari**\n\nBarisan aritmetika dengan $a = 30$, $d = 10$:\n\n$$\n\\begin{aligned}\nS_n &= \\frac{n}{2}\\bigl(2(30) + (n-1)10\\bigr) \\\\\n&= \\frac{n}{2}(60 + 10n - 10) \\\\\n&= \\frac{n}{2}(50 + 10n) \\\\\n&= 5n(n + 5)\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $n$ terkecil dengan $S_n \\ge 600$**\n\n- $n = 8$: $S_8 = 5(8)(13) = 520 < 600$\n- $n = 9$: $S_9 = 5(9)(14) = 630 \\ge 600$\n\n**Kesimpulan:** Jadi, proyek pertama kali selesai pada akhir hari ke-**9** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Perusahaan mengirim 1.024 paket pada bulan pertama. Jumlah naik 25% tiap bulan. Berapa total pengiriman tiga bulan berikutnya setelah bulan pertama?",
-    "pilihan": [
-      "$3904$",
-      "$4000$",
-      "$4608$",
-      "$5120$",
-      "$4880$"
-    ],
+    "pilihan": ["$3904$", "$4000$", "$4608$", "$5120$", "$4880$"],
     "jawaban": "E",
-    "pembahasan": "Tiga bulan setelah bulan pertama berturut-turut 1280,1600,2000. Jumlahkan ketiganya.\n\nJadi, hasilnya adalah $4880$."
+    "pembahasan": "**Langkah 1: Identifikasi barisan geometri**\n\nPengiriman bulan pertama $a = 1024$, rasio $r = 1 + 0{,}25 = 1{,}25 = \\frac{5}{4}$.\n\n**Langkah 2: Hitung pengiriman bulan ke-2, ke-3, ke-4**\n\n$$\n\\begin{aligned}\nU_2 &= 1024 \\times \\frac{5}{4} = 1280 \\\\\nU_3 &= 1280 \\times \\frac{5}{4} = 1600 \\\\\nU_4 &= 1600 \\times \\frac{5}{4} = 2000\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan tiga bulan berikutnya**\n\n$$\n1280 + 1600 + 2000 = 4880\n$$\n\n**Kesimpulan:** Jadi, total pengiriman tiga bulan berikutnya adalah **4880 paket** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah tangga memiliki 12 anak tangga dengan panjang masing-masing membentuk barisan aritmetika. Jumlah panjang 4 terbawah 240 cm dan jumlah 4 teratas 400 cm. Berapa panjang anak tangga ke-6 dari bawah dalam cm?",
-    "pilihan": [
-      "$\\frac{155}{2}$",
-      "$\\frac{127}{2}$",
-      "$\\frac{141}{2}$",
-      "$\\frac{169}{2}$",
-      "$\\frac{183}{2}$"
-    ],
+    "pilihan": ["$\\frac{155}{2}$", "$\\frac{127}{2}$", "$\\frac{141}{2}$", "$\\frac{169}{2}$", "$\\frac{183}{2}$"],
     "jawaban": "A",
-    "pembahasan": "Rata-rata empat terbawah 60 berada pada indeks 2,5; rata-rata empat teratas 100 berada pada indeks 10,5. Maka $d=40/8=5$. Indeks 6 berada 3,5 langkah dari 2,5, sehingga panjangnya $60+3,5(5)$.\n\nJadi, hasilnya adalah $\\frac{155}{2}$."
+    "pembahasan": "**Langkah 1: Tentukan posisi rata-rata**\n\nMisalkan panjang anak tangga ke-$n$ dari bawah adalah $U_n$.\n\n- Rata-rata 4 terbawah ($U_1, U_2, U_3, U_4$) berada di indeks $2{,}5$: nilainya $\\frac{240}{4} = 60$.\n- Rata-rata 4 teratas ($U_9, U_{10}, U_{11}, U_{12}$) berada di indeks $10{,}5$: nilainya $\\frac{400}{4} = 100$.\n\n**Langkah 2: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nd &= \\frac{100 - 60}{10{,}5 - 2{,}5} \\\\\n&= \\frac{40}{8} \\\\\n&= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $U_6$**\n\nIndeks 6 berjarak $6 - 2{,}5 = 3{,}5$ langkah dari indeks $2{,}5$:\n\n$$\n\\begin{aligned}\nU_6 &= 60 + 3{,}5(5) \\\\\n&= 60 + 17{,}5 \\\\\n&= 77{,}5 \\\\\n&= \\frac{155}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang anak tangga ke-6 adalah **$\\frac{155}{2}$ cm** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Jurnal produksi mencatat total kumulatif $P_n=n(3n+12)$ unit setelah $n$ hari. Jika barang cacat hari ke-$n$ adalah $n+2$, berapa jumlah barang baik pada hari 6 sampai 10?",
-    "pilihan": [
-      "$207$",
-      "$235$",
-      "$221$",
-      "$249$",
-      "$263$"
-    ],
+    "pilihan": ["$207$", "$235$", "$221$", "$249$", "$263$"],
     "jawaban": "B",
-    "pembahasan": "Produksi pada interval adalah $P_{10}-P_5=420-135=285$. Cacat periode tersebut $8+9+10+11+12=50$. Kurangkan.\n\nJadi, hasilnya adalah $235$."
+    "pembahasan": "**Langkah 1: Hitung produksi hari 6 sampai 10**\n\n$$\n\\begin{aligned}\nP_{10} &= 10(3(10) + 12) = 10(42) = 420 \\\\\nP_5 &= 5(3(5) + 12) = 5(27) = 135\n\\end{aligned}\n$$\n\nProduksi hari 6–10: $P_{10} - P_5 = 420 - 135 = 285$.\n\n**Langkah 2: Hitung barang cacat hari 6 sampai 10**\n\nCacat hari ke-$n$: $n + 2$. Untuk $n = 6, 7, 8, 9, 10$: $8, 9, 10, 11, 12$.\n\n$$\n8 + 9 + 10 + 11 + 12 = 50\n$$\n\n**Langkah 3: Hitung barang baik**\n\n$$\n285 - 50 = 235\n$$\n\n**Kesimpulan:** Jadi, jumlah barang baik adalah **235** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah mesin menggandakan jumlah komponen tiap putaran, lalu 3 komponen diambil. Awalnya ada 7 komponen. Berapa jumlah setelah 6 putaran?",
-    "pilihan": [
-      "$259$",
-      "$227$",
-      "$243$",
-      "$275$",
-      "$291$"
-    ],
+    "pilihan": ["$259$", "$227$", "$243$", "$275$", "$291$"],
     "jawaban": "A",
-    "pembahasan": "Jika $x_n$ jumlah setelah putaran ke-$n$, $x_{n+1}=2x_n-3$. Selisih dari 3 mengganda, sehingga $x_6=3+(7-3)2^6$.\n\nJadi, hasilnya adalah $259$."
+    "pembahasan": "**Langkah 1: Tulis relasi rekursif**\n\nMisalkan $x_n$ jumlah komponen setelah putaran ke-$n$:\n\n$$\nx_{n+1} = 2x_n - 3, \\quad x_0 = 7\n$$\n\n**Langkah 2: Cari bentuk tertutup**\n\nDefinisikan $y_n = x_n - 3$:\n\n$$\n\\begin{aligned}\ny_{n+1} &= x_{n+1} - 3 \\\\\n&= (2x_n - 3) - 3 \\\\\n&= 2x_n - 6 \\\\\n&= 2(x_n - 3) \\\\\n&= 2y_n\n\\end{aligned}\n$$\n\nMaka $y_n = y_0 \\cdot 2^n = (7 - 3) \\cdot 2^n = 4 \\cdot 2^n$.\n\nJadi $x_n = 3 + 4 \\cdot 2^n$.\n\n**Langkah 3: Hitung $x_6$**\n\n$$\n\\begin{aligned}\nx_6 &= 3 + 4 \\cdot 2^6 \\\\\n&= 3 + 4(64) \\\\\n&= 3 + 256 \\\\\n&= 259\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah setelah 6 putaran adalah **259** (Jawaban: **A**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Satu rak mempunyai 9 tingkat. Banyak buku pada setiap tingkat dari bawah ke atas membentuk aritmetika menurun, jumlah seluruhnya 225. Jika selisih dua tingkat berdekatan 4, berapa jumlah buku di tiga tingkat teratas?",
-    "pilihan": [
-      "$35$",
-      "$39$",
-      "$37$",
-      "$41$",
-      "$43$"
-    ],
+    "pilihan": ["$35$", "$39$", "$37$", "$41$", "$43$"],
     "jawaban": "B",
-    "pembahasan": "Tingkat tengah berisi 25, tingkat paling atas $25-4(4)=9$. Tiga teratas adalah 17,13,9.\n\nJadi, hasilnya adalah $39$."
+    "pembahasan": "**Langkah 1: Tentukan suku tengah**\n\nUntuk 9 tingkat (ganjil), rata-rata = suku tengah $U_5$:\n\n$$\nU_5 = \\frac{225}{9} = 25\n$$\n\n**Langkah 2: Tentukan suku-suku teratas**\n\nBarisan menurun dengan beda $-4$ (dari bawah ke atas). Tiga tingkat teratas: $U_7, U_8, U_9$.\n\n$$\n\\begin{aligned}\nU_7 &= U_5 + 2(-4) = 25 - 8 = 17 \\\\\nU_8 &= U_5 + 3(-4) = 25 - 12 = 13 \\\\\nU_9 &= U_5 + 4(-4) = 25 - 16 = 9\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan tiga tingkat teratas**\n\n$$\n17 + 13 + 9 = 39\n$$\n\n**Kesimpulan:** Jadi, jumlah buku di tiga tingkat teratas adalah **39** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah warung memperoleh pendapatan Rp300.000 pada hari pertama dan bertambah Rp50.000 setiap hari. Warung mendapat bonus sebesar separuh pendapatan pada hari ke-6,9,12,15. Berapa bonus kumulatif dalam ribu rupiah?",
-    "pilihan": [
-      "$1364$",
-      "$1457$",
-      "$1550$",
-      "$1643$",
-      "$1736$"
-    ],
+    "pilihan": ["$1364$", "$1457$", "$1550$", "$1643$", "$1736$"],
     "jawaban": "C",
-    "pembahasan": "Hari penerimaan bonus 6,9,12,15. Pendapatan masing-masing 550,700,850,1000 ribu, membentuk barisan aritmetika dengan beda 150 ribu. Jumlah bonus adalah separuh total empat pendapatan.\n\nJadi, hasilnya adalah $1550$."
+    "pembahasan": "**Langkah 1: Tentukan pendapatan pada hari bonus**\n\nPendapatan hari ke-$n$: $300 + 50(n-1)$ ribu.\n\n$$\n\\begin{aligned}\nU_6 &= 300 + 50(5) = 550 \\\\\nU_9 &= 300 + 50(8) = 700 \\\\\nU_{12} &= 300 + 50(11) = 850 \\\\\nU_{15} &= 300 + 50(14) = 1000\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total pendapatan hari bonus**\n\nBarisan aritmetika dengan $a = 550$, $d = 150$, $n = 4$:\n\n$$\n\\begin{aligned}\nS_4 &= \\frac{4}{2}\\bigl(2(550) + 3(150)\\bigr) \\\\\n&= 2(1100 + 450) \\\\\n&= 2 \\times 1550 \\\\\n&= 3100\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung bonus kumulatif (separuh)**\n\n$$\n\\frac{1}{2} \\times 3100 = 1550\n$$\n\n**Kesimpulan:** Jadi, bonus kumulatif adalah **1550 ribu rupiah** (Jawaban: **C**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah pompa menyalurkan 100 liter pada menit pertama. Tiap menit debit turun 10% dari menit sebelumnya. Berapa volume pada menit 2 sampai 4?",
-    "pilihan": [
-      "$\\frac{1999}{10}$",
-      "$\\frac{2439}{10}$",
-      "$\\frac{2219}{10}$",
-      "$\\frac{2659}{10}$",
-      "$\\frac{2879}{10}$"
-    ],
+    "pilihan": ["$\\frac{1999}{10}$", "$\\frac{2439}{10}$", "$\\frac{2219}{10}$", "$\\frac{2659}{10}$", "$\\frac{2879}{10}$"],
     "jawaban": "B",
-    "pembahasan": "Menit ke-2,3,4 memberikan $90,81,72,9$ liter. Jumlahkan.\n\nJadi, hasilnya adalah $\\frac{2439}{10}$."
+    "pembahasan": "**Langkah 1: Identifikasi barisan geometri**\n\nVolume menit pertama $a = 100$, rasio $r = 1 - 0{,}1 = 0{,}9$.\n\n**Langkah 2: Hitung volume menit ke-2, ke-3, ke-4**\n\n$$\n\\begin{aligned}\nU_2 &= 100(0{,}9) = 90 \\\\\nU_3 &= 100(0{,}9)^2 = 81 \\\\\nU_4 &= 100(0{,}9)^3 = 72{,}9\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n90 + 81 + 72{,}9 &= 243{,}9 \\\\\n&= \\frac{2439}{10}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, volumenya adalah **$\\frac{2439}{10}$ liter** (Jawaban: **B**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah kampanye menyebarkan pesan ke 3 orang pada tahap pertama. Tiap penerima meneruskan ke 2 orang baru, tanpa tumpang tindih. Setelah berapa tahap total penerima pertama kali mencapai sedikitnya 1.000?",
-    "pilihan": [
-      "$7$",
-      "$8$",
-      "$10$",
-      "$11$",
-      "$9$"
-    ],
+    "pilihan": ["$7$", "$8$", "$10$", "$11$", "$9$"],
     "jawaban": "E",
-    "pembahasan": "Jumlah setelah $n$ tahap adalah $3(2^n-1)$. Untuk 8 tahap 765, untuk 9 tahap 1533.\n\nJadi, hasilnya adalah $9$."
+    "pembahasan": "**Langkah 1: Tulis total penerima setelah $n$ tahap**\n\nPenerima tahap ke-$k$: $3 \\cdot 2^{k-1}$. Total setelah $n$ tahap:\n\n$$\n\\begin{aligned}\nS_n &= \\sum_{k=1}^{n} 3 \\cdot 2^{k-1} \\\\\n&= 3(2^n - 1)\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $n$ terkecil dengan $S_n \\ge 1000$**\n\n- $n = 8$: $S_8 = 3(2^8 - 1) = 3(255) = 765 < 1000$\n- $n = 9$: $S_9 = 3(2^9 - 1) = 3(511) = 1533 \\ge 1000$\n\n**Kesimpulan:** Jadi, tahap pertama yang mencapai sedikitnya 1000 adalah tahap **9** (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Pada suatu kelas, target soal harian adalah 5,8,11,... . Siswa hanya menyelesaikan setengah target pada hari genap dan semua target pada hari ganjil. Berapa soal dikerjakan setelah 8 hari?",
-    "pilihan": [
-      "$80$",
-      "$85$",
-      "$95$",
-      "$90$",
-      "$100$"
-    ],
+    "pilihan": ["$80$", "$85$", "$95$", "$90$", "$100$"],
     "jawaban": "D",
-    "pembahasan": "Target hari ganjil 5,11,17,23. Target hari genap 8,14,20,26, semuanya genap. Jumlah bagian ganjil penuh dan bagian genap setengah.\n\nJadi, hasilnya adalah $90$."
+    "pembahasan": "**Langkah 1: Tentukan target hari ganjil dan genap**\n\nTarget hari ke-$n$: $5 + 3(n-1) = 3n + 2$.\n\n- Hari ganjil (1, 3, 5, 7): target $5, 11, 17, 23$\n- Hari genap (2, 4, 6, 8): target $8, 14, 20, 26$\n\n**Langkah 2: Hitung soal dikerjakan**\n\nHari ganjil (semua target):\n\n$$\n5 + 11 + 17 + 23 = 56\n$$\n\nHari genap (setengah target):\n\n$$\n\\frac{1}{2}(8 + 14 + 20 + 26) = \\frac{1}{2}(68) = 34\n$$\n\n**Langkah 3: Total**\n\n$$\n56 + 34 = 90\n$$\n\n**Kesimpulan:** Jadi, soal dikerjakan setelah 8 hari adalah **90** (Jawaban: **D**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah benda bergerak 4 m di detik pertama, lalu jarak setiap detik bertambah 3 m. Benda kedua mulai bersamaan bergerak 10 m per detik secara tetap. Setelah berapa detik bulat pertama benda pertama melampaui benda kedua?",
-    "pilihan": [
-      "$4$",
-      "$5$",
-      "$6$",
-      "$7$",
-      "$8$"
-    ],
+    "pilihan": ["$4$", "$5$", "$6$", "$7$", "$8$"],
     "jawaban": "C",
-    "pembahasan": "Selisih jarak setelah $n$ detik $n(4+1,5(n-1)-10)$. Positif saat $n>5$, pertama pada 6.\n\nJadi, hasilnya adalah $6$."
+    "pembahasan": "**Langkah 1: Tulis jarak kumulatif masing-masing benda**\n\nBenda pertama: $a = 4$, $d = 3$.\n\n$$\nS_1(n) = \\frac{n}{2}\\bigl(2(4) + (n-1)3\\bigr) = \\frac{n}{2}(5 + 3n)\n$$\n\nBenda kedua: kecepatan tetap 10 m/detik.\n\n$$\nS_2(n) = 10n\n$$\n\n**Langkah 2: Cari selisih**\n\n$$\n\\begin{aligned}\nS_1(n) - S_2(n) &= \\frac{n}{2}(5 + 3n) - 10n \\\\\n&= \\frac{n}{2}(5 + 3n - 20) \\\\\n&= \\frac{n}{2}(3n - 15) \\\\\n&= \\frac{3n(n - 5)}{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan $n$ terkecil dengan selisih positif**\n\n$$\n\\frac{3n(n-5)}{2} > 0 \\Rightarrow n > 5\n$$\n\nNilai bulat terkecil: $n = 6$.\n\n**Kesimpulan:** Jadi, benda pertama melampaui benda kedua pada detik ke-**6** (Jawaban: **C**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah gudang memiliki 300 kotak. Setiap hari keluar 40 kotak dan masuk 20 kotak pada hari pertama, 25 hari kedua, dan seterusnya bertambah 5. Berapa stok minimum pada akhir suatu hari dalam 10 hari pertama?",
-    "pilihan": [
-      "$220$",
-      "$250$",
-      "$235$",
-      "$265$",
-      "$280$"
-    ],
+    "pilihan": ["$220$", "$250$", "$235$", "$265$", "$280$"],
     "jawaban": "B",
-    "pembahasan": "Perubahan harian -20,-15,-10,-5,0,5,... . Stok mencapai minimum setelah empat atau lima hari, yaitu $300-20-15-10-5$.\n\nJadi, hasilnya adalah $250$."
+    "pembahasan": "**Langkah 1: Tentukan perubahan harian**\n\nMasuk hari ke-$n$: $20 + 5(n-1)$. Keluar: 40. Perubahan bersih:\n\n$$\n\\begin{aligned}\n\\Delta_n &= (20 + 5(n-1)) - 40 \\\\\n&= 5n - 25\n\\end{aligned}\n$$\n\nNilai: $-20, -15, -10, -5, 0, 5, \\dots$\n\n**Langkah 2: Hitung stok kumulatif**\n\n$$\n\\begin{array}{c|cccccccccc}\n\\text{Hari} & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 \\\\ \\hline\n\\Delta & -20 & -15 & -10 & -5 & 0 & 5 & 10 & 15 & 20 & 25 \\\\\n\\text{Stok} & 280 & 265 & 255 & 250 & 250 & 255 & 265 & 280 & 300 & 325\n\\end{array}\n$$\n\n**Langkah 3: Tentukan stok minimum**\n\nStok minimum adalah $250$ (terjadi pada hari ke-4 dan ke-5).\n\n**Kesimpulan:** Jadi, stok minimum adalah **250** (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Pada suatu pola tegel, lapis pertama memerlukan 1 tegel hitam, lapis kedua 3, lapis ketiga 5, dan seterusnya. Jika ada 15 lapis dan tepat 4 lapis terluar berwarna putih sebagai gantinya, berapa jumlah tegel hitam?",
-    "pilihan": [
-      "$107$",
-      "$114$",
-      "$128$",
-      "$121$",
-      "$135$"
-    ],
+    "pilihan": ["$107$", "$114$", "$128$", "$121$", "$135$"],
     "jawaban": "D",
-    "pembahasan": "Hanya 11 lapis awal hitam, dengan banyak tegel ganjil berurutan. Jumlah $n$ ganjil pertama adalah $n^2$.\n\nJadi, hasilnya adalah $121$."
+    "pembahasan": "**Langkah 1: Identifikasi banyak tegel hitam**\n\nDari 15 lapis, 4 lapis terluar (lapis 12–15) berwarna putih. Maka tegel hitam ada pada lapis 1–11.\n\nBanyak tegel per lapis: $1, 3, 5, \\dots, 21$ (11 bilangan ganjil pertama).\n\n**Langkah 2: Hitung jumlah bilangan ganjil pertama**\n\nJumlah $n$ bilangan ganjil pertama adalah $n^2$:\n\n$$\n\\sum_{k=1}^{11} (2k-1) = 11^2 = 121\n$$\n\n**Kesimpulan:** Jadi, jumlah tegel hitam adalah **121** (Jawaban: **D**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Seorang penjual mencatat pendapatan harian berasio 2 selama 5 hari. Total pendapatan Rp620.000. Jika biaya tetap Rp30.000 per hari, berapa laba kumulatif tiga hari terakhir dalam ribu rupiah?",
-    "pilihan": [
-      "$414$",
-      "$442$",
-      "$498$",
-      "$526$",
-      "$470$"
-    ],
+    "pilihan": ["$414$", "$442$", "$498$", "$526$", "$470$"],
     "jawaban": "E",
-    "pembahasan": "Deret pendapatan memiliki $a(1+2+4+8+16)=620$, sehingga $a=20$ ribu. Tiga hari terakhir pendapatan 80,160,320; kurangi biaya 90.\n\nJadi, hasilnya adalah $470$."
+    "pembahasan": "**Langkah 1: Cari pendapatan hari pertama**\n\nBarisan geometri dengan rasio 2 dan 5 suku:\n\n$$\n\\begin{aligned}\na(1 + 2 + 4 + 8 + 16) &= 620 \\\\\n31a &= 620 \\\\\na &= 20\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan pendapatan tiga hari terakhir**\n\nHari ke-3, ke-4, ke-5: $20 \\cdot 4 = 80$, $20 \\cdot 8 = 160$, $20 \\cdot 16 = 320$ (ribu rupiah).\n\nTotal pendapatan tiga hari terakhir:\n\n$$\n80 + 160 + 320 = 560\n$$\n\n**Langkah 3: Kurangi biaya tetap**\n\nBiaya 3 hari: $3 \\times 30 = 90$ ribu.\n\n$$\n\\text{Laba} = 560 - 90 = 470\n$$\n\n**Kesimpulan:** Jadi, laba kumulatif tiga hari terakhir adalah **470 ribu rupiah** (Jawaban: **E**)."
   }
 ]
