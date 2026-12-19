@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan geometri positif naik memenuhi $U_2+U_4=90$ dan $U_2U_4=1296$. Berapa selisih $U_5-U_1$?",
-    "pilihan": [
-      "$119$",
-      "$135$",
-      "$127$",
-      "$143$",
-      "$151$"
-    ],
+    "pilihan": ["$119$", "$135$", "$127$", "$143$", "$151$"],
     "jawaban": "B",
-    "pembahasan": "Kedua suku ujung 18 dan 72, dari akar $t^2-90t+1296=0$. Karena naik, $r^2=4$ dan $r=2$. Maka $U_1=9$ dan $U_5=144$.\n\nJadi, hasilnya adalah $135$."
+    "pembahasan": "**Langkah 1: Tentukan $U_2$ dan $U_4$**\n\n$U_2$ dan $U_4$ adalah akar persamaan kuadrat $t^2 - 90t + 1296 = 0$:\n\n$$\n\\begin{aligned}\n(t - 18)(t - 72) &= 0 \\\\\nt &= 18 \\text{ atau } t = 72\n\\end{aligned}\n$$\n\nKarena barisan naik, $U_2 = 18$ dan $U_4 = 72$.\n\n**Langkah 2: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{U_4}{U_2} &= r^2 \\\\\nr^2 &= \\frac{72}{18} = 4 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Cari $U_1$ dan $U_5$**\n\n$$\n\\begin{aligned}\nU_1 &= \\frac{U_2}{r} = \\frac{18}{2} = 9 \\\\\nU_5 &= U_4 \\cdot r = 72 \\times 2 = 144\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung selisih**\n\n$$\nU_5 - U_1 = 144 - 9 = 135\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **135** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri positif memenuhi $S_8=17S_4$. Berapa $S_{12}/S_4$?",
-    "pilihan": [
-      "$256$",
-      "$273$",
-      "$257$",
-      "$272$",
-      "$289$"
-    ],
+    "pilihan": ["$256$", "$273$", "$257$", "$272$", "$289$"],
     "jawaban": "B",
-    "pembahasan": "Tiga blok masing-masing 4 suku berasio $r^4$. Dari $1+r^4=17$ diperoleh $r^4=16$. Maka rasio yang diminta $1+16+16^2$.\n\nJadi, hasilnya adalah $273$."
+    "pembahasan": "**Langkah 1: Bagi $S_8$ menjadi dua blok 4 suku**\n\n$$\nS_8 = S_4 + r^4 S_4 = S_4(1 + r^4)\n$$\n\nDari $S_8 = 17S_4$:\n\n$$\n\\begin{aligned}\n1 + r^4 &= 17 \\\\\nr^4 &= 16\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi $S_{12}$ menjadi tiga blok 4 suku**\n\n$$\n\\begin{aligned}\nS_{12} &= S_4(1 + r^4 + r^8) \\\\\n&= S_4(1 + 16 + 16^2) \\\\\n&= S_4(1 + 16 + 256) \\\\\n&= 273 S_4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung rasio**\n\n$$\n\\frac{S_{12}}{S_4} = 273\n$$\n\n**Kesimpulan:** Jadi, $S_{12}/S_4$ adalah **273** (Jawaban: **B**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $U_1=3$ pada barisan geometri dan $U_2+U_3+U_4=117$. Jika rasionya bilangan bulat positif, berapa $U_5$?",
-    "pilihan": [
-      "$243$",
-      "$213$",
-      "$228$",
-      "$258$",
-      "$273$"
-    ],
+    "pilihan": ["$243$", "$213$", "$228$", "$258$", "$273$"],
     "jawaban": "A",
-    "pembahasan": "Persamaan $r+r^2+r^3=39$ dipenuhi $r=3$. Karena fungsi ini naik untuk rasio positif, solusi unik. Maka $U_5=3(3^4)$.\n\nJadi, hasilnya adalah $243$."
+    "pembahasan": "**Langkah 1: Tulis persamaan dalam $r$**\n\n$$\n\\begin{aligned}\nU_2 + U_3 + U_4 &= 3r + 3r^2 + 3r^3 = 117 \\\\\nr + r^2 + r^3 &= 39\n\\end{aligned}\n$$\n\n**Langkah 2: Uji rasio bilangan bulat positif**\n\nUntuk $r = 3$: $3 + 9 + 27 = 39$ → **memenuhi**. Karena fungsi $r + r^2 + r^3$ naik untuk $r > 0$, solusi ini unik.\n\n**Langkah 3: Hitung $U_5$**\n\n$$\n\\begin{aligned}\nU_5 &= U_1 r^4 \\\\\n&= 3 \\times 3^4 \\\\\n&= 3 \\times 81 \\\\\n&= 243\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_5$ adalah **243** (Jawaban: **A**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Barisan geometri positif terdiri dari tujuh suku. Hasil kali ketujuh suku $=3^{35}$. Jika $U_6/U_2=81$, berapa $U_1$?",
-    "pilihan": [
-      "$7$",
-      "$8$",
-      "$10$",
-      "$9$",
-      "$11$"
-    ],
+    "pilihan": ["$7$", "$8$", "$10$", "$9$", "$11$"],
     "jawaban": "D",
-    "pembahasan": "Hasil kali ketujuh suku adalah $U_4^7$, maka $U_4=3^5$. Dari $r^4=81$ diperoleh $r=3$. Maka $U_1=3^5/3^3$.\n\nJadi, hasilnya adalah $9$."
+    "pembahasan": "**Langkah 1: Gunakan hasil kali ketujuh suku**\n\nUntuk 7 suku geometri, hasil kali semua suku adalah $U_4^7$:\n\n$$\n\\begin{aligned}\nU_4^7 &= 3^{35} \\\\\nU_4 &= 3^5\n\\end{aligned}\n$$\n\n**Langkah 2: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{U_6}{U_2} &= r^4 = 81 \\\\\nr^4 &= 3^4 \\\\\nr &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Cari $U_1$**\n\n$$\n\\begin{aligned}\nU_4 &= U_1 r^3 \\\\\n3^5 &= U_1 \\cdot 3^3 \\\\\nU_1 &= \\frac{3^5}{3^3} = 3^2 = 9\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_1$ adalah **9** (Jawaban: **D**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Dalam sebuah deret geometri dengan $r=-2$, diketahui $S_{2m}= -1023$ dan $U_1=3$. Berapakah $m$?",
-    "pilihan": [
-      "$4$",
-      "$6$",
-      "$9$",
-      "$10$",
-      "$5$"
-    ],
+    "pilihan": ["$4$", "$6$", "$9$", "$10$", "$5$"],
     "jawaban": "E",
-    "pembahasan": "Rumus $S_{2m}=3(1-(-2)^{2m})/(1+2)=1-4^m$. Jadi $4^m=1024=4^5$.\n\nJadi, hasilnya adalah $5$."
+    "pembahasan": "**Langkah 1: Gunakan rumus jumlah $n$ suku pertama geometri**\n\n$$\n\\begin{aligned}\nS_{2m} &= \\frac{a(1 - r^{2m})}{1 - r} \\\\\n&= \\frac{3(1 - (-2)^{2m})}{1 - (-2)} \\\\\n&= \\frac{3(1 - 4^m)}{3} \\\\\n&= 1 - 4^m\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n1 - 4^m &= -1023 \\\\\n-4^m &= -1024 \\\\\n4^m &= 1024 \\\\\n4^m &= 4^5 \\\\\nm &= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $m$ adalah **5** (Jawaban: **E**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Jika $U_n=5\\cdot3^{n-1}$, berapa sisa pembagian $U_1+U_2+\\cdots+U_{20}$ oleh 8?",
-    "pilihan": [
-      "$1$",
-      "$0$",
-      "$2$",
-      "$4$",
-      "$6$"
-    ],
+    "pilihan": ["$1$", "$0$", "$2$", "$4$", "$6$"],
     "jawaban": "B",
-    "pembahasan": "Pasangan berurutan bersisa $5+15\\equiv4$ modulo 8, sebab $3^2\\equiv1$. Ada 10 pasangan, sehingga sisanya adalah sisa pembagian 40 oleh 8.\n\nJadi, hasilnya adalah $0$."
+    "pembahasan": "**Langkah 1: Analisis modulo 8**\n\nKarena $3^2 = 9 \\equiv 1 \\pmod{8}$, pangkat $3$ berperiode 2 modulo 8:\n\n$$\n\\begin{aligned}\nU_1 &= 5 \\cdot 3^0 = 5 \\\\\nU_2 &= 5 \\cdot 3^1 = 15 \\equiv 7 \\pmod{8}\n\\end{aligned}\n$$\n\nJumlah satu pasangan: $5 + 15 = 20 \\equiv 4 \\pmod{8}$.\n\n**Langkah 2: Hitung untuk 20 suku (10 pasangan)**\n\n$$\n\\begin{aligned}\nS_{20} &\\equiv 10 \\times 4 \\\\\n&= 40 \\\\\n&\\equiv 0 \\pmod{8}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, sisanya adalah **0** (Jawaban: **B**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan geometri memiliki $r=2$. Hasil kali suku berindeks ganjil dari 9 suku awal adalah $2^{35}$. Tentukan $U_1$ jika positif.",
-    "pilihan": [
-      "$6$",
-      "$7$",
-      "$8$",
-      "$9$",
-      "$10$"
-    ],
+    "pilihan": ["$6$", "$7$", "$8$", "$9$", "$10$"],
     "jawaban": "C",
-    "pembahasan": "Lima suku berindeks 1,3,5,7,9 memiliki hasil kali $a^5 2^{20}$. Jadi $a^5=2^{15}$ dan $a=2^3$.\n\nJadi, hasilnya adalah $8$."
+    "pembahasan": "**Langkah 1: Identifikasi suku berindeks ganjil**\n\nDari 9 suku awal, indeks ganjil: $1, 3, 5, 7, 9$ (5 suku).\n\nSuku-suku tersebut: $a, ar^2, ar^4, ar^6, ar^8$ dengan $r = 2$.\n\n**Langkah 2: Hitung hasil kali**\n\n$$\n\\begin{aligned}\na \\cdot ar^2 \\cdot ar^4 \\cdot ar^6 \\cdot ar^8 &= a^5 r^{2+4+6+8} \\\\\n&= a^5 r^{20} \\\\\n&= a^5 \\cdot 2^{20}\n\\end{aligned}\n$$\n\nDiketahui hasil kali $= 2^{35}$:\n\n$$\n\\begin{aligned}\na^5 \\cdot 2^{20} &= 2^{35} \\\\\na^5 &= 2^{15} \\\\\na &= 2^3 = 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_1$ adalah **8** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Suatu deret geometri positif dengan $r>1$ memiliki $S_3=21$ dan $S_6=189$. Berapa selisih $U_6-U_4$?",
-    "pilihan": [
-      "$64$",
-      "$68$",
-      "$76$",
-      "$72$",
-      "$80$"
-    ],
+    "pilihan": ["$64$", "$68$", "$76$", "$72$", "$80$"],
     "jawaban": "D",
-    "pembahasan": "Blok kedua tiga suku adalah 168, delapan kali blok pertama. Jadi $r^3=8$, $r=2$, serta $a=21/7=3$. Selisih $U_6-U_4=3(32-8)$.\n\nJadi, hasilnya adalah $72$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nBlok kedua (suku 4–6) $= S_6 - S_3 = 189 - 21 = 168$.\n\nBlok kedua $= r^3 \\times$ blok pertama:\n\n$$\n\\begin{aligned}\nr^3 \\cdot 21 &= 168 \\\\\nr^3 &= 8 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nS_3 &= \\frac{a(r^3 - 1)}{r - 1} = 21 \\\\\n\\frac{a(8 - 1)}{1} &= 21 \\\\\n7a &= 21 \\\\\na &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $U_6 - U_4$**\n\n$$\n\\begin{aligned}\nU_6 &= ar^5 = 3 \\times 32 = 96 \\\\\nU_4 &= ar^3 = 3 \\times 8 = 24 \\\\\nU_6 - U_4 &= 96 - 24 = 72\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **72** (Jawaban: **D**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Dua barisan geometri adalah $2^n$ dan $8\\cdot4^n$ untuk $n=1,2,\\ldots$. Berapa banyak bilangan bersama yang kurang dari $2^{24}$?",
-    "pilihan": [
-      "$8$",
-      "$9$",
-      "$10$",
-      "$11$",
-      "$12$"
-    ],
+    "pilihan": ["$8$", "$9$", "$10$", "$11$", "$12$"],
     "jawaban": "C",
-    "pembahasan": "Suku barisan kedua $2^{3+2n}$, yaitu pangkat ganjil mulai 5. Pangkat yang kurang dari 24 adalah 5,7,...,23.\n\nJadi, hasilnya adalah $10$."
+    "pembahasan": "**Langkah 1: Nyatakan kedua barisan dalam basis 2**\n\nBarisan pertama: $2^n$ (pangkat $n = 1, 2, 3, \\dots$).\n\nBarisan kedua: $8 \\cdot 4^n = 2^3 \\cdot 2^{2n} = 2^{2n+3}$ (pangkat $5, 7, 9, \\dots$, yaitu pangkat ganjil mulai 5).\n\n**Langkah 2: Tentukan bilangan bersama**\n\nBilangan bersama adalah $2^k$ dengan $k$ ganjil dan $k \\ge 5$, serta $2^k < 2^{24}$ (yaitu $k < 24$).\n\nNilai $k$: $5, 7, 9, 11, 13, 15, 17, 19, 21, 23$.\n\n**Langkah 3: Hitung banyaknya**\n\nBanyak $k$ = 10.\n\n**Kesimpulan:** Jadi, banyak bilangan bersama adalah **10** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Jika $U_n$ geometri positif, $U_1U_5=144$ dan $U_2+U_4=30$, tentukan $U_2^2+U_4^2$.",
-    "pilihan": [
-      "$538$",
-      "$612$",
-      "$575$",
-      "$649$",
-      "$686$"
-    ],
+    "pilihan": ["$538$", "$612$", "$575$", "$649$", "$686$"],
     "jawaban": "B",
-    "pembahasan": "Karena jumlah indeks sama, $U_2U_4=U_1U_5=144$. Gunakan identitas $x^2+y^2=(x+y)^2-2xy$.\n\nJadi, hasilnya adalah $612$."
+    "pembahasan": "**Langkah 1: Gunakan sifat hasil kali suku berjarak sama**\n\nKarena $1 + 5 = 2 + 4$, berlaku:\n\n$$\nU_2 U_4 = U_1 U_5 = 144\n$$\n\n**Langkah 2: Gunakan identitas aljabar**\n\n$$\n\\begin{aligned}\nU_2^2 + U_4^2 &= (U_2 + U_4)^2 - 2U_2U_4 \\\\\n&= 30^2 - 2(144) \\\\\n&= 900 - 288 \\\\\n&= 612\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_2^2 + U_4^2$ adalah **612** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Barisan geometri memiliki $U_3=16$, $U_5=64$. Berapa jumlah semua nilai yang mungkin untuk $S_4$?",
-    "pilihan": [
-      "$20$",
-      "$28$",
-      "$60$",
-      "$40$",
-      "$80$"
-    ],
+    "pilihan": ["$20$", "$28$", "$60$", "$40$", "$80$"],
     "jawaban": "D",
-    "pembahasan": "Dari $r^2=4$, rasio 2 atau -2. Suku pertama 4 untuk keduanya. Jika kedua hasil $S_4$ dijumlahkan, suku berindeks genap saling meniadakan, tersisa dua kali $4+16$.\n\nJadi, hasilnya adalah $40$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{U_5}{U_3} &= r^2 \\\\\nr^2 &= \\frac{64}{16} = 4 \\\\\nr &= 2 \\text{ atau } r = -2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\nUntuk kedua nilai $r$, $r^2 = 4$:\n\n$$\n\\begin{aligned}\nU_3 &= ar^2 = 16 \\\\\na(4) &= 16 \\\\\na &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_4$ untuk masing-masing $r$**\n\n- Untuk $r = 2$: $S_4 = 4 + 8 + 16 + 32 = 60$\n- Untuk $r = -2$: $S_4 = 4 - 8 + 16 - 32 = -20$\n\n**Langkah 4: Jumlahkan semua nilai yang mungkin**\n\n$$\n60 + (-20) = 40\n$$\n\n**Kesimpulan:** Jadi, jumlah semua nilai $S_4$ yang mungkin adalah **40** (Jawaban: **D**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Bila $2^x, 3^x, 12$ membentuk barisan geometri untuk $x$ real, berapakah nilai $(9/2)^x$?",
-    "pilihan": [
-      "$12$",
-      "$10$",
-      "$11$",
-      "$13$",
-      "$14$"
-    ],
+    "pilihan": ["$12$", "$10$", "$11$", "$13$", "$14$"],
     "jawaban": "A",
-    "pembahasan": "Syarat geometri $(3^x)^2=2^x\\cdot12$. Membagi kedua ruas dengan $2^x$ menghasilkan bentuk yang diminta secara langsung.\n\nJadi, hasilnya adalah $12$."
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan geometri**\n\n$$\n(3^x)^2 = 2^x \\cdot 12\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\n3^{2x} &= 12 \\cdot 2^x \\\\\n\\frac{3^{2x}}{2^x} &= 12 \\\\\n\\left(\\frac{9}{2}\\right)^x &= 12\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $(9/2)^x$ adalah **12** (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Untuk deret geometri positif, $S_5=31$ dan $S_6=63$. Jika rasio bilangan bulat lebih dari 1, berapakah $U_1+U_7$?",
-    "pilihan": [
-      "$65$",
-      "$57$",
-      "$61$",
-      "$69$",
-      "$73$"
-    ],
+    "pilihan": ["$65$", "$57$", "$61$", "$69$", "$73$"],
     "jawaban": "A",
-    "pembahasan": "Suku keenam 32. Karena $a r^5=32$ dan $S_5=31$, coba $r=2$ memberi $a=1$. Rasio lebih besar membuat rasio $S_5/U_6$ lebih kecil daripada 31/32, sehingga tidak mungkin.\n\nJadi, hasilnya adalah $65$."
+    "pembahasan": "**Langkah 1: Cari suku keenam**\n\n$$\nU_6 = S_6 - S_5 = 63 - 31 = 32\n$$\n\n**Langkah 2: Tentukan $a$ dan $r$**\n\nDengan $U_6 = ar^5 = 32$ dan $S_5 = 31$. Coba $r = 2$:\n\n$$\n\\begin{aligned}\na \\cdot 2^5 &= 32 \\\\\n32a &= 32 \\\\\na &= 1\n\\end{aligned}\n$$\n\nCek $S_5 = \\frac{1(2^5 - 1)}{2 - 1} = 31$ → **benar**.\n\n**Langkah 3: Hitung $U_1 + U_7$**\n\n$$\n\\begin{aligned}\nU_1 &= 1 \\\\\nU_7 &= ar^6 = 1 \\cdot 64 = 64 \\\\\nU_1 + U_7 &= 1 + 64 = 65\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $U_1 + U_7$ adalah **65** (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Pada deret geometri dengan $r=3$, dua suku awal diganti dengan satu suku yang nilainya jumlah keduanya. Total 6 suku hasil penggantian adalah 1093. Tentukan suku pertama asli.",
-    "pilihan": [
-      "$0$",
-      "$2$",
-      "$3$",
-      "$4$",
-      "$1$"
-    ],
+    "pilihan": ["$0$", "$2$", "$3$", "$4$", "$1$"],
     "jawaban": "E",
-    "pembahasan": "Enam suku baru memuat tujuh suku asli, sehingga jumlahnya $a(3^7-1)/2=1093a$.\n\nJadi, hasilnya adalah $1$."
+    "pembahasan": "**Langkah 1: Pahami penggantian**\n\nDua suku awal $a + 3a = 4a$ diganti menjadi satu suku. Deret baru memiliki 6 suku yang memuat total 7 suku asli ($a$ sampai $ar^6$ dengan $r=3$).\n\n**Langkah 2: Hitung jumlah 7 suku asli**\n\n$$\n\\begin{aligned}\nS_7 &= \\frac{a(3^7 - 1)}{3 - 1} \\\\\n&= \\frac{a(2187 - 1)}{2} \\\\\n&= \\frac{a \\cdot 2186}{2} \\\\\n&= 1093a\n\\end{aligned}\n$$\n\n**Langkah 3: Samakan dengan total yang diketahui**\n\n$$\n\\begin{aligned}\n1093a &= 1093 \\\\\na &= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertama asli adalah **1** (Jawaban: **E**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan geometri positif memiliki $U_5=48$ dan $U_8=6$. Jika dipilih semua suku dari indeks 2 sampai 10 yang lebih dari 20, berapa jumlahnya?",
-    "pilihan": [
-      "$654$",
-      "$699$",
-      "$789$",
-      "$834$",
-      "$744$"
-    ],
+    "pilihan": ["$654$", "$699$", "$789$", "$834$", "$744$"],
     "jawaban": "E",
-    "pembahasan": "Rasio memenuhi $r^3=1/8$, jadi $r=1/2$. Suku ke-2 sampai ke-7: 384,192,96,48,24,12. Yang lebih besar dari 20 ialah lima suku pertama dari daftar tersebut.\n\nJadi, hasilnya adalah $744$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{U_8}{U_5} &= r^3 \\\\\nr^3 &= \\frac{6}{48} = \\frac{1}{8} \\\\\nr &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_5 &= ar^4 = 48 \\\\\na \\left(\\frac{1}{2}\\right)^4 &= 48 \\\\\n\\frac{a}{16} &= 48 \\\\\na &= 768\n\\end{aligned}\n$$\n\n**Langkah 3: Daftar suku indeks 2 sampai 10**\n\n$$\n\\begin{aligned}\nU_2 &= 384 \\\\\nU_3 &= 192 \\\\\nU_4 &= 96 \\\\\nU_5 &= 48 \\\\\nU_6 &= 24 \\\\\nU_7 &= 12 \\\\\nU_8 &= 6 \\\\\nU_9 &= 3 \\\\\nU_{10} &= 1{,}5\n\\end{aligned}\n$$\n\nYang lebih dari 20: $384, 192, 96, 48, 24$ (5 suku).\n\n**Langkah 4: Jumlahkan**\n\n$$\n384 + 192 + 96 + 48 + 24 = 744\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **744** (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Suku-suku geometri berasio 2 dijumlahkan. Diketahui $S_n=2047$ dan $a$ merupakan bilangan bulat lebih dari 1. Berapa banyak nilai $n>1$ yang mungkin?",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$3$",
-      "$0$",
-      "$4$"
-    ],
+    "pilihan": ["$1$", "$2$", "$3$", "$0$", "$4$"],
     "jawaban": "D",
-    "pembahasan": "Persamaan $a(2^n-1)=2047=23\\cdot89$. Pembagi 23 dan 89 bukan satu kurang dari pangkat dua, sedangkan 2047 menghasilkan $a=1$. Jadi tidak ada nilai $n>1$.\n\nJadi, hasilnya adalah $0$."
+    "pembahasan": "**Langkah 1: Tulis persamaan jumlah**\n\nUntuk rasio 2:\n\n$$\nS_n = \\frac{a(2^n - 1)}{2 - 1} = a(2^n - 1) = 2047\n$$\n\n**Langkah 2: Faktorkan 2047**\n\n$$\n2047 = 23 \\times 89\n$$\n\n**Langkah 3: Periksa kemungkinan $n > 1$**\n\nPasangan $(a, 2^n - 1)$ yang mungkin:\n- $a = 23$, $2^n - 1 = 89 \\Rightarrow 2^n = 90$ (bukan pangkat 2)\n- $a = 89$, $2^n - 1 = 23 \\Rightarrow 2^n = 24$ (bukan pangkat 2)\n- $a = 1$, $2^n - 1 = 2047 \\Rightarrow 2^n = 2048 = 2^{11}$, tetapi $a = 1$ tidak memenuhi $a > 1$\n\nTidak ada nilai $n > 1$ yang memenuhi.\n\n**Kesimpulan:** Jadi, banyak nilai $n > 1$ yang mungkin adalah **0** (Jawaban: **D**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Deret geometri dengan rasio $-3$ memiliki 8 suku awal. Berapa rasio jumlah suku positif terhadap nilai mutlak jumlah suku negatif, jika suku pertama positif?",
-    "pilihan": [
-      "$\\frac{1}{3}$",
-      "$\\frac{1}{4}$",
-      "$\\frac{1}{2}$",
-      "$2$",
-      "$3$"
-    ],
+    "pilihan": ["$\\frac{1}{3}$", "$\\frac{1}{4}$", "$\\frac{1}{2}$", "$2$", "$3$"],
     "jawaban": "A",
-    "pembahasan": "Setiap suku negatif adalah -3 kali suku positif tepat sebelumnya. Maka jumlah mutlak negatif tiga kali jumlah positif.\n\nJadi, hasilnya adalah $\\frac{1}{3}$."
+    "pembahasan": "**Langkah 1: Identifikasi suku positif dan negatif**\n\nDengan $a > 0$ dan $r = -3$, suku-suku berganti tanda. Untuk 8 suku:\n- Positif: $U_1, U_3, U_5, U_7$ (indeks ganjil)\n- Negatif: $U_2, U_4, U_6, U_8$ (indeks genap)\n\n**Langkah 2: Hubungkan suku negatif dengan suku positif sebelumnya**\n\nSetiap suku negatif adalah $-3$ kali suku positif tepat sebelumnya:\n\n$$\n|U_2| = 3U_1, \\quad |U_4| = 3U_3, \\quad |U_6| = 3U_5, \\quad |U_8| = 3U_7\n$$\n\n**Langkah 3: Bandingkan jumlah**\n\n$$\n\\begin{aligned}\n\\sum |U_{\\text{negatif}}| &= 3(U_1 + U_3 + U_5 + U_7) \\\\\n&= 3 \\sum U_{\\text{positif}}\n\\end{aligned}\n$$\n\nMaka rasio $= \\frac{\\sum U_{\\text{positif}}}{\\sum |U_{\\text{negatif}}|} = \\frac{1}{3}$.\n\n**Kesimpulan:** Jadi, rasionya adalah **$\\frac{1}{3}$** (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Untuk barisan geometri positif naik, $U_1=9$ dan $U_7=81$. Jika $U_4$ dihapus dari daftar 7 suku awal, berapa hasil kali tiga pasangan suku yang indeksnya berjumlah 8?",
-    "pilihan": [
-      "$340930031$",
-      "$364175260$",
-      "$387420489$",
-      "$410665718$",
-      "$433910947$"
-    ],
+    "pilihan": ["$340930031$", "$364175260$", "$387420489$", "$410665718$", "$433910947$"],
     "jawaban": "C",
-    "pembahasan": "Setiap pasangan indeks yang berjumlah 8 mempunyai hasil kali sama dengan $U_1U_7=729$. Pasang $(1,7),(2,6),(3,5)$; hasil kali ketiganya $729^3$.\n\nJadi, hasilnya adalah $387420489$."
+    "pembahasan": "**Langkah 1: Gunakan sifat hasil kali suku berjarak sama**\n\nUntuk barisan geometri, pasangan indeks yang berjumlah 8 memiliki hasil kali sama dengan $U_1 U_7$:\n\n$$\nU_1 U_7 = 9 \\times 81 = 729\n$$\n\nPasangan tersebut: $(1,7)$, $(2,6)$, $(3,5)$.\n\n**Langkah 2: Hitung hasil kali ketiga pasangan**\n\n$$\n\\begin{aligned}\n(U_1U_7)(U_2U_6)(U_3U_5) &= 729 \\times 729 \\times 729 \\\\\n&= 729^3 \\\\\n&= (3^6)^3 \\\\\n&= 3^{18} \\\\\n&= 387.420.489\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasil kalinya adalah **387420489** (Jawaban: **C**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Deret $1+3+9+\\cdots+3^{n-1}$ mempunyai tepat 4 digit pada notasi desimal. Berapa banyak nilai $n$ yang mungkin?",
-    "pilihan": [
-      "$1$",
-      "$2$",
-      "$4$",
-      "$5$",
-      "$3$"
-    ],
+    "pilihan": ["$1$", "$2$", "$4$", "$5$", "$3$"],
     "jawaban": "E",
-    "pembahasan": "Jumlahnya $(3^n-1)/2$. Syarat $1000\\le S_n\\le9999$ berarti $2001\\le3^n\\le19999$. Karena $3^7=2187$ dan $3^9=19683$, indeks yang memenuhi 7,8,9.\n\nJadi, hasilnya adalah $3$."
+    "pembahasan": "**Langkah 1: Tulis rumus jumlah**\n\n$$\nS_n = \\frac{3^n - 1}{3 - 1} = \\frac{3^n - 1}{2}\n$$\n\n**Langkah 2: Terapkan syarat 4 digit**\n\n$1000 \\le S_n \\le 9999$:\n\n$$\n\\begin{aligned}\n1000 &\\le \\frac{3^n - 1}{2} \\le 9999 \\\\\n2000 &\\le 3^n - 1 \\le 19998 \\\\\n2001 &\\le 3^n \\le 19999\n\\end{aligned}\n$$\n\n**Langkah 3: Periksa nilai $n$**\n\n$$\n\\begin{aligned}\n3^6 &= 729 \\quad (\\text{terlalu kecil}) \\\\\n3^7 &= 2187 \\quad \\checkmark \\\\\n3^8 &= 6561 \\quad \\checkmark \\\\\n3^9 &= 19683 \\quad \\checkmark \\\\\n3^{10} &= 59049 \\quad (\\text{terlalu besar})\n\\end{aligned}\n$$\n\nNilai $n$ yang memenuhi: $7, 8, 9$ → 3 nilai.\n\n**Kesimpulan:** Jadi, banyak nilai $n$ adalah **3** (Jawaban: **E**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Pada barisan geometri positif, $U_2=8$ dan $U_6=128$. Berapa jumlah kebalikan suku ke-2 sampai ke-6?",
-    "pilihan": [
-      "$\\frac{25}{128}$",
-      "$\\frac{7}{32}$",
-      "$\\frac{31}{128}$",
-      "$\\frac{17}{64}$",
-      "$\\frac{37}{128}$"
-    ],
+    "pilihan": ["$\\frac{25}{128}$", "$\\frac{7}{32}$", "$\\frac{31}{128}$", "$\\frac{17}{64}$", "$\\frac{37}{128}$"],
     "jawaban": "C",
-    "pembahasan": "Rasio positif memenuhi $r^4=16$, jadi $r=2$. Kebalikan suku membentuk deret geometri dengan suku awal $1/8$ dan rasio $1/2$.\n\nJadi, hasilnya adalah $\\frac{31}{128}$."
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{U_6}{U_2} &= r^4 \\\\\nr^4 &= \\frac{128}{8} = 16 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan deret kebalikan**\n\nSuku ke-2 sampai ke-6: $8, 16, 32, 64, 128$.\n\nKebalikannya: $\\frac{1}{8}, \\frac{1}{16}, \\frac{1}{32}, \\frac{1}{64}, \\frac{1}{128}$ — deret geometri dengan suku awal $\\frac{1}{8}$ dan rasio $\\frac{1}{2}$.\n\n**Langkah 3: Hitung jumlah 5 suku**\n\n$$\n\\begin{aligned}\nS &= \\frac{\\frac{1}{8}\\left(1 - \\left(\\frac{1}{2}\\right)^5\\right)}{1 - \\frac{1}{2}} \\\\\n&= \\frac{\\frac{1}{8}\\left(1 - \\frac{1}{32}\\right)}{\\frac{1}{2}} \\\\\n&= \\frac{1}{4} \\times \\frac{31}{32} \\\\\n&= \\frac{31}{128}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah kebalikannya adalah **$\\frac{31}{128}$** (Jawaban: **C**)."
   }
 ]
