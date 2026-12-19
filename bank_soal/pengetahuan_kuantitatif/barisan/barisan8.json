@@ -10,33 +10,21 @@
       "Suku ke-5 = 29, Beda = 6"
     ],
     "jawaban": "B",
-    "pembahasan": "Rumus: $a_n = S_n - S_{n-1}$\n\n$S_5 = 3(5)^2 - 5 = 75 - 5 = 70$\n$S_4 = 3(4)^2 - 4 = 48 - 4 = 44$\n$a_5 = 70 - 44 = 26$\n\nCari beda:\n$a_1 = S_1 = 3(1)^2 - 1 = 2$\n$a_2 = S_2 - S_1 = (12-2) - 2 = 8$\n$d = a_2 - a_1 = 8 - 2 = 6$\n\nJawaban: Suku ke-5 = 26, Beda = 6"
+    "pembahasan": "**Langkah 1: Cari suku ke-5 dengan relasi $a_n = S_n - S_{n-1}$**\n\n$$\n\\begin{aligned}\nS_5 &= 3(5)^2 - 5 = 75 - 5 = 70 \\\\\nS_4 &= 3(4)^2 - 4 = 48 - 4 = 44 \\\\\na_5 &= S_5 - S_4 = 70 - 44 = 26\n\\end{aligned}\n$$\n\n**Langkah 2: Cari beda ($d$)**\n\nUntuk $S_n = An^2 + Bn$, beda $d = 2A$. Dari $S_n = 3n^2 - n$, diperoleh $A = 3$:\n\n$$\n\\begin{aligned}\nd &= 2A \\\\\n&= 2 \\times 3 \\\\\n&= 6\n\\end{aligned}\n$$\n\n**Verifikasi:** $a_1 = S_1 = 3 - 1 = 2$; $a_2 = S_2 - S_1 = (12 - 2) - 2 = 8$; $d = 8 - 2 = 6$.\n\n**Kesimpulan:** Suku ke-5 = **26**, Beda = **6** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "pertanyaan": "Sebuah barisan aritmetika dan barisan geometri memiliki suku pertama dan suku ketiga yang sama, yaitu 4 dan 36. Jika suku kedua barisan aritmetika lebih besar dari suku kedua barisan geometri, maka beda dari barisan aritmetika adalah...",
-    "pilihan": [
-      "8",
-      "10",
-      "12",
-      "16",
-      "18"
-    ],
+    "pilihan": ["8", "10", "12", "16", "18"],
     "jawaban": "D",
-    "pembahasan": "Barisan aritmetika:\n$a_1 = 4$, $a_3 = 36$\n$a_3 = a_1 + 2d$\n$36 = 4 + 2d$\n$2d = 32$\n$d = 16$\n\n$a_2 = 4 + 16 = 20$\n\nBarisan geometri:\n$u_1 = 4$, $u_3 = 36$\n$u_3 = u_1 r^2$\n$36 = 4r^2$\n$r^2 = 9$\n$r = 3$ atau $r = -3$\n\n$u_2 = 4r = 12$ atau $-12$\n\nKondisi terpenuhi: $20 > 12$ atau $20 > -12$"
+    "pembahasan": "**Langkah 1: Cari beda barisan aritmetika**\n\n$$\n\\begin{aligned}\na_3 &= a_1 + 2d \\\\\n36 &= 4 + 2d \\\\\n2d &= 32 \\\\\nd &= 16\n\\end{aligned}\n$$\n\nMaka $a_2 = 4 + 16 = 20$.\n\n**Langkah 2: Cari suku kedua barisan geometri**\n\n$$\n\\begin{aligned}\nu_3 &= u_1 r^2 \\\\\n36 &= 4r^2 \\\\\nr^2 &= 9 \\\\\nr &= 3 \\text{ atau } r = -3\n\\end{aligned}\n$$\n\nMaka $u_2 = 4r = 12$ atau $-12$.\n\n**Langkah 3: Cek kondisi**\n\nSuku kedua aritmetika ($20$) lebih besar dari suku kedua geometri ($12$ atau $-12$) → **terpenuhi**.\n\n**Kesimpulan:** Jadi, beda barisan aritmetika adalah **16** (Jawaban: **D**)."
   },
   {
     "id": 3,
     "pertanyaan": "Jika $a, b, c$ adalah barisan aritmetika dan $a^2, b^2, c^2$ adalah barisan geometri, maka nilai dari $\\frac{a}{c} + \\frac{c}{a}$ adalah...",
-    "pilihan": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
+    "pilihan": ["1", "2", "3", "4", "5"],
     "jawaban": "B",
-    "pembahasan": "Barisan aritmetika: $2b = a + c$\nBarisan geometri: $(b^2)^2 = a^2 c^2$\n$b^4 = (ac)^2$\n$b^2 = ac$ (asumsi positif)\n\nSubstitusi $b = \\frac{a+c}{2}$:\n$(\\frac{a+c}{2})^2 = ac$\n$\\frac{a^2+2ac+c^2}{4} = ac$\n$a^2+2ac+c^2 = 4ac$\n$a^2-2ac+c^2 = 0$\n$(a-c)^2 = 0$\n$a = c$\n\n$\\frac{a}{c} + \\frac{c}{a} = 1 + 1 = 2$"
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\n$$\n2b = a + c \\quad \\cdots (1)\n$$\n\n**Langkah 2: Gunakan syarat barisan geometri**\n\n$a^2, b^2, c^2$ geometri → $(b^2)^2 = a^2 c^2$, sehingga $b^2 = ac$ (untuk bilangan positif).\n\n**Langkah 3: Substitusi $b = \\frac{a+c}{2}$**\n\n$$\n\\begin{aligned}\n\\left(\\frac{a+c}{2}\\right)^2 &= ac \\\\\n\\frac{a^2 + 2ac + c^2}{4} &= ac \\\\\na^2 + 2ac + c^2 &= 4ac \\\\\na^2 - 2ac + c^2 &= 0 \\\\\n(a-c)^2 &= 0 \\\\\na &= c\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung nilai yang diminta**\n\n$$\n\\frac{a}{c} + \\frac{c}{a} = \\frac{a}{a} + \\frac{a}{a} = 1 + 1 = 2\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **2** (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -49,20 +37,14 @@
       "$a=16, r=1/4$"
     ],
     "jawaban": "A",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r} = 16$\n$u_2 = ar = 3$\n\nDari $u_2$: $a = \\frac{3}{r}$\nSubstitusi:\n$\\frac{3/r}{1-r} = 16$\n$3 = 16r(1-r)$\n$16r^2 - 16r + 3 = 0$\n\nFaktor:\n$(4r-1)(4r-3) = 0$\n$r = 1/4$ atau $r = 3/4$\n\nUntuk $r = 1/4$:\n$a = \\frac{3}{1/4} = 12$"
+    "pembahasan": "**Langkah 1: Tulis persamaan yang diketahui**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} = 16 \\quad \\cdots (1) \\\\\nu_2 &= ar = 3 \\quad \\cdots (2)\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi $a = \\frac{3}{r}$ ke (1)**\n\n$$\n\\begin{aligned}\n\\frac{\\frac{3}{r}}{1-r} &= 16 \\\\\n3 &= 16r(1-r) \\\\\n16r^2 - 16r + 3 &= 0 \\\\\n(4r-1)(4r-3) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $r = \\frac{1}{4}$ atau $r = \\frac{3}{4}$.\n\n**Langkah 3: Cari $a$ untuk $r = \\frac{1}{4}$**\n\n$$\na = \\frac{3}{1/4} = 12\n$$\n\n(Untuk $r = \\frac{3}{4}$, $a = 4$ — tidak ada di pilihan.)\n\n**Kesimpulan:** Jadi, $a = 12$ dan $r = \\frac{1}{4}$ (Jawaban: **A**)."
   },
   {
     "id": 5,
     "pertanyaan": "Sebuah barisan geometri tak hingga memiliki jumlah 24. Jika jumlah suku-suku berindeks genap adalah 8, maka suku pertama dari barisan tersebut adalah...",
-    "pilihan": [
-      "9",
-      "12",
-      "18",
-      "21",
-      "24"
-    ],
+    "pilihan": ["9", "12", "18", "21", "24"],
     "jawaban": "B",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r} = 24$\n\nSuku genap: $ar, ar^3, ar^5, ...$\nRasio baru: $r^2$\n$S_{genap} = \\frac{ar}{1-r^2} = 8$\n\nBagi persamaan:\n$\\frac{a/(1-r)}{ar/(1-r^2)} = \\frac{24}{8}$\n$\\frac{1-r^2}{r(1-r)} = 3$\n$\\frac{(1-r)(1+r)}{r(1-r)} = 3$\n$\\frac{1+r}{r} = 3$\n$1+r = 3r$\n$1 = 2r$\n$r = 1/2$\n\nSubstitusi:\n$\\frac{a}{1-1/2} = 24$\n$\\frac{a}{1/2} = 24$\n$2a = 24$\n$a = 12$"
+    "pembahasan": "**Langkah 1: Tulis persamaan jumlah tak hingga**\n\n$$\n\\frac{a}{1-r} = 24 \\quad \\cdots (1)\n$$\n\n**Langkah 2: Tulis persamaan jumlah suku genap**\n\nSuku genap: $ar, ar^3, ar^5, \\dots$ dengan suku pertama $ar$ dan rasio $r^2$:\n\n$$\n\\frac{ar}{1-r^2} = 8 \\quad \\cdots (2)\n$$\n\n**Langkah 3: Bagi (1) dengan (2)**\n\n$$\n\\begin{aligned}\n\\frac{\\frac{a}{1-r}}{\\frac{ar}{1-r^2}} &= \\frac{24}{8} \\\\\n\\frac{1-r^2}{r(1-r)} &= 3 \\\\\n\\frac{(1-r)(1+r)}{r(1-r)} &= 3 \\\\\n\\frac{1+r}{r} &= 3 \\\\\n1 + r &= 3r \\\\\n1 &= 2r \\\\\nr &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 4: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\n\\frac{a}{1 - \\frac{1}{2}} &= 24 \\\\\n\\frac{a}{\\frac{1}{2}} &= 24 \\\\\n2a &= 24 \\\\\na &= 12\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertamanya adalah **12** (Jawaban: **B**)."
   },
   {
     "id": 6,
@@ -75,163 +57,91 @@
       "$y^{12} = x^6z^4$"
     ],
     "jawaban": "D",
-    "pembahasan": "Barisan aritmetika:\n$2\\log_4 y = \\log_2 x + \\log_8 z$\n\nUbah basis ke 2:\n$2\\cdot\\frac{\\log_2 y}{2} = \\log_2 x + \\frac{\\log_2 z}{3}$\n$\\log_2 y = \\log_2 x + \\frac{1}{3}\\log_2 z$\n\nKalikan 6:\n$6\\log_2 y = 6\\log_2 x + 2\\log_2 z$\n$\\log_2 y^6 = \\log_2 x^6 + \\log_2 z^2$\n$\\log_2 y^6 = \\log_2 (x^6 z^2)$\n$y^6 = x^6 z^2$"
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\nSuku tengah = rata-rata suku tepi:\n\n$$\n2\\log_4 y = \\log_2 x + \\log_8 z\n$$\n\n**Langkah 2: Ubah semua ke basis 2**\n\nGunakan $\\log_{b^n} y = \\frac{1}{n}\\log_b y$:\n\n$$\n\\begin{aligned}\n2 \\cdot \\frac{\\log_2 y}{2} &= \\log_2 x + \\frac{\\log_2 z}{3} \\\\\n\\log_2 y &= \\log_2 x + \\frac{1}{3}\\log_2 z\n\\end{aligned}\n$$\n\n**Langkah 3: Kalikan 6 untuk menghilangkan pecahan**\n\n$$\n\\begin{aligned}\n6\\log_2 y &= 6\\log_2 x + 2\\log_2 z \\\\\n\\log_2 y^6 &= \\log_2 x^6 + \\log_2 z^2 \\\\\n\\log_2 y^6 &= \\log_2 (x^6 z^2) \\\\\ny^6 &= x^6 z^2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hubungannya adalah **$y^6 = x^6 z^2$** (Jawaban: **D**)."
   },
   {
     "id": 7,
     "pertanyaan": "Jika $S_n$ adalah jumlah $n$ suku pertama dari deret aritmetika, dan $S_{10}=100$ dan $S_{20}=400$, maka nilai $S_{30}$ adalah...",
-    "pilihan": [
-      "900",
-      "950",
-      "1000",
-      "1050",
-      "1100"
-    ],
+    "pilihan": ["900", "950", "1000", "1050", "1100"],
     "jawaban": "A",
-    "pembahasan": "$S_{10} = 5(2a+9d) = 100$\n$2a+9d = 20$\n\n$S_{20} = 10(2a+19d) = 400$\n$2a+19d = 40$\n\nKurangi:\n$(2a+19d) - (2a+9d) = 40-20$\n$10d = 20$\n$d = 2$\n\nSubstitusi:\n$2a+9(2) = 20$\n$2a+18 = 20$\n$2a = 2$\n$a = 1$\n\n$S_{30} = 15(2(1)+29(2))$\n$S_{30} = 15(2+58) = 15\\times60 = 900$"
+    "pembahasan": "**Langkah 1: Tulis persamaan dari $S_{10}$ dan $S_{20}$**\n\n$$\n\\begin{aligned}\nS_{10} &= \\frac{10}{2}(2a + 9d) = 100 \\\\\n5(2a + 9d) &= 100 \\\\\n2a + 9d &= 20 \\quad \\cdots (1) \\\\\nS_{20} &= \\frac{20}{2}(2a + 19d) = 400 \\\\\n10(2a + 19d) &= 400 \\\\\n2a + 19d &= 40 \\quad \\cdots (2)\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi untuk mencari $d$ dan $a$**\n\nKurangi (2) dengan (1):\n\n$$\n\\begin{aligned}\n10d &= 20 \\\\\nd &= 2\n\\end{aligned}\n$$\n\nSubstitusi $d = 2$ ke (1):\n\n$$\n\\begin{aligned}\n2a + 9(2) &= 20 \\\\\n2a + 18 &= 20 \\\\\n2a &= 2 \\\\\na &= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_{30}$**\n\n$$\n\\begin{aligned}\nS_{30} &= \\frac{30}{2}\\bigl(2a + 29d\\bigr) \\\\\n&= 15\\bigl(2(1) + 29(2)\\bigr) \\\\\n&= 15(2 + 58) \\\\\n&= 15 \\times 60 \\\\\n&= 900\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $S_{30}$ adalah **900** (Jawaban: **A**)."
   },
   {
     "id": 8,
     "pertanyaan": "Tiga bilangan $a, b, c$ membentuk barisan aritmetika. Jika $a+b+c=12$ dan $abc=48$, maka nilai $a^2+b^2+c^2$ adalah...",
-    "pilihan": [
-      "48",
-      "56",
-      "64",
-      "72",
-      "80"
-    ],
+    "pilihan": ["48", "56", "64", "72", "80"],
     "jawaban": "B",
-    "pembahasan": "Misal barisan: $b-d, b, b+d$\n\nJumlah:\n$(b-d)+b+(b+d) = 3b = 12$\n$b = 4$\n\nHasil kali:\n$(4-d)(4)(4+d) = 48$\n$4(16-d^2) = 48$\n$16-d^2 = 12$\n$d^2 = 4$\n$d = \\pm2$\n\nBarisan: $2,4,6$ atau $6,4,2$\n$a^2+b^2+c^2 = 4+16+36 = 56$"
+    "pembahasan": "**Langkah 1: Misalkan tiga bilangan aritmetika**\n\nMisalkan bilangan tersebut $b-d$, $b$, $b+d$.\n\n**Langkah 2: Gunakan jumlah untuk mencari $b$**\n\n$$\n\\begin{aligned}\n(b-d) + b + (b+d) &= 12 \\\\\n3b &= 12 \\\\\nb &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan hasil kali untuk mencari $d$**\n\n$$\n\\begin{aligned}\n(b-d)(b)(b+d) &= 48 \\\\\n(4-d)(4)(4+d) &= 48 \\\\\n4(16 - d^2) &= 48 \\\\\n16 - d^2 &= 12 \\\\\nd^2 &= 4 \\\\\nd &= \\pm 2\n\\end{aligned}\n$$\n\nBarisan: $2, 4, 6$ (atau $6, 4, 2$).\n\n**Langkah 4: Hitung $a^2 + b^2 + c^2$**\n\n$$\n\\begin{aligned}\na^2 + b^2 + c^2 &= 2^2 + 4^2 + 6^2 \\\\\n&= 4 + 16 + 36 \\\\\n&= 56\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $a^2 + b^2 + c^2$ adalah **56** (Jawaban: **B**)."
   },
   {
     "id": 9,
     "pertanyaan": "Sebuah barisan geometri tak hingga memiliki jumlah $S_\\infty$ dan rasio $r$. Jika $S_\\infty = 4r$, maka nilai suku pertama ($a$) adalah...",
-    "pilihan": [
-      "1",
-      "2",
-      "3",
-      "4",
-      "5"
-    ],
+    "pilihan": ["1", "2", "3", "4", "5"],
     "jawaban": "A",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r} = 4r$\n$a = 4r(1-r)$\n\nCoba $a=1$:\n$1 = 4r(1-r)$\n$1 = 4r-4r^2$\n$4r^2-4r+1 = 0$\n$(2r-1)^2 = 0$\n$r = 1/2$\n\nValid karena $|r|<1$\n$a = 1$"
+    "pembahasan": "**Langkah 1: Tulis persamaan**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} = 4r \\\\\na &= 4r(1-r)\n\\end{aligned}\n$$\n\n**Langkah 2: Uji $a = 1$**\n\n$$\n\\begin{aligned}\n1 &= 4r(1-r) \\\\\n1 &= 4r - 4r^2 \\\\\n4r^2 - 4r + 1 &= 0 \\\\\n(2r-1)^2 &= 0 \\\\\nr &= \\frac{1}{2}\n\\end{aligned}\n$$\n\nKarena $|r| = \\frac{1}{2} < 1$, nilai ini valid.\n\n**Kesimpulan:** Jadi, suku pertamanya adalah **1** (Jawaban: **A**)."
   },
   {
     "id": 10,
     "pertanyaan": "Sebuah barisan $a_1, a_2, a_3, ...$ didefinisikan sebagai $a_1=2, a_2=3$ dan $a_{n+2} = a_{n+1} + a_n$. Suku ke-6 dari barisan tersebut adalah...",
-    "pilihan": [
-      "10",
-      "13",
-      "16",
-      "21",
-      "24"
-    ],
+    "pilihan": ["10", "13", "16", "21", "24"],
     "jawaban": "D",
-    "pembahasan": "$a_1 = 2$\n$a_2 = 3$\n$a_3 = a_2 + a_1 = 3+2 = 5$\n$a_4 = a_3 + a_2 = 5+3 = 8$\n$a_5 = a_4 + a_3 = 8+5 = 13$\n$a_6 = a_5 + a_4 = 13+8 = 21$"
+    "pembahasan": "**Langkah 1: Hitung suku demi suku dengan relasi rekursif**\n\nDiketahui $a_1 = 2$, $a_2 = 3$, dan $a_{n+2} = a_{n+1} + a_n$.\n\n$$\n\\begin{aligned}\na_3 &= a_2 + a_1 = 3 + 2 = 5 \\\\\na_4 &= a_3 + a_2 = 5 + 3 = 8 \\\\\na_5 &= a_4 + a_3 = 8 + 5 = 13 \\\\\na_6 &= a_5 + a_4 = 13 + 8 = 21\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-6 adalah **21** (Jawaban: **D**)."
   },
   {
     "id": 11,
     "pertanyaan": "Tiga bilangan $a, b, c$ membentuk barisan geometri. Jika $a+b+c = 14$ dan $abc = 64$, maka nilai $a^2+b^2+c^2$ adalah...",
-    "pilihan": [
-      "48",
-      "56",
-      "64",
-      "84",
-      "96"
-    ],
+    "pilihan": ["48", "56", "64", "84", "96"],
     "jawaban": "D",
-    "pembahasan": "Misal barisan: $a/r, a, ar$\n\nHasil kali:\n$(a/r)(a)(ar) = a^3 = 64$\n$a = 4$\n\nJumlah:\n$4/r + 4 + 4r = 14$\n$4/r + 4r = 10$\nKalikan $r$:\n$4 + 4r^2 = 10r$\n$4r^2-10r+4 = 0$\n$2r^2-5r+2 = 0$\n$(2r-1)(r-2) = 0$\n$r = 2$ atau $1/2$\n\nBarisan: $2,4,8$ atau $8,4,2$\n$a^2+b^2+c^2 = 4+16+64 = 84$"
+    "pembahasan": "**Langkah 1: Misalkan tiga bilangan geometri**\n\nMisalkan bilangan tersebut $\\frac{a}{r}$, $a$, $ar$.\n\n**Langkah 2: Gunakan hasil kali untuk mencari $a$**\n\n$$\n\\begin{aligned}\n\\frac{a}{r} \\cdot a \\cdot ar &= 64 \\\\\na^3 &= 64 \\\\\na &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Gunakan jumlah untuk mencari $r$**\n\n$$\n\\begin{aligned}\n\\frac{4}{r} + 4 + 4r &= 14 \\\\\n\\frac{4}{r} + 4r &= 10 \\\\\n4 + 4r^2 &= 10r \\\\\n4r^2 - 10r + 4 &= 0 \\\\\n2r^2 - 5r + 2 &= 0 \\\\\n(2r-1)(r-2) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $r = 2$ atau $r = \\frac{1}{2}$.\n\n**Langkah 4: Tentukan barisan dan hitung jumlah kuadrat**\n\nBarisan: $2, 4, 8$ (atau $8, 4, 2$).\n\n$$\n\\begin{aligned}\na^2 + b^2 + c^2 &= 2^2 + 4^2 + 8^2 \\\\\n&= 4 + 16 + 64 \\\\\n&= 84\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $a^2 + b^2 + c^2$ adalah **84** (Jawaban: **D**)."
   },
   {
     "id": 12,
     "pertanyaan": "Sebuah barisan aritmetika memiliki jumlah 11 suku pertama adalah 121. Jika suku ke-3 adalah 5, maka suku ke-10 adalah...",
-    "pilihan": [
-      "15",
-      "17",
-      "19",
-      "21",
-      "23"
-    ],
+    "pilihan": ["15", "17", "19", "21", "23"],
     "jawaban": "C",
-    "pembahasan": "$S_{11} = \\frac{11}{2}(2a+10d) = 121$\n$11(a+5d) = 121$\n$a+5d = 11$ (suku ke-6)\n\n$a_3 = a+2d = 5$\n\nKurangi:\n$(a+5d)-(a+2d) = 11-5$\n$3d = 6$\n$d = 2$\n\nSubstitusi:\n$a+2(2) = 5$\n$a+4 = 5$\n$a = 1$\n\n$a_{10} = a+9d = 1+18 = 19$"
+    "pembahasan": "**Langkah 1: Tulis persamaan dari $S_{11}$**\n\n$$\n\\begin{aligned}\nS_{11} &= \\frac{11}{2}(2a + 10d) = 121 \\\\\n11(a + 5d) &= 121 \\\\\na + 5d &= 11 \\quad \\cdots (1)\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan $a_3 = 5$**\n\n$$\na + 2d = 5 \\quad \\cdots (2)\n$$\n\n**Langkah 3: Eliminasi untuk mencari $d$ dan $a$**\n\nKurangi (1) dengan (2):\n\n$$\n\\begin{aligned}\n3d &= 6 \\\\\nd &= 2\n\\end{aligned}\n$$\n\nSubstitusi $d = 2$ ke (2):\n\n$$\n\\begin{aligned}\na + 2(2) &= 5 \\\\\na + 4 &= 5 \\\\\na &= 1\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung suku ke-10**\n\n$$\n\\begin{aligned}\na_{10} &= a + 9d \\\\\n&= 1 + 9(2) \\\\\n&= 1 + 18 \\\\\n&= 19\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-10 adalah **19** (Jawaban: **C**)."
   },
   {
     "id": 13,
     "pertanyaan": "Suku ke-n dari barisan $1, 3, 7, 15, 31, ...$ adalah...",
-    "pilihan": [
-      "$n^2$",
-      "$2^n-1$",
-      "$2n-1$",
-      "$3n-2$",
-      "$n(n+1)/2$"
-    ],
+    "pilihan": ["$n^2$", "$2^n-1$", "$2n-1$", "$3n-2$", "$n(n+1)/2$"],
     "jawaban": "B",
-    "pembahasan": "$a_1 = 1 = 2^1-1$\n$a_2 = 3 = 2^2-1$\n$a_3 = 7 = 2^3-1$\n$a_4 = 15 = 2^4-1$\n$a_5 = 31 = 2^5-1$\n\nPola: $a_n = 2^n-1$"
+    "pembahasan": "**Langkah 1: Periksa pola setiap suku terhadap $2^n$**\n\n$$\n\\begin{aligned}\nU_1 &= 1 = 2^1 - 1 \\\\\nU_2 &= 3 = 2^2 - 1 \\\\\nU_3 &= 7 = 2^3 - 1 \\\\\nU_4 &= 15 = 2^4 - 1 \\\\\nU_5 &= 31 = 2^5 - 1\n\\end{aligned}\n$$\n\n**Langkah 2: Simpulkan rumus suku ke-$n$**\n\nSetiap suku sama dengan $2^n$ dikurangi 1:\n\n$$\na_n = 2^n - 1\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$2^n - 1$** (Jawaban: **B**)."
   },
   {
     "id": 14,
     "pertanyaan": "Sebuah deret geometri tak hingga konvergen memiliki suku pertama $a=32$. Jika jumlahnya adalah 64, maka suku kelima dari deret tersebut adalah...",
-    "pilihan": [
-      "1",
-      "2",
-      "4",
-      "8",
-      "16"
-    ],
+    "pilihan": ["1", "2", "4", "8", "16"],
     "jawaban": "B",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r} = 64$\n$\\frac{32}{1-r} = 64$\n$1-r = \\frac{32}{64} = \\frac{1}{2}$\n$r = 1-\\frac{1}{2} = \\frac{1}{2}$\n\n$a_5 = ar^4 = 32(\\frac{1}{2})^4$\n$a_5 = 32\\times\\frac{1}{16} = 2$"
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} = 64 \\\\\n\\frac{32}{1-r} &= 64 \\\\\n1 - r &= \\frac{32}{64} = \\frac{1}{2} \\\\\nr &= 1 - \\frac{1}{2} = \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung suku kelima**\n\n$$\n\\begin{aligned}\na_5 &= ar^4 \\\\\n&= 32 \\left(\\frac{1}{2}\\right)^4 \\\\\n&= 32 \\times \\frac{1}{16} \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku kelima adalah **2** (Jawaban: **B**)."
   },
   {
     "id": 15,
     "pertanyaan": "Jika $a_n = 2^{n+1}-2$ adalah suku ke-n dari suatu barisan, maka nilai dari $a_1+a_2+a_3$ adalah...",
-    "pilihan": [
-      "18",
-      "20",
-      "22",
-      "24",
-      "26"
-    ],
+    "pilihan": ["18", "20", "22", "24", "26"],
     "jawaban": "C",
-    "pembahasan": "$a_1 = 2^{2}-2 = 4-2 = 2$\n$a_2 = 2^{3}-2 = 8-2 = 6$\n$a_3 = 2^{4}-2 = 16-2 = 14$\n\nJumlah: $2+6+14 = 22$"
+    "pembahasan": "**Langkah 1: Hitung masing-masing suku**\n\n$$\n\\begin{aligned}\na_1 &= 2^{2} - 2 = 4 - 2 = 2 \\\\\na_2 &= 2^{3} - 2 = 8 - 2 = 6 \\\\\na_3 &= 2^{4} - 2 = 16 - 2 = 14\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan ketiga suku**\n\n$$\n\\begin{aligned}\na_1 + a_2 + a_3 &= 2 + 6 + 14 \\\\\n&= 22\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $a_1 + a_2 + a_3$ adalah **22** (Jawaban: **C**)."
   },
   {
     "id": 16,
     "pertanyaan": "Diketahui barisan aritmetika dengan suku pertama $a$ dan beda $b$. Jika $a, a+b, 3a$ juga membentuk barisan aritmetika, maka nilai dari $a/b$ adalah...",
-    "pilihan": [
-      "1/2",
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
+    "pilihan": ["1/2", "1", "2", "3", "4"],
     "jawaban": "B",
-    "pembahasan": "Barisan: $a, a+b, 3a$\nBeda konstan:\n$(a+b)-a = 3a-(a+b)$\n$b = 3a-a-b$\n$b = 2a-b$\n$2b = 2a$\n$b = a$\n\n$\\frac{a}{b} = \\frac{a}{a} = 1$"
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\nBarisan $a, a+b, 3a$ aritmetika jika selisih antar suku sama:\n\n$$\n\\begin{aligned}\n(a+b) - a &= 3a - (a+b) \\\\\nb &= 3a - a - b \\\\\nb &= 2a - b \\\\\n2b &= 2a \\\\\nb &= a\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung nilai $a/b$**\n\n$$\n\\frac{a}{b} = \\frac{a}{a} = 1\n$$\n\n**Kesimpulan:** Jadi, nilai $a/b$ adalah **1** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "pertanyaan": "Diketahui barisan $x_n = 2x_{n-1} + 1$, dengan $x_1=3$. Suku ke-4 dari barisan tersebut adalah...",
-    "pilihan": [
-      "15",
-      "19",
-      "25",
-      "31",
-      "35"
-    ],
+    "pilihan": ["15", "19", "25", "31", "35"],
     "jawaban": "D",
-    "pembahasan": "$x_1 = 3$\n$x_2 = 2(3)+1 = 7$\n$x_3 = 2(7)+1 = 15$\n$x_4 = 2(15)+1 = 31$"
+    "pembahasan": "**Langkah 1: Hitung suku demi suku dengan relasi rekursif**\n\nDiketahui $x_1 = 3$ dan $x_n = 2x_{n-1} + 1$.\n\n$$\n\\begin{aligned}\nx_2 &= 2(3) + 1 = 7 \\\\\nx_3 &= 2(7) + 1 = 15 \\\\\nx_4 &= 2(15) + 1 = 31\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-4 adalah **31** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "pertanyaan": "Jumlah suku ke-n dari suatu deret adalah $S_n = 5n^2 - 3n$. Suku ke-4 dari deret tersebut adalah...",
-    "pilihan": [
-      "22",
-      "24",
-      "32",
-      "36",
-      "38"
-    ],
+    "pilihan": ["22", "24", "32", "36", "38"],
     "jawaban": "C",
-    "pembahasan": "$a_n = S_n - S_{n-1}$\n\n$S_4 = 5(16)-12 = 80-12 = 68$\n$S_3 = 5(9)-9 = 45-9 = 36$\n\n$a_4 = 68-36 = 32$"
+    "pembahasan": "**Langkah 1: Gunakan relasi $a_n = S_n - S_{n-1}$**\n\nHitung $S_4$ dan $S_3$:\n\n$$\n\\begin{aligned}\nS_4 &= 5(16) - 12 = 80 - 12 = 68 \\\\\nS_3 &= 5(9) - 9 = 45 - 9 = 36\n\\end{aligned}\n$$\n\n**Langkah 2: Kurangkan untuk memperoleh $a_4$**\n\n$$\n\\begin{aligned}\na_4 &= S_4 - S_3 \\\\\n&= 68 - 36 \\\\\n&= 32\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-4 adalah **32** (Jawaban: **C**)."
   },
   {
     "id": 19,
@@ -244,19 +154,13 @@
       "$a,b,c$ tidak bisa bilangan real"
     ],
     "jawaban": "D",
-    "pembahasan": "Barisan aritmetika: $2b = a+c$\nBarisan geometri: $b^2 = ac$\n\nSubstitusi:\n$(\\frac{a+c}{2})^2 = ac$\n$\\frac{a^2+2ac+c^2}{4} = ac$\n$a^2+2ac+c^2 = 4ac$\n$a^2-2ac+c^2 = 0$\n$(a-c)^2 = 0$\n$a = c$\n\nDari $2b = a+c = 2a$\n$b = a$\n\nJadi $a = b = c$"
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\n$$\n2b = a + c \\quad \\cdots (1)\n$$\n\n**Langkah 2: Gunakan syarat barisan geometri**\n\n$$\nb^2 = ac \\quad \\cdots (2)\n$$\n\n**Langkah 3: Substitusi $b = \\frac{a+c}{2}$ ke (2)**\n\n$$\n\\begin{aligned}\n\\left(\\frac{a+c}{2}\\right)^2 &= ac \\\\\n\\frac{a^2 + 2ac + c^2}{4} &= ac \\\\\na^2 + 2ac + c^2 &= 4ac \\\\\na^2 - 2ac + c^2 &= 0 \\\\\n(a-c)^2 &= 0 \\\\\na &= c\n\\end{aligned}\n$$\n\n**Langkah 4: Simpulkan hubungan $a, b, c$**\n\nDari $2b = a + c = 2a$, diperoleh $b = a$. Jadi $a = b = c$.\n\n**Kesimpulan:** Jadi, **$a = b = c$** (Jawaban: **D**)."
   },
   {
     "id": 20,
     "pertanyaan": "Jumlah tak hingga dari suatu deret geometri adalah 18. Jika suku pertamanya 12, maka rasio dari deret tersebut adalah...",
-    "pilihan": [
-      "1/2",
-      "1/3",
-      "2/3",
-      "3/4",
-      "4/5"
-    ],
+    "pilihan": ["1/2", "1/3", "2/3", "3/4", "4/5"],
     "jawaban": "B",
-    "pembahasan": "$S_\\infty = \\frac{a}{1-r} = 18$\n$\\frac{12}{1-r} = 18$\n$1-r = \\frac{12}{18} = \\frac{2}{3}$\n$r = 1-\\frac{2}{3} = \\frac{1}{3}$"
+    "pembahasan": "**Langkah 1: Gunakan rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n18 &= \\frac{12}{1-r}\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $r$**\n\n$$\n\\begin{aligned}\n1 - r &= \\frac{12}{18} \\\\\n1 - r &= \\frac{2}{3} \\\\\nr &= 1 - \\frac{2}{3} \\\\\nr &= \\frac{1}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio deret tersebut adalah **$\\frac{1}{3}$** (Jawaban: **B**)."
   }
 ]
