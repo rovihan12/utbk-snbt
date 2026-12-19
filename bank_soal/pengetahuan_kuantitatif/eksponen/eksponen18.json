@@ -3,57 +3,33 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{3}\\log (x+2)-{}^{3}\\log (x-6)=2$, tentukan $x^2$.",
-    "pilihan": [
-      "$55$",
-      "$49$",
-      "$37$",
-      "$61$",
-      "$43$"
-    ],
+    "pilihan": ["$55$", "$49$", "$37$", "$61$", "$43$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nDomain mensyaratkan $x>6$. Gabungkan selisih log sebagai log rasio.\n\nLangkah 2\nDiperoleh $\\frac{x+2}{x-6}=9$. Kalikan silang, lalu selesaikan persamaan linear. Akar $x=7$ sah.\n\nLangkah 3\nSubstitusi ke bentuk yang ditanyakan, hasil $49$.\n\nJawaban: B — $49$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\n$$\nx - 6 > 0 \\Rightarrow x > 6\n$$\n\nSyarat irisan: $x > 6$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{3}\\log\\left(\\frac{x + 2}{x - 6}\\right) = 2\n$$\n\n$$\n\\frac{x + 2}{x - 6} = 3^2 = 9\n$$\n\n**Langkah 3: Selesaikan**\n\n$$\n\\begin{aligned}\nx + 2 &= 9(x - 6) \\\\\nx + 2 &= 9x - 54 \\\\\n56 &= 8x \\\\\nx &= 7\n\\end{aligned}\n$$\n\nMemenuhi syarat $x > 6$ ✓\n\n**Langkah 4: Hitung $x^2$**\n\n$$\nx^2 = 7^2 = 49\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{49}$ (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Diketahui $3^{2x} - 5 \\cdot 3^{x} - 36=0$. Tentukan nilai $3^{2x}$.",
-    "pilihan": [
-      "$71$",
-      "$61$",
-      "$101$",
-      "$81$",
-      "$91$"
-    ],
+    "pilihan": ["$71$", "$61$", "$101$", "$81$", "$91$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nAmbil $t=3^{x}>0$; bentuknya $t^{2} - 5 t - 36=0$.\n\nLangkah 2\nFaktor $\\left(t - 9\\right) \\left(t + 4\\right)=0$. Akar negatif $-4$ ditolak. Maka $t=9,\\ x=2$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $81$.\n\nJawaban: D — $81$."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\nt^2 - 5t - 36 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 9)(t + 4) = 0\n$$\n\nAkar $t = 9$ atau $t = -4$. Karena $t > 0$, ambil $t = 9$.\n\n**Langkah 3: Hitung $3^{2x}$**\n\n$$\n3^{2x} = t^2 = 9^2 = 81\n$$\n\n**Kesimpulan:** Jadi, $3^{2x} = \\mathbf{81}$ (Jawaban: **D**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Dalam rentang bulat $-3\\le x\\le12$, fungsi $f(x)=\\sqrt{{}^{3}\\log (x-0)-1}$ terdefinisi. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$66$",
-      "$93$",
-      "$84$",
-      "$75$",
-      "$57$"
-    ],
+    "pilihan": ["$66$", "$93$", "$84$", "$75$", "$57$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nEkspresi dalam akar harus tidak negatif: ${}^{3}\\log (x-0)\\ge1$.\n\nLangkah 2\nBasis meningkat, jadi $x-0\\ge3$; numerus otomatis positif. Bilangan bulat yang memenuhi: 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $75$.\n\nJawaban: D — $75$."
+    "pembahasan": "**Langkah 1: Syarat di dalam akar non-negatif**\n\n$$\n{}^{3}\\log x - 1 \\ge 0 \\Rightarrow {}^{3}\\log x \\ge 1\n$$\n\n**Langkah 2: Selesaikan**\n\nBasis $3 > 1$:\n\n$$\nx \\ge 3^1 = 3\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-3 \\le x \\le 12$**\n\nBilangan bulat yang memenuhi: $x = 3, 4, 5, 6, 7, 8, 9, 10, 11, 12$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n3 + 4 + \\dots + 12 = \\frac{10 \\cdot 15}{2} = 75\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$75$** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah partikel suatu bahan adalah 729. Setiap 2 menit tersisa sepertiga. Berapa menit hingga jumlah menjadi 27?",
-    "pilihan": [
-      "$4$",
-      "$5$",
-      "$6$",
-      "$7$",
-      "$8$"
-    ],
+    "pilihan": ["$4$", "$5$", "$6$", "$7$", "$8$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nGunakan model $M(t)=M_0(\\frac{1}{3})^{t/2}$.\n\nLangkah 2\nPada 3 periode, rasio akhir terhadap awal $\\frac{1}{27}$.\n\nLangkah 3\nJumlah periode 3, jadi 6 menit.\n\nJawaban: C — $6$."
+    "pembahasan": "**Langkah 1: Model peluruhan**\n\n$$\nM(t) = 729 \\cdot \\left(\\frac{1}{3}\\right)^{t/2}\n$$\n\n**Langkah 2: Cari saat $M(t) = 27$**\n\n$$\n\\begin{aligned}\n729 \\cdot \\left(\\frac{1}{3}\\right)^{t/2} &= 27 \\\\\n\\left(\\frac{1}{3}\\right)^{t/2} &= \\frac{27}{729} = \\frac{1}{27} = \\left(\\frac{1}{3}\\right)^3 \\\\\n\\frac{t}{2} &= 3 \\\\\nt &= 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, waktu yang diperlukan adalah **$6$ menit** (Jawaban: **C**)."
   },
   {
     "id": 5,
@@ -67,189 +43,111 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nPernyataan (1) hanya memberi $x\\ne0$, sehingga tanda belum pasti.\n\nLangkah 2\nPernyataan (2) dengan basis meningkat berarti $x<0$.\n\nLangkah 3\nHanya (2) cukup.\n\nKesimpulan: pilihan B."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$3^{|x|} > 1 = 3^0 \\Rightarrow |x| > 0 \\Rightarrow x \\ne 0$.\n\nIni tidak menentukan tanda $x$ (bisa positif atau negatif). **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$3^x < 1 = 3^0$. Basis $3 > 1$, maka $x < 0$. **CUKUP** (menjawab \"ya\").\n\n**Kesimpulan:** Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sqrt[2]{3^{2x}}=27$, tentukan $x+1$.",
-    "pilihan": [
-      "$4$",
-      "$3$",
-      "$2$",
-      "$5$",
-      "$6$"
-    ],
+    "pilihan": ["$4$", "$3$", "$2$", "$5$", "$6$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nUntuk basis positif, akar pangkat $2$ dapat ditulis sebagai pangkat $\\frac{1}{2}$.\n\nLangkah 2\nRuas kiri menyederhana menjadi $3^{x}$, sehingga $3^{x}=3^{3}$.\n\nLangkah 3\nMaka $x=3$, dan nilai yang diminta $4$.\n\nJawaban: A — $4$."
+    "pembahasan": "**Langkah 1: Sederhanakan ruas kiri**\n\n$$\n\\sqrt{3^{2x}} = 3^{2x/2} = 3^x\n$$\n\n**Langkah 2: Ubah 27 menjadi pangkat 3**\n\n$$\n3^x = 27 = 3^3\n$$\n\n**Langkah 3: Samakan eksponen**\n\n$$\nx = 3\n$$\n\n**Langkah 4: Hitung $x + 1$**\n\n$$\nx + 1 = 3 + 1 = 4\n$$\n\n**Kesimpulan:** Jadi, $x + 1 = \\mathbf{4}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{3}\\log (x^{2} - 5 x + 13)=2$, berapa hasil kali seluruh nilai $x$?",
-    "pilihan": [
-      "$5$",
-      "$2$",
-      "$4$",
-      "$6$",
-      "$3$"
-    ],
+    "pilihan": ["$5$", "$2$", "$4$", "$6$", "$3$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nArgumen log harus positif. Ubah persamaan menjadi $x^{2} - 5 x + 13=9$.\n\nLangkah 2\nKurangi $9$ dan faktorkan $\\left(x - 4\\right) \\left(x - 1\\right)=0$. Akar $1$, $4$, keduanya membuat argumen $9$.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $4$.\n\nJawaban: C — $4$."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx^2 - 5x + 13 = 3^2 = 9\n$$\n\n**Langkah 2: Selesaikan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - 5x + 4 &= 0 \\\\\n(x - 4)(x - 1) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 4$ atau $x = 1$.\n\n**Langkah 3: Verifikasi numerus**\n\n- $x = 1$: $1 - 5 + 13 = 9 > 0$ ✓\n- $x = 4$: $16 - 20 + 13 = 9 > 0$ ✓\n\n**Langkah 4: Hasil kali**\n\n$$\n4 \\cdot 1 = 4\n$$\n\n**Kesimpulan:** Jadi, hasil kali seluruh nilai $x$ adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Dalam rentang bulat $-4\\le x\\le7$, berlaku $3^{x}\\ge3^{-1}$ dan $3^{\\left(x - 2\\right)^{2}}>3$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$19$",
-      "$21$",
-      "$17$",
-      "$25$",
-      "$23$"
-    ],
+    "pilihan": ["$19$", "$21$", "$17$", "$25$", "$23$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nSamakan basis meningkat, sehingga $x\\ge-1$ dan $\\left(x - 2\\right)^{2}>1$.\n\nLangkah 2\nSyarat kedua setara $x<1\\text{ atau }x>3$. Irisan dengan syarat awal memberi: Bilangan bulat yang memenuhi: -1, 0, 4, 5, 6, 7.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $21$.\n\nJawaban: B — $21$."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nBasis $3 > 1$: $x \\ge -1$.\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\nBasis $3 > 1$: $(x - 2)^2 > 1$.\n\n$$\nx - 2 < -1 \\quad \\text{atau} \\quad x - 2 > 1\n$$\n\n$$\nx < 1 \\quad \\text{atau} \\quad x > 3\n$$\n\n**Langkah 3: Iriskan semua syarat**\n\n$x \\ge -1$ dan ($x < 1$ atau $x > 3$) → $-1 \\le x < 1$ atau $x > 3$.\n\n**Langkah 4: Daftarkan bilangan bulat dalam rentang $-4 \\le x \\le 7$**\n\n$-1 \\le x < 1$: $x = -1, 0$.\n\n$x > 3$: $x = 4, 5, 6, 7$.\n\n**Langkah 5: Jumlahkan**\n\n$$\n-1 + 0 + 4 + 5 + 6 + 7 = 21\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$21$** (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $f(x)={}^{3}\\log \\left(\\frac{x}{27}\\right)$ pada $3\\le x\\le27$. Tentukan nilai maksimum.",
-    "pilihan": [
-      "$3$",
-      "$2$",
-      "$0$",
-      "$4$",
-      "$1$"
-    ],
+    "pilihan": ["$3$", "$2$", "$0$", "$4$", "$1$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nArgumen positif dan meningkat pada interval; basis lebih dari 1, jadi fungsi juga meningkat.\n\nLangkah 2\nBatas bawah: $f(3)=-2$. Batas atas: $f(27)=0$.\n\nLangkah 3\nGunakan kedua nilai batas. Hasilnya $0$.\n\nJawaban: C — $0$."
+    "pembahasan": "**Langkah 1: Analisis kemonotonan**\n\nFungsi $f(x) = {}^{3}\\log(x/27) = {}^{3}\\log x - 3$ **meningkat** terhadap $x$ (basis $3 > 1$).\n\n**Langkah 2: Nilai maksimum pada $x$ terbesar**\n\n$$\nf(27) = {}^{3}\\log\\left(\\frac{27}{27}\\right) = {}^{3}\\log 1 = 0\n$$\n\n**Langkah 3: Verifikasi dengan $x = 3$**\n\n$$\nf(3) = {}^{3}\\log\\left(\\frac{3}{27}\\right) = {}^{3}\\log\\left(\\frac{1}{9}\\right) = -2\n$$\n\nNilai maksimum $= 0$.\n\n**Kesimpulan:** Jadi, nilai maksimumnya adalah **$0$** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Untuk setiap real $x$, definisikan $F(x)=3^{x}+9\\cdot 3^{-x}+4$. Tentukan nilai x pada minimum.",
-    "pilihan": [
-      "$1$",
-      "$3$",
-      "$0$",
-      "$2$",
-      "$-1$"
-    ],
+    "pilihan": ["$1$", "$3$", "$0$", "$2$", "$-1$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nDua suku pertama positif dan hasil kalinya $9$.\n\nLangkah 2\nKetaksamaan rata-rata aritmetika-geometri memberi jumlah minimal $6$, tercapai jika $3^{x}=3$. Jadi $x=1$.\n\nLangkah 3\nTambah konstanta atau substitusi sesuai pertanyaan. Hasilnya $1$.\n\nJawaban: A — $1$."
+    "pembahasan": "**Langkah 1: Gunakan ketaksamaan AM-GM**\n\nUntuk $a, b > 0$: $a + b \\ge 2\\sqrt{ab}$.\n\nDengan $a = 3^x$ dan $b = 9 \\cdot 3^{-x}$:\n\n$$\na \\cdot b = 3^x \\cdot 9 \\cdot 3^{-x} = 9\n$$\n\n$$\n3^x + 9 \\cdot 3^{-x} \\ge 2\\sqrt{9} = 6\n$$\n\nKesamaan tercapai saat $3^x = 9 \\cdot 3^{-x} \\Rightarrow 3^{2x} = 9 \\Rightarrow 3^{2x} = 3^2 \\Rightarrow x = 1$.\n\n**Langkah 2: Hitung nilai minimum $F(x)$**\n\n$$\nF_{\\min} = 6 + 4 = 10\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ pada minimum adalah **$1$** (Jawaban: **A**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan bulat $x$ memenuhi $(\\frac{1}{3})^{4}<(\\frac{1}{3})^{x}\\le(\\frac{1}{3})^{-1}$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$7$",
-      "$6$",
-      "$5$",
-      "$3$",
-      "$4$"
-    ],
+    "pilihan": ["$7$", "$6$", "$5$", "$3$", "$4$"],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nBasis $\\frac{1}{3}$ berada di antara 0 dan 1, sehingga fungsi menurun.\n\nLangkah 2\nTanda pertidaksamaan berbalik: $-1\\le x<4$. Bilangan bulat yang memenuhi: -1, 0, 1, 2, 3.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $5$.\n\nJawaban: C — $5$."
+    "pembahasan": "**Langkah 1: Analisis basis**\n\nBasis $\\frac{1}{3} < 1$, fungsi menurun, tanda pertidaksamaan **berbalik**:\n\n$$\n-1 \\le x < 4\n$$\n\n**Langkah 2: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = -1, 0, 1, 2, 3$.\n\n**Langkah 3: Jumlahkan**\n\n$$\n-1 + 0 + 1 + 2 + 3 = 5\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$5$** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Hitung nilai $\\frac{{}^{3}\\log 5^{2}}{{}^{3}\\log 5}+{}^{5}\\log 5^{2}$ tanpa kalkulator.",
-    "pilihan": [
-      "$2$",
-      "$3$",
-      "$6$",
-      "$5$",
-      "$4$"
-    ],
+    "pilihan": ["$2$", "$3$", "$6$", "$5$", "$4$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nGunakan ${}^{a}\\log b\\cdot {}^{b}\\log c={}^{a}\\log c$ dan aturan log pangkat.\n\nLangkah 2\nFaktor bilangan pada pangkat dapat dikeluarkan; log dengan basis dan numerus yang sama bernilai 1.\n\nLangkah 3\nSederhanakan hasil kali atau rasio sesuai ekspresi, diperoleh $4$.\n\nJawaban: E — $4$."
+    "pembahasan": "**Langkah 1: Sederhanakan suku pertama**\n\n$$\n\\frac{{}^{3}\\log 5^2}{{}^{3}\\log 5} = \\frac{2 \\cdot {}^{3}\\log 5}{{}^{3}\\log 5} = 2\n$$\n\n**Langkah 2: Sederhanakan suku kedua**\n\n$$\n{}^{5}\\log 5^2 = 2\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n2 + 2 = 4\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$4$** (Jawaban: **E**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $-4\\le x\\le7$ bulat, memenuhi $(\\frac{1}{3})^{|x-2|}<(\\frac{1}{3})^{1}$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$14$",
-      "$13$",
-      "$11$",
-      "$10$",
-      "$12$"
-    ],
+    "pilihan": ["$14$", "$13$", "$11$", "$10$", "$12$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nBasis pecahan menurun, sehingga tanda berbalik: $|x-2|>1$.\n\nLangkah 2\nMaka $x<1\\text{ atau }x>3$. Bilangan bulat yang memenuhi: -4, -3, -2, -1, 0, 4, 5, 6, 7.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $12$.\n\nJawaban: E — $12$."
+    "pembahasan": "**Langkah 1: Analisis basis**\n\nBasis $\\frac{1}{3} < 1$, fungsi menurun, tanda pertidaksamaan **berbalik**:\n\n$$\n|x - 2| > 1\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\nx - 2 < -1 \\quad \\text{atau} \\quad x - 2 > 1\n$$\n\n$$\nx < 1 \\quad \\text{atau} \\quad x > 3\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-4 \\le x \\le 7$**\n\n$x < 1$: $x = -4, -3, -2, -1, 0$.\n\n$x > 3$: $x = 4, 5, 6, 7$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n-4 + (-3) + (-2) + (-1) + 0 + 4 + 5 + 6 + 7 = 12\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$12$** (Jawaban: **E**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Fungsi $g(x)={}^{3}\\log (x-2)+1$ dengan domain $x>2$. Tentukan $g^{-1}(3)$.",
-    "pilihan": [
-      "$10$",
-      "$13$",
-      "$12$",
-      "$9$",
-      "$11$"
-    ],
+    "pilihan": ["$10$", "$13$", "$12$", "$9$", "$11$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nUntuk menghitung fungsi, masukkan $x$ dan ubah argumen menjadi pangkat 3.\n\nLangkah 2\nUntuk invers, persamaan $y={}^{3}\\log (x-2)+1$ memberi $x=2+3^{y-1}$.\n\nLangkah 3\nTerapkan aturan yang diperlukan; hasilnya $11$.\n\nJawaban: E — $11$."
+    "pembahasan": "**Langkah 1: Tentukan invers $g$**\n\n$$\ny = {}^{3}\\log(x - 2) + 1 \\Rightarrow {}^{3}\\log(x - 2) = y - 1 \\Rightarrow x - 2 = 3^{y-1}\n$$\n\n$$\nx = 2 + 3^{y-1}\n$$\n\nJadi, $g^{-1}(y) = 2 + 3^{y-1}$.\n\n**Langkah 2: Hitung $g^{-1}(3)$**\n\n$$\ng^{-1}(3) = 2 + 3^{3-1} = 2 + 3^2 = 2 + 9 = 11\n$$\n\n**Kesimpulan:** Jadi, $g^{-1}(3) = \\mathbf{11}$ (Jawaban: **E**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Persamaan ${}^{x+1}\\log (x + 3)=2$ memiliki akar real. Berapa $x^2$ untuk akar yang sah?",
-    "pilihan": [
-      "$0$",
-      "$1$",
-      "$-1$",
-      "$3$",
-      "$2$"
-    ],
+    "pilihan": ["$0$", "$1$", "$-1$", "$3$", "$2$"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nTetapkan $t=x+1$, dengan $t>0,\\ t\\ne1$.\n\nLangkah 2\nUbah log menjadi $t^2=1t+2$. Faktor $\\left(t - 2\\right) \\left(t + 1\\right)=0$. Akar negatif ditolak, sehingga $t=2$.\n\nLangkah 3\nMaka $x=1$, hasil target $1$.\n\nJawaban: B — $1$."
+    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n$$\nx + 1 \\ne 1 \\Rightarrow x \\ne 0\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x+1}\\log(x + 3) = 2 \\Rightarrow (x + 1)^2 = x + 3\n$$\n\n$$\n\\begin{aligned}\nx^2 + 2x + 1 &= x + 3 \\\\\nx^2 + x - 2 &= 0 \\\\\n(x + 2)(x - 1) &= 0\n\\end{aligned}\n$$\n\nAkar $x = 1$ atau $x = -2$.\n\n**Langkah 3: Cek syarat**\n\n- $x = 1$: memenuhi $x > -1$ dan $x \\ne 0$ ✓\n- $x = -2$: tidak memenuhi $x > -1$ ✗\n\n**Langkah 4: Hitung $x^2$**\n\n$$\nx^2 = 1^2 = 1\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{1}$ (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a=9$ dan $b=81$, tentukan ${}^{a/b}\\log 3$.",
-    "pilihan": [
-      "$0$",
-      "$\\frac{1}{2}$",
-      "$- \\frac{3}{2}$",
-      "$- \\frac{1}{2}$",
-      "$-1$"
-    ],
+    "pilihan": ["$0$", "$\\frac{1}{2}$", "$- \\frac{3}{2}$", "$- \\frac{1}{2}$", "$-1$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nTuliskan kedua bilangan sebagai pangkat basis bersama 3 yaitu $a=3^{2}$, $b=3^{4}$.\n\nLangkah 2\nGunakan identitas ${}^{3^{p}}\\log 3^{q}=q/p$ apabila $p\\ne0$.\n\nLangkah 3\nSesuaikan eksponen basis dan numerus pada soal. Hasil tepatnya $- \\frac{1}{2}$.\n\nJawaban: D — $- \\frac{1}{2}$."
+    "pembahasan": "**Langkah 1: Hitung $a/b$**\n\n$$\n\\frac{a}{b} = \\frac{9}{81} = \\frac{1}{9} = 3^{-2}\n$$\n\n**Langkah 2: Gunakan identitas ${}^{3^p}\\log 3^q = \\frac{q}{p}$**\n\n$$\n{}^{a/b}\\log 3 = {}^{3^{-2}}\\log 3^1 = \\frac{1}{-2} = -\\frac{1}{2}\n$$\n\n**Kesimpulan:** Jadi, ${}^{a/b}\\log 3 = \\mathbf{-\\frac{1}{2}}$ (Jawaban: **D**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Jika $3^{x}-3^{-x}=\\frac{8}{3}$, berapakah $3^{2x}-3^{-2x}$?",
-    "pilihan": [
-      "$\\frac{79}{9}$",
-      "$9$",
-      "$\\frac{26}{3}$",
-      "$\\frac{80}{9}$",
-      "$\\frac{82}{9}$"
-    ],
+    "pilihan": ["$\\frac{79}{9}$", "$9$", "$\\frac{26}{3}$", "$\\frac{80}{9}$", "$\\frac{82}{9}$"],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nMisalkan $p=3^{x},\\ q=3^{-x}$. Maka $pq=1,\\ p-q=\\frac{8}{3}$.\n\nLangkah 2\nDari akar kuadrat atau selisih kuadrat, $(p+q)^2=(p-q)^2+4pq=\\frac{100}{9}$. Karena positif, $p+q=\\frac{10}{3}$.\n\nLangkah 3\nGunakan $p^2-q^2=(p-q)(p+q)=\\frac{80}{9}$.\n\nJawaban: D — $\\frac{80}{9}$."
+    "pembahasan": "**Langkah 1: Misalkan $p = 3^x$ dan $q = 3^{-x}$**\n\nMaka $pq = 1$ dan $p - q = \\frac{8}{3}$.\n\n**Langkah 2: Cari $p + q$**\n\n$$\n(p + q)^2 = (p - q)^2 + 4pq = \\frac{64}{9} + 4 = \\frac{100}{9}\n$$\n\nKarena $p + q > 0$, maka $p + q = \\frac{10}{3}$.\n\n**Langkah 3: Hitung $p^2 - q^2$**\n\n$$\np^2 - q^2 = (p - q)(p + q) = \\frac{8}{3} \\cdot \\frac{10}{3} = \\frac{80}{9}\n$$\n\n**Kesimpulan:** Jadi, $3^{2x} - 3^{-2x} = \\mathbf{\\frac{80}{9}}$ (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Sampel 486 unit menjadi tiga kali lipat tiap periode selama dua periode, kemudian menyusut menjadi sepertiga tiap periode selama 4 periode. Berapa unit akhir?",
-    "pilihan": [
-      "$53.0$",
-      "$27.0$",
-      "$108.0$",
-      "$55.0$",
-      "$54.0$"
-    ],
+    "pilihan": ["$53.0$", "$27.0$", "$108.0$", "$55.0$", "$54.0$"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nNyatakan setiap fase dengan faktor perkalian. Faktor total adalah hasil kali faktor per fase.\n\nLangkah 2\nJika fase memiliki faktor sama atau kebalikannya, jumlahkan eksponen dengan memperhatikan tanda.\n\nLangkah 3\nGabungkan eksponen pertumbuhan dan peluruhan. Hasil $54.0$.\n\nJawaban: E — $54.0$."
+    "pembahasan": "**Langkah 1: Hitung fase pertumbuhan**\n\nSelama 2 periode, faktor $3^2 = 9$:\n\n$$\n486 \\cdot 9 = 4374\n$$\n\n**Langkah 2: Hitung fase peluruhan**\n\nSelama 4 periode, faktor $(1/3)^4 = 1/81$:\n\n$$\n4374 \\cdot \\frac{1}{81} = 54\n$$\n\n**Langkah 3: Verifikasi**\n\nEksponen total: $+2 - 4 = -2$, faktor $3^{-2} = 1/9$:\n\n$$\n486 \\cdot \\frac{1}{9} = 54\n$$\n\n**Kesimpulan:** Jadi, unit akhirnya adalah **$54{,}0$** (Jawaban: **E**)."
   },
   {
     "id": 19,
@@ -263,20 +161,14 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nPernyataan (1) memberi $a^2>1$ dan $a>1$ karena a positif. Grafik meningkat.\n\nLangkah 2\nPernyataan (2) selalu benar untuk basis positif, termasuk basis kurang dari 1.\n\nLangkah 3\nHanya (1) cukup.\n\nKesimpulan: pilihan A."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$f(2) = a^2 > 1$. Karena $a > 0$, maka $a > 1$. Grafik $f(x) = a^x$ dengan $a > 1$ **meningkat**. **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$f(1) = a^1 = a > 0$ selalu benar untuk basis positif, termasuk $0 < a < 1$ (grafik menurun). **TIDAK CUKUP**.\n\n**Kesimpulan:** Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Untuk $-3\\le x\\le12$ bulat, berlaku ${}^{3}\\log (x+2)-{}^{3}\\log (x-2)<1$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": [
-      "$68$",
-      "$84$",
-      "$76$",
-      "$52$",
-      "$60$"
-    ],
+    "pilihan": ["$68$", "$84$", "$76$", "$52$", "$60$"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nDomain $x>2$. Gabungkan sebagai log rasio.\n\nLangkah 2\nRasio $\\frac{x+2}{x-2}<3$. Penyebut positif, jadi kalikan tanpa membalik tanda. Bilangan bulat yang memenuhi: 5, 6, 7, 8, 9, 10, 11, 12.\n\nLangkah 3\nSesuai besaran yang diminta, hasil perhitungan adalah $68$.\n\nJawaban: A — $68$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\n$$\nx - 2 > 0 \\Rightarrow x > 2\n$$\n\nSyarat irisan: $x > 2$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{3}\\log\\left(\\frac{x + 2}{x - 2}\\right) < 1\n$$\n\nBasis $3 > 1$:\n\n$$\n\\frac{x + 2}{x - 2} < 3\n$$\n\nKarena $x > 2$, penyebut positif:\n\n$$\n\\begin{aligned}\nx + 2 &< 3(x - 2) \\\\\nx + 2 &< 3x - 6 \\\\\n8 &< 2x \\\\\nx &> 4\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan rentang $-3 \\le x \\le 12$**\n\n$$\n4 < x \\le 12\n$$\n\nBilangan bulat yang memenuhi: $x = 5, 6, 7, 8, 9, 10, 11, 12$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n5 + 6 + 7 + 8 + 9 + 10 + 11 + 12 = 68\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$68$** (Jawaban: **A**)."
   }
 ]
