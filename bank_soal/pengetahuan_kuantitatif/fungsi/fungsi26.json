@@ -11,7 +11,7 @@
       "15"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nFaktorkan $2^x(1+2+4)=56$, jadi $2^x=8$ dan $x=3$.\n\n**Langkah 2:**\n\nUbah $4^{x-1}$ menjadi $(2^2)^{x-1}$.\n\n**Langkah 3:**\n\nNilai $4^2=16$.\n\n**Kesimpulan:** 16."
+    "pembahasan": "**Langkah 1: Faktorkan $2^x$ untuk mencari nilai $x$**\n\n$$\n\\begin{aligned}\n2^x(1 + 2 + 4) &= 56 \\\\\n2^x(7) &= 56 \\\\\n2^x &= 8 = 2^3 \\Rightarrow x = 3\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung nilai $4^{x - 1}$**\n\n$$\n\\begin{aligned}\n4^{x - 1} &= 4^{3 - 1} \\\\\n&= 4^2 = 16\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $4^{x - 1} = \\mathbf{16}$ (Jawaban: **D**)."
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
       "19"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTetapkan $a=3^x$ dan $b=3^{-x}$. Diketahui $a-b=4$ dan $ab=1$.\n\n**Langkah 2:**\n\nKuadratkan selisih: $a^2-2ab+b^2=16$.\n\n**Langkah 3:**\n\nMaka $a^2+b^2=16+2=18$.\n\n**Kesimpulan:** 18."
+    "pembahasan": "**Langkah 1: Gunakan pemisalan**\n\nMisalkan $a = 3^x$ dan $b = 3^{-x}$, maka:\n\n$$\n\\begin{aligned}\na - b &= 4 \\\\\nab &= 3^x \\cdot 3^{-x} = 3^0 = 1\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan kedua ruas $a - b = 4$**\n\n$$\n\\begin{aligned}\n(a - b)^2 &= 4^2 \\\\\na^2 - 2ab + b^2 &= 16 \\\\\na^2 - 2(1) + b^2 &= 16 \\\\\na^2 + b^2 &= 18\n\\end{aligned}\n$$\n\nKarena $a^2 = 9^x$ dan $b^2 = 9^{-x}$, maka $9^x + 9^{-x} = 18$.\n\n**Kesimpulan:** Jadi, nilai $9^x + 9^{-x} = \\mathbf{18}$ (Jawaban: **A**)."
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
       "4"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGunakan $(2^x)^y=3^y$.\n\n**Langkah 2:**\n\nRuas kiri sama dengan $2^{xy}$, ruas kanan 16, yaitu $2^4$.\n\n**Langkah 3:**\n\nBasis sama dan lebih dari 1, maka $xy=4$.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Substitusi $3 = 2^x$ ke persamaan $3^y = 16$**\n\n$$\n\\begin{aligned}\n(2^x)^y &= 16 \\\\\n2^{xy} &= 2^4\n\\end{aligned}\n$$\n\n**Langkah 2: Samakan kedua pangkat**\n\nKarena basis sama dan lebih dari $1$, maka $xy = 4$.\n\n**Kesimpulan:** Jadi, nilai $xy = \\mathbf{4}$ (Jawaban: **E**)."
   },
   {
     "id": 4,
@@ -53,12 +53,12 @@
       "1"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTetapkan $t=2^x>0$. Persamaan menjadi $t^2-6t+8=0$.\n\n**Langkah 2:**\n\nFaktorkan $(t-2)(t-4)=0$, sehingga $x=1$ atau 2.\n\n**Langkah 3:**\n\nSyarat $x>1$ hanya mengizinkan 2, jadi satu.\n\n**Kesimpulan:** 1."
+    "pembahasan": "**Langkah 1: Gunakan pemisalan $t = 2^x > 0$**\n\n$$\n\\begin{aligned}\n(2^x)^2 - 3 \\cdot 2 \\cdot 2^x + 8 &= 0 \\\\\nt^2 - 6t + 8 &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Faktorkan persamaan kuadrat**\n\n$$\n(t - 2)(t - 4) = 0 \\Rightarrow t = 2 \\text{ atau } t = 4\n$$\n\nKembalikan ke $x$:\n- $2^x = 2 \\Rightarrow x = 1$\n- $2^x = 4 \\Rightarrow x = 2$\n\n**Langkah 3: Terapkan syarat $x > 1$**\n\nHanya $x = 2$ yang memenuhi syarat $x > 1$, yaitu sebanyak $1$ nilai.\n\n**Kesimpulan:** Jadi, banyak nilai real $x$ yang memenuhi adalah **$1$** (Jawaban: **E**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{2}\\log x+{}^{4}\\log y=4$ dan $x/y=2$ dengan $x,y>0$, berapa $x^2y$?",
+    "pertanyaan": "Jika ${}^{2}\\log x+{}^{4}\\log y=4$ dan $\\frac{x}{y}=2$ dengan $x > 0$ dan $y > 0$, berapa $x^2y$?",
     "pilihan": [
       "216",
       "256",
@@ -67,12 +67,12 @@
       "296"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKalikan persamaan logaritma dengan 2: $2\\,{}^{2}\\log x+{}^{2}\\log y=8$.\n\n**Langkah 2:**\n\nGabungkan menjadi ${}^{2}\\log(x^2y)=8$. Data rasio memastikan nilai positif konsisten.\n\n**Langkah 3:**\n\nJadi $x^2y=2^8=256$.\n\n**Kesimpulan:** 256."
+    "pembahasan": "**Langkah 1: Ubah basis logaritma menjadi $2$**\n\nKarena ${}^{4}\\log y = \\frac{1}{2}\\,{}^{2}\\log y$, kalikan kedua ruas persamaan logaritma dengan $2$:\n\n$$\n\\begin{aligned}\n2\\,{}^{2}\\log x + {}^{2}\\log y &= 8 \\\\\n{}^{2}\\log(x^2) + {}^{2}\\log y &= 8 \\\\\n{}^{2}\\log(x^2 y) &= 8\n\\end{aligned}\n$$\n\n**Langkah 2: Ubah ke bentuk eksponen**\n\n$$\nx^2 y = 2^8 = 256\n$$\n\n**Kesimpulan:** Jadi, nilai $x^2 y = \\mathbf{256}$ (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Tentukan jumlah semua bilangan bulat $x$ yang memenuhi $2^{-x}>1/16$ dan $3^{x-1}\\ge1$.",
+    "pertanyaan": "Tentukan jumlah semua bilangan bulat $x$ yang memenuhi $2^{-x}>\\frac{1}{16}$ dan $3^{x-1}\\ge1$.",
     "pilihan": [
       "6",
       "7",
@@ -81,7 +81,7 @@
       "8"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUbah syarat pertama menjadi $2^{-x}>2^{-4}$, sehingga $x<4$.\n\n**Langkah 2:**\n\nSyarat kedua memberi $x-1\\ge0$, atau $x\\ge1$.\n\n**Langkah 3:**\n\nNilai bulat 1,2,3 berjumlah 6.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\n$$\n\\begin{aligned}\n2^{-x} &> 2^{-4} \\\\\n-x &> -4 \\\\\nx &< 4\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\n$$\n\\begin{aligned}\n3^{x - 1} &\\ge 3^0 \\\\\nx - 1 &\\ge 0 \\\\\nx &\\ge 1\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan bilangan bulat pada irisan $1 \\le x < 4$**\n\nBilangan bulat yang memenuhi adalah $1, 2, 3$:\n\n$$\n1 + 2 + 3 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat $x$ adalah **$6$** (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
       "6"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain mewajibkan $x>1$. Samakan argumen: $(x-1)(x+2)=3x+2$.\n\n**Langkah 2:**\n\nSederhanakan $x^2-2x-4=0$. Akar $1\\pm\\sqrt5$, hanya akar positif yang lebih dari 1.\n\n**Langkah 3:**\n\nPersamaan memberi langsung $x^2-2x=4$.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Tentukan syarat domain dan samakan argumen**\n\nSyarat numerus positif: $x - 1 > 0$, $x + 2 > 0$, dan $3x + 2 > 0$, sehingga domainnya adalah $x > 1$. Gabungkan ruas kiri lalu samakan argumen:\n\n$$\n\\begin{aligned}\n(x - 1)(x + 2) &= 3x + 2 \\\\\nx^2 + x - 2 &= 3x + 2 \\\\\nx^2 - 2x - 4 &= 0\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan nilai $x^2 - 2x$**\n\n$$\nx^2 - 2x = 4\n$$\n\nCek akar: $x = 1 \\pm \\sqrt{5}$, sehingga akar positif $1 + \\sqrt{5} > 1$ valid memenuhi domain.\n\n**Kesimpulan:** Jadi, nilai $x^2 - 2x = \\mathbf{4}$ (Jawaban: **B**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "3"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGabungkan logaritma menjadi ${}^{a}\\log(8\\cdot32)=4$.\n\n**Langkah 2:**\n\nMaka $a^4=256=4^4$.\n\n**Langkah 3:**\n\nKarena basis positif lebih dari 1, $a=4$.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Gabungkan logaritma di ruas kiri**\n\n$$\n\\begin{aligned}\n{}^{a}\\log(8 \\cdot 32) &= 4 \\\\\n{}^{a}\\log 256 &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Ubah ke bentuk eksponen**\n\n$$\na^4 = 256 = 4^4\n$$\n\nKarena $a > 1$, maka $a = 4$.\n\n**Kesimpulan:** Jadi, nilai $a = \\mathbf{4}$ (Jawaban: **A**)."
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
       "7"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena $x=3^t$, maka ${}^{x}\\log 81={}^{3^t}\\log3^4=4/t$.\n\n**Langkah 2:**\n\nSamakan dengan $t$, sehingga $t^2=4$. Karena $x>1$, $t>0$ dan $t=2$.\n\n**Langkah 3:**\n\nMaka $x=3^2=9$.\n\n**Kesimpulan:** 9."
+    "pembahasan": "**Langkah 1: Nyatakan ${}^{x}\\log 81$ dalam $t$**\n\nDari ${}^{3}\\log x = t$, diperoleh $x = 3^t$. Substitusi ke persamaan kedua:\n\n$$\n\\begin{aligned}\n{}^{3^t}\\log 3^4 &= t \\\\\n\\frac{4}{t} &= t \\\\\nt^2 &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Pilih nilai $t$ yang sesuai dan cari $x$**\n\nKarena $x > 1$, maka $t = {}^{3}\\log x > 0$, sehingga $t = 2$:\n\n$$\nx = 3^2 = 9\n$$\n\n**Kesimpulan:** Jadi, nilai $x = \\mathbf{9}$ (Jawaban: **C**)."
   },
   {
     "id": 10,
@@ -137,7 +137,7 @@
       "7"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nArgumen harus positif. Basis meningkat, sehingga $x^2-4>8$, atau $x^2>12$.\n\n**Langkah 2:**\n\nMaka $x<-\\sqrt{12}$ atau $x>\\sqrt{12}$.\n\n**Langkah 3:**\n\nDalam rentang, nilai -4 serta 4,5,6,7,8. Total enam.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\nKarena basis $2 > 1$:\n\n$$\n\\begin{aligned}\nx^2 - 4 &> 2^3 \\\\\nx^2 - 4 &> 8 \\\\\nx^2 &> 12\n\\end{aligned}\n$$\n\n(otomatis memenuhi syarat numerus $x^2 - 4 > 0$). Diperoleh $x < -\\sqrt{12}$ atau $x > \\sqrt{12}$.\n\n**Langkah 2: Daftar bilangan bulat pada $[-4, 8]$**\n\nKarena $\\sqrt{12} \\approx 3{,}46$, bilangan bulat yang memenuhi adalah:\n\n$$\n-4,\\; 4,\\; 5,\\; 6,\\; 7,\\; 8\n$$\n\nTotal terdapat $6$ bilangan bulat.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat $x$ adalah **$6$** (Jawaban: **C**)."
   },
   {
     "id": 11,
@@ -151,7 +151,7 @@
       "6"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena ${}^{4}\\log x=\\frac12\\,{}^{2}\\log x$, persamaan menjadi $\\frac12\\,{}^{2}\\log x=3$.\n\n**Langkah 2:**\n\nMaka ${}^{2}\\log x=6$ dan $x=64$.\n\n**Langkah 3:**\n\nAkar positif dari 64 adalah 8.\n\n**Kesimpulan:** 8."
+    "pembahasan": "**Langkah 1: Samakan basis logaritma menjadi $2$**\n\nKarena ${}^{4}\\log x = {}^{2^2}\\log x = \\frac{1}{2}\\,{}^{2}\\log x$:\n\n$$\n\\begin{aligned}\n{}^{2}\\log x - \\frac{1}{2}\\,{}^{2}\\log x &= 3 \\\\\n\\frac{1}{2}\\,{}^{2}\\log x &= 3 \\\\\n{}^{2}\\log x &= 6\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $x$ dan $\\sqrt{x}$**\n\n$$\n\\begin{aligned}\nx &= 2^6 = 64 \\\\\n\\sqrt{x} &= \\sqrt{64} = 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $\\sqrt{x} = \\mathbf{8}$ (Jawaban: **D**)."
   },
   {
     "id": 12,
@@ -165,7 +165,7 @@
       "8"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari rasio, $2^x=4\\cdot2^y$.\n\n**Langkah 2:**\n\nSubstitusi memberi $5\\cdot2^y=20$, maka $2^y=4$ dan $y=2$.\n\n**Langkah 3:**\n\nKarena $x-y=2$, diperoleh $x=4$. Jumlah 6.\n\n**Kesimpulan:** 6."
+    "pembahasan": "**Langkah 1: Nyatakan $2^x$ dalam $2^y$**\n\n$$\n\\frac{2^x}{2^y} = 4 \\Rightarrow 2^x = 4 \\cdot 2^y\n$$\n\n**Langkah 2: Substitusi ke persamaan pertama**\n\n$$\n\\begin{aligned}\n4 \\cdot 2^y + 2^y &= 20 \\\\\n5 \\cdot 2^y &= 20 \\\\\n2^y &= 4 = 2^2 \\Rightarrow y = 2\n\\end{aligned}\n$$\n\n**Langkah 3: Cari $x$ dan jumlahkan dengan $y$**\n\nKarena $2^{x - y} = 4 = 2^2$, maka $x - y = 2 \\Rightarrow x = 4$. Jumlahnya:\n\n$$\nx + y = 4 + 2 = 6\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y = \\mathbf{6}$ (Jawaban: **C**)."
   },
   {
     "id": 13,
@@ -179,7 +179,7 @@
       "28"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain bersama $x>-2$. Dengan basis kurang dari 1, syarat pertama berarti $x+2\\le9$.\n\n**Langkah 2:**\n\nBasis 2 meningkat, jadi $x+2>2$. Gabungan $0<x\\le7$.\n\n**Langkah 3:**\n\nJumlah 1 sampai 7 ialah 28.\n\n**Kesimpulan:** 28."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nSyarat numerus $x + 2 > 0 \\Rightarrow x > -2$. Karena basis $\\frac{1}{3} < 1$, tanda pertidaksamaan dibalik:\n\n$$\n\\begin{aligned}\nx + 2 &\\le \\left(\\frac{1}{3}\\right)^{-2} \\\\\nx + 2 &\\le 9 \\Rightarrow x \\le 7\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\nKarena basis $2 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\nx + 2 &> 2^1 \\\\\nx + 2 &> 2 \\Rightarrow x > 0\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan bilangan bulat pada irisan $0 < x \\le 7$**\n\n$$\n1 + 2 + 3 + 4 + 5 + 6 + 7 = \\frac{7 \\cdot 8}{2} = 28\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat $x$ adalah **$28$** (Jawaban: **E**)."
   },
   {
     "id": 14,
@@ -193,7 +193,7 @@
       "8"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari data, $a=32=2^5$ dan $b=16=2^4$.\n\n**Langkah 2:**\n\nMaka basis $a/b=2$ dan argumen $ab=2^9$.\n\n**Langkah 3:**\n\nLogaritma menjadi 9.\n\n**Kesimpulan:** 9."
+    "pembahasan": "**Langkah 1: Nyatakan $a$ dan $b$ sebagai perpangkatan $2$**\n\n$$\n\\begin{aligned}\na &= 2^5 \\\\\nb &= 4^2 = (2^2)^2 = 2^4\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung basis $\\frac{a}{b}$ dan argumen $a \\cdot b$**\n\n$$\n\\begin{aligned}\n\\frac{a}{b} &= \\frac{2^5}{2^4} = 2 \\\\\na \\cdot b &= 2^5 \\cdot 2^4 = 2^9\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung nilai logaritma**\n\n$$\n{}^{2}\\log(2^9) = 9\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$9$** (Jawaban: **A**)."
   },
   {
     "id": 15,
@@ -207,7 +207,7 @@
       "1"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTetapkan $t=2^{2x}>0$. Bentuk menjadi $t+1/t$.\n\n**Langkah 2:**\n\nKarena $(t-1)^2\\ge0$, pembagian oleh $t>0$ menghasilkan $t+1/t\\ge2$.\n\n**Langkah 3:**\n\nKesamaan saat $t=1$, yaitu $x=0$. Minimum 2.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Gunakan pemisalan $t = 2^{2x} > 0$**\n\nEkspresi menjadi $t + \\frac{1}{t}$.\n\n**Langkah 2: Gunakan sifat kuadrat bilangan real taknegatif**\n\n$$\n\\begin{aligned}\n(t - 1)^2 &\\ge 0 \\\\\nt^2 - 2t + 1 &\\ge 0 \\\\\nt^2 + 1 &\\ge 2t\n\\end{aligned}\n$$\n\nBagi kedua ruas dengan $t > 0$:\n\n$$\nt + \\frac{1}{t} \\ge 2\n$$\n\nKesamaan tercapai saat $t = 1$ (yaitu $x = 0$).\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 16,
@@ -221,7 +221,7 @@
       "3"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nUbah ruas kanan menjadi $\\frac13\\,{}^{2}\\log(16x)$.\n\n**Langkah 2:**\n\nKalikan tiga: $3\\,{}^{2}\\log x=4+{}^{2}\\log x$, sehingga ${}^{2}\\log x=2$.\n\n**Langkah 3:**\n\nDiperoleh $x=4$.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Ubah basis $8 = 2^3$ di ruas kanan**\n\n$$\n{}^{2}\\log x = \\frac{1}{3}\\,{}^{2}\\log(16x)\n$$\n\n**Langkah 2: Kalikan kedua ruas dengan $3$ dan uraikan**\n\n$$\n\\begin{aligned}\n3\\,{}^{2}\\log x &= {}^{2}\\log 16 + {}^{2}\\log x \\\\\n3\\,{}^{2}\\log x &= 4 + {}^{2}\\log x \\\\\n2\\,{}^{2}\\log x &= 4 \\\\\n{}^{2}\\log x &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Ubah ke bentuk eksponen**\n\n$$\nx = 2^2 = 4\n$$\n\n**Kesimpulan:** Jadi, nilai $x = \\mathbf{4}$ (Jawaban: **B**)."
   },
   {
     "id": 17,
@@ -235,7 +235,7 @@
       "11136"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBagi persamaan dengan 3. Misalkan $a=3^x,b=3^{-x}$, maka $a+b=10$ dan $ab=1$.\n\n**Langkah 2:**\n\nHitung $(a-b)^2=(a+b)^2-4ab=96$.\n\n**Langkah 3:**\n\nKarena $9^x-9^{-x}=(a-b)(a+b)$, kuadratnya $96\\cdot100=9600$.\n\n**Kesimpulan:** 9600."
+    "pembahasan": "**Langkah 1: Bagi kedua ruas dengan $3$ dan gunakan pemisalan**\n\n$$\n3^x + 3^{-x} = 10\n$$\n\nMisalkan $a = 3^x$ dan $b = 3^{-x}$, maka $a + b = 10$ dan $ab = 1$.\n\n**Langkah 2: Hitung nilai $(a - b)^2$**\n\n$$\n\\begin{aligned}\n(a - b)^2 &= (a + b)^2 - 4ab \\\\\n&= 10^2 - 4(1) \\\\\n&= 100 - 4 = 96\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $(9^x - 9^{-x})^2$**\n\nKarena $9^x - 9^{-x} = a^2 - b^2 = (a - b)(a + b)$:\n\n$$\n\\begin{aligned}\n(9^x - 9^{-x})^2 &= (a - b)^2 (a + b)^2 \\\\\n&= 96 \\cdot 10^2 \\\\\n&= 96 \\cdot 100 = 9600\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$9600$** (Jawaban: **D**)."
   },
   {
     "id": 18,
@@ -249,7 +249,7 @@
       "6"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain $-4<x<10$. Karena basis 2 meningkat, $x+4\\le10-x$, atau $x\\le3$.\n\n**Langkah 2:**\n\nSyarat kuadrat $x<-1$ atau $x>1$.\n\n**Langkah 3:**\n\nGabung: bilangan bulat -3,-2,2,3. Ada empat.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Tentukan syarat domain dan selesaikan logaritma**\n\nSyarat numerus: $x + 4 > 0$ dan $10 - x > 0$, sehingga $-4 < x < 10$. Karena basis $2 > 1$:\n\n$$\n\\begin{aligned}\nx + 4 &\\le 10 - x \\\\\n2x &\\le 6 \\\\\nx &\\le 3\n\\end{aligned}\n$$\n\nDiperoleh $-4 < x \\le 3$.\n\n**Langkah 2: Iris dengan syarat $x^2 > 1$**\n\nSyarat $x^2 > 1$ berarti $x < -1$ atau $x > 1$. Irisannya adalah:\n\n$$\n-4 < x < -1 \\quad \\text{atau} \\quad 1 < x \\le 3\n$$\n\n**Langkah 3: Hitung banyaknya bilangan bulat**\n\nBilangan bulat yang memenuhi adalah $-3, -2, 2, 3$, yaitu sebanyak $4$ bilangan.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat $x$ adalah **$4$** (Jawaban: **D**)."
   },
   {
     "id": 19,
@@ -263,7 +263,7 @@
       "72"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGunakan $2^{ab}=(2^a)^b=5^b=8$.\n\n**Langkah 2:**\n\nSementara $5^{2b}=(5^b)^2=8^2=64$.\n\n**Langkah 3:**\n\nJumlah kedua nilai itu 72.\n\n**Kesimpulan:** 72."
+    "pembahasan": "**Langkah 1: Hitung $2^{ab}$**\n\n$$\n2^{ab} = (2^a)^b = 5^b = 8\n$$\n\n**Langkah 2: Hitung $5^{2b}$**\n\n$$\n5^{2b} = (5^b)^2 = 8^2 = 64\n$$\n\n**Langkah 3: Jumlahkan kedua nilai**\n\n$$\n2^{ab} + 5^{2b} = 8 + 64 = 72\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$72$** (Jawaban: **E**)."
   },
   {
     "id": 20,
@@ -277,6 +277,6 @@
       "4"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena basis pertama meningkat, $x^2-2x\\le8$, sehingga $(x-4)(x+2)\\le0$.\n\n**Langkah 2:**\n\nMaka $-2\\le x\\le4$. Syarat $2^x<1$ memberi $x<0$.\n\n**Langkah 3:**\n\nAkar bulat yang memenuhi -2,-1; produk 2.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nKarena basis $3 > 1$:\n\n$$\n\\begin{aligned}\nx^2 - 2x &\\le 8 \\\\\nx^2 - 2x - 8 &\\le 0 \\\\\n(x - 4)(x + 2) &\\le 0 \\\\\n-2 &\\le x \\le 4\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan syarat $2^x < 1$**\n\n$$\n2^x < 2^0 \\Rightarrow x < 0\n$$\n\n**Langkah 3: Tentukan nilai bulat yang memenuhi dan kalikan**\n\nBilangan bulat pada $-2 \\le x < 0$ adalah $-2$ dan $-1$. Hasil kalinya:\n\n$$\n(-2) \\cdot (-1) = 2\n$$\n\n**Kesimpulan:** Jadi, hasil kalinya adalah **$2$** (Jawaban: **C**)."
   }
 ]
