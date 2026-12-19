@@ -3,85 +3,49 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{3}\\log ({}^{2}\\log x) = {}^{2}\\log ({}^{3}\\log y) = 1$, maka tentukan nilai dari $x + y$.",
-    "pilihan": [
-      "12",
-      "17",
-      "24",
-      "29",
-      "35"
-    ],
+    "pilihan": ["12", "17", "24", "29", "35"],
     "jawaban": "B",
-    "pembahasan": "${}^{3}\\log ({}^{2}\\log x) = 1 \\Rightarrow {}^{2}\\log x = 3^1 = 3 \\Rightarrow x = 2^3 = 8$. \n\n${}^{2}\\log ({}^{3}\\log y) = 1 \\Rightarrow {}^{3}\\log y = 2^1 = 2 \\Rightarrow y = 3^2 = 9$. \n\nMaka $x + y = 8 + 9 = 17$."
+    "pembahasan": "**Langkah 1: Selesaikan persamaan pertama**\n\n$$\n{}^{3}\\log({}^{2}\\log x) = 1 \\Rightarrow {}^{2}\\log x = 3^1 = 3 \\Rightarrow x = 2^3 = 8\n$$\n\n**Langkah 2: Selesaikan persamaan kedua**\n\n$$\n{}^{2}\\log({}^{3}\\log y) = 1 \\Rightarrow {}^{3}\\log y = 2^1 = 2 \\Rightarrow y = 3^2 = 9\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\nx + y = 8 + 9 = 17\n$$\n\n**Kesimpulan:** Jadi, $x + y = \\mathbf{17}$ (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan nilai $x$ agar fungsi $f(x) = x^3 - 6x^2 + 9x + 1$ memiliki gradien garis singgung $f'(x) \\le 0$.",
-    "pilihan": [
-      "$x < 1$ atau $x > 3$",
-      "$1 \\le x \\le 3$",
-      "$x = 1$",
-      "$x = 3$",
-      "$0 \\le x \\le 4$"
-    ],
+    "pilihan": ["$x < 1$ atau $x > 3$", "$1 \\le x \\le 3$", "$x = 1$", "$x = 3$", "$0 \\le x \\le 4$"],
     "jawaban": "B",
-    "pembahasan": "Turunan: $f'(x) = 3x^2 - 12x + 9 = 3(x-1)(x-3)$. \n\nSyarat: $f'(x) \\le 0 \\Rightarrow (x-1)(x-3) \\le 0 \\Rightarrow 1 \\le x \\le 3$."
+    "pembahasan": "**Langkah 1: Tentukan turunan $f(x)$**\n\n$$\nf'(x) = 3x^2 - 12x + 9\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\nf'(x) = 3(x^2 - 4x + 3) = 3(x - 1)(x - 3)\n$$\n\n**Langkah 3: Selesaikan $f'(x) \\le 0$**\n\n$$\n(x - 1)(x - 3) \\le 0 \\Rightarrow 1 \\le x \\le 3\n$$\n\n**Kesimpulan:** Jadi, himpunan nilai $x$ adalah **$1 \\le x \\le 3$** (Jawaban: **B**)."
   },
   {
     "id": 3,
     "kategori": "Penalaran Matematika",
     "pertanyaan": "Untuk setiap bilangan bulat $x$, didefinisikan:\n$[x] = \\begin{cases} \\frac{x+3}{x-2} & \\text{jika } x \\text{ ganjil} \\\\ \\frac{x^2+2}{2} & \\text{jika } x \\text{ genap taknegatif} \\\\ 2x^2+1 & \\text{jika } x \\text{ genap negatif} \\end{cases}$\n\nNilai $[1 - [2]]$ sama dengan ...",
-    "pilihan": [
-      "-7",
-      "3",
-      "4",
-      "5",
-      "9"
-    ],
+    "pilihan": ["-7", "3", "4", "5", "9"],
     "jawaban": "E",
-    "pembahasan": "Langkah 1: Hitung $[2]$.\n$2$ adalah bilangan genap taknegatif, sehingga gunakan rumus $\\frac{x^2+2}{2}$.\n$[2] = \\frac{2^2+2}{2} = \\frac{6}{2} = 3$.\n\nLangkah 2: Hitung $1 - [2]$.\n$1 - 3 = -2$.\n\nLangkah 3: Hitung $[-2]$.\n$-2$ adalah bilangan genap negatif, sehingga gunakan rumus $2x^2 + 1$.\n$[-2] = 2(-2)^2 + 1 = 8 + 1 = 9$.\n\nJadi, nilai $[1 - [2]]$ adalah $9$."
+    "pembahasan": "**Langkah 1: Hitung $[2]$**\n\n$2$ adalah bilangan genap taknegatif, gunakan rumus $\\frac{x^2+2}{2}$:\n\n$$\n[2] = \\frac{2^2 + 2}{2} = \\frac{6}{2} = 3\n$$\n\n**Langkah 2: Hitung $1 - [2]$**\n\n$$\n1 - 3 = -2\n$$\n\n**Langkah 3: Hitung $[-2]$**\n\n$-2$ adalah bilangan genap negatif, gunakan rumus $2x^2 + 1$:\n\n$$\n[-2] = 2(-2)^2 + 1 = 8 + 1 = 9\n$$\n\n**Kesimpulan:** Jadi, $[1 - [2]] = \\mathbf{9}$ (Jawaban: **E**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sin x + \\cos x = \\frac{4}{3}$, tentukan nilai dari $27(\\sin^3 x + \\cos^3 x) - 8$.",
-    "pilihan": [
-      "8",
-      "10",
-      "12",
-      "14",
-      "16"
-    ],
+    "pilihan": ["8", "10", "12", "14", "16"],
     "jawaban": "D",
-    "pembahasan": "Rumus: $\\sin^3 x + \\cos^3 x = (\\sin x + \\cos x)(1 - \\sin x \\cos x)$. \n\n$\\sin x \\cos x = \\frac{(\\sin x + \\cos x)^2 - 1}{2} = \\frac{16/9 - 1}{2} = 7/18$. \n\n$\\sin^3 x + \\cos^3 x = \\frac{4}{3}(1 - 7/18) = 22/27$. \n\n$27 \\cdot 22/27 - 8 = 14$."
+    "pembahasan": "**Langkah 1: Gunakan identitas $\\sin^3 x + \\cos^3 x$**\n\n$$\n\\sin^3 x + \\cos^3 x = (\\sin x + \\cos x)(1 - \\sin x \\cos x)\n$$\n\n**Langkah 2: Cari $\\sin x \\cos x$**\n\n$$\n\\begin{aligned}\n(\\sin x + \\cos x)^2 &= 1 + 2\\sin x \\cos x \\\\\n\\frac{16}{9} &= 1 + 2\\sin x \\cos x \\\\\n2\\sin x \\cos x &= \\frac{7}{9} \\\\\n\\sin x \\cos x &= \\frac{7}{18}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $\\sin^3 x + \\cos^3 x$**\n\n$$\n\\sin^3 x + \\cos^3 x = \\frac{4}{3}\\left(1 - \\frac{7}{18}\\right) = \\frac{4}{3} \\cdot \\frac{11}{18} = \\frac{22}{27}\n$$\n\n**Langkah 4: Hitung ekspresi**\n\n$$\n27 \\cdot \\frac{22}{27} - 8 = 22 - 8 = 14\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$14$** (Jawaban: **D**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan solusi dari persamaan $f'(x) = 0$ jika $f(x) = \\ln(\\sqrt{x^2 + 1})$.",
-    "pilihan": [
-      "$x=0$",
-      "$x=1$",
-      "$x=-1$",
-      "Tidak ada solusi riil",
-      "Semua $x \\in \\mathbb{R}$"
-    ],
+    "pilihan": ["$x=0$", "$x=1$", "$x=-1$", "Tidak ada solusi riil", "Semua $x \\in \\mathbb{R}$"],
     "jawaban": "A",
-    "pembahasan": "$f(x) = \\frac{1}{2} \\ln(x^2 + 1) \\Rightarrow f'(x) = \\frac{x}{x^2 + 1}$. \n\n$f'(x) = 0 \\Rightarrow x = 0$."
+    "pembahasan": "**Langkah 1: Sederhanakan $f(x)$**\n\n$$\nf(x) = \\ln((x^2 + 1)^{1/2}) = \\frac{1}{2}\\ln(x^2 + 1)\n$$\n\n**Langkah 2: Tentukan turunan**\n\n$$\nf'(x) = \\frac{1}{2} \\cdot \\frac{2x}{x^2 + 1} = \\frac{x}{x^2 + 1}\n$$\n\n**Langkah 3: Selesaikan $f'(x) = 0$**\n\n$$\n\\frac{x}{x^2 + 1} = 0 \\Rightarrow x = 0\n$$\n\n**Kesimpulan:** Jadi, solusinya adalah **$x = 0$** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $x$ yang memenuhi persamaan ${}^{x}\\log 16 + {}^{x}\\log 64 = 10$.",
-    "pilihan": [
-      "2",
-      "3",
-      "4",
-      "5",
-      "6"
-    ],
+    "pilihan": ["2", "3", "4", "5", "6"],
     "jawaban": "A",
-    "pembahasan": "${}^{x}\\log 16 + {}^{x}\\log 64 = {}^{x}\\log (16\\cdot64) = {}^{x}\\log 1024 = 10 \\Rightarrow x^{10} = 1024 \\Rightarrow x = 2$."
+    "pembahasan": "**Langkah 1: Gabungkan logaritma**\n\n$$\n{}^{x}\\log 16 + {}^{x}\\log 64 = {}^{x}\\log(16 \\cdot 64) = {}^{x}\\log 1024\n$$\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n{}^{x}\\log 1024 = 10 \\Rightarrow x^{10} = 1024\n$$\n\n**Langkah 3: Tentukan nilai $x$**\n\nKarena $1024 = 2^{10}$, maka:\n\n$$\nx = 2\n$$\n\n**Kesimpulan:** Jadi, $x = \\mathbf{2}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -95,188 +59,110 @@
       "$0<x<2$ atau $4<x<6$"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1:**\n\nSyarat numerus: $x^2-4x>0$, yaitu $x<0$ atau $x>4$.\n\n**Langkah 2:**\n\nBasis 0,5 berada di antara 0 dan 1 sehingga tanda berbalik. Maka $x^2-4x<4$, atau $(x-2)^2<8$.\n\n**Langkah 3:**\n\nDiperoleh $2-2\\sqrt{2}<x<2+2\\sqrt{2}$. Irisan dengan syarat numerus memberi dua interval.\n\n**Kesimpulan:** $2-2\\sqrt{2}<x<0$ atau $4<x<2+2\\sqrt{2}$."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx^2 - 4x > 0 \\Rightarrow x(x - 4) > 0 \\Rightarrow x < 0 \\text{ atau } x > 4\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $0{,}5$ berada di antara $0$ dan $1$, sehingga tanda pertidaksamaan **berbalik**:\n\n$$\n\\begin{aligned}\n{}^{0.5}\\log(x^2 - 4x) &> {}^{0.5}\\log(0{,}5^{-2}) \\\\\nx^2 - 4x &< 0{,}5^{-2} = 4 \\\\\nx^2 - 4x - 4 &< 0\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan akar-akar**\n\n$$\n\\begin{aligned}\nx^2 - 4x - 4 &= 0 \\\\\nx &= \\frac{4 \\pm \\sqrt{16 + 16}}{2} \\\\\nx &= \\frac{4 \\pm 4\\sqrt{2}}{2} \\\\\nx &= 2 \\pm 2\\sqrt{2}\n\\end{aligned}\n$$\n\nSolusi: $2 - 2\\sqrt{2} < x < 2 + 2\\sqrt{2}$.\n\n**Langkah 4: Iriskan dengan syarat numerus**\n\nSyarat: $x < 0$ atau $x > 4$.\n\nIrisan: $2 - 2\\sqrt{2} < x < 0$ atau $4 < x < 2 + 2\\sqrt{2}$.\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$2 - 2\\sqrt{2} < x < 0$ atau $4 < x < 2 + 2\\sqrt{2}$** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = e^{x^2}$ dan $g(x) = \\ln x$, tentukan nilai $(f \\circ g)'(e)$.",
-    "pilihan": [
-      "1",
-      "2",
-      "2e",
-      "$e^2$",
-      "$2e^2$"
-    ],
+    "pilihan": ["1", "2", "2e", "$e^2$", "$2e^2$"],
     "jawaban": "B",
-    "pembahasan": "$(f\\circ g)'(x) = f'(g(x)) \\cdot g'(x) = 2 \\ln x \\cdot e^{(\\ln x)^2} \\cdot \\frac{1}{x}$. \n\n$(f\\circ g)'(e) = 2 \\cdot 1 \\cdot e^{1^2} / e = 2$."
+    "pembahasan": "**Langkah 1: Tentukan $(f \\circ g)(x)$**\n\n$$\n(f \\circ g)(x) = f(g(x)) = f(\\ln x) = e^{(\\ln x)^2}\n$$\n\n**Langkah 2: Turunkan dengan aturan rantai**\n\n$$\n\\begin{aligned}\n(f \\circ g)'(x) &= e^{(\\ln x)^2} \\cdot 2\\ln x \\cdot \\frac{1}{x} \\\\\n&= \\frac{2\\ln x \\cdot e^{(\\ln x)^2}}{x}\n\\end{aligned}\n$$\n\n**Langkah 3: Substitusi $x = e$**\n\n$$\n\\begin{aligned}\n(f \\circ g)'(e) &= \\frac{2\\ln e \\cdot e^{(\\ln e)^2}}{e} \\\\\n&= \\frac{2 \\cdot 1 \\cdot e^{1}}{e} \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $(f \\circ g)'(e) = \\mathbf{2}$ (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{a}\\log b = 2$ dan ${}^{a}\\log c = 1$, tentukan nilai ${}^{b}\\log c$.",
-    "pilihan": [
-      "$\\frac{1}{2}$",
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
+    "pilihan": ["$\\frac{1}{2}$", "1", "2", "3", "4"],
     "jawaban": "A",
-    "pembahasan": "${}^{b}\\log c = \\frac{{}^{a}\\log c}{{}^{a}\\log b} = \\frac{1}{2}$."
+    "pembahasan": "**Langkah 1: Gunakan sifat perubahan basis**\n\n$$\n{}^{b}\\log c = \\frac{{}^{a}\\log c}{{}^{a}\\log b}\n$$\n\n**Langkah 2: Substitusi nilai yang diketahui**\n\n$$\n{}^{b}\\log c = \\frac{1}{2}\n$$\n\n**Kesimpulan:** Jadi, ${}^{b}\\log c = \\mathbf{\\frac{1}{2}}$ (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai dari $\\tan(x+y)$ jika $\\tan x = \\frac{1}{3}$ dan $\\tan y = \\frac{1}{2}$.",
-    "pilihan": [
-      "1",
-      "$\\frac{5}{6}$",
-      "$\\frac{6}{5}$",
-      "$\\frac{7}{5}$",
-      "$\\frac{5}{7}$"
-    ],
+    "pilihan": ["1", "$\\frac{5}{6}$", "$\\frac{6}{5}$", "$\\frac{7}{5}$", "$\\frac{5}{7}$"],
     "jawaban": "A",
-    "pembahasan": "$\\tan(x+y) = \\frac{\\tan x + \\tan y}{1 - \\tan x \\tan y} = \\frac{1/3 + 1/2}{1 - 1/6} = \\frac{5/6}{5/6} = 1$."
+    "pembahasan": "**Langkah 1: Gunakan rumus jumlah sudut tangen**\n\n$$\n\\tan(x + y) = \\frac{\\tan x + \\tan y}{1 - \\tan x \\tan y}\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n\\tan(x + y) &= \\frac{\\frac{1}{3} + \\frac{1}{2}}{1 - \\frac{1}{3} \\cdot \\frac{1}{2}} \\\\\n&= \\frac{\\frac{5}{6}}{1 - \\frac{1}{6}} \\\\\n&= \\frac{\\frac{5}{6}}{\\frac{5}{6}} \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $\\tan(x + y) = \\mathbf{1}$ (Jawaban: **A**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan nilai $x$ agar $f(x) = x^3 - 6x^2 + 9x + 2$ memiliki gradien $f'(x) \\ge 0$.",
-    "pilihan": [
-      "$x < 1$ atau $x > 3$",
-      "$1 \\le x \\le 3$",
-      "$x \\le 1$ atau $x \\ge 3$",
-      "$x = 1$",
-      "$x = 3$"
-    ],
+    "pilihan": ["$x < 1$ atau $x > 3$", "$1 \\le x \\le 3$", "$x \\le 1$ atau $x \\ge 3$", "$x = 1$", "$x = 3$"],
     "jawaban": "C",
-    "pembahasan": "Turunan: $f'(x) = 3(x-1)(x-3)$. \n\n$f'(x) \\ge 0 \\Rightarrow (x-1)(x-3) \\ge 0 \\Rightarrow x \\le 1$ atau $x \\ge 3$."
+    "pembahasan": "**Langkah 1: Tentukan turunan**\n\n$$\nf'(x) = 3x^2 - 12x + 9 = 3(x - 1)(x - 3)\n$$\n\n**Langkah 2: Selesaikan $f'(x) \\ge 0$**\n\n$$\n(x - 1)(x - 3) \\ge 0\n$$\n\nKarena koefisien positif dan tanda $\\ge 0$, daerah penyelesaian berada di luar kedua akar:\n\n$$\nx \\le 1 \\quad \\text{atau} \\quad x \\ge 3\n$$\n\n**Kesimpulan:** Jadi, himpunan nilai $x$ adalah **$x \\le 1$ atau $x \\ge 3$** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $x-y$ dari sistem ${}^{2}\\log x + {}^{4}\\log y^3 = 5$ dan ${}^{2}\\log \\frac{x}{y^2} = 1$.",
-    "pilihan": [
-      "2",
-      "4",
-      "$2^{23/7}-2^{8/7}$",
-      "8",
-      "10"
-    ],
+    "pilihan": ["2", "4", "$2^{23/7}-2^{8/7}$", "8", "10"],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1:**\n\nMisalkan $u={}^{2}\\log x$ dan $v={}^{2}\\log y$, dengan $x,y>0$.\n\n**Langkah 2:**\n\nSistem menjadi $u+\\frac32v=5$ dan $u-2v=1$. Kurangkan persamaan: $\\frac72v=4$, sehingga $v=\\frac87$ dan $u=\\frac{23}{7}$.\n\n**Langkah 3:**\n\nKembalikan ke awal: $x=2^{23/7}$ dan $y=2^{8/7}$.\n\n**Kesimpulan:** $x-y=2^{23/7}-2^{8/7}$."
+    "pembahasan": "**Langkah 1: Misalkan $u = {}^{2}\\log x$ dan $v = {}^{2}\\log y$**\n\nDengan syarat $x, y > 0$.\n\n**Langkah 2: Ubah sistem ke dalam $u$ dan $v$**\n\n- Persamaan 1: ${}^{2}\\log x + {}^{4}\\log y^3 = u + \\frac{3}{2}v = 5$\n- Persamaan 2: ${}^{2}\\log \\frac{x}{y^2} = u - 2v = 1$\n\n**Langkah 3: Selesaikan sistem**\n\nKurangkan persamaan 1 dan 2:\n\n$$\n\\begin{aligned}\n\\left(u + \\frac{3}{2}v\\right) - (u - 2v) &= 5 - 1 \\\\\n\\frac{7}{2}v &= 4 \\\\\nv &= \\frac{8}{7}\n\\end{aligned}\n$$\n\nSubstitusi ke $u - 2v = 1$:\n\n$$\n\\begin{aligned}\nu - 2\\left(\\frac{8}{7}\\right) &= 1 \\\\\nu &= 1 + \\frac{16}{7} = \\frac{23}{7}\n\\end{aligned}\n$$\n\n**Langkah 4: Kembalikan ke $x$ dan $y$**\n\n$$\nx = 2^{23/7}, \\quad y = 2^{8/7}\n$$\n\n**Kesimpulan:** Jadi, $x - y = \\mathbf{2^{23/7} - 2^{8/7}}$ (Jawaban: **C**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\sin \\theta + \\cos \\theta = \\frac{5}{4}$, tentukan nilai $32 \\sin \\theta \\cos \\theta$.",
-    "pilihan": [
-      "9",
-      "7",
-      "5",
-      "3",
-      "1"
-    ],
+    "pilihan": ["9", "7", "5", "3", "1"],
     "jawaban": "A",
-    "pembahasan": "$(\\sin\\theta + \\cos\\theta)^2 = (5/4)^2 \\Rightarrow 1 + 2\\sin\\theta\\cos\\theta = 25/16$. \n\n$2\\sin\\theta\\cos\\theta = 9/16 \\Rightarrow 32\\sin\\theta\\cos\\theta = 9$."
+    "pembahasan": "**Langkah 1: Kuadratkan persamaan**\n\n$$\n(\\sin\\theta + \\cos\\theta)^2 = \\left(\\frac{5}{4}\\right)^2\n$$\n\n$$\n1 + 2\\sin\\theta\\cos\\theta = \\frac{25}{16}\n$$\n\n**Langkah 2: Selesaikan untuk $2\\sin\\theta\\cos\\theta$**\n\n$$\n2\\sin\\theta\\cos\\theta = \\frac{25}{16} - 1 = \\frac{9}{16}\n$$\n\n**Langkah 3: Hitung $32\\sin\\theta\\cos\\theta$**\n\n$$\n32\\sin\\theta\\cos\\theta = 16 \\cdot (2\\sin\\theta\\cos\\theta) = 16 \\cdot \\frac{9}{16} = 9\n$$\n\n**Kesimpulan:** Jadi, $32\\sin\\theta\\cos\\theta = \\mathbf{9}$ (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan semua $x$ yang memenuhi $f'(x) \\le 0$ jika $f(x) = \\frac{e^{2x}}{x^2+1}$.",
-    "pilihan": [
-      "$x=1$",
-      "$x \\le 1$",
-      "$-1 \\le x \\le 1$",
-      "Tidak ada solusi riil",
-      "$x$ bilangan riil"
-    ],
+    "pilihan": ["$x=1$", "$x \\le 1$", "$-1 \\le x \\le 1$", "Tidak ada solusi riil", "$x$ bilangan riil"],
     "jawaban": "D",
-    "pembahasan": "Turunan: $f'(x) = \\frac{2 e^{2x}(x^2 - x + 1)}{(x^2+1)^2}$. \n\nKarena $x^2 - x + 1$ memiliki diskriminan $D < 0$ dan koefisien $a > 0$, maka ia selalu positif. Jadi $f'(x)$ selalu $> 0$."
+    "pembahasan": "**Langkah 1: Tentukan turunan dengan aturan hasil bagi**\n\n$$\nf(x) = \\frac{u}{v} \\Rightarrow f'(x) = \\frac{u'v - uv'}{v^2}\n$$\n\nDengan $u = e^{2x}$, $u' = 2e^{2x}$; $v = x^2 + 1$, $v' = 2x$:\n\n$$\n\\begin{aligned}\nf'(x) &= \\frac{2e^{2x}(x^2 + 1) - e^{2x}(2x)}{(x^2 + 1)^2} \\\\\n&= \\frac{e^{2x}(2x^2 + 2 - 2x)}{(x^2 + 1)^2} \\\\\n&= \\frac{2e^{2x}(x^2 - x + 1)}{(x^2 + 1)^2}\n\\end{aligned}\n$$\n\n**Langkah 2: Analisis tanda $f'(x)$**\n\n- $e^{2x} > 0$ selalu\n- $(x^2 + 1)^2 > 0$ selalu\n- $x^2 - x + 1$: diskriminan $D = 1 - 4 = -3 < 0$ dan koefisien $a = 1 > 0$, sehingga **selalu positif**\n\nMaka $f'(x) > 0$ untuk semua $x$ riil. Tidak ada $x$ yang memenuhi $f'(x) \\le 0$.\n\n**Kesimpulan:** **Tidak ada solusi riil** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan penyelesaian dari persamaan $({}^{3}\\log x)^2 = 4$.",
-    "pilihan": [
-      "{3}",
-      "{9}",
-      "{27, 3}",
-      "{1/9, 9}",
-      "{243, 1/243}"
-    ],
+    "pilihan": ["{3}", "{9}", "{27, 3}", "{1/9, 9}", "{243, 1/243}"],
     "jawaban": "D",
-    "pembahasan": "${}^{3}\\log x = \\pm 2$. \n\n$x = 3^2 = 9$ atau $x = 3^{-2} = 1/9$. Himpunan penyelesaian: $\\{1/9, 9\\}$."
+    "pembahasan": "**Langkah 1: Ambil akar**\n\n$$\n{}^{3}\\log x = \\pm 2\n$$\n\n**Langkah 2: Selesaikan masing-masing kasus**\n\n- ${}^{3}\\log x = 2 \\Rightarrow x = 3^2 = 9$\n- ${}^{3}\\log x = -2 \\Rightarrow x = 3^{-2} = \\frac{1}{9}$\n\n**Langkah 3: Verifikasi domain**\n\nKedua nilai $x > 0$, memenuhi syarat numerus.\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$\\{1/9, 9\\}$** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $x$ agar $f''(x)=-4$ jika $f(x) = \\ln(\\sin x)$.",
-    "pilihan": [
-      "$\\pi/6$",
-      "$\\pi/4$",
-      "$\\pi/3$",
-      "$2\\pi/3$",
-      "$5\\pi/6$"
-    ],
+    "pilihan": ["$\\pi/6$", "$\\pi/4$", "$\\pi/3$", "$2\\pi/3$", "$5\\pi/6$"],
     "jawaban": "A",
-    "pembahasan": "$f'(x) = \\cot x \\Rightarrow f''(x) = -\\csc^2 x$. \n\n$-\\csc^2 x = -4 \\Rightarrow \\sin^2 x = 1/4 \\Rightarrow \\sin x = 1/2 \\Rightarrow x = \\pi/6$."
+    "pembahasan": "**Langkah 1: Tentukan turunan pertama**\n\n$$\nf'(x) = \\frac{1}{\\sin x} \\cdot \\cos x = \\cot x\n$$\n\n**Langkah 2: Tentukan turunan kedua**\n\n$$\nf''(x) = -\\csc^2 x\n$$\n\n**Langkah 3: Selesaikan $f''(x) = -4$**\n\n$$\n\\begin{aligned}\n-\\csc^2 x &= -4 \\\\\n\\csc^2 x &= 4 \\\\\n\\sin^2 x &= \\frac{1}{4} \\\\\n\\sin x &= \\frac{1}{2}\n\\end{aligned}\n$$\n\nUntuk $x$ di kuadran I: $x = \\frac{\\pi}{6}$.\n\n**Kesimpulan:** Jadi, $x = \\mathbf{\\frac{\\pi}{6}}$ (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Jika ${}^{5}\\log 3 = a$ dan ${}^{5}\\log 2 = b$, tentukan ${}^{5}\\log 72$ dalam bentuk $a$ dan $b$.",
-    "pilihan": [
-      "$2a + 3b$",
-      "$3a + 2b$",
-      "$a + 2b$",
-      "$2a + b$",
-      "$3a + b$"
-    ],
+    "pilihan": ["$2a + 3b$", "$3a + 2b$", "$a + 2b$", "$2a + b$", "$3a + b$"],
     "jawaban": "A",
-    "pembahasan": "${}^{5}\\log 72 = {}^{5}\\log (2^3 \\cdot 3^2) = 3({}^{5}\\log 2) + 2({}^{5}\\log 3) = 3b + 2a$."
+    "pembahasan": "**Langkah 1: Faktorkan 72**\n\n$$\n72 = 8 \\cdot 9 = 2^3 \\cdot 3^2\n$$\n\n**Langkah 2: Gunakan sifat logaritma**\n\n$$\n\\begin{aligned}\n{}^{5}\\log 72 &= {}^{5}\\log(2^3 \\cdot 3^2) \\\\\n&= 3 \\cdot {}^{5}\\log 2 + 2 \\cdot {}^{5}\\log 3 \\\\\n&= 3b + 2a\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{5}\\log 72 = \\mathbf{2a + 3b}$ (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan persamaan garis singgung kurva $y = \\ln(x^2+1)$ di titik $(1, \\ln 2)$.",
-    "pilihan": [
-      "$y = x + \\ln 2 - 1$",
-      "$y = x - \\ln 2 + 1$",
-      "$y = 2x + \\ln 2 - 2$",
-      "$y = -x + \\ln 2 + 1$",
-      "$y = 2x - \\ln 2$"
-    ],
+    "pilihan": ["$y = x + \\ln 2 - 1$", "$y = x - \\ln 2 + 1$", "$y = 2x + \\ln 2 - 2$", "$y = -x + \\ln 2 + 1$", "$y = 2x - \\ln 2$"],
     "jawaban": "A",
-    "pembahasan": "Gradien: $y' = \\frac{2x}{x^2+1}$. Di $x=1, m=1$. \n\nPersamaan: $y - \\ln 2 = 1(x - 1) \\Rightarrow y = x + \\ln 2 - 1$."
+    "pembahasan": "**Langkah 1: Tentukan gradien**\n\n$$\ny' = \\frac{2x}{x^2 + 1}\n$$\n\nDi $x = 1$: $m = \\frac{2(1)}{1^2 + 1} = \\frac{2}{2} = 1$.\n\n**Langkah 2: Susun persamaan garis singgung**\n\nMelalui $(1, \\ln 2)$ dengan $m = 1$:\n\n$$\n\\begin{aligned}\ny - \\ln 2 &= 1(x - 1) \\\\\ny &= x - 1 + \\ln 2 \\\\\ny &= x + \\ln 2 - 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, persamaannya adalah **$y = x + \\ln 2 - 1$** (Jawaban: **A**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan semua nilai $x$ yang memenuhi ${}^{x}\\log 9 + {}^{9}\\log x = 5/2$.",
-    "pilihan": [
-      "{3}",
-      "{9}",
-      "{27}",
-      "{3, 81}",
-      "{9, 81}"
-    ],
+    "pilihan": ["{3}", "{9}", "{27}", "{3, 81}", "{9, 81}"],
     "jawaban": "D",
-    "pembahasan": "Misal $y = {}^{9}\\log x$. Maka $\\frac{1}{y} + y = \\frac{5}{2} \\Rightarrow 2y^2 - 5y + 2 = 0$. \n\n$y = 2$ atau $y = 1/2$. Maka $x = 9^2 = 81$ atau $x = 9^{1/2} = 3$."
+    "pembahasan": "**Langkah 1: Misalkan $y = {}^{9}\\log x$**\n\nMaka ${}^{x}\\log 9 = \\frac{1}{y}$.\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n\\frac{1}{y} + y &= \\frac{5}{2} \\\\\n2y^2 - 5y + 2 &= 0 \\\\\n(2y - 1)(y - 2) &= 0\n\\end{aligned}\n$$\n\n$$\ny = \\frac{1}{2} \\quad \\text{atau} \\quad y = 2\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $y = 2 \\Rightarrow {}^{9}\\log x = 2 \\Rightarrow x = 9^2 = 81$\n- $y = 1/2 \\Rightarrow {}^{9}\\log x = 1/2 \\Rightarrow x = 9^{1/2} = 3$\n\n**Langkah 4: Verifikasi domain**\n\nKedua nilai $x > 0$ dan $x \\ne 1$, memenuhi syarat basis dan numerus.\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$\\{3, 81\\}$** (Jawaban: **D**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai $x$ di sekitar $x=0$ yang memenuhi $f''(x)=4$ jika $f(x)=e^{2x}\\sin x$.",
-    "pilihan": [
-      "0",
-      "$\\pi/2$",
-      "$\\pi$",
-      "$-1$",
-      "$1$"
-    ],
+    "pilihan": ["0", "$\\pi/2$", "$\\pi$", "$-1$", "$1$"],
     "jawaban": "A",
-    "pembahasan": "$f'(x) = 2e^{2x}\\sin x + e^{2x}\\cos x$. \n\n$f''(x) = 4e^{2x}\\sin x + 2e^{2x}\\cos x + 2e^{2x}\\cos x - e^{2x}\\sin x = 3e^{2x}\\sin x + 4e^{2x}\\cos x$. \n\nUntuk $x=0: 3(0) + 4(1) = 4$. Jadi $x=0$ benar."
+    "pembahasan": "**Langkah 1: Tentukan turunan pertama**\n\n$$\nf'(x) = 2e^{2x}\\sin x + e^{2x}\\cos x\n$$\n\n**Langkah 2: Tentukan turunan kedua**\n\n$$\n\\begin{aligned}\nf''(x) &= 2(2e^{2x}\\sin x + e^{2x}\\cos x) + (2e^{2x}\\cos x - e^{2x}\\sin x) \\\\\n&= 4e^{2x}\\sin x + 2e^{2x}\\cos x + 2e^{2x}\\cos x - e^{2x}\\sin x \\\\\n&= 3e^{2x}\\sin x + 4e^{2x}\\cos x\n\\end{aligned}\n$$\n\n**Langkah 3: Uji $x = 0$**\n\n$$\n\\begin{aligned}\nf''(0) &= 3e^{0}\\sin 0 + 4e^{0}\\cos 0 \\\\\n&= 3(0) + 4(1) \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x = \\mathbf{0}$ memenuhi $f''(x) = 4$ (Jawaban: **A**)."
   }
 ]
