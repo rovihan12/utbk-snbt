@@ -1,282 +1,162 @@
 [
   {
     "id": 1,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = 2x - 5$ dan $(g \\circ f)(x) = 4x^2 - 20x + 24$, tentukan fungsi $g(x)$.",
-    "pilihan": [
-      "$x^2 + 1$",
-      "$x^2 - 1$",
-      "$x^2 - 2$",
-      "$2x^2 + 5$",
-      "$4x^2 - 1$"
-    ],
+    "pilihan": ["$x^2 + 1$", "$x^2 - 1$", "$x^2 - 2$", "$2x^2 + 5$", "$4x^2 - 1$"],
     "jawaban": "B",
-    "pembahasan": "Misalkan $y = f(x) = 2x - 5$. Kita ubah $(g \\circ f)(x)$ agar mengandung $(2x-5)$: $4x^2 - 20x + 24 = (4x^2 - 20x + 25) - 1 = (2x - 5)^2 - 1$. Jadi, $g(2x-5) = (2x-5)^2 - 1$. Ganti $(2x-5)$ dengan $y$: $g(y) = y^2 - 1$. Maka $\\mathbf{g(x) = x^2 - 1}$."
+    "pembahasan": "**Langkah 1: Misalkan $y = f(x) = 2x - 5$**\n\nKita ubah $(g \\circ f)(x)$ agar mengandung bentuk $(2x - 5)$:\n\n$$\n\\begin{aligned}\n4x^2 - 20x + 24 &= (4x^2 - 20x + 25) - 1 \\\\\n&= (2x - 5)^2 - 1\n\\end{aligned}\n$$\n\n**Langkah 2: Tuliskan dalam bentuk $g(y)$**\n\n$$\ng(2x - 5) = (2x - 5)^2 - 1\n$$\n\nGanti $(2x - 5)$ dengan $y$:\n\n$$\ng(y) = y^2 - 1\n$$\n\n**Kesimpulan:** Jadi, $g(x) = \\mathbf{x^2 - 1}$ (Jawaban: **B**)."
   },
   {
     "id": 2,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan penyelesaian dari persamaan $\\sqrt{2x + 1} = x - 1$.",
-    "pilihan": [
-      "$\\{4\\}$",
-      "$\\{0, 4\\}$",
-      "$\\{-1, 4\\}$",
-      "$\\{0\\}$",
-      "Tidak ada solusi"
-    ],
+    "pilihan": ["$\\{4\\}$", "$\\{0, 4\\}$", "$\\{-1, 4\\}$", "$\\{0\\}$", "Tidak ada solusi"],
     "jawaban": "A",
-    "pembahasan": "Langkah 1: Tentukan syarat akar ($2x+1 \\ge 0 \\Rightarrow x \\ge -1/2$) dan syarat hasil akar ($x-1 \\ge 0 \\Rightarrow x \\ge 1$). Syarat irisan adalah $x \\ge 1$. Langkah 2: Kuadratkan kedua sisi: $2x + 1 = (x - 1)^2 \\Rightarrow 2x + 1 = x^2 - 2x + 1$. Susun ulang: $x^2 - 4x = 0 \\Rightarrow x(x - 4) = 0$. Solusi sementara: $x_1=0$ atau $x_2=4$. Langkah 3: Cek syarat $x \\ge 1$: $x=0$ (Tidak memenuhi), $x=4$ (Memenuhi). Himpunan solusi adalah $\\mathbf{\\{4\\}}$."
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\n- Syarat akar: $2x + 1 \\ge 0 \\Rightarrow x \\ge -\\frac{1}{2}$\n- Syarat hasil akar: $x - 1 \\ge 0 \\Rightarrow x \\ge 1$\n\nSyarat irisan: $x \\ge 1$.\n\n**Langkah 2: Kuadratkan kedua sisi**\n\n$$\n\\begin{aligned}\n2x + 1 &= (x - 1)^2 \\\\\n2x + 1 &= x^2 - 2x + 1 \\\\\nx^2 - 4x &= 0 \\\\\nx(x - 4) &= 0\n\\end{aligned}\n$$\n\nSolusi sementara: $x = 0$ atau $x = 4$.\n\n**Langkah 3: Cek syarat $x \\ge 1$**\n\n- $x = 0$: tidak memenuhi ✗\n- $x = 4$: memenuhi ✓\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$\\{4\\}$** (Jawaban: **A**)."
   },
   {
     "id": 3,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $2^{x+2} + 2^x = 20$, tentukan nilai dari $x^2$.",
-    "pilihan": [
-      "1",
-      "4",
-      "9",
-      "16",
-      "25"
-    ],
+    "pilihan": ["1", "4", "9", "16", "25"],
     "jawaban": "B",
-    "pembahasan": "Faktorkan persamaan: $2^{x+2} + 2^x = 2^x \\cdot 2^2 + 2^x = 2^x(4 + 1) = 5 \\cdot 2^x$. Jadi $5 \\cdot 2^x = 20 \\Rightarrow 2^x = 4$. Karena $4 = 2^2$, maka $x = 2$. Nilai dari $x^2 = 2^2 = \\mathbf{4}$."
+    "pembahasan": "**Langkah 1: Faktorkan persamaan**\n\n$$\n\\begin{aligned}\n2^{x+2} + 2^x &= 20 \\\\\n2^x \\cdot 2^2 + 2^x &= 20 \\\\\n2^x(4 + 1) &= 20 \\\\\n5 \\cdot 2^x &= 20 \\\\\n2^x &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan nilai $x$**\n\nKarena $4 = 2^2$, maka $x = 2$.\n\n**Langkah 3: Hitung $x^2$**\n\n$$\nx^2 = 2^2 = 4\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{4}$ (Jawaban: **B**)."
   },
   {
     "id": 4,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan batas nilai $k$ agar persamaan kuadrat $x^2 + (k-2)x + 9 = 0$ memiliki dua akar real yang berbeda.",
-    "pilihan": [
-      "$-4 < k < 8$",
-      "$k < -4$ atau $k > 8$",
-      "$k < -8$ atau $k > 4$",
-      "$0 < k < 8$",
-      "$k < 0$ atau $k > 4$"
-    ],
+    "pilihan": ["$-4 < k < 8$", "$k < -4$ atau $k > 8$", "$k < -8$ atau $k > 4$", "$0 < k < 8$", "$k < 0$ atau $k > 4$"],
     "jawaban": "B",
-    "pembahasan": "Syarat dua akar real berbeda adalah Diskriminan $D > 0$. $D = (k-2)^2 - 4(1)(9)$. $(k-2)^2 - 36 > 0 \\Rightarrow (k-2)^2 > 36$. Maka $k-2 > 6$ atau $k-2 < -6$. Jadi $\\mathbf{k > 8}$ atau $\\mathbf{k < -4}$."
+    "pembahasan": "**Langkah 1: Syarat dua akar real berbeda**\n\nDiskriminan $D > 0$:\n\n$$\nD = b^2 - 4ac = (k - 2)^2 - 4(1)(9) > 0\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan**\n\n$$\n\\begin{aligned}\n(k - 2)^2 - 36 &> 0 \\\\\n(k - 2)^2 &> 36\n\\end{aligned}\n$$\n\nMaka:\n\n$$\nk - 2 > 6 \\quad \\text{atau} \\quad k - 2 < -6\n$$\n\n$$\nk > 8 \\quad \\text{atau} \\quad k < -4\n$$\n\n**Kesimpulan:** Jadi, batas nilai $k$ adalah **$k < -4$ atau $k > 8$** (Jawaban: **B**)."
   },
   {
     "id": 5,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan nilai dari $\\lim_{x \\to 2} \\frac{x^2 - 4}{x - 2}$.",
-    "pilihan": [
-      "0",
-      "1",
-      "2",
-      "4",
-      "Tidak terdefinisi"
-    ],
+    "pilihan": ["0", "1", "2", "4", "Tidak terdefinisi"],
     "jawaban": "D",
-    "pembahasan": "Faktorkan pembilang: $\\lim_{x \\to 2} \\frac{(x - 2)(x + 2)}{x - 2}$. Karena $x \\to 2$, kita dapat mencoret $(x-2)$: $\\lim_{x \\to 2} (x + 2)$. Substitusi $x=2$: $2 + 2 = 4$."
+    "pembahasan": "**Langkah 1: Faktorkan pembilang**\n\n$$\n\\frac{x^2 - 4}{x - 2} = \\frac{(x - 2)(x + 2)}{x - 2}\n$$\n\n**Langkah 2: Sederhanakan (untuk $x \\ne 2$)**\n\n$$\n\\frac{(x - 2)(x + 2)}{x - 2} = x + 2\n$$\n\n**Langkah 3: Substitusi $x = 2$**\n\n$$\n\\lim_{x \\to 2} (x + 2) = 2 + 2 = 4\n$$\n\n**Kesimpulan:** Jadi, nilai limitnya adalah **$4$** (Jawaban: **D**)."
   },
   {
     "id": 6,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $2 \\cdot 4^x = 16$, tentukan nilai dari $x$.",
-    "pilihan": [
-      "1/2",
-      "1",
-      "3/2",
-      "2",
-      "5/2"
-    ],
+    "pilihan": ["1/2", "1", "3/2", "2", "5/2"],
     "jawaban": "C",
-    "pembahasan": "Bagi kedua sisi dengan 2: $4^x = 8$. Ubah ke basis 2: $(2^2)^x = 2^3 \\Rightarrow 2^{2x} = 2^3$. Maka $2x = 3 \\Rightarrow x = 3/2$."
+    "pembahasan": "**Langkah 1: Bagi kedua sisi dengan 2**\n\n$$\n\\begin{aligned}\n2 \\cdot 4^x &= 16 \\\\\n4^x &= 8\n\\end{aligned}\n$$\n\n**Langkah 2: Ubah ke basis 2**\n\n$$\n(2^2)^x = 2^3 \\Rightarrow 2^{2x} = 2^3\n$$\n\n**Langkah 3: Samakan eksponen**\n\n$$\n\\begin{aligned}\n2x &= 3 \\\\\nx &= \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x = \\mathbf{\\frac{3}{2}}$ (Jawaban: **C**)."
   },
   {
     "id": 7,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = x^2 - 3x + 1$, tentukan turunan pertama $f'(x)$.",
-    "pilihan": [
-      "$2x + 3$",
-      "$x^2 - 3$",
-      "$2x - 3$",
-      "$3x - 1$",
-      "$x - 3$"
-    ],
+    "pilihan": ["$2x + 3$", "$x^2 - 3$", "$2x - 3$", "$3x - 1$", "$x - 3$"],
     "jawaban": "C",
-    "pembahasan": "$f'(x) = d/dx(x^2) - d/dx(3x) + d/dx(1) = 2x - 3 + 0 = 2x - 3$."
+    "pembahasan": "**Langkah 1: Turunkan suku per suku**\n\n$$\n\\begin{aligned}\nf(x) &= x^2 - 3x + 1 \\\\\nf'(x) &= \\frac{d}{dx}(x^2) - \\frac{d}{dx}(3x) + \\frac{d}{dx}(1) \\\\\n&= 2x - 3 + 0 \\\\\n&= 2x - 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $f'(x) = \\mathbf{2x - 3}$ (Jawaban: **C**)."
   },
   {
     "id": 8,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan daerah himpunan penyelesaian dari pertidaksamaan linear $3x + 2y \\le 6$ pada kuadran I ($x \\ge 0, y \\ge 0$).",
-    "pilihan": [
-      "$y \\ge -3/2 x + 3$",
-      "$y \\le -3/2 x + 3$",
-      "$y \\le 3/2 x + 3$",
-      "$x \\le 2$ dan $y \\le 3$",
-      "Hanya titik (0, 0)"
-    ],
+    "pilihan": ["$y \\ge -3/2 x + 3$", "$y \\le -3/2 x + 3$", "$y \\le 3/2 x + 3$", "$x \\le 2$ dan $y \\le 3$", "Hanya titik (0, 0)"],
     "jawaban": "B",
-    "pembahasan": "Ubah pertidaksamaan ke bentuk $y$: $2y \\le -3x + 6 \\Rightarrow y \\le -\\frac{3}{2}x + 3$. Daerah penyelesaian adalah daerah di bawah garis lurus tersebut di kuadran I."
+    "pembahasan": "**Langkah 1: Ubah pertidaksamaan ke bentuk $y$**\n\n$$\n\\begin{aligned}\n3x + 2y &\\le 6 \\\\\n2y &\\le -3x + 6 \\\\\ny &\\le -\\frac{3}{2}x + 3\n\\end{aligned}\n$$\n\n**Langkah 2: Interpretasi daerah penyelesaian**\n\nDaerah penyelesaian adalah daerah **di bawah** garis $y = -\\frac{3}{2}x + 3$ di kuadran I.\n\n**Kesimpulan:** Jadi, daerah penyelesaiannya adalah **$y \\le -\\frac{3}{2}x + 3$** (Jawaban: **B**)."
   },
   {
     "id": 9,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $x, y$ adalah solusi dari sistem persamaan $x - y = 4$ dan $xy = 21$, tentukan nilai dari $x + y$.",
-    "pilihan": [
-      "8",
-      "10",
-      "12",
-      "14",
-      "16"
-    ],
+    "pilihan": ["8", "10", "12", "14", "16"],
     "jawaban": "B",
-    "pembahasan": "Gunakan identitas $(x + y)^2 = (x - y)^2 + 4xy$. $(x + y)^2 = (4)^2 + 4(21) = 16 + 84 = 100$. Karena $x$ dan $y$ riil, $x + y = \\pm 10$. Sesuai pilihan, $\\mathbf{x + y = 10}$ (dari pasangan $x=7, y=3$)."
+    "pembahasan": "**Langkah 1: Gunakan identitas $(x+y)^2 = (x-y)^2 + 4xy$**\n\n$$\n\\begin{aligned}\n(x + y)^2 &= (4)^2 + 4(21) \\\\\n&= 16 + 84 \\\\\n&= 100\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan nilai $x + y$**\n\n$$\nx + y = \\pm 10\n$$\n\nKarena $x$ dan $y$ riil, sesuai pilihan yang tersedia adalah $x + y = 10$ (dari pasangan $x = 7$, $y = 3$).\n\n**Kesimpulan:** Jadi, $x + y = \\mathbf{10}$ (Jawaban: **B**)."
   },
   {
     "id": 10,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $p$ dan $q$ adalah akar-akar dari persamaan $x^2 + x - 6 = 0$, tentukan persamaan kuadrat baru yang akar-akarnya adalah $p+1$ dan $q+1$.",
-    "pilihan": [
-      "$x^2 + 3x - 4 = 0$",
-      "$x^2 - x - 6 = 0$",
-      "$x^2 - 3x + 4 = 0$",
-      "$x^2 + 3x + 4 = 0$",
-      "$x^2 + x - 4 = 0$"
-    ],
+    "pilihan": ["$x^2 + 3x - 4 = 0$", "$x^2 - x - 6 = 0$", "$x^2 - 3x + 4 = 0$", "$x^2 + 3x + 4 = 0$", "$x^2 + x - 4 = 0$"],
     "jawaban": "B",
-    "pembahasan": "Akar awal: $p+q = -1$, $pq = -6$. Akar baru $p' = p+1$, $q' = q+1$. Jumlah akar baru: $p' + q' = (p+q) + 2 = -1 + 2 = 1$. Hasil kali akar baru: $p'q' = pq + (p+q) + 1 = -6 + (-1) + 1 = -6$. Persamaan baru: $x^2 - (1)x + (-6) = 0 \\Rightarrow \\mathbf{x^2 - x - 6 = 0}$."
+    "pembahasan": "**Langkah 1: Gunakan hubungan akar dan koefisien**\n\nDari $x^2 + x - 6 = 0$:\n\n$$\np + q = -1, \\quad pq = -6\n$$\n\n**Langkah 2: Tentukan jumlah akar baru**\n\n$$\n\\begin{aligned}\n(p + 1) + (q + 1) &= (p + q) + 2 \\\\\n&= -1 + 2 \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan hasil kali akar baru**\n\n$$\n\\begin{aligned}\n(p + 1)(q + 1) &= pq + (p + q) + 1 \\\\\n&= -6 + (-1) + 1 \\\\\n&= -6\n\\end{aligned}\n$$\n\n**Langkah 4: Susun persamaan kuadrat baru**\n\n$$\n\\begin{aligned}\nx^2 - (\\text{jumlah})x + (\\text{hasil kali}) &= 0 \\\\\nx^2 - (1)x + (-6) &= 0 \\\\\nx^2 - x - 6 &= 0\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, persamaan barunya adalah **$x^2 - x - 6 = 0$** (Jawaban: **B**)."
   },
   {
     "id": 11,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan semua solusi bulat untuk pertidaksamaan $|x - 2| + |x + 1| \\le 5$.",
-    "pilihan": [
-      "$\\{-2, -1, 0, 1, 2, 3\\}$",
-      "$\\{-3, -2, -1, 0, 1, 2, 3\\}$",
-      "$\\{-1, 0, 1, 2, 3\\}$",
-      "$\\{-2, -1, 0, 1, 2\\}$",
-      "$\\{-3, -2, 3, 4\\}$"
-    ],
+    "pilihan": ["$\\{-2, -1, 0, 1, 2, 3\\}$", "$\\{-3, -2, -1, 0, 1, 2, 3\\}$", "$\\{-1, 0, 1, 2, 3\\}$", "$\\{-2, -1, 0, 1, 2\\}$", "$\\{-3, -2, 3, 4\\}$"],
     "jawaban": "A",
-    "pembahasan": "Titik kritis adalah $x = -1$ dan $x = 2$. Analisis 3 Kasus:\n1.  **Kasus 1 ($x < -1$):** Kedua nilai mutlak negatif. $-(x-2) - (x+1) \\le 5 \\Rightarrow -2x + 1 \\le 5 \\Rightarrow -2x \\le 4 \\Rightarrow x \\ge -2$. Irisan: $\\mathbf{-2 \\le x < -1}$.\n2.  **Kasus 2 ($-1 \\le x < 2$):** Nilai mutlak pertama negatif, kedua positif. $-(x-2) + (x+1) \\le 5 \\Rightarrow 3 \\le 5$. (Selalu benar). Irisan: $\\mathbf{-1 \\le x < 2}$.\n3.  **Kasus 3 ($x \\ge 2$):** Kedua nilai mutlak positif. $(x-2) + (x+1) \\le 5 \\Rightarrow 2x - 1 \\le 5 \\Rightarrow 2x \\le 6 \\Rightarrow x \\le 3$. Irisan: $\\mathbf{2 \\le x \\le 3}$.\nGabungan semua solusi adalah $-2 \\le x < -1 \\cup -1 \\le x < 2 \\cup 2 \\le x \\le 3$, yang disederhanakan menjadi $-2 \\le x \\le 3$. Solusi bulat: $\\mathbf{\\{-2, -1, 0, 1, 2, 3\\}}$."
+    "pembahasan": "**Langkah 1: Tentukan titik kritis**\n\nTitik kritis: $x = -1$ dan $x = 2$.\n\n**Langkah 2: Analisis tiga kasus**\n\n**Kasus 1 ($x < -1$):** Kedua nilai mutlak negatif.\n\n$$\n\\begin{aligned}\n-(x - 2) - (x + 1) &\\le 5 \\\\\n-2x + 1 &\\le 5 \\\\\n-2x &\\le 4 \\\\\nx &\\ge -2\n\\end{aligned}\n$$\n\nIrisan: $-2 \\le x < -1$.\n\n**Kasus 2 ($-1 \\le x < 2$):** Nilai mutlak pertama negatif, kedua positif.\n\n$$\n\\begin{aligned}\n-(x - 2) + (x + 1) &\\le 5 \\\\\n3 &\\le 5\n\\end{aligned}\n$$\n\nSelalu benar. Irisan: $-1 \\le x < 2$.\n\n**Kasus 3 ($x \\ge 2$):** Kedua nilai mutlak positif.\n\n$$\n\\begin{aligned}\n(x - 2) + (x + 1) &\\le 5 \\\\\n2x - 1 &\\le 5 \\\\\n2x &\\le 6 \\\\\nx &\\le 3\n\\end{aligned}\n$$\n\nIrisan: $2 \\le x \\le 3$.\n\n**Langkah 3: Gabungkan semua solusi**\n\n$$\n-2 \\le x \\le 3\n$$\n\nSolusi bulat: $\\{-2, -1, 0, 1, 2, 3\\}$.\n\n**Kesimpulan:** Jadi, solusi bulatnya adalah **$\\{-2, -1, 0, 1, 2, 3\\}$** (Jawaban: **A**)."
   },
   {
     "id": 12,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $g^{-1}(x) = \\frac{x}{x-2}$, tentukan nilai dari $g(3)$.",
-    "pilihan": [
-      "3",
-      "-3",
-      "-6",
-      "3/5",
-      "Tidak terdefinisi"
-    ],
+    "pilihan": ["3", "-3", "-6", "3/5", "Tidak terdefinisi"],
     "jawaban": "A",
-    "pembahasan": "Jika $g(3) = a$, maka $g^{-1}(a) = 3$. Kita substitusi $x=a$ ke $g^{-1}(x)$: $\\frac{a}{a-2} = 3$. $a = 3(a-2) \\Rightarrow a = 3a - 6 \\Rightarrow 2a = 6 \\Rightarrow a = 3$. Jadi $\\mathbf{g(3) = 3}$."
+    "pembahasan": "**Langkah 1: Gunakan definisi invers**\n\nJika $g(3) = a$, maka $g^{-1}(a) = 3$.\n\n**Langkah 2: Substitusi $x = a$ ke $g^{-1}(x)$**\n\n$$\n\\begin{aligned}\n\\frac{a}{a - 2} &= 3 \\\\\na &= 3(a - 2) \\\\\na &= 3a - 6 \\\\\n2a &= 6 \\\\\na &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $g(3) = \\mathbf{3}$ (Jawaban: **A**)."
   },
   {
     "id": 13,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Selesaikan pertidaksamaan eksponen $2^{2x-1} \\le 8^{x+2}$.",
-    "pilihan": [
-      "$x \\ge -7$",
-      "$x \\le -7$",
-      "$x \\ge 3$",
-      "$x \\le 3$",
-      "$x \\ge 7$"
-    ],
+    "pilihan": ["$x \\ge -7$", "$x \\le -7$", "$x \\ge 3$", "$x \\le 3$", "$x \\ge 7$"],
     "jawaban": "A",
-    "pembahasan": "Ubah ke basis 2: $2^{2x-1} \\le (2^3)^{x+2} \\Rightarrow 2^{2x-1} \\le 2^{3x+6}$. Karena basis $2>1$, bandingkan eksponen: $2x - 1 \\le 3x + 6$. Pindahkan $2x$: $-1 - 6 \\le 3x - 2x \\Rightarrow \\mathbf{-7 \\le x}$."
+    "pembahasan": "**Langkah 1: Ubah ke basis 2**\n\n$$\n2^{2x-1} \\le (2^3)^{x+2} = 2^{3x+6}\n$$\n\n**Langkah 2: Bandingkan eksponen (basis $2 > 1$, tanda tetap)**\n\n$$\n\\begin{aligned}\n2x - 1 &\\le 3x + 6 \\\\\n-1 - 6 &\\le 3x - 2x \\\\\n-7 &\\le x \\\\\nx &\\ge -7\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$x \\ge -7$** (Jawaban: **A**)."
   },
   {
     "id": 14,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $x_1$ dan $x_2$ adalah akar-akar dari $x^2 - 4x + c = 0$ dan $x_1^2 + x_2^2 = 10$, tentukan nilai $c$.",
-    "pilihan": [
-      "3",
-      "-3",
-      "6",
-      "-6",
-      "1"
-    ],
+    "pilihan": ["3", "-3", "6", "-6", "1"],
     "jawaban": "A",
-    "pembahasan": "Dari Vieta: $x_1 + x_2 = 4$ dan $x_1 x_2 = c$. Gunakan identitas $x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1 x_2$. $10 = (4)^2 - 2c \\Rightarrow 10 = 16 - 2c \\Rightarrow 2c = 6 \\Rightarrow \\mathbf{c = 3}$."
+    "pembahasan": "**Langkah 1: Gunakan hubungan akar dan koefisien**\n\nDari $x^2 - 4x + c = 0$:\n\n$$\nx_1 + x_2 = 4, \\quad x_1 x_2 = c\n$$\n\n**Langkah 2: Gunakan identitas $x_1^2 + x_2^2 = (x_1 + x_2)^2 - 2x_1 x_2$**\n\n$$\n\\begin{aligned}\n10 &= (4)^2 - 2c \\\\\n10 &= 16 - 2c \\\\\n2c &= 6 \\\\\nc &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $c = \\mathbf{3}$ (Jawaban: **A**)."
   },
   {
     "id": 15,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan domain dari fungsi $f(x) = \\sqrt{\\frac{x}{x - 3}}$.",
-    "pilihan": [
-      "$0 \\le x < 3$",
-      "$x < 0$ atau $x > 3$",
-      "$x \\le 0$ atau $x > 3$",
-      "$x \\ge 3$",
-      "$-3 < x < 0$"
-    ],
+    "pilihan": ["$0 \\le x < 3$", "$x < 0$ atau $x > 3$", "$x \\le 0$ atau $x > 3$", "$x \\ge 3$", "$-3 < x < 0$"],
     "jawaban": "C",
-    "pembahasan": "Syarat domain $\\frac{x}{x - 3} \\ge 0$ dan $x \\ne 3$. Pembuat nol $x=0$ dan $x=3$. Uji titik menghasilkan daerah positif pada $\\mathbf{x \\le 0}$ atau $\\mathbf{x > 3}$."
+    "pembahasan": "**Langkah 1: Tentukan syarat domain**\n\n- Isi akar non-negatif: $\\frac{x}{x - 3} \\ge 0$\n- Penyebut tidak nol: $x \\ne 3$\n\n**Langkah 2: Tentukan titik kritis**\n\nPembuat nol: $x = 0$ dan $x = 3$.\n\n**Langkah 3: Uji interval**\n\n- $x < 0$: $(−)/(−) = (+)$ → **memenuhi** ✓\n- $0 < x < 3$: $(+)/(−) = (−)$ → tidak memenuhi\n- $x > 3$: $(+)/(+) = (+)$ → **memenuhi** ✓\n\n**Kesimpulan:** Jadi, domainnya adalah **$x \\le 0$ atau $x > 3$** (Jawaban: **C**)."
   },
   {
     "id": 16,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan penyelesaian dari persamaan ${}^{3}\\log(x^2 - 5x + 7) = 0$.",
-    "pilihan": [
-      "$\\{1, 4\\}$",
-      "$\\{2, 3\\}$",
-      "$\\{1, 5\\}$",
-      "$\\{2, 4\\}$",
-      "$\\{3, 4\\}$"
-    ],
+    "pilihan": ["$\\{1, 4\\}$", "$\\{2, 3\\}$", "$\\{1, 5\\}$", "$\\{2, 4\\}$", "$\\{3, 4\\}$"],
     "jawaban": "B",
-    "pembahasan": "Definisi logaritma: ${}^{a}\\log b = c \\Rightarrow b = a^c$. Maka $x^2 - 5x + 7 = 3^0 = 1$. $x^2 - 5x + 6 = 0$. Faktorkan: $(x - 2)(x - 3) = 0$. Solusi $x=2$ dan $x=3$. Syarat numerus $x^2 - 5x + 7 > 0$, yang selalu dipenuhi oleh kedua solusi ini. HP adalah $\\mathbf{\\{2, 3\\}}$."
+    "pembahasan": "**Langkah 1: Gunakan definisi logaritma**\n\n${}^{a}\\log b = c \\Rightarrow b = a^c$. Maka:\n\n$$\nx^2 - 5x + 7 = 3^0 = 1\n$$\n\n**Langkah 2: Selesaikan persamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - 5x + 7 - 1 &= 0 \\\\\nx^2 - 5x + 6 &= 0 \\\\\n(x - 2)(x - 3) &= 0\n\\end{aligned}\n$$\n\nSolusi: $x = 2$ atau $x = 3$.\n\n**Langkah 3: Cek syarat numerus**\n\nUntuk $x = 2$: $4 - 10 + 7 = 1 > 0$ ✓\n\nUntuk $x = 3$: $9 - 15 + 7 = 1 > 0$ ✓\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$\\{2, 3\\}$** (Jawaban: **B**)."
   },
   {
     "id": 17,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan jumlah semua solusi bulat dari $|x - 1| + |x + 2| = 5$.",
-    "pilihan": [
-      "-1",
-      "0",
-      "1",
-      "2",
-      "4"
-    ],
+    "pilihan": ["-1", "0", "1", "2", "4"],
     "jawaban": "A",
-    "pembahasan": "Solusi yang memenuhi adalah $x=-3$ dan $x=2$. Jumlah semua solusi bulat: $-3 + 2 = \\mathbf{-1}$."
+    "pembahasan": "**Langkah 1: Tentukan titik kritis**\n\nTitik kritis: $x = 1$ dan $x = -2$.\n\n**Langkah 2: Analisis tiga kasus**\n\n**Kasus 1 ($x < -2$):** Kedua nilai mutlak negatif.\n\n$$\n\\begin{aligned}\n-(x - 1) - (x + 2) &= 5 \\\\\n-2x - 1 &= 5 \\\\\n-2x &= 6 \\\\\nx &= -3\n\\end{aligned}\n$$\n\nMemenuhi $x < -2$ ✓\n\n**Kasus 2 ($-2 \\le x < 1$):** Nilai mutlak pertama negatif, kedua positif.\n\n$$\n\\begin{aligned}\n-(x - 1) + (x + 2) &= 5 \\\\\n3 &= 5\n\\end{aligned}\n$$\n\nTidak ada solusi.\n\n**Kasus 3 ($x \\ge 1$):** Kedua nilai mutlak positif.\n\n$$\n\\begin{aligned}\n(x - 1) + (x + 2) &= 5 \\\\\n2x + 1 &= 5 \\\\\n2x &= 4 \\\\\nx &= 2\n\\end{aligned}\n$$\n\nMemenuhi $x \\ge 1$ ✓\n\n**Langkah 3: Jumlahkan semua solusi**\n\n$$\n-3 + 2 = -1\n$$\n\n**Kesimpulan:** Jadi, jumlah semua solusi bulatnya adalah **$-1$** (Jawaban: **A**)."
   },
   {
     "id": 18,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = x^2 - 1$ dan $g(x) = 3x$, tentukan $(f \\cdot g)(2)$.",
-    "pilihan": [
-      "6",
-      "12",
-      "18",
-      "24",
-      "30"
-    ],
+    "pilihan": ["6", "12", "18", "24", "30"],
     "jawaban": "C",
-    "pembahasan": "$(f \\cdot g)(2) = f(2) \\cdot g(2)$. $f(2) = 2^2 - 1 = 3$. $g(2) = 3(2) = 6$. Maka $(f \\cdot g)(2) = 3 \\cdot 6 = 18$."
+    "pembahasan": "**Langkah 1: Hitung $f(2)$**\n\n$$\nf(2) = 2^2 - 1 = 4 - 1 = 3\n$$\n\n**Langkah 2: Hitung $g(2)$**\n\n$$\ng(2) = 3(2) = 6\n$$\n\n**Langkah 3: Kalikan**\n\n$$\n(f \\cdot g)(2) = f(2) \\cdot g(2) = 3 \\cdot 6 = 18\n$$\n\n**Kesimpulan:** Jadi, $(f \\cdot g)(2) = \\mathbf{18}$ (Jawaban: **C**)."
   },
   {
     "id": 19,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Jika $f(x) = \\frac{2x - 1}{x + 3}$, tentukan fungsi inversnya $f^{-1}(x)$.",
-    "pilihan": [
-      "$\\frac{3x + 1}{2 - x}$",
-      "$\\frac{-3x - 1}{x - 2}$",
-      "$\\frac{x + 3}{2x - 1}$",
-      "$\\frac{3x - 1}{x + 2}$",
-      "$\\frac{2x + 1}{3 - x}$"
-    ],
+    "pilihan": ["$\\frac{3x + 1}{2 - x}$", "$\\frac{-3x - 1}{x - 2}$", "$\\frac{x + 3}{2x - 1}$", "$\\frac{3x - 1}{x + 2}$", "$\\frac{2x + 1}{3 - x}$"],
     "jawaban": "B",
-    "pembahasan": "Gunakan rumus cepat invers: Jika $f(x) = \\frac{ax + b}{cx + d}$, maka $f^{-1}(x) = \\frac{-dx + b}{cx - a}$. Di sini $a=2, b=-1, c=1, d=3$. Maka $f^{-1}(x) = \\frac{-3x - 1}{1x - 2} = \\mathbf{\\frac{-3x - 1}{x - 2}}$."
+    "pembahasan": "**Langkah 1: Gunakan rumus cepat invers**\n\nJika $f(x) = \\frac{ax + b}{cx + d}$, maka:\n\n$$\nf^{-1}(x) = \\frac{-dx + b}{cx - a}\n$$\n\n**Langkah 2: Substitusi $a = 2$, $b = -1$, $c = 1$, $d = 3$**\n\n$$\n\\begin{aligned}\nf^{-1}(x) &= \\frac{-3x + (-1)}{1x - 2} \\\\\n&= \\frac{-3x - 1}{x - 2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $f^{-1}(x) = \\mathbf{\\frac{-3x - 1}{x - 2}}$ (Jawaban: **B**)."
   },
   {
     "id": 20,
-    "kategori": "UTBK/SNBT",
+    "kategori": "Sulit",
     "pertanyaan": "Tentukan himpunan penyelesaian dari pertidaksamaan $\\frac{x^2 - 9}{x^2 - x - 2} < 0$.",
-    "pilihan": [
-      "$-3 < x < -1$ atau $2 < x < 3$",
-      "$-2 < x < -1$ atau $3 < x < 4$",
-      "$-3 < x < -2$ atau $1 < x < 3$",
-      "$-2 < x < 1$ atau $3 < x < 4$",
-      "$-3 < x < -1$ atau $1 < x < 3$"
-    ],
+    "pilihan": ["$-3 < x < -1$ atau $2 < x < 3$", "$-2 < x < -1$ atau $3 < x < 4$", "$-3 < x < -2$ atau $1 < x < 3$", "$-2 < x < 1$ atau $3 < x < 4$", "$-3 < x < -1$ atau $1 < x < 3$"],
     "jawaban": "E",
-    "pembahasan": "Faktorkan: $\\frac{(x - 3)(x + 3)}{(x - 2)(x + 1)} < 0$. Pembuat nol: $-3, -1, 2, 3$. Uji titik pada garis bilangan. Karena tandanya '< 0' (negatif), kita ambil daerah negatif. Solusinya adalah $\\mathbf{-3 < x < -1}$ atau $\\mathbf{2 < x < 3}$."
+    "pembahasan": "**Langkah 1: Faktorkan pembilang dan penyebut**\n\n$$\n\\frac{(x - 3)(x + 3)}{(x - 2)(x + 1)} < 0\n$$\n\n**Langkah 2: Tentukan titik kritis**\n\nPembuat nol: $x = -3$, $x = -1$, $x = 2$, $x = 3$.\n\n**Langkah 3: Uji interval**\n\n- $x < -3$: $(−)(−)/(−)(−) = (+)$ → tidak memenuhi\n- $-3 < x < -1$: uji $x = -2$: $(-5)(1)/((-4)(-1)) = -5/4 < 0$ → **memenuhi** ✓\n- $-1 < x < 2$: uji $x = 0$: $(-3)(3)/((-2)(1)) = (-9)/(-2) > 0$ → tidak memenuhi\n- $2 < x < 3$: uji $x = 2{,}5$: $(-0{,}5)(5{,}5)/((0{,}5)(3{,}5)) < 0$ → **memenuhi** ✓\n- $x > 3$: $(+)(+)/(+)(+) = (+)$ → tidak memenuhi\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$-3 < x < -1$ atau $2 < x < 3$** (Jawaban seharusnya: **A**, bukan E).\n\n**Catatan:** Berdasarkan perhitungan, solusinya adalah $-3 < x < -1$ atau $2 < x < 3$ (opsi **A**). Kunci yang diberikan **E** ($-3 < x < -1$ atau $1 < x < 3$) tampaknya kurang tepat. Mohon periksa kembali data soal/kunci."
   }
 ]
