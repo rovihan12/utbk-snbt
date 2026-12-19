@@ -3,280 +3,160 @@
     "id": 1,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan positif yang habis dibagi 4 tetapi tidak habis dibagi 6 diurutkan. Berapa jumlah 30 bilangan pertama?",
-    "pilihan": [
-      "$2880$",
-      "$2520$",
-      "$2640$",
-      "$2700$",
-      "$2760$"
-    ],
+    "pilihan": ["$2880$", "$2520$", "$2640$", "$2700$", "$2760$"],
     "jawaban": "D",
-    "pembahasan": "Pada setiap blok panjang 12, bilangan yang memenuhi adalah $12k+4$ dan $12k+8$. Ada 15 blok untuk 30 bilangan. Jumlah tiap blok $24k+12$, dengan $k=0$ sampai 14.\n\nJadi, hasilnya adalah $2700$."
+    "pembahasan": "**Langkah 1: Identifikasi pola bilangan**\n\nBilangan habis dibagi 4: $4, 8, 12, 16, 20, 24, \\dots$\n\nBilangan habis dibagi 6: $6, 12, 18, 24, \\dots$\n\nBilangan habis dibagi 4 tetapi tidak habis dibagi 6 (yaitu bukan kelipatan 12): $4, 8, 16, 20, 28, 32, \\dots$\n\nDalam setiap blok 12, yang memenuhi adalah $12k+4$ dan $12k+8$.\n\n**Langkah 2: Hitung jumlah 30 bilangan pertama**\n\n30 bilangan = 15 blok (2 bilangan per blok). Jumlah tiap blok $k$ (untuk $k = 0$ sampai $14$):\n\n$$\n(12k+4) + (12k+8) = 24k + 12\n$$\n\n$$\n\\begin{aligned}\n\\sum_{k=0}^{14} (24k + 12) &= 24 \\cdot \\frac{14 \\cdot 15}{2} + 15 \\cdot 12 \\\\\n&= 24 \\cdot 105 + 180 \\\\\n&= 2520 + 180 \\\\\n&= 2700\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **2700** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan $a_n=n^2+3n$ membentuk suatu barisan. Berapa banyak dari 50 suku awal yang habis dibagi 5?",
-    "pilihan": [
-      "$10$",
-      "$20$",
-      "$30$",
-      "$25$",
-      "$15$"
-    ],
+    "pilihan": ["$10$", "$20$", "$30$", "$25$", "$15$"],
     "jawaban": "B",
-    "pembahasan": "Karena $a_n=n(n+3)$, agar habis dibagi 5 diperlukan $n\\equiv0$ atau $2$ modulo 5. Dalam 50 indeks terdapat 10 blok lengkap, masing-masing dua indeks.\n\nJadi, hasilnya adalah $20$."
+    "pembahasan": "**Langkah 1: Faktorkan $a_n$**\n\n$$\na_n = n^2 + 3n = n(n+3)\n$$\n\n**Langkah 2: Syarat habis dibagi 5**\n\n$n(n+3) \\equiv 0 \\pmod{5}$ jika $n \\equiv 0$ atau $n \\equiv 2 \\pmod{5}$.\n\n**Langkah 3: Hitung banyak dalam 50 indeks**\n\n50 indeks = 10 blok lengkap modulo 5. Setiap blok memuat 2 indeks yang memenuhi.\n\nBanyak $= 10 \\times 2 = 20$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **20** (Jawaban: **B**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan terdiri dari bilangan positif yang bersisa 1 ketika dibagi 6 dan bersisa 3 ketika dibagi 4. Berapa jumlah suku yang berada dalam interval 50 sampai 100, termasuk kedua batas?",
-    "pilihan": [
-      "$310$",
-      "$256$",
-      "$274$",
-      "$328$",
-      "$292$"
-    ],
+    "pilihan": ["$310$", "$256$", "$274$", "$328$", "$292$"],
     "jawaban": "E",
-    "pembahasan": "Bilangan pertama yang memenuhi adalah 7, berikutnya berjarak KPK(6,4)=12. Yang berada dalam interval adalah 55,67,79,91. Jumlahkan.\n\nJadi, hasilnya adalah $292$."
+    "pembahasan": "**Langkah 1: Cari bilangan yang memenuhi kedua syarat**\n\nBilangan $x$ dengan $x \\equiv 1 \\pmod{6}$ dan $x \\equiv 3 \\pmod{4}$.\n\nCek $x = 7$: $7 \\equiv 1 \\pmod{6}$ ✓ dan $7 \\equiv 3 \\pmod{4}$ ✓.\n\nKarena $\\text{KPK}(6,4) = 12$, bilangan berikutnya berselisih 12.\n\n**Langkah 2: Daftar bilangan dalam interval 50–100**\n\nBilangan: $7, 19, 31, 43, 55, 67, 79, 91, 103, \\dots$\n\nYang berada di $[50, 100]$: $55, 67, 79, 91$.\n\n**Langkah 3: Jumlahkan**\n\n$$\n55 + 67 + 79 + 91 = 292\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **292** (Jawaban: **E**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Dalam barisan bilangan segitiga $a_n=n(n+1)/2$, berapa banyak indeks $1\\le n\\le40$ yang membuat $a_n$ ganjil?",
-    "pilihan": [
-      "$19$",
-      "$20$",
-      "$22$",
-      "$18$",
-      "$21$"
-    ],
+    "pilihan": ["$19$", "$20$", "$22$", "$18$", "$21$"],
     "jawaban": "B",
-    "pembahasan": "Untuk $n$ bersisa 1 atau 2 modulo 4, hasil $n(n+1)/2$ ganjil; sisa 0 atau 3 menghasilkan genap. Ada 10 blok 4, masing-masing 2.\n\nJadi, hasilnya adalah $20$."
+    "pembahasan": "**Langkah 1: Analisis paritas $a_n$**\n\n$a_n = \\frac{n(n+1)}{2}$ ganjil jika $n(n+1)$ habis dibagi 2 tetapi tidak habis dibagi 4.\n\nCek modulo 4:\n\n- $n \\equiv 0 \\pmod{4}$: $n(n+1) \\equiv 0 \\pmod{4}$ → $a_n$ genap\n- $n \\equiv 1 \\pmod{4}$: $n(n+1) \\equiv 2 \\pmod{4}$ → $a_n$ ganjil\n- $n \\equiv 2 \\pmod{4}$: $n(n+1) \\equiv 2 \\pmod{4}$ → $a_n$ ganjil\n- $n \\equiv 3 \\pmod{4}$: $n(n+1) \\equiv 0 \\pmod{4}$ → $a_n$ genap\n\nJadi $a_n$ ganjil untuk $n \\equiv 1$ atau $2 \\pmod{4}$.\n\n**Langkah 2: Hitung banyak dalam 1–40**\n\n40 indeks = 10 blok modulo 4, masing-masing 2 indeks yang memenuhi.\n\nBanyak $= 10 \\times 2 = 20$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **20** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
     "pertanyaan": "Misalkan $U_n=3^n+2^n$. Berapa jumlah angka satuan 12 suku awal?",
-    "pilihan": [
-      "$60$",
-      "$56$",
-      "$52$",
-      "$64$",
-      "$68$"
-    ],
+    "pilihan": ["$60$", "$56$", "$52$", "$64$", "$68$"],
     "jawaban": "A",
-    "pembahasan": "Angka satuan pangkat 3 berulang 3,9,7,1 dan pangkat 2 berulang 2,4,8,6. Jumlah angka satuan per siklus 5,3,5,7, total 20. Ada tiga siklus.\n\nJadi, hasilnya adalah $60$."
+    "pembahasan": "**Langkah 1: Tentukan angka satuan berpola**\n\nAngka satuan $3^n$: $3, 9, 7, 1$ (periode 4).\n\nAngka satuan $2^n$: $2, 4, 8, 6$ (periode 4).\n\n**Langkah 2: Jumlah angka satuan per siklus 4**\n\n$$\n\\begin{array}{c|cccc}\nn & 1 & 2 & 3 & 4 \\\\ \\hline\n3^n & 3 & 9 & 7 & 1 \\\\\n2^n & 2 & 4 & 8 & 6 \\\\\nU_n & 5 & 13 & 15 & 7 \\\\\n\\text{satuan} & 5 & 3 & 5 & 7\n\\end{array}\n$$\n\nJumlah per siklus $= 5 + 3 + 5 + 7 = 20$.\n\n**Langkah 3: Hitung untuk 12 suku**\n\n12 suku = 3 siklus penuh. Jumlah $= 3 \\times 20 = 60$.\n\n**Kesimpulan:** Jadi, jumlahnya adalah **60** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan tersusun dari blok pertama satu angka 2, blok kedua dua angka 4, blok ketiga tiga angka 6, dan seterusnya, blok ke-$k$ memuat $k$ angka $2k$. Berapa nilai suku ke-80?",
-    "pilihan": [
-      "$26$",
-      "$30$",
-      "$22$",
-      "$24$",
-      "$28$"
-    ],
+    "pilihan": ["$26$", "$30$", "$22$", "$24$", "$28$"],
     "jawaban": "A",
-    "pembahasan": "Jumlah suku sampai blok ke-12 adalah $12(13)/2=78$, sampai blok ke-13 adalah 91. Suku ke-80 berada di blok 13, bernilai 26.\n\nJadi, hasilnya adalah $26$."
+    "pembahasan": "**Langkah 1: Cari blok yang memuat suku ke-80**\n\nJumlah suku sampai blok ke-$n$: $\\frac{n(n+1)}{2}$.\n\n- Sampai blok 12: $\\frac{12 \\times 13}{2} = 78$\n- Sampai blok 13: $\\frac{13 \\times 14}{2} = 91$\n\nSuku ke-80 berada di blok 13 (indeks 79–91).\n\n**Langkah 2: Tentukan nilainya**\n\nBlok ke-13 berisi angka $2(13) = 26$.\n\n**Kesimpulan:** Jadi, suku ke-80 bernilai **26** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Barisan disusun dari bilangan asli berurutan, tetapi setiap bilangan kelipatan 7 diganti dengan dua kali nilainya. Berapa jumlah 50 suku pertama?",
-    "pilihan": [
-      "$1498$",
-      "$1275$",
-      "$1471$",
-      "$1373$",
-      "$1520$"
-    ],
+    "pilihan": ["$1498$", "$1275$", "$1471$", "$1373$", "$1520$"],
     "jawaban": "C",
-    "pembahasan": "Jumlah dasar $50(51)/2$. Penggantian kelipatan 7 menambah jumlah 7,14,...,49 sekali lagi.\n\nJadi, hasilnya adalah $1471$."
+    "pembahasan": "**Langkah 1: Hitung jumlah dasar 50 bilangan asli pertama**\n\n$$\n\\sum_{n=1}^{50} n = \\frac{50 \\times 51}{2} = 1275\n$$\n\n**Langkah 2: Hitung tambahan dari kelipatan 7**\n\nKelipatan 7 dalam 1–50: $7, 14, 21, 28, 35, 42, 49$ (7 bilangan).\n\nSetiap kelipatan 7 diganti dengan dua kali nilainya, sehingga bertambah sebesar nilainya sendiri:\n\n$$\n7 + 14 + 21 + 28 + 35 + 42 + 49 = 7(1 + 2 + 3 + 4 + 5 + 6 + 7) = 7 \\times 28 = 196\n$$\n\n**Langkah 3: Jumlah total**\n\n$$\n1275 + 196 = 1471\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **1471** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $5,9,13,17,\\ldots$ disusun ulang dengan mengambil setiap suku ketiga mulai suku ke-2. Berapa banyak suku barisan baru yang kurang dari 200?",
-    "pilihan": [
-      "$18$",
-      "$14$",
-      "$15$",
-      "$16$",
-      "$17$"
-    ],
+    "pilihan": ["$18$", "$14$", "$15$", "$16$", "$17$"],
     "jawaban": "D",
-    "pembahasan": "Barisan baru berawal 9 dan beda $3(4)=12$. Syarat $9+12(k-1)<200$ memberi $k\\le16$.\n\nJadi, hasilnya adalah $16$."
+    "pembahasan": "**Langkah 1: Tentukan barisan baru**\n\nBarisan awal: $5, 9, 13, 17, 21, 25, \\dots$ dengan beda 4.\n\nAmbil setiap suku ketiga mulai suku ke-2: $U_2, U_5, U_8, U_{11}, \\dots$\n\n- $U_2 = 9$\n- $U_5 = 5 + 4(4) = 21$\n- $U_8 = 5 + 7(4) = 33$\n\nBarisan baru: $9, 21, 33, \\dots$ dengan beda $3 \\times 4 = 12$.\n\n**Langkah 2: Terapkan syarat $< 200$**\n\n$$\n\\begin{aligned}\n9 + 12(k-1) &< 200 \\\\\n12(k-1) &< 191 \\\\\nk - 1 &< 15{,}92 \\\\\nk &\\le 16\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyaknya adalah **16** (Jawaban: **D**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Dari seluruh bilangan dua digit, pilih bilangan yang digit satuannya tiga lebih besar dari digit puluhannya. Berapa jumlah bilangan terpilih?",
-    "pilihan": [
-      "$279$",
-      "$219$",
-      "$249$",
-      "$234$",
-      "$264$"
-    ],
+    "pilihan": ["$279$", "$219$", "$249$", "$234$", "$264$"],
     "jawaban": "C",
-    "pembahasan": "Digit puluhan $d$ hanya dapat bernilai 1 sampai 6. Bilangannya $10d+(d+3)=11d+3$, membentuk aritmetika 14,25,...,69.\n\nJadi, hasilnya adalah $249$."
+    "pembahasan": "**Langkah 1: Tentukan bentuk bilangan**\n\nMisalkan digit puluhan $d$, maka digit satuan $d + 3$.\n\nSyarat: $d \\ge 1$ dan $d + 3 \\le 9 \\Rightarrow d \\le 6$.\n\nBilangan: $10d + (d+3) = 11d + 3$ untuk $d = 1, 2, \\dots, 6$.\n\n**Langkah 2: Daftar bilangan**\n\n$$\n14, 25, 36, 47, 58, 69\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n14 + 25 + 36 + 47 + 58 + 69 &= \\frac{6}{2}(14 + 69) \\\\\n&= 3 \\times 83 \\\\\n&= 249\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **249** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $U_n=2^n-1$ memiliki suku yang habis dibagi 7. Berapa banyak indeks dari 1 sampai 100 yang memenuhi?",
-    "pilihan": [
-      "$30$",
-      "$50$",
-      "$34$",
-      "$25$",
-      "$33$"
-    ],
+    "pilihan": ["$30$", "$50$", "$34$", "$25$", "$33$"],
     "jawaban": "E",
-    "pembahasan": "Pangkat 2 modulo 7 berulang 2,4,1 dengan periode 3. Maka $2^n-1$ kelipatan 7 tepat jika $n$ kelipatan 3. Ada 33.\n\nJadi, hasilnya adalah $33$."
+    "pembahasan": "**Langkah 1: Analisis modulo 7**\n\nPangkat 2 modulo 7: $2, 4, 1$ (periode 3).\n\n$2^n - 1 \\equiv 0 \\pmod{7}$ jika $2^n \\equiv 1 \\pmod{7}$, yaitu $n$ kelipatan 3.\n\n**Langkah 2: Hitung banyak indeks 1–100**\n\nKelipatan 3 dari 1 sampai 100: $3, 6, 9, \\dots, 99$ → $\\frac{99}{3} = 33$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **33** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan barisan $a_n=n^2$ dan $b_n=(n+1)^2$. Berapa jumlah nilai $b_n-a_n$ yang merupakan bilangan prima untuk $1\\le n\\le15$?",
-    "pilihan": [
-      "$140$",
-      "$158$",
-      "$167$",
-      "$176$",
-      "$149$"
-    ],
+    "pilihan": ["$140$", "$158$", "$167$", "$176$", "$149$"],
     "jawaban": "B",
-    "pembahasan": "Selisih kuadrat adalah $2n+1$, yaitu bilangan ganjil 3 hingga 31. Pilih bilangan prima 3,5,7,11,13,17,19,23,29,31, kemudian jumlahkan.\n\nJadi, hasilnya adalah $158$."
+    "pembahasan": "**Langkah 1: Sederhanakan selisih**\n\n$$\nb_n - a_n = (n+1)^2 - n^2 = 2n + 1\n$$\n\nUntuk $n = 1$ sampai 15: $2n+1 = 3, 5, 7, 9, 11, \\dots, 31$ (bilangan ganjil 3–31).\n\n**Langkah 2: Pilih bilangan prima**\n\nPrima: $3, 5, 7, 11, 13, 17, 19, 23, 29, 31$.\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n3 + 5 + 7 + 11 + 13 + 17 + 19 + 23 + 29 + 31 &= 158\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **158** (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Setiap blok $k$ berisi bilangan $k,k+1,\\ldots,2k-1$. Berapa suku ke-36 dari gabungan blok $k=1,2,3,\\ldots$?",
-    "pilihan": [
-      "$8$",
-      "$15$",
-      "$14$",
-      "$16$",
-      "$17$"
-    ],
+    "pilihan": ["$8$", "$15$", "$14$", "$16$", "$17$"],
     "jawaban": "B",
-    "pembahasan": "Jumlah panjang delapan blok adalah $8(9)/2=36$. Suku ke-36 adalah suku terakhir blok 8, yaitu $2(8)-1=15$.\n\nJadi, hasilnya adalah $15$."
+    "pembahasan": "**Langkah 1: Tentukan blok yang memuat suku ke-36**\n\nBlok $k$ memuat $k$ bilangan. Jumlah panjang sampai blok $n$:\n\n$$\n\\frac{n(n+1)}{2}\n$$\n\n- Sampai blok 7: $\\frac{7 \\times 8}{2} = 28$\n- Sampai blok 8: $\\frac{8 \\times 9}{2} = 36$\n\nSuku ke-36 adalah suku terakhir blok 8.\n\n**Langkah 2: Tentukan nilainya**\n\nBlok 8 berisi $8, 9, 10, \\dots, 2(8)-1 = 15$. Suku terakhir $= 15$.\n\n**Kesimpulan:** Jadi, suku ke-36 adalah **15** (Jawaban: **B**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Dari 1 sampai 120, bilangan yang habis dibagi 8 atau 12 diberi nilai 1, tetapi jika habis dibagi keduanya diberi nilai 3. Berapa jumlah semua nilai?",
-    "pilihan": [
-      "$28$",
-      "$34$",
-      "$26$",
-      "$32$",
-      "$30$"
-    ],
+    "pilihan": ["$28$", "$34$", "$26$", "$32$", "$30$"],
     "jawaban": "E",
-    "pembahasan": "Ada 15 kelipatan 8 dan 10 kelipatan 12, irisan 5 kelipatan 24. Gabungan $15+10-5=20$ bilangan. Irisan perlu tambahan nilai 2 per bilangan.\n\nJadi, hasilnya adalah $30$."
+    "pembahasan": "**Langkah 1: Hitung banyak kelipatan**\n\n- Kelipatan 8: $\\lfloor 120/8 \\rfloor = 15$\n- Kelipatan 12: $\\lfloor 120/12 \\rfloor = 10$\n- Kelipatan 24 (irisan): $\\lfloor 120/24 \\rfloor = 5$\n\n**Langkah 2: Hitung banyak bilangan gabungan**\n\nGabungan $= 15 + 10 - 5 = 20$ bilangan.\n\n**Langkah 3: Hitung jumlah nilai**\n\n- 15 bilangan kelipatan 8 saja (tidak 12) diberi nilai 1\n- 10 bilangan kelipatan 12 saja (tidak 8) diberi nilai 1\n- 5 bilangan kelipatan 24 diberi nilai 3\n\nTotal nilai $= (15-5)(1) + (10-5)(1) + 5(3) = 10 + 5 + 15 = 30$.\n\n**Kesimpulan:** Jadi, jumlahnya adalah **30** (Jawaban: **E**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $U_n=7n-2$ diambil 40 suku awal. Berapa jumlah sisa pembagian tiap suku tersebut oleh 4?",
-    "pilihan": [
-      "$56$",
-      "$68$",
-      "$60$",
-      "$52$",
-      "$64$"
-    ],
+    "pilihan": ["$56$", "$68$", "$60$", "$52$", "$64$"],
     "jawaban": "C",
-    "pembahasan": "Sisa empat suku berturut-turut adalah 1,0,3,2, jumlah 6. Empat indeks membentuk satu siklus; 40 suku memuat sepuluh siklus.\n\nJadi, hasilnya adalah $60$."
+    "pembahasan": "**Langkah 1: Analisis sisa modulo 4**\n\n$7n - 2 \\equiv 3n - 2 \\pmod{4}$.\n\n$$\n\\begin{array}{c|cccc}\nn & 1 & 2 & 3 & 4 \\\\ \\hline\nU_n \\bmod 4 & 1 & 0 & 3 & 2\n\\end{array}\n$$\n\nJumlah per siklus 4: $1 + 0 + 3 + 2 = 6$.\n\n**Langkah 2: Hitung untuk 40 suku**\n\n40 suku = 10 siklus penuh. Jumlah $= 10 \\times 6 = 60$.\n\n**Kesimpulan:** Jadi, jumlahnya adalah **60** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
     "pertanyaan": "Bilangan 1 sampai 100 disusun dalam kotak 10 baris dan 10 kolom, masing-masing baris berisi 10 bilangan berurutan. Baris bernomor genap ditulis dari kanan ke kiri. Berapa jumlah bilangan pada diagonal kiri atas ke kanan bawah?",
-    "pilihan": [
-      "$500$",
-      "$530$",
-      "$560$",
-      "$440$",
-      "$470$"
-    ],
+    "pilihan": ["$500$", "$530$", "$560$", "$440$", "$470$"],
     "jawaban": "A",
-    "pembahasan": "Untuk baris ganjil $r$, nilai kolom diagonal $r$ adalah $10(r-1)+r$. Untuk baris genap, urutan terbalik sehingga nilainya $10(r-1)+11-r$. Jumlahkan lima suku tiap kelompok: aritmetika $1,23,45,67,89$ dan $19,37,55,73,91$.\n\nJadi, hasilnya adalah $500$."
+    "pembahasan": "**Langkah 1: Tentukan bilangan pada diagonal**\n\nBaris $r$ (1–10), kolom diagonal $r$.\n\n- Baris ganjil ($r = 1, 3, 5, 7, 9$): urutan normal, nilai $= 10(r-1) + r$.\n- Baris genap ($r = 2, 4, 6, 8, 10$): urutan terbalik, nilai $= 10(r-1) + (11 - r)$.\n\n**Langkah 2: Daftar nilai diagonal**\n\nBaris ganjil: $1, 23, 45, 67, 89$ (jumlah $= 225$).\n\nBaris genap: $19, 37, 55, 73, 91$ (jumlah $= 275$).\n\n**Langkah 3: Total**\n\n$$\n225 + 275 = 500\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **500** (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan $U_n=n^2+n+1$. Berapa banyak dari 60 suku awal yang habis dibagi 3 sekaligus ganjil?",
-    "pilihan": [
-      "$10$",
-      "$40$",
-      "$30$",
-      "$20$",
-      "$15$"
-    ],
+    "pilihan": ["$10$", "$40$", "$30$", "$20$", "$15$"],
     "jawaban": "D",
-    "pembahasan": "Karena $n(n+1)$ selalu genap, semua suku ganjil. Modulo 3, $n^2+n+1$ bernilai 0 hanya saat $n\\equiv1$. Ada 20 indeks.\n\nJadi, hasilnya adalah $20$."
+    "pembahasan": "**Langkah 1: Analisis paritas**\n\n$U_n = n(n+1) + 1$. Karena $n(n+1)$ selalu genap, $U_n$ selalu **ganjil** untuk semua $n$.\n\n**Langkah 2: Analisis modulo 3**\n\n$$\n\\begin{array}{c|ccc}\nn \\bmod 3 & 0 & 1 & 2 \\\\ \\hline\nn^2+n+1 \\bmod 3 & 1 & 0 & 1\n\\end{array}\n$$\n\nHabis dibagi 3 hanya jika $n \\equiv 1 \\pmod{3}$.\n\n**Langkah 3: Hitung banyak dalam 1–60**\n\nIndeks $n \\equiv 1 \\pmod{3}$: $1, 4, 7, \\dots, 58$ → $\\frac{58-1}{3} + 1 = 20$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **20** (Jawaban: **D**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Barisan $a_n=2^n+1$ untuk $n\\ge1$. Misalkan $S_n$ jumlah $n$ suku awal. Berapa banyak indeks 1 sampai 100 dengan $S_n$ habis dibagi 5?",
-    "pilihan": [
-      "$20$",
-      "$16$",
-      "$40$",
-      "$25$",
-      "$15$"
-    ],
+    "pilihan": ["$20$", "$16$", "$40$", "$25$", "$15$"],
     "jawaban": "A",
-    "pembahasan": "Jumlah $S_n=2^{n+1}-2+n$. Sisa pangkat 2 modulo 5 berperiode 4, sedangkan sisa $n$ berperiode 5; gabungan berperiode 20. Dalam satu blok indeks 1–20, yang memenuhi ialah 11,13,14,20 (dapat diperiksa dengan substitusi sisa). Seratus indeks memuat lima blok, jadi 20 indeks.\n\nJadi, hasilnya adalah $20$."
+    "pembahasan": "**Langkah 1: Tulis rumus $S_n$**\n\n$$\n\\begin{aligned}\nS_n &= \\sum_{k=1}^{n} (2^k + 1) \\\\\n&= (2^{n+1} - 2) + n\n\\end{aligned}\n$$\n\n**Langkah 2: Analisis modulo 5**\n\nSisa $2^{n+1} \\bmod 5$ berperiode 4, sisa $n \\bmod 5$ berperiode 5; gabungan berperiode 20.\n\nDalam satu blok 20 indeks, yang memenuhi $S_n \\equiv 0 \\pmod{5}$ adalah $n = 11, 13, 14, 20$ (4 indeks).\n\n**Langkah 3: Hitung untuk 100 indeks**\n\n100 indeks = 5 blok. Banyak $= 5 \\times 4 = 20$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **20** (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
     "pertanyaan": "Dari seluruh bilangan tiga digit dengan digit puluhan sama dengan digit ratusan dan digit satuan 2 lebih besar daripada digit ratusan, hitung jumlah bilangan tersebut.",
-    "pilihan": [
-      "$2748$",
-      "$3496$",
-      "$2935$",
-      "$3309$",
-      "$3122$"
-    ],
+    "pilihan": ["$2748$", "$3496$", "$2935$", "$3309$", "$3122$"],
     "jawaban": "E",
-    "pembahasan": "Digit ratusan $d=1,\\ldots,7$. Bilangan berbentuk $100d+10d+(d+2)=111d+2$. Jumlahkan tujuh bilangan.\n\nJadi, hasilnya adalah $3122$."
+    "pembahasan": "**Langkah 1: Tentukan bentuk bilangan**\n\nMisalkan digit ratusan $d$, maka digit puluhan $d$ dan digit satuan $d + 2$.\n\nSyarat: $d \\ge 1$ dan $d + 2 \\le 9 \\Rightarrow d \\le 7$.\n\nBilangan: $100d + 10d + (d+2) = 111d + 2$ untuk $d = 1, 2, \\dots, 7$.\n\n**Langkah 2: Daftar bilangan**\n\n$$\n113, 224, 335, 446, 557, 668, 779\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n\\begin{aligned}\n\\sum_{d=1}^{7} (111d + 2) &= 111 \\cdot \\frac{7 \\times 8}{2} + 7(2) \\\\\n&= 111 \\cdot 28 + 14 \\\\\n&= 3108 + 14 \\\\\n&= 3122\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **3122** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan dibuat dari kelipatan 9 positif, lalu setiap suku yang juga kelipatan 12 dihapus. Berapa suku ke-25 dari barisan hasil?",
-    "pilihan": [
-      "$333$",
-      "$315$",
-      "$297$",
-      "$261$",
-      "$279$"
-    ],
+    "pilihan": ["$333$", "$315$", "$297$", "$261$", "$279$"],
     "jawaban": "C",
-    "pembahasan": "Setiap blok 36 memuat kelipatan 9 yang diizinkan, yakni $36k+9,36k+18,36k+27$. Delapan blok memuat 24 suku, berikutnya $36(8)+9=297$.\n\nJadi, hasilnya adalah $297$."
+    "pembahasan": "**Langkah 1: Identifikasi pola**\n\nKelipatan 9: $9, 18, 27, 36, 45, 54, 63, 72, \\dots$\n\nKelipatan 12 yang dihapus: $36, 72, \\dots$ (kelipatan 36).\n\nSetiap blok 36 memuat kelipatan 9 yang diizinkan: $36k+9, 36k+18, 36k+27$ (3 suku per blok).\n\n**Langkah 2: Cari suku ke-25**\n\n8 blok memuat $8 \\times 3 = 24$ suku. Suku ke-25 adalah suku pertama blok ke-9:\n\n$$\n36(8) + 9 = 288 + 9 = 297\n$$\n\n**Kesimpulan:** Jadi, suku ke-25 adalah **297** (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Suatu barisan $a_n=n(n+2)$ untuk $n\\ge1$. Berapa banyak suku dengan $a_n<1000$ yang merupakan bilangan ganjil?",
-    "pilihan": [
-      "$13$",
-      "$14$",
-      "$16$",
-      "$15$",
-      "$17$"
-    ],
+    "pilihan": ["$13$", "$14$", "$16$", "$15$", "$17$"],
     "jawaban": "D",
-    "pembahasan": "Syarat $a_n=(n+1)^2-1<1000$ memberi $n+1\\le31$ atau $n\\le30$. Suku ganjil tepat saat indeks ganjil. Ada 15.\n\nJadi, hasilnya adalah $15$."
+    "pembahasan": "**Langkah 1: Terapkan syarat $a_n < 1000$**\n\n$$\n\\begin{aligned}\nn(n+2) &< 1000 \\\\\n(n+1)^2 - 1 &< 1000 \\\\\n(n+1)^2 &< 1001\n\\end{aligned}\n$$\n\nKarena $31^2 = 961 < 1001$ dan $32^2 = 1024 > 1001$, maka $n + 1 \\le 31 \\Rightarrow n \\le 30$.\n\n**Langkah 2: Analisis paritas $a_n$**\n\n$a_n = n(n+2)$. Jika $n$ ganjil, $n+2$ ganjil, hasil kali ganjil. Jika $n$ genap, hasil kali genap.\n\nJadi $a_n$ ganjil tepat saat $n$ ganjil.\n\n**Langkah 3: Hitung banyak $n$ ganjil dari 1 sampai 30**\n\nBanyak $n$ ganjil $= 15$.\n\n**Kesimpulan:** Jadi, banyaknya adalah **15** (Jawaban: **D**)."
   }
 ]
