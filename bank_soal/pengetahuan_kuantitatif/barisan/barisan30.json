@@ -1,162 +1,162 @@
 [
   {
     "id": 1,
-    "kategori": "Sulit",
-    "pertanyaan": "Suatu barisan aritmetika dengan beda positif punya $U_1+U_2+U_3=27$ serta $U_3U_5=216$. Tentukan jumlah 8 suku awal.",
-    "pilihan": ["$156$", "$132$", "$108$", "$144$", "$120$"],
+    "kategori": "Sedang",
+    "pertanyaan": "Sebuah barisan aritmetika memiliki suku ke-5 ($U_5$) adalah 22 dan suku ke-9 ($U_9$) adalah 42. Tentukan suku ke-15 ($U_{15}$) dari barisan tersebut.",
+    "pilihan": ["62", "72", "67", "77", "82"],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Cari suku tengah**\n\nUntuk tiga suku aritmetika, rata-rata = suku tengah:\n\n$$\nU_2 = \\frac{27}{3} = 9\n$$\n\nMaka $U_3 = 9 + d$ dan $U_5 = 9 + 3d$.\n\n**Langkah 2: Gunakan $U_3 U_5 = 216$**\n\n$$\n\\begin{aligned}\n(9+d)(9+3d) &= 216 \\\\\n81 + 36d + 3d^2 &= 216 \\\\\n3d^2 + 36d - 135 &= 0 \\\\\nd^2 + 12d - 45 &= 0 \\\\\n(d + 15)(d - 3) &= 0\n\\end{aligned}\n$$\n\nKarena $d > 0$, maka $d = 3$.\n\n**Langkah 3: Hitung $S_8$**\n\nSuku pertama $U_1 = U_2 - d = 9 - 3 = 6$. Suku ke-8: $U_8 = 6 + 7(3) = 27$.\n\n$$\n\\begin{aligned}\nS_8 &= \\frac{8}{2}(6 + 27) \\\\\n&= 4 \\times 33 \\\\\n&= 132\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah 8 suku awal adalah **132** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nU_9 - U_5 &= 4d \\\\\n42 - 22 &= 4d \\\\\n20 &= 4d \\\\\nd &= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_5 &= a + 4d \\\\\n22 &= a + 4(5) \\\\\na &= 22 - 20 \\\\\na &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku ke-15**\n\n$$\n\\begin{aligned}\nU_{15} &= a + 14d \\\\\n&= 2 + 14(5) \\\\\n&= 2 + 70 \\\\\n&= 72\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-15 adalah **72** (Jawaban: **B**)."
   },
   {
     "id": 2,
-    "kategori": "Sulit",
-    "pertanyaan": "Diketahui $a_n=4n+1$. Jika $\\sum_{k=1}^m(a_{k+1}-a_k)^2=144$, tentukan jumlah $m$ suku pertama.",
-    "pilihan": ["$189$", "$162$", "$198$", "$180$", "$144$"],
-    "jawaban": "A",
-    "pembahasan": "**Langkah 1: Tentukan selisih**\n\n$a_{k+1} - a_k = 4$ (konstan), sehingga $(a_{k+1} - a_k)^2 = 16$.\n\n**Langkah 2: Cari $m$**\n\n$$\n\\begin{aligned}\n16m &= 144 \\\\\nm &= 9\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah 9 suku pertama**\n\n$a_1 = 5$, $a_9 = 4(9) + 1 = 37$:\n\n$$\n\\begin{aligned}\nS_9 &= \\frac{9}{2}(5 + 37) \\\\\n&= \\frac{9}{2} \\times 42 \\\\\n&= 9 \\times 21 \\\\\n&= 189\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **189** (Jawaban: **A**)."
+    "kategori": "Sedang",
+    "pertanyaan": "Jumlah 10 suku pertama deret aritmetika ($S_{10}$) adalah 190. Jika suku pertama ($a$) adalah 1, tentukan beda ($d$) deret tersebut.",
+    "pilihan": ["2", "3", "4", "5", "6"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Substitusikan ke rumus jumlah $n$ suku pertama**\n\n$$\n\\begin{aligned}\nS_n &= \\frac{n}{2}\\left(2a + (n-1)d\\right) \\\\\nS_{10} &= \\frac{10}{2}\\left(2(1) + 9d\\right) \\\\\n190 &= 5(2 + 9d)\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $d$**\n\n$$\n\\begin{aligned}\n2 + 9d &= \\frac{190}{5} \\\\\n2 + 9d &= 38 \\\\\n9d &= 36 \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda deret tersebut adalah **4** (Jawaban: **C**)."
   },
   {
     "id": 3,
-    "kategori": "Sulit",
-    "pertanyaan": "Sebuah deret geometri berasio 2 memiliki suku pertama 1. Jika jumlah 6 suku pertama ditulis dalam basis 2, berapa jumlah digit 1 dalam representasi tersebut?",
-    "pilihan": ["$5$", "$8$", "$7$", "$4$", "$6$"],
-    "jawaban": "E",
-    "pembahasan": "**Langkah 1: Hitung jumlah 6 suku pertama**\n\n$$\nS_6 = \\frac{1(2^6 - 1)}{2 - 1} = 63\n$$\n\n**Langkah 2: Representasi basis 2**\n\n$$\n63 = 32 + 16 + 8 + 4 + 2 + 1 = 2^5 + 2^4 + 2^3 + 2^2 + 2^1 + 2^0 = 111111_2\n$$\n\nJumlah digit 1 = 6.\n\n**Kesimpulan:** Jadi, banyak digit 1 adalah **6** (Jawaban: **E**)."
+    "kategori": "Sedang",
+    "pertanyaan": "Dalam sebuah barisan geometri, suku ke-3 ($U_3$) adalah 20 dan suku ke-5 ($U_5$) adalah 80. Suku pertama ($a$) barisan tersebut adalah...",
+    "pilihan": ["2.5", "5", "10", "15", "20"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{U_5}{U_3} &= \\frac{ar^4}{ar^2} = r^2 \\\\\nr^2 &= \\frac{80}{20} = 4 \\\\\nr &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_3 &= ar^2 = 20 \\\\\na(2)^2 &= 20 \\\\\n4a &= 20 \\\\\na &= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertama barisan tersebut adalah **5** (Jawaban: **B**)."
   },
   {
     "id": 4,
-    "kategori": "Sulit",
-    "pertanyaan": "Misalkan $S_n=n^2+3n$. Tentukan $m$ positif jika $S_{m+1}-S_{m-1}=46$, kemudian hitung $U_m$.",
-    "pilihan": ["$22$", "$18$", "$20$", "$24$", "$26$"],
-    "jawaban": "A",
-    "pembahasan": "**Langkah 1: Sederhanakan selisih**\n\n$$\n\\begin{aligned}\nS_{m+1} - S_{m-1} &= \\bigl((m+1)^2 + 3(m+1)\\bigr) - \\bigl((m-1)^2 + 3(m-1)\\bigr) \\\\\n&= (m^2 + 2m + 1 + 3m + 3) - (m^2 - 2m + 1 + 3m - 3) \\\\\n&= (m^2 + 5m + 4) - (m^2 + m - 2) \\\\\n&= 4m + 6\n\\end{aligned}\n$$\n\n**Langkah 2: Cari $m$**\n\n$$\n\\begin{aligned}\n4m + 6 &= 46 \\\\\n4m &= 40 \\\\\nm &= 10\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $U_m = U_{10}$**\n\nDari $S_n = n^2 + 3n$, $U_n = S_n - S_{n-1} = 2n + 2$.\n\n$$\nU_{10} = 2(10) + 2 = 22\n$$\n\n**Kesimpulan:** Jadi, $U_m = \\mathbf{22}$ (Jawaban: **A**)."
+    "kategori": "Sedang",
+    "pertanyaan": "Jumlah tak hingga dari deret geometri $18 - 6 + 2 - \\frac{2}{3} + \\ldots$ adalah...",
+    "pilihan": ["10.5", "12", "13.5", "15", "16.5"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na &= 18 \\\\\nr &= \\frac{-6}{18} = -\\frac{1}{3}\n\\end{aligned}\n$$\n\nKarena $|r| < 1$, deret konvergen.\n\n**Langkah 2: Substitusikan ke rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n&= \\frac{18}{1 - \\left(-\\frac{1}{3}\\right)} \\\\\n&= \\frac{18}{1 + \\frac{1}{3}} \\\\\n&= \\frac{18}{\\frac{4}{3}} \\\\\n&= 18 \\times \\frac{3}{4} \\\\\n&= 13{,}5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah tak hingganya adalah **13,5** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Sebuah barisan geometri positif berasio 3 dan suku awal 2. Pada tiga suku pertama, setiap suku diganti dengan jumlah seluruh suku sejak awal sampai suku tersebut. Berapa jumlah tiga suku hasil perubahan?",
-    "pilihan": ["$38$", "$34$", "$36$", "$32$", "$40$"],
-    "jawaban": "C",
-    "pembahasan": "**Langkah 1: Tentukan tiga suku awal**\n\n$$\nU_1 = 2, \\quad U_2 = 6, \\quad U_3 = 18\n$$\n\n**Langkah 2: Hitung jumlah parsial**\n\n$$\n\\begin{aligned}\nS_1 &= 2 \\\\\nS_2 &= 2 + 6 = 8 \\\\\nS_3 &= 2 + 6 + 18 = 26\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan hasil perubahan**\n\n$$\n2 + 8 + 26 = 36\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **36** (Jawaban: **C**)."
+    "pertanyaan": "Sebuah barisan aritmetika memiliki suku ke-3 ($U_3$) adalah 11 dan suku ke-7 ($U_7$) adalah 23. Jumlah 10 suku pertama ($S_{10}$) dari barisan tersebut adalah...",
+    "pilihan": ["140", "150", "160", "170", "185"],
+    "jawaban": "E",
+    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\nU_7 - U_3 &= 4d \\\\\n23 - 11 &= 4d \\\\\n12 &= 4d \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku pertama ($a$)**\n\n$$\n\\begin{aligned}\nU_3 &= a + 2d \\\\\n11 &= a + 2(3) \\\\\na &= 11 - 6 \\\\\na &= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $S_{10}$**\n\n$$\n\\begin{aligned}\nS_{10} &= \\frac{10}{2}\\left(2a + 9d\\right) \\\\\n&= 5\\left(2(5) + 9(3)\\right) \\\\\n&= 5(10 + 27) \\\\\n&= 5 \\times 37 \\\\\n&= 185\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah 10 suku pertama adalah **185** (Jawaban: **E**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk barisan $U_n=6n+1$, tentukan jumlah $U_n$ dari indeks 1 sampai 20 yang angka satuannya 3 atau 7.",
-    "pilihan": ["$440$", "$388$", "$466$", "$414$", "$492$"],
+    "pertanyaan": "Jika $2k-1$, $k+2$, $k-1$ adalah tiga suku berurutan dari sebuah barisan aritmetika, maka nilai $k$ adalah...",
+    "pilihan": ["6", "-1", "0", "1", "3"],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Analisis angka satuan modulo 10**\n\n$U_n = 6n + 1 \\pmod{10}$:\n\n$$\n\\begin{array}{c|ccccc}\nn & 1 & 2 & 3 & 4 & 5 \\\\ \\hline\nU_n \\bmod 10 & 7 & 3 & 9 & 5 & 1\n\\end{array}\n$$\n\nPola berulang setiap 5 indeks. Angka satuan 3 atau 7 terjadi pada $n \\equiv 1$ atau $2 \\pmod{5}$.\n\n**Langkah 2: Daftar indeks 1–20 yang memenuhi**\n\n$n = 1, 2, 6, 7, 11, 12, 16, 17$ (8 indeks).\n\n**Langkah 3: Hitung jumlah $U_n$**\n\n$$\n\\begin{aligned}\nU_1 &= 7, \\quad U_2 = 13 \\\\\nU_6 &= 37, \\quad U_7 = 43 \\\\\nU_{11} &= 67, \\quad U_{12} = 73 \\\\\nU_{16} &= 97, \\quad U_{17} = 103\n\\end{aligned}\n$$\n\n$$\n7 + 13 + 37 + 43 + 67 + 73 + 97 + 103 = 440\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **440** (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Gunakan syarat barisan aritmetika**\n\nTiga suku berurutan $a, b, c$ aritmetika jika $2b = a + c$.\n\nDengan $a = 2k-1$, $b = k+2$, $c = k-1$:\n\n$$\n\\begin{aligned}\n2(k+2) &= (2k-1) + (k-1) \\\\\n2k + 4 &= 3k - 2\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $k$**\n\n$$\n\\begin{aligned}\n4 + 2 &= 3k - 2k \\\\\n6 &= k \\\\\nk &= 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $k$ adalah **6** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $a_n=2n+1$ dan $b_n=3n-1$, berapa banyak indeks 1 sampai 100 dengan $a_nb_n$ habis dibagi 5 tetapi tidak habis dibagi 25?",
-    "pilihan": ["$16$", "$10$", "$4$", "$20$", "$0$"],
-    "jawaban": "E",
-    "pembahasan": "**Langkah 1: Analisis syarat habis dibagi 5**\n\n$a_n = 2n+1 \\equiv 0 \\pmod{5} \\Rightarrow n \\equiv 2 \\pmod{5}$.\n\n$b_n = 3n-1 \\equiv 0 \\pmod{5} \\Rightarrow 3n \\equiv 1 \\Rightarrow n \\equiv 2 \\pmod{5}$.\n\nKeduanya habis dibagi 5 pada kelas sisa yang **sama**, yaitu $n \\equiv 2 \\pmod{5}$.\n\n**Langkah 2: Analisis habis dibagi 25**\n\nJika $n \\equiv 2 \\pmod{5}$, maka **kedua** faktor $a_n$ dan $b_n$ habis dibagi 5, sehingga hasil kali $a_n b_n$ habis dibagi $5 \\times 5 = 25$.\n\nJadi, tidak ada indeks yang hasil kalinya habis dibagi 5 tetapi **tidak** habis dibagi 25.\n\n**Kesimpulan:** Jadi, banyaknya adalah **0** (Jawaban: **E**)."
+    "pertanyaan": "Sebuah bola dijatuhkan dari ketinggian 20 meter ($H$) dan memantul kembali dengan ketinggian $\\frac{3}{5}$ ($r$) dari ketinggian sebelumnya. Panjang lintasan bola sampai berhenti adalah...",
+    "pilihan": ["60", "70", "80", "90", "100"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Identifikasi ketinggian awal dan rasio**\n\n$$\n\\begin{aligned}\nH &= 20 \\text{ m} \\\\\nr &= \\frac{3}{5}\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus panjang lintasan bola memantul**\n\n$$\nL = H \\times \\frac{1+r}{1-r}\n$$\n\n**Langkah 3: Substitusikan nilai**\n\n$$\n\\begin{aligned}\nL &= 20 \\times \\frac{1 + \\frac{3}{5}}{1 - \\frac{3}{5}} \\\\\n&= 20 \\times \\frac{\\frac{8}{5}}{\\frac{2}{5}} \\\\\n&= 20 \\times 4 \\\\\n&= 80\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang lintasan bola sampai berhenti adalah **80 meter** (Jawaban: **C**)."
   },
   {
     "id": 8,
-    "kategori": "Sulit",
-    "pertanyaan": "Suatu deret positif berisi $U_n=5^n/2^{n-1}$. Berapa nilai $S_4/U_4$?",
-    "pilihan": ["$\\frac{47}{25}$", "$\\frac{187}{125}$", "$\\frac{203}{125}$", "$\\frac{219}{125}$", "$\\frac{171}{125}$"],
-    "jawaban": "C",
-    "pembahasan": "**Langkah 1: Identifikasi barisan geometri**\n\n$$\nU_n = \\frac{5^n}{2^{n-1}} = 5 \\cdot \\left(\\frac{5}{2}\\right)^{n-1}\n$$\n\nSuku awal $a = 5$, rasio $r = \\frac{5}{2}$.\n\n**Langkah 2: Hitung $S_4/U_4$**\n\n$$\n\\begin{aligned}\n\\frac{S_4}{U_4} &= \\frac{a + ar + ar^2 + ar^3}{ar^3} \\\\\n&= \\frac{1}{r^3} + \\frac{1}{r^2} + \\frac{1}{r} + 1 \\\\\n&= \\left(\\frac{2}{5}\\right)^3 + \\left(\\frac{2}{5}\\right)^2 + \\frac{2}{5} + 1 \\\\\n&= \\frac{8}{125} + \\frac{4}{25} + \\frac{2}{5} + 1 \\\\\n&= \\frac{8}{125} + \\frac{20}{125} + \\frac{50}{125} + \\frac{125}{125} \\\\\n&= \\frac{203}{125}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{203}{125}$** (Jawaban: **C**)."
+    "kategori": "Sedang",
+    "pertanyaan": "Jumlah $n$ suku pertama dari suatu deret dinyatakan dengan $S_n = n^2 + 2n$. Suku ke-5 ($U_5$) dari deret tersebut adalah...",
+    "pilihan": ["9", "11", "13", "15", "17"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Gunakan relasi $U_n = S_n - S_{n-1}$**\n\nHitung $S_5$ dan $S_4$:\n\n$$\n\\begin{aligned}\nS_5 &= 5^2 + 2(5) = 25 + 10 = 35 \\\\\nS_4 &= 4^2 + 2(4) = 16 + 8 = 24\n\\end{aligned}\n$$\n\n**Langkah 2: Kurangkan untuk memperoleh $U_5$**\n\n$$\n\\begin{aligned}\nU_5 &= S_5 - S_4 \\\\\n&= 35 - 24 \\\\\n&= 11\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-5 adalah **11** (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Suatu deret aritmetika positif dengan $S_9=135$ mempunyai suku awal lebih kecil daripada suku terakhir. Jika $U_1^2+U_9^2=738$, berapa jumlah empat suku awal?",
-    "pilihan": ["$27$", "$36$", "$33$", "$24$", "$30$"],
-    "jawaban": "E",
-    "pembahasan": "**Langkah 1: Cari suku tengah**\n\nUntuk 9 suku, rata-rata = suku tengah:\n\n$$\nU_5 = \\frac{135}{9} = 15\n$$\n\n**Langkah 2: Nyatakan suku ujung dalam $d$**\n\n$$\nU_1 = 15 - 4d, \\quad U_9 = 15 + 4d\n$$\n\n**Langkah 3: Gunakan $U_1^2 + U_9^2 = 738$**\n\n$$\n\\begin{aligned}\n(15-4d)^2 + (15+4d)^2 &= 738 \\\\\n(225 - 120d + 16d^2) + (225 + 120d + 16d^2) &= 738 \\\\\n450 + 32d^2 &= 738 \\\\\n32d^2 &= 288 \\\\\nd^2 &= 9 \\\\\nd &= 3 \\quad (\\text{barisan naik})\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung $S_4$**\n\n$U_1 = 15 - 12 = 3$. Empat suku awal: $3, 6, 9, 12$.\n\n$$\nS_4 = 3 + 6 + 9 + 12 = 30\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **30** (Jawaban: **E**)."
+    "pertanyaan": "Suku ke-$n$ ($U_n$) dari barisan $2, 5, 10, 17, 26, \\ldots$ adalah...",
+    "pilihan": ["$n^2$", "$n^2+1$", "$n^2+2n-1$", "$n^2-1$", "$n^2+3n-2$"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Periksa pola terhadap $n^2$**\n\nBandingkan setiap suku dengan $n^2$:\n\n$$\n\\begin{aligned}\nU_1 &= 2 = 1^2 + 1 \\\\\nU_2 &= 5 = 2^2 + 1 \\\\\nU_3 &= 10 = 3^2 + 1 \\\\\nU_4 &= 17 = 4^2 + 1 \\\\\nU_5 &= 26 = 5^2 + 1\n\\end{aligned}\n$$\n\n**Langkah 2: Simpulkan rumus suku ke-$n$**\n\nSetiap suku sama dengan kuadrat indeksnya ditambah 1:\n\n$$\nU_n = n^2 + 1\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$n^2 + 1$** (Jawaban: **B**)."
   },
   {
     "id": 10,
-    "kategori": "Sulit",
-    "pertanyaan": "Pada dua barisan $A_n=n^2$ dan $B_n=3n+4$, berapa indeks $n$ positif pertama yang memiliki $A_n\\ge B_n$ dan $A_{n+1}>2B_n$?",
-    "pilihan": ["$5$", "$7$", "$3$", "$6$", "$4$"],
-    "jawaban": "D",
-    "pembahasan": "**Langkah 1: Syarat pertama $A_n \\ge B_n$**\n\n$$\n\\begin{aligned}\nn^2 &\\ge 3n + 4 \\\\\nn^2 - 3n - 4 &\\ge 0 \\\\\n(n - 4)(n + 1) &\\ge 0\n\\end{aligned}\n$$\n\nUntuk $n > 0$: $n \\ge 4$.\n\n**Langkah 2: Uji syarat kedua $A_{n+1} > 2B_n$**\n\n- $n = 4$: $A_5 = 25$, $2B_4 = 2(16) = 32$ → $25 > 32$? Tidak\n- $n = 5$: $A_6 = 36$, $2B_5 = 2(19) = 38$ → $36 > 38$? Tidak\n- $n = 6$: $A_7 = 49$, $2B_6 = 2(22) = 44$ → $49 > 44$? **Ya**\n\n**Kesimpulan:** Jadi, indeks pertama adalah **6** (Jawaban: **D**)."
+    "kategori": "Sedang",
+    "pertanyaan": "Seorang petani menanam pohon mangga dalam barisan. Barisan pertama 10 pohon, barisan kedua 15 pohon, barisan ketiga 20 pohon, dan seterusnya. Jika ada 12 barisan, total pohon mangga yang ditanam adalah...",
+    "pilihan": ["420", "435", "450", "465", "480"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Identifikasi barisan aritmetika**\n\n$$\n\\begin{aligned}\na &= 10 \\\\\nd &= 15 - 10 = 5 \\\\\nn &= 12\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus jumlah $n$ suku pertama**\n\n$$\n\\begin{aligned}\nS_{12} &= \\frac{12}{2}\\left(2a + 11d\\right) \\\\\n&= 6\\left(2(10) + 11(5)\\right) \\\\\n&= 6(20 + 55) \\\\\n&= 6 \\times 75 \\\\\n&= 450\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total pohon mangga yang ditanam adalah **450** (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $a_1=12,a_{n+1}=(a_n+6)/3$. Tentukan nilai $a_5-3$.",
-    "pilihan": ["$\\frac{2}{9}$", "$\\frac{1}{27}$", "$\\frac{1}{9}$", "$\\frac{1}{3}$", "$\\frac{1}{81}$"],
-    "jawaban": "C",
-    "pembahasan": "**Langkah 1: Cari titik tetap**\n\n$L = \\frac{L + 6}{3} \\Rightarrow 3L = L + 6 \\Rightarrow 2L = 6 \\Rightarrow L = 3$.\n\n**Langkah 2: Definisikan $b_n = a_n - 3$**\n\n$$\n\\begin{aligned}\nb_{n+1} &= a_{n+1} - 3 \\\\\n&= \\frac{a_n + 6}{3} - 3 \\\\\n&= \\frac{a_n + 6 - 9}{3} \\\\\n&= \\frac{a_n - 3}{3} \\\\\n&= \\frac{b_n}{3}\n\\end{aligned}\n$$\n\nJadi $b_n$ geometri dengan rasio $\\frac{1}{3}$ dan $b_1 = 12 - 3 = 9$.\n\n**Langkah 3: Hitung $b_5 = a_5 - 3$**\n\n$$\n\\begin{aligned}\nb_5 &= b_1 \\cdot \\left(\\frac{1}{3}\\right)^4 \\\\\n&= 9 \\cdot \\frac{1}{81} \\\\\n&= \\frac{9}{81} \\\\\n&= \\frac{1}{9}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $a_5 - 3 = \\mathbf{\\frac{1}{9}}$ (Jawaban: **C**)."
+    "pertanyaan": "Jika $a, b, c$ adalah barisan geometri, dan $a+b+c = 14$ serta $abc = 64$, maka rasio ($r$) barisan tersebut adalah...",
+    "pilihan": ["2 atau 1/2", "3 atau 1/3", "4 atau 1/4", "5 atau 1/5", "Tidak ada jawaban yang benar"],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Gunakan sifat barisan geometri**\n\nUntuk barisan geometri $a, b, c$, berlaku $b^2 = ac$. Dari $abc = 64$:\n\n$$\n\\begin{aligned}\nabc &= b \\cdot (ac) \\\\\n&= b \\cdot b^2 \\\\\n&= b^3 \\\\\nb^3 &= 64 \\\\\nb &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Nyatakan $a$ dan $c$ dalam $r$**\n\nDengan $b = 4$, misalkan $a = \\frac{4}{r}$ dan $c = 4r$.\n\n**Langkah 3: Gunakan $a + b + c = 14$**\n\n$$\n\\begin{aligned}\n\\frac{4}{r} + 4 + 4r &= 14 \\\\\n\\frac{4}{r} + 4r &= 10 \\\\\n4 + 4r^2 &= 10r \\\\\n4r^2 - 10r + 4 &= 0 \\\\\n2r^2 - 5r + 2 &= 0 \\\\\n(2r-1)(r-2) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $r = \\frac{1}{2}$ atau $r = 2$.\n\n**Kesimpulan:** Jadi, rasio barisan tersebut adalah **2 atau $\\frac{1}{2}$** (Jawaban: **A**)."
   },
   {
     "id": 12,
-    "kategori": "Sulit",
-    "pertanyaan": "Sebuah deret geometri konvergen positif mempunyai $S_\\infty=24$ dan $U_1=18$. Berapa jumlah 4 suku awal jika suku-suku deret dibaca dari $U_3$ hingga $U_6$?",
-    "pilihan": ["$\\frac{413}{256}$", "$\\frac{765}{512}$", "$\\frac{887}{512}$", "$\\frac{643}{512}$", "$\\frac{11}{8}$"],
-    "jawaban": "B",
-    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\n$$\n\\begin{aligned}\n\\frac{18}{1-r} &= 24 \\\\\n1 - r &= \\frac{18}{24} = \\frac{3}{4} \\\\\nr &= \\frac{1}{4}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung jumlah $U_3$ sampai $U_6$**\n\nBlok $U_3, U_4, U_5, U_6$ adalah blok 4 suku yang dimulai dengan $U_3 = ar^2$. Jumlahnya $= r^2 S_4$, dengan:\n\n$$\nS_4 = S_\\infty(1 - r^4) = 24\\left(1 - \\frac{1}{256}\\right) = 24 \\cdot \\frac{255}{256} = \\frac{765}{32}\n$$\n\n$$\n\\begin{aligned}\n\\text{Jumlah} &= r^2 S_4 \\\\\n&= \\frac{1}{16} \\cdot \\frac{765}{32} \\\\\n&= \\frac{765}{512}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$\\frac{765}{512}$** (Jawaban: **B**)."
+    "kategori": "Mudah",
+    "pertanyaan": "Suku ke-$n$ dari barisan yang diberikan oleh $U_1=5$ dan $U_{n+1} = U_n + 4$ adalah...",
+    "pilihan": ["$4n+1$", "$4n-1$", "$4n+5$", "$5n+4$", "$n+4$"],
+    "jawaban": "A",
+    "pembahasan": "**Langkah 1: Identifikasi barisan aritmetika**\n\nRelasi $U_{n+1} = U_n + 4$ menunjukkan beda tetap $d = 4$, dengan $a = U_1 = 5$.\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$**\n\n$$\n\\begin{aligned}\nU_n &= a + (n-1)d \\\\\n&= 5 + (n-1)4 \\\\\n&= 5 + 4n - 4 \\\\\n&= 4n + 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$4n + 1$** (Jawaban: **A**)."
   },
   {
     "id": 13,
-    "kategori": "Sulit",
-    "pertanyaan": "Pada suatu barisan $U_n=3n^2$, berapa rasio jumlah empat suku terakhir dari 8 suku pertama terhadap jumlah empat suku pertamanya?",
-    "pilihan": ["$5$", "$\\frac{33}{5}$", "$\\frac{31}{5}$", "$\\frac{29}{5}$", "$\\frac{27}{5}$"],
-    "jawaban": "D",
-    "pembahasan": "**Langkah 1: Hitung jumlah empat suku pertama**\n\nFaktor 3 bisa dikeluarkan. Jumlah kuadrat 1–4:\n\n$$\n1^2 + 2^2 + 3^2 + 4^2 = 1 + 4 + 9 + 16 = 30\n$$\n\n**Langkah 2: Hitung jumlah empat suku terakhir (suku 5–8)**\n\n$$\n5^2 + 6^2 + 7^2 + 8^2 = 25 + 36 + 49 + 64 = 174\n$$\n\n**Langkah 3: Hitung rasio**\n\n$$\n\\frac{174}{30} = \\frac{29}{5}\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$\\frac{29}{5}$** (Jawaban: **D**)."
+    "kategori": "Mudah",
+    "pertanyaan": "Jika $S_n = 3n^2 - n$ adalah jumlah $n$ suku pertama dari suatu deret, maka suku pertama ($U_1$) deret tersebut adalah...",
+    "pilihan": ["1", "2", "3", "4", "5"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Gunakan sifat $U_1 = S_1$**\n\nSuku pertama sama dengan jumlah satu suku pertama:\n\n$$\n\\begin{aligned}\nU_1 &= S_1 \\\\\n&= 3(1)^2 - 1 \\\\\n&= 3 - 1 \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku pertama deret tersebut adalah **2** (Jawaban: **B**)."
   },
   {
     "id": 14,
-    "kategori": "Sulit",
-    "pertanyaan": "Barisan $a_n=1/(3n-2)$ dan $b_n=1/(3n+1)$. Jika $\\sum_{k=1}^m(a_k-b_k)>0,99$, tentukan indeks bulat minimum $m$.",
-    "pilihan": ["$34$", "$38$", "$36$", "$30$", "$32$"],
+    "kategori": "Sedang",
+    "pertanyaan": "Suku ke-10 ($U_{10}$) dari barisan geometri $1, -2, 4, -8, \\ldots$ adalah...",
+    "pilihan": ["-512", "512", "-256", "256", "1024"],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Kenali teleskopik**\n\nPerhatikan $b_k = \\frac{1}{3k+1} = \\frac{1}{3(k+1)-2} = a_{k+1}$.\n\nMaka $a_k - b_k = a_k - a_{k+1}$, sehingga:\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{m} (a_k - b_k) &= a_1 - a_{m+1} \\\\\n&= 1 - \\frac{1}{3(m+1)-2} \\\\\n&= 1 - \\frac{1}{3m+1}\n\\end{aligned}\n$$\n\n**Langkah 2: Terapkan ketidaksamaan**\n\n$$\n\\begin{aligned}\n1 - \\frac{1}{3m+1} &> 0{,}99 \\\\\n\\frac{1}{3m+1} &< 0{,}01 \\\\\n3m + 1 &> 100 \\\\\n3m &> 99 \\\\\nm &> 33\n\\end{aligned}\n$$\n\nIndeks bulat minimum: $m = 34$.\n\n**Kesimpulan:** Jadi, indeks minimumnya adalah **34** (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na &= 1 \\\\\nr &= \\frac{-2}{1} = -2\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$ geometri**\n\n$$\n\\begin{aligned}\nU_n &= a \\cdot r^{n-1} \\\\\nU_{10} &= 1 \\cdot (-2)^{9} \\\\\n&= -512\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-10 adalah **-512** (Jawaban: **A**)."
   },
   {
     "id": 15,
-    "kategori": "Sulit",
-    "pertanyaan": "Suku $U_n=2^n+(-1)^n$. Jika jumlah suku awal bernomor ganjil sama dengan 166, berapa banyak suku ganjil yang dijumlahkan?",
-    "pilihan": ["$3$", "$6$", "$4$", "$2$", "$5$"],
-    "jawaban": "C",
-    "pembahasan": "**Langkah 1: Tentukan suku ganjil**\n\nUntuk $n = 2k-1$ (ganjil), $(-1)^n = -1$:\n\n$$\nU_{2k-1} = 2^{2k-1} - 1 = \\frac{1}{2} \\cdot 4^k - 1 = 2 \\cdot 4^{k-1} - 1\n$$\n\n**Langkah 2: Jumlahkan $m$ suku ganjil**\n\n$$\n\\begin{aligned}\n\\sum_{k=1}^{m} (2 \\cdot 4^{k-1} - 1) &= 2 \\cdot \\frac{4^m - 1}{4 - 1} - m \\\\\n&= \\frac{2(4^m - 1)}{3} - m\n\\end{aligned}\n$$\n\n**Langkah 3: Uji nilai $m$**\n\n- $m = 3$: $\\frac{2(64-1)}{3} - 3 = \\frac{126}{3} - 3 = 42 - 3 = 39$\n- $m = 4$: $\\frac{2(256-1)}{3} - 4 = \\frac{510}{3} - 4 = 170 - 4 = 166$ ✓\n\n**Kesimpulan:** Jadi, banyak suku ganjil adalah **4** (Jawaban: **C**)."
+    "kategori": "Sedang",
+    "pertanyaan": "Jumlah tak hingga suatu deret geometri ($S_{\\infty}$) adalah 36. Jika suku pertamanya ($a$) 24, maka rasionya ($r$) adalah...",
+    "pilihan": ["$\\frac{1}{2}$", "$\\frac{1}{3}$", "$\\frac{1}{4}$", "$\\frac{1}{6}$", "$\\frac{2}{3}$"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Gunakan rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n36 &= \\frac{24}{1-r}\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $r$**\n\n$$\n\\begin{aligned}\n1 - r &= \\frac{24}{36} \\\\\n1 - r &= \\frac{2}{3} \\\\\nr &= 1 - \\frac{2}{3} \\\\\nr &= \\frac{1}{3}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio deret tersebut adalah **$\\frac{1}{3}$** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Jika barisan aritmetika $a_n$ mempunyai 10 suku dan $a_4=19,a_7=31$, berapa jumlah nilai $a_n$ yang lebih besar dari median barisan?",
-    "pilihan": ["$185$", "$175$", "$195$", "$165$", "$155$"],
-    "jawaban": "B",
-    "pembahasan": "**Langkah 1: Cari beda ($d$)**\n\n$$\n\\begin{aligned}\na_7 - a_4 &= 3d \\\\\n31 - 19 &= 3d \\\\\n12 &= 3d \\\\\nd &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Cari suku-suku**\n\n$a_1 = a_4 - 3d = 19 - 12 = 7$.\n\nBarisan: $7, 11, 15, 19, 23, 27, 31, 35, 39, 43$.\n\n**Langkah 3: Tentukan median dan suku di atasnya**\n\nMedian (rata-rata $a_5$ dan $a_6$) $= \\frac{23 + 27}{2} = 25$.\n\nSuku yang lebih besar dari 25: $27, 31, 35, 39, 43$ (5 suku).\n\n**Langkah 4: Jumlahkan**\n\n$$\n27 + 31 + 35 + 39 + 43 = 175\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **175** (Jawaban: **B**)."
+    "pertanyaan": "Dalam deret aritmetika, diketahui $S_n = 2n^2 + 5n$. Tentukan beda ($d$) deret tersebut.",
+    "pilihan": ["2", "3", "4", "5", "7"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Gunakan sifat $S_n = An^2 + Bn$**\n\nUntuk deret aritmetika, jika $S_n = An^2 + Bn$, maka beda deret adalah $d = 2A$.\n\nDari $S_n = 2n^2 + 5n$, diperoleh $A = 2$.\n\n**Langkah 2: Hitung beda**\n\n$$\n\\begin{aligned}\nd &= 2A \\\\\n&= 2 \\times 2 \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, beda deret tersebut adalah **4** (Jawaban: **C**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Dalam barisan geometri positif $U_n=9(2/3)^{n-1}$, jumlah semua suku yang bernilai sekurang-kurangnya 1 dinyatakan sebagai $p/q$ paling sederhana. Berapa $p-q$?",
-    "pilihan": ["$637$", "$665$", "$611$", "$638$", "$692$"],
-    "jawaban": "D",
-    "pembahasan": "**Langkah 1: Tentukan suku-suku yang $\\ge 1$**\n\n$$\n\\begin{aligned}\nU_6 &= 9\\left(\\frac{2}{3}\\right)^5 = 9 \\cdot \\frac{32}{243} = \\frac{32}{27} > 1 \\\\\nU_7 &= 9\\left(\\frac{2}{3}\\right)^6 = 9 \\cdot \\frac{64}{729} = \\frac{64}{81} < 1\n\\end{aligned}\n$$\n\nJadi suku yang memenuhi: $U_1$ sampai $U_6$ (6 suku).\n\n**Langkah 2: Hitung jumlahnya**\n\n$$\n\\begin{aligned}\nS_6 &= \\frac{9\\left(1 - \\left(\\frac{2}{3}\\right)^6\\right)}{1 - \\frac{2}{3}} \\\\\n&= 27\\left(1 - \\frac{64}{729}\\right) \\\\\n&= 27 \\cdot \\frac{665}{729} \\\\\n&= \\frac{665}{27}\n\\end{aligned}\n$$\n\nMaka $p = 665$, $q = 27$, sehingga $p - q = 638$.\n\n**Kesimpulan:** Jadi, $p - q = \\mathbf{638}$ (Jawaban: **D**)."
+    "pertanyaan": "Tiga bilangan membentuk barisan aritmetika. Jika jumlah ketiga bilangan tersebut adalah 24 dan hasil kali ketiganya adalah 440, maka bilangan terbesar adalah...",
+    "pilihan": ["8", "10", "11", "13", "15"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Misalkan tiga bilangan aritmetika**\n\nMisalkan bilangan tersebut $a-d$, $a$, $a+d$.\n\nDari jumlahnya:\n\n$$\n\\begin{aligned}\n(a-d) + a + (a+d) &= 24 \\\\\n3a &= 24 \\\\\na &= 8\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan hasil kali ketiga bilangan**\n\n$$\n\\begin{aligned}\n(a-d) \\cdot a \\cdot (a+d) &= 440 \\\\\na(a^2 - d^2) &= 440 \\\\\n8(64 - d^2) &= 440 \\\\\n64 - d^2 &= 55 \\\\\nd^2 &= 9 \\\\\nd &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan bilangan terbesar**\n\nBilangan terbesar adalah $a + d = 8 + 3 = 11$.\n\n**Kesimpulan:** Jadi, bilangan terbesar adalah **11** (Jawaban: **C**)."
   },
   {
     "id": 18,
-    "kategori": "Sulit",
-    "pertanyaan": "Sebuah barisan memenuhi $a_n=kn+3$. Jika $\\sum_{n=1}^{5}a_n=75$, tentukan $\\sum_{n=1}^{4}(a_n+2a_{n+1})$.",
-    "pilihan": ["$210$", "$166$", "$177$", "$199$", "$188$"],
-    "jawaban": "E",
-    "pembahasan": "**Langkah 1: Cari nilai $k$**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{5} (kn + 3) &= k(1+2+3+4+5) + 15 \\\\\n15k + 15 &= 75 \\\\\n15k &= 60 \\\\\nk &= 4\n\\end{aligned}\n$$\n\nMaka $a_n = 4n + 3$.\n\n**Langkah 2: Sederhanakan bentuk yang diminta**\n\n$$\n\\begin{aligned}\na_n + 2a_{n+1} &= (4n+3) + 2(4(n+1)+3) \\\\\n&= 4n + 3 + 8n + 8 + 6 \\\\\n&= 12n + 17\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan untuk $n = 1$ sampai 4**\n\n$$\n\\begin{aligned}\n\\sum_{n=1}^{4} (12n + 17) &= 12(1+2+3+4) + 17(4) \\\\\n&= 12(10) + 68 \\\\\n&= 120 + 68 \\\\\n&= 188\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **188** (Jawaban: **E**)."
+    "kategori": "Mudah",
+    "pertanyaan": "Sebuah deret geometri tak hingga memiliki rasio ($r$) $\\frac{1}{3}$ dan suku pertamanya ($a$) 10. Jumlah deret tersebut adalah...",
+    "pilihan": ["12", "15", "18", "20", "24"],
+    "jawaban": "B",
+    "pembahasan": "**Langkah 1: Substitusikan ke rumus $S_\\infty$**\n\n$$\n\\begin{aligned}\nS_\\infty &= \\frac{a}{1-r} \\\\\n&= \\frac{10}{1 - \\frac{1}{3}} \\\\\n&= \\frac{10}{\\frac{2}{3}} \\\\\n&= 10 \\times \\frac{3}{2} \\\\\n&= 15\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah deret tersebut adalah **15** (Jawaban: **B**)."
   },
   {
     "id": 19,
-    "kategori": "Sulit",
-    "pertanyaan": "Definisikan $T_n=\\sum_{k=1}^n 2k$. Berapa indeks positif terkecil dengan $T_n$ melebihi $3T_5$ tetapi lebih kecil dari $4T_5$?",
-    "pilihan": ["$12$", "$11$", "$8$", "$10$", "$9$"],
-    "jawaban": "D",
-    "pembahasan": "**Langkah 1: Sederhanakan $T_n$**\n\n$$\nT_n = 2 \\cdot \\frac{n(n+1)}{2} = n(n+1)\n$$\n\n$T_5 = 5(6) = 30$.\n\n**Langkah 2: Terapkan syarat**\n\n$$\n90 < n(n+1) < 120\n$$\n\n**Langkah 3: Uji nilai $n$**\n\n- $n = 9$: $9(10) = 90$ (tidak melebihi 90)\n- $n = 10$: $10(11) = 110$ ✓ ($90 < 110 < 120$)\n- $n = 11$: $11(12) = 132$ (tidak kurang dari 120)\n\nIndeks terkecil: $n = 10$.\n\n**Kesimpulan:** Jadi, indeksnya adalah **10** (Jawaban: **D**)."
+    "kategori": "Sedang",
+    "pertanyaan": "Jika $1, x, y, 27$ adalah barisan geometri, maka nilai $x+y$ adalah...",
+    "pilihan": ["9", "10", "12", "15", "18"],
+    "jawaban": "C",
+    "pembahasan": "**Langkah 1: Cari rasio ($r$)**\n\nSuku ke-4 adalah $U_4 = 1 \\cdot r^3 = 27$:\n\n$$\n\\begin{aligned}\nr^3 &= 27 \\\\\nr &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $x$ dan $y$**\n\n$$\n\\begin{aligned}\nx &= U_2 = 1 \\cdot r = 3 \\\\\ny &= U_3 = 1 \\cdot r^2 = 9\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 3 + 9 = 12\n$$\n\n**Kesimpulan:** Jadi, nilai $x+y$ adalah **12** (Jawaban: **C**)."
   },
   {
     "id": 20,
-    "kategori": "Sulit",
-    "pertanyaan": "Sebuah barisan berhingga memiliki 8 suku geometri positif dengan rasio 2. Jika suku genap dihapus lalu jumlah suku ganjil dibagi 5, hasilnya 51. Berapa suku ke-8 asli?",
-    "pilihan": ["$768$", "$384$", "$512$", "$256$", "$128$"],
+    "kategori": "Mudah",
+    "pertanyaan": "Suku ke-$n$ ($U_n$) dari deret $1 + \\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} + \\ldots$ adalah...",
+    "pilihan": ["$\\frac{1}{2^n}$", "$\\frac{1}{2^{n-1}}$", "$2^{n-1}$", "$\\frac{1}{n}$", "$\\frac{1}{n^2}$"],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Tentukan suku-suku ganjil**\n\nBarisan geometri 8 suku dengan rasio 2: $a, 2a, 4a, 8a, 16a, 32a, 64a, 128a$.\n\nSuku ganjil ($U_1, U_3, U_5, U_7$): $a, 4a, 16a, 64a$.\n\n**Langkah 2: Gunakan syarat**\n\nJumlah suku ganjil $= a(1 + 4 + 16 + 64) = 85a$.\n\n$$\n\\begin{aligned}\n\\frac{85a}{5} &= 51 \\\\\n17a &= 51 \\\\\na &= 3\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung suku ke-8**\n\n$$\nU_8 = a r^7 = 3 \\cdot 2^7 = 3 \\cdot 128 = 384\n$$\n\n**Kesimpulan:** Jadi, suku ke-8 adalah **384** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Identifikasi suku pertama dan rasio**\n\n$$\n\\begin{aligned}\na &= 1 \\\\\nr &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan ke rumus suku ke-$n$ geometri**\n\n$$\n\\begin{aligned}\nU_n &= a \\cdot r^{n-1} \\\\\n&= 1 \\cdot \\left(\\frac{1}{2}\\right)^{n-1} \\\\\n&= \\frac{1}{2^{n-1}}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, suku ke-$n$ adalah **$\\frac{1}{2^{n-1}}$** (Jawaban: **B**)."
   }
 ]
