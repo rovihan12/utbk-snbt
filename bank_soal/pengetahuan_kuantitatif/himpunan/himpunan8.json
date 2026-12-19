@@ -4,139 +4,139 @@
     "pertanyaan": "Berapa banyak himpunan bagian dari \\(\\{a, b, c, d\\}\\)?",
     "pilihan": ["4", "8", "12", "16", "32"],
     "jawaban": "D",
-    "pembahasan": "Banyaknya himpunan bagian dari himpunan dengan \\(n\\) anggota adalah \\(2^n\\). Untuk himpunan dengan 4 anggota, banyak himpunan bagian adalah \\(2^4 = 16\\)."
+    "pembahasan": "**Langkah 1: Hitung banyak anggota himpunan**\n\nHimpunan $\\{a,b,c,d\\}$ memiliki $n = 4$ anggota.\n\n**Langkah 2: Gunakan rumus banyak himpunan bagian**\n\n$$\n2^n = 2^4 = 16\n$$\n\n**Kesimpulan:** Jadi, banyak himpunan bagiannya adalah **$16$** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "pertanyaan": "Jika \\(A=\\{1,2,3,4,5,6\\}\\) dan \\(B=\\{4,5,6,7,8\\}\\), maka \\(A\\cup B\\) adalah...",
     "pilihan": ["{1,2,3,4,5,6,7,8}", "{1,2,3}", "{4,5,6}", "{1,2,3,4,5,6}", "{7,8}"],
     "jawaban": "A",
-    "pembahasan": "Gabungan himpunan berisi semua anggota dari A dan B tanpa duplikasi. Jadi \\(A\\cup B = \\{1,2,3,4,5,6,7,8\\}\\)."
+    "pembahasan": "**Langkah 1: Tuliskan anggota kedua himpunan**\n\n$$\nA = \\{1,2,3,4,5,6\\}, \\quad B = \\{4,5,6,7,8\\}\n$$\n\n**Langkah 2: Gabungkan tanpa duplikasi**\n\nAnggota yang sama ($4,5,6$) ditulis satu kali:\n\n$$\nA \\cup B = \\{1,2,3,4,5,6,7,8\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cup B = \\mathbf{\\{1,2,3,4,5,6,7,8\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 3,
     "pertanyaan": "Jika \\(A=\\{1,3,5,7\\}\\) dan \\(B=\\{3,5,7,9\\}\\), maka \\(A\\cap B\\) adalah...",
     "pilihan": ["{1,3,5,7,9}", "{3,5,7}", "{1,9}", "{1,3,5}", "{9}"],
     "jawaban": "B",
-    "pembahasan": "Irisan (intersection) berisi anggota yang ada di A dan B. Jadi \\(A\\cap B=\\{3,5,7\\}\\)."
+    "pembahasan": "**Langkah 1: Tuliskan anggota kedua himpunan**\n\n$$\nA = \\{1,3,5,7\\}, \\quad B = \\{3,5,7,9\\}\n$$\n\n**Langkah 2: Cari anggota yang sama**\n\n$$\nA \\cap B = \\{3,5,7\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cap B = \\mathbf{\\{3,5,7\\}}$ (Jawaban: **B**)."
   },
   {
     "id": 4,
     "pertanyaan": "Jika \\(U=\\{1,2,3,4,5,6,7,8,9,10\\}\\) dan \\(A=\\{1,3,5,7,9\\}\\), maka komplemen \\(A^c\\) terhadap \\(U\\) adalah...",
     "pilihan": ["{2,4,6,8,10}", "{1,3,5,7,9}", "{1,2,3,4,5,6,7,8,9,10}", "{}", "{2,4,6}"],
     "jawaban": "A",
-    "pembahasan": "Komplemen A adalah semua elemen dalam U yang tidak ada di A, yaitu \\(A^c = \\{2,4,6,8,10\\}\\)."
+    "pembahasan": "**Langkah 1: Tuliskan semesta dan $A$**\n\n$$\nU = \\{1,2,3,4,5,6,7,8,9,10\\}, \\quad A = \\{1,3,5,7,9\\}\n$$\n\n**Langkah 2: Ambil anggota $U$ yang tidak ada di $A$**\n\n$$\nA^c = U \\setminus A = \\{2,4,6,8,10\\}\n$$\n\n**Kesimpulan:** Jadi, $A^c = \\mathbf{\\{2,4,6,8,10\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 5,
     "pertanyaan": "Jika \\(A=\\{2,4,6,8\\}\\) dan \\(B=\\{1,2,3,4\\}\\), maka \\(A\\setminus B\\) adalah...",
     "pilihan": ["{2,4}", "{6,8}", "{1,3}", "{1,2,3,4,6,8}", "{2,4,6,8}"],
     "jawaban": "B",
-    "pembahasan": "Selisih himpunan \\(A\\setminus B\\) berisi anggota A yang tidak ada di B. \\(A\\setminus B = \\{6,8\\}\\)."
+    "pembahasan": "**Langkah 1: Tuliskan anggota $A$ dan $B$**\n\n$$\nA = \\{2,4,6,8\\}, \\quad B = \\{1,2,3,4\\}\n$$\n\n**Langkah 2: Ambil anggota $A$ yang tidak ada di $B$**\n\nAnggota $A$ yang juga ada di $B$ adalah $2$ dan $4$. Buang keduanya:\n\n$$\nA \\setminus B = \\{6,8\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\setminus B = \\mathbf{\\{6,8\\}}$ (Jawaban: **B**)."
   },
   {
     "id": 6,
     "pertanyaan": "Jika \\(P=\\{1,2,3,4\\}\\) dan \\(Q=\\{3,4,5,6\\}\\), maka banyak anggota \\((P\\cup Q)\\setminus (P\\cap Q)\\) adalah...",
     "pilihan": ["2", "3", "4", "5", "6"],
     "jawaban": "C",
-    "pembahasan": "\\(P\\cup Q=\\{1,2,3,4,5,6\\}\\), \\(P\\cap Q=\\{3,4\\}\\), selisihnya adalah \\(P\\Delta Q = \\{1,2,5,6\\}\\) (selisih simetris). Banyak anggotanya adalah 4."
+    "pembahasan": "**Langkah 1: Tentukan $P \\cup Q$**\n\n$$\nP \\cup Q = \\{1,2,3,4,5,6\\}\n$$\n\n**Langkah 2: Tentukan $P \\cap Q$**\n\n$$\nP \\cap Q = \\{3,4\\}\n$$\n\n**Langkah 3: Kurangkan irisan dari gabungan**\n\n$$\n\\begin{aligned}\n(P\\cup Q)\\setminus(P\\cap Q) &= \\{1,2,3,4,5,6\\} \\setminus \\{3,4\\} \\\\\n&= \\{1,2,5,6\\}\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung banyak anggotanya**\n\nAda $4$ elemen.\n\n**Kesimpulan:** Jadi, banyak anggotanya adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 7,
     "pertanyaan": "Jika \\(a\\oplus b = 3a - 2b\\), maka \\((4\\oplus1)\\oplus2\\) adalah...",
     "pilihan": ["26", "5", "8", "10", "12"],
     "jawaban": "A",
-    "pembahasan": "Operasi dilakukan bertahap: \\(4\\oplus1 = 3(4) - 2(1) = 12-2=10\\). Kemudian, \\(10\\oplus2 = 3(10) - 2(2) = 30-4=26\\)."
+    "pembahasan": "**Langkah 1: Hitung operasi dalam kurung $4 \\oplus 1$**\n\n$$\n\\begin{aligned}\n4 \\oplus 1 &= 3(4) - 2(1) \\\\\n&= 12 - 2 \\\\\n&= 10\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $10 \\oplus 2$**\n\n$$\n\\begin{aligned}\n10 \\oplus 2 &= 3(10) - 2(2) \\\\\n&= 30 - 4 \\\\\n&= 26\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $(4\\oplus1)\\oplus2 = \\mathbf{26}$ (Jawaban: **A**)."
   },
   {
     "id": 8,
     "pertanyaan": "Nilai dari \\(15 - (5 + 2 \\times 3)\\) adalah...",
     "pilihan": ["2", "4", "5", "10", "14"],
     "jawaban": "B",
-    "pembahasan": "Ikuti urutan operasi: \\(15 - (5 + 2 \\times 3) = 15 - (5 + 6) = 15 - 11 = 4\\)."
+    "pembahasan": "**Langkah 1: Kerjakan perkalian dalam kurung**\n\n$$\n2 \\times 3 = 6\n$$\n\n**Langkah 2: Jumlahkan dalam kurung**\n\n$$\n5 + 6 = 11\n$$\n\n**Langkah 3: Kurangkan dari 15**\n\n$$\n\\begin{aligned}\n15 - 11 &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 9,
     "pertanyaan": "Jika \\(A\\) adalah himpunan bilangan prima kurang dari 10, maka \\(A\\) adalah...",
     "pilihan": ["{1,2,3,5,7,9}", "{2,3,5,7}", "{1,3,5,7,9}", "{2,4,6,8}", "{2,3,5,7,9}"],
     "jawaban": "B",
-    "pembahasan": "Bilangan prima kurang dari 10 adalah 2, 3, 5, dan 7. Jadi \\(A=\\{2,3,5,7\\}\\)."
+    "pembahasan": "**Langkah 1: Daftarkan bilangan prima kurang dari 10**\n\n$$\n2, 3, 5, 7\n$$\n\n**Langkah 2: Tuliskan dalam notasi himpunan**\n\n$$\nA = \\{2,3,5,7\\}\n$$\n\n**Kesimpulan:** Jadi, $A = \\mathbf{\\{2,3,5,7\\}}$ (Jawaban: **B**)."
   },
   {
     "id": 10,
     "pertanyaan": "Hasil dari \\(12 \\div 4 + 6 \\times 2 - 1\\) adalah...",
     "pilihan": ["14", "18", "15", "11", "13"],
     "jawaban": "A",
-    "pembahasan": "Ikuti urutan operasi (kali/bagi dulu): \\(12 \\div 4 + 6 \\times 2 - 1 = 3 + 12 - 1 = 15 - 1 = 14\\)."
+    "pembahasan": "**Langkah 1: Kerjakan bagi dan kali terlebih dahulu**\n\n$$\n12 \\div 4 = 3, \\quad 6 \\times 2 = 12\n$$\n\n**Langkah 2: Operasikan dari kiri ke kanan**\n\n$$\n\\begin{aligned}\n3 + 12 - 1 &= 15 - 1 \\\\\n&= 14\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$14$** (Jawaban: **A**)."
   },
   {
     "id": 11,
     "pertanyaan": "Jika \\(A=\\{1,3,5,7,9\\}\\) dan \\(B=\\{2,4,6,8,10\\}\\), maka \\(A\\cap B\\) adalah...",
     "pilihan": ["{}", "{1,2}", "{5}", "{2,4,6}", "{1,3,5}"],
     "jawaban": "A",
-    "pembahasan": "Himpunan A adalah bilangan ganjil, dan B adalah bilangan genap. Irisan himpunan ganjil dan genap adalah himpunan kosong \\(\\to A\\cap B=\\{\\}\\)."
+    "pembahasan": "**Langkah 1: Kenali sifat kedua himpunan**\n\n$A$ = bilangan ganjil, $B$ = bilangan genap.\n\n**Langkah 2: Cari anggota yang sama**\n\nTidak ada bilangan yang sekaligus ganjil dan genap:\n\n$$\nA \\cap B = \\{\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cap B = \\mathbf{\\{\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 12,
     "pertanyaan": "Jika \\(A=\\{1,2,3,4,5\\}\\) dan \\(B=\\{4,5,6,7\\}\\), maka \\(A\\setminus B\\) adalah...",
     "pilihan": ["{1,2,3}", "{4,5}", "{6,7}", "{1,2,3,4,5}", "{1,2}"],
     "jawaban": "A",
-    "pembahasan": "\\(A\\setminus B\\) berisi anggota A yang tidak ada di B = \\{1,2,3\\}."
+    "pembahasan": "**Langkah 1: Tuliskan anggota $A$ dan $B$**\n\n$$\nA = \\{1,2,3,4,5\\}, \\quad B = \\{4,5,6,7\\}\n$$\n\n**Langkah 2: Ambil anggota $A$ yang tidak ada di $B$**\n\nAnggota $A$ yang juga ada di $B$ adalah $4$ dan $5$. Buang keduanya:\n\n$$\nA \\setminus B = \\{1,2,3\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\setminus B = \\mathbf{\\{1,2,3\\}}$ (Jawaban: **A**)."
   },
   {
     "id": 13,
     "pertanyaan": "Jika \\(P=\\{1,2,3\\}\\) dan \\(Q=\\{3,4,5\\}\\), maka \\((P\\cup Q)\\setminus (P\\cap Q)\\) adalah...",
     "pilihan": ["{1,2,3}", "{4,5}", "{1,2,4,5}", "{3}", "{1,2,3,4,5}"],
     "jawaban": "C",
-    "pembahasan": "\\(P\\cup Q=\\{1,2,3,4,5\\}\\), \\(P\\cap Q=\\{3\\}\\), selisihnya adalah \\(P\\Delta Q = \\{1,2,4,5\\}\\)."
+    "pembahasan": "**Langkah 1: Tentukan $P \\cup Q$**\n\n$$\nP \\cup Q = \\{1,2,3,4,5\\}\n$$\n\n**Langkah 2: Tentukan $P \\cap Q$**\n\n$$\nP \\cap Q = \\{3\\}\n$$\n\n**Langkah 3: Kurangkan irisan dari gabungan**\n\n$$\n\\begin{aligned}\n(P\\cup Q)\\setminus(P\\cap Q) &= \\{1,2,3,4,5\\} \\setminus \\{3\\} \\\\\n&= \\{1,2,4,5\\}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$\\{1,2,4,5\\}$** (Jawaban: **C**)."
   },
   {
     "id": 14,
     "pertanyaan": "Jika \\(a\\oplus b = a+b+ab\\), maka \\((1\\oplus2)\\oplus3\\) adalah...",
     "pilihan": ["23","12","13","14","15"],
     "jawaban": "A",
-    "pembahasan": "\\(1\\oplus2 = 1+2+1\\cdot2=5\\). Kemudian, \\(5\\oplus3 = 5+3+5\\cdot3 = 8+15=23\\)."
+    "pembahasan": "**Langkah 1: Hitung operasi dalam kurung $1 \\oplus 2$**\n\n$$\n\\begin{aligned}\n1 \\oplus 2 &= 1 + 2 + (1)(2) \\\\\n&= 5\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $5 \\oplus 3$**\n\n$$\n\\begin{aligned}\n5 \\oplus 3 &= 5 + 3 + (5)(3) \\\\\n&= 8 + 15 \\\\\n&= 23\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $(1\\oplus2)\\oplus3 = \\mathbf{23}$ (Jawaban: **A**)."
   },
   {
     "id": 15,
     "pertanyaan": "Banyaknya bilangan bulat antara 1 dan 50 (termasuk keduanya) yang habis dibagi 3 *dan* 5 adalah...",
     "pilihan": ["1", "2", "3", "4", "5"],
     "jawaban": "C",
-    "pembahasan": "Habis dibagi 3 dan 5 berarti habis dibagi KPK(3,5)=15. Bilangan tersebut adalah 15, 30, dan 45. Ada 3 bilangan."
+    "pembahasan": "**Langkah 1: Tentukan KPK dari 3 dan 5**\n\n$$\n\\operatorname{KPK}(3,5) = 15\n$$\n\n**Langkah 2: Daftarkan kelipatan 15 antara 1 dan 50**\n\n$$\n15, 30, 45\n$$\n\n**Langkah 3: Hitung banyaknya**\n\nAda $3$ bilangan.\n\n**Kesimpulan:** Jadi, banyaknya adalah **$3$** (Jawaban: **C**)."
   },
   {
     "id": 16,
     "pertanyaan": "Jika \\(A=\\{2,4,6,8\\}\\) dan \\(B=\\{4,8,12,16\\}\\), maka \\(A\\cap B\\) adalah...",
     "pilihan": ["{2,4,6,8}", "{4,8}", "{12,16}", "{2,6}", "{}"],
     "jawaban": "B",
-    "pembahasan": "Irisan \\(A\\cap B\\) adalah anggota yang sama di kedua himpunan, yaitu \\{4,8\\}."
+    "pembahasan": "**Langkah 1: Tuliskan anggota kedua himpunan**\n\n$$\nA = \\{2,4,6,8\\}, \\quad B = \\{4,8,12,16\\}\n$$\n\n**Langkah 2: Cari anggota yang sama**\n\n$$\nA \\cap B = \\{4,8\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cap B = \\mathbf{\\{4,8\\}}$ (Jawaban: **B**)."
   },
   {
     "id": 17,
     "pertanyaan": "Jika \\(A=\\{1,2,3\\}, B=\\{2,3,4\\}, C=\\{3,4,5\\}\\), maka \\((A\\cup B)\\cap C\\) adalah...",
     "pilihan": ["{1,2,3,4}", "{3,4}", "{3}", "{1,2,3}", "{4,5}"],
     "jawaban": "B",
-    "pembahasan": "Langkah 1: \\(A\\cup B=\\{1,2,3,4\\}\\). Langkah 2: Irisan dengan \\(C=\\{3,4,5\\}\\) adalah \\((A\\cup B)\\cap C = \\{3,4\\}\\)."
+    "pembahasan": "**Langkah 1: Tentukan $A \\cup B$**\n\n$$\nA \\cup B = \\{1,2,3,4\\}\n$$\n\n**Langkah 2: Iriskan dengan $C$**\n\n$$\n\\begin{aligned}\n(A\\cup B)\\cap C &= \\{1,2,3,4\\} \\cap \\{3,4,5\\} \\\\\n&= \\{3,4\\}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $(A\\cup B)\\cap C = \\mathbf{\\{3,4\\}}$ (Jawaban: **B**)."
   },
   {
     "id": 18,
     "pertanyaan": "Hasil dari \\((-5) \\times 4 + 20 \\div (-2)\\) adalah...",
     "pilihan": ["-30","-10","0","10","-20"],
     "jawaban": "A",
-    "pembahasan": "Ikuti urutan operasi: \\((-5) \\times 4 + 20 \\div (-2) = -20 + (-10) = -20 - 10 = -30\\)."
+    "pembahasan": "**Langkah 1: Kerjakan perkalian dan pembagian terlebih dahulu**\n\n$$\n(-5) \\times 4 = -20, \\quad 20 \\div (-2) = -10\n$$\n\n**Langkah 2: Jumlahkan kedua hasil**\n\n$$\n\\begin{aligned}\n-20 + (-10) &= -20 - 10 \\\\\n&= -30\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$-30$** (Jawaban: **A**)."
   },
   {
     "id": 19,
     "pertanyaan": "Jika \\(A\\) adalah himpunan semua bilangan ganjil, \\(B\\) adalah himpunan semua bilangan genap. Maka \\(A\\cap B\\) adalah...",
     "pilihan": ["{1}", "{2}", "{}", "{1,2}", "Z"],
     "jawaban": "C",
-    "pembahasan": "Tidak ada bilangan yang sekaligus ganjil dan genap. Jadi irisan keduanya adalah himpunan kosong \\(\\{\\}\\)."
+    "pembahasan": "**Langkah 1: Pahami sifat kedua himpunan**\n\n- $A$ = semua bilangan ganjil\n- $B$ = semua bilangan genap\n\n**Langkah 2: Cari anggota yang sama**\n\nTidak ada bilangan yang sekaligus ganjil dan genap:\n\n$$\nA \\cap B = \\{\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\cap B = \\mathbf{\\{\\}}$ (Jawaban: **C**)."
   },
   {
     "id": 20,
     "pertanyaan": "Jika \\(A=\\{1,2,3,4,5\\}\\) dan \\(B=\\{2,4\\}\\), maka \\(A\\setminus B\\) adalah...",
     "pilihan": ["{2,4}", "{1,3,5}", "{1,2,3,4,5}", "{}", "{1,2,3}"],
     "jawaban": "B",
-    "pembahasan": "Selisih himpunan \\(A\\setminus B\\) adalah anggota A yang tidak ada di B = \\{1,3,5\\}."
+    "pembahasan": "**Langkah 1: Tuliskan anggota $A$ dan $B$**\n\n$$\nA = \\{1,2,3,4,5\\}, \\quad B = \\{2,4\\}\n$$\n\n**Langkah 2: Ambil anggota $A$ yang tidak ada di $B$**\n\nBuang $2$ dan $4$ dari $A$:\n\n$$\nA \\setminus B = \\{1,3,5\\}\n$$\n\n**Kesimpulan:** Jadi, $A \\setminus B = \\mathbf{\\{1,3,5\\}}$ (Jawaban: **B**)."
   }
 ]
