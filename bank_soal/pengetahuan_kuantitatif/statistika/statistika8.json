@@ -5,7 +5,7 @@
     "pertanyaan": "Sebuah kotak berisi 6 bola merah dan 4 bola putih. Jika dari kotak tersebut diambil 3 bola sekaligus secara acak, peluang terambilnya tepat 2 bola merah dan 1 bola putih adalah...",
     "pilihan": ["1/2", "3/10", "1/3", "1/4", "2/5"],
     "jawaban": "A",
-    "pembahasan": "Total bola $n=10$. Cara mengambil 3 dari 10 adalah $n(S) = C(10,3) = 120$. Cara mengambil 2 merah dari 6 adalah $C(6,2) = 15$. Cara mengambil 1 putih dari 4 adalah $C(4,1) = 4$. Banyak kejadian $n(A) = 15 \\times 4 = 60$. Peluang $P(A) = 60/120 = 1/2$."
+    "pembahasan": "**Langkah 1: Hitung total cara mengambil 3 bola dari 10**\n\n$$\n\\begin{aligned}\nn(S) &= C(10,3) \\\\\n&= \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} \\\\\n&= 120\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung cara mengambil 2 bola merah dari 6**\n\n$$\n\\begin{aligned}\nC(6,2) &= \\frac{6 \\times 5}{2} \\\\\n&= 15\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung cara mengambil 1 bola putih dari 4**\n\n$$C(4,1) = 4$$\n\n**Langkah 4: Hitung banyak kejadian yang diharapkan**\n\n$$\n\\begin{aligned}\nn(A) &= C(6,2) \\times C(4,1) \\\\\n&= 15 \\times 4 \\\\\n&= 60\n\\end{aligned}\n$$\n\n**Langkah 5: Hitung peluang**\n\n$$\n\\begin{aligned}\nP(A) &= \\frac{n(A)}{n(S)} \\\\\n&= \\frac{60}{120} \\\\\n&= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya tepat 2 bola merah dan 1 bola putih adalah **$\\frac{1}{2}$** (Jawaban: **A**)."
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "pertanyaan": "Sebuah dadu dilempar sebanyak 5 kali. Peluang munculnya mata dadu bernilai genap tepat sebanyak 3 kali adalah...",
     "pilihan": ["5/16", "15/32", "25/64", "30/125", "1/2"],
     "jawaban": "A",
-    "pembahasan": "Menggunakan distribusi binomial: $n=5, k=3$. Peluang genap $p = 1/2$, peluang ganjil $q = 1/2$. $P(X=3) = C(5,3) \\times (1/2)^3 \\times (1/2)^2 = 10 \\times 1/8 \\times 1/4 = 10/32 = 5/16$."
+    "pembahasan": "**Langkah 1: Identifikasi jenis distribusi**\n\nIni adalah masalah **distribusi binomial** dengan:\n- $n = 5$ (banyak lemparan)\n- $k = 3$ (banyak muncul genap)\n- $p = \\frac{1}{2}$ (peluang muncul genap: $2, 4, 6$ dari 6 sisi)\n- $q = \\frac{1}{2}$ (peluang muncul ganjil)\n\n**Langkah 2: Gunakan rumus distribusi binomial**\n\n$$\nP(X=k) = C(n,k) \\times p^k \\times q^{n-k}\n$$\n\n**Langkah 3: Substitusikan nilai**\n\n$$\n\\begin{aligned}\nP(X=3) &= C(5,3) \\times \\left(\\frac{1}{2}\\right)^3 \\times \\left(\\frac{1}{2}\\right)^2 \\\\\n&= 10 \\times \\frac{1}{8} \\times \\frac{1}{4} \\\\\n&= \\frac{10}{32} \\\\\n&= \\frac{5}{16}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang munculnya mata dadu genap tepat 3 kali adalah **$\\frac{5}{16}$** (Jawaban: **A**)."
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "pertanyaan": "Dalam suatu kelas, diketahui 60% siswa lulus Matematika, 70% lulus Fisika, dan 40% lulus keduanya. Jika dipilih satu siswa secara acak, peluang siswa tersebut lulus Matematika tetapi tidak lulus Fisika adalah...",
     "pilihan": ["0.1", "0.2", "0.3", "0.4", "0.5"],
     "jawaban": "B",
-    "pembahasan": "Misal $M$ adalah lulus Matematika dan $F$ adalah lulus Fisika. $P(M) = 0.6, P(F) = 0.7, P(M \\cap F) = 0.4$. Peluang lulus $M$ saja (tidak lulus $F$) adalah $P(M) - P(M \\cap F) = 0.6 - 0.4 = 0.2$."
+    "pembahasan": "**Langkah 1: Identifikasi nilai yang diketahui**\n\n- $P(M) = 0{,}6$\n- $P(F) = 0{,}7$\n- $P(M \\cap F) = 0{,}4$\n\n**Langkah 2: Gunakan rumus peluang bersyarat (selisih himpunan)**\n\nPeluang lulus Matematika tetapi tidak lulus Fisika adalah $P(M) - P(M \\cap F)$:\n\n$$\n\\begin{aligned}\nP(M \\text{ saja}) &= P(M) - P(M \\cap F) \\\\\n&= 0{,}6 - 0{,}4 \\\\\n&= 0{,}2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang siswa lulus Matematika tetapi tidak lulus Fisika adalah **$0{,}2$** (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "pertanyaan": "Terdapat 7 orang yang terdiri dari 4 laki-laki dan 3 perempuan yang akan duduk dalam satu baris. Banyak cara mereka duduk jika posisi laki-laki dan perempuan harus berselang-seling adalah...",
     "pilihan": ["72", "144", "288", "504", "1440"],
     "jawaban": "B",
-    "pembahasan": "Agar berselang-seling, formasi harus L-P-L-P-L-P-L. Banyak cara mengatur laki-laki = $4! = 24$. Banyak cara mengatur perempuan = $3! = 6$. Total cara = $24 \\times 6 = 144$."
+    "pembahasan": "**Langkah 1: Tentukan pola formasi duduk**\n\nKarena jumlah laki-laki (4) lebih banyak dari perempuan (3), formasi berselang-seling yang mungkin hanya:\n\n$$L - P - L - P - L - P - L$$\n\n**Langkah 2: Hitung cara mengatur posisi laki-laki**\n\nAda 4 posisi untuk laki-laki:\n\n$$\n4! = 24\n$$\n\n**Langkah 3: Hitung cara mengatur posisi perempuan**\n\nAda 3 posisi untuk perempuan:\n\n$$\n3! = 6\n$$\n\n**Langkah 4: Kalikan kedua hasil**\n\n$$\n\\begin{aligned}\n\\text{Total cara} &= 4! \\times 3! \\\\\n&= 24 \\times 6 \\\\\n&= 144\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak cara mereka duduk adalah **$144$** (Jawaban: **B**)."
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "pertanyaan": "Rata-rata berat badan 12 siswa adalah 50 kg. Jika digabungkan dengan 8 siswa lain, rata-rata berat badan seluruhnya menjadi 52 kg. Rata-rata berat badan 8 siswa yang baru bergabung adalah...",
     "pilihan": ["53 kg", "54 kg", "55 kg", "56 kg", "57 kg"],
     "jawaban": "C",
-    "pembahasan": "Total berat 12 siswa = $12 \\times 50 = 600$ kg. Total berat 20 siswa ($12+8$) = $20 \\times 52 = 1040$ kg. Berat 8 siswa baru = $1040 - 600 = 440$ kg. Rata-rata 8 siswa baru = $440/8 = 55$ kg."
+    "pembahasan": "**Langkah 1: Hitung total berat 12 siswa awal**\n\n$$\n\\begin{aligned}\n\\text{Total berat 12 siswa} &= 12 \\times 50 \\\\\n&= 600 \\text{ kg}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total berat 20 siswa (gabungan)**\n\n$$\n\\begin{aligned}\n\\text{Total berat 20 siswa} &= 20 \\times 52 \\\\\n&= 1040 \\text{ kg}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung total berat 8 siswa baru**\n\n$$\n\\begin{aligned}\n\\text{Berat 8 siswa baru} &= 1040 - 600 \\\\\n&= 440 \\text{ kg}\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung rata-rata 8 siswa baru**\n\n$$\n\\begin{aligned}\n\\text{Rata-rata} &= \\frac{440}{8} \\\\\n&= 55 \\text{ kg}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rata-rata berat badan 8 siswa yang baru bergabung adalah **$55$ kg** (Jawaban: **C**)."
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "pertanyaan": "Diberikan data terurut: 2, 4, 6, 8, $x$, 10, 12, 14. Jika median dari data tersebut adalah 9, maka nilai $x$ adalah...",
     "pilihan": ["7", "8", "9", "10", "11"],
     "jawaban": "D",
-    "pembahasan": "Data berjumlah genap ($n=8$). Median terletak di antara data ke-4 dan ke-5. Median = $(8 + x) / 2 = 9$. Maka $8 + x = 18$, sehingga $x = 10$."
+    "pembahasan": "**Langkah 1: Tentukan posisi median**\n\nJumlah data $n = 8$ (genap), maka median terletak di antara data ke-4 dan ke-5:\n\n$$\\text{Median} = \\frac{x_4 + x_5}{2}$$\n\n**Langkah 2: Identifikasi data ke-4 dan ke-5**\n\nData terurut: $2, 4, 6, 8, x, 10, 12, 14$\n\n- Data ke-4 = $8$\n- Data ke-5 = $x$\n\n**Langkah 3: Substitusikan ke rumus median**\n\n$$\n\\begin{aligned}\n\\frac{8 + x}{2} &= 9 \\\\\n8 + x &= 18 \\\\\nx &= 10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$10$** (Jawaban: **D**)."
   },
   {
     "id": 7,
@@ -53,7 +53,7 @@
     "pertanyaan": "Sebuah kantong berisi 5 kelereng merah, 3 kelereng biru, dan 2 kelereng hijau. Jika diambil 2 kelereng satu per satu tanpa pengembalian, peluang terambilnya kelereng pertama berwarna merah dan kelereng kedua berwarna biru adalah...",
     "pilihan": ["1/10", "3/10", "1/6", "1/3", "5/12"],
     "jawaban": "C",
-    "pembahasan": "$P(M_1) = 5/10 = 1/2$. Sisa kelereng = 9 (dengan 3 kelereng biru tetap utuh). $P(B_2|M_1) = 3/9 = 1/3$. Peluang total = $1/2 \\times 1/3 = 1/6$."
+    "pembahasan": "**Langkah 1: Hitung peluang kelereng pertama merah**\n\nTotal kelereng = $5 + 3 + 2 = 10$.\n\n$$\nP(M_1) = \\frac{5}{10} = \\frac{1}{2}\n$$\n\n**Langkah 2: Hitung peluang kelereng kedua biru (bersyarat)**\n\nSetelah 1 kelereng merah diambil, sisa kelereng = $9$ (dengan $3$ kelereng biru tetap utuh):\n\n$$\nP(B_2 \\mid M_1) = \\frac{3}{9} = \\frac{1}{3}\n$$\n\n**Langkah 3: Kalikan kedua peluang**\n\n$$\n\\begin{aligned}\nP(M_1 \\cap B_2) &= P(M_1) \\times P(B_2 \\mid M_1) \\\\\n&= \\frac{1}{2} \\times \\frac{1}{3} \\\\\n&= \\frac{1}{6}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya kelereng pertama merah dan kedua biru adalah **$\\frac{1}{6}$** (Jawaban: **C**)."
   },
   {
     "id": 8,
@@ -61,7 +61,7 @@
     "pertanyaan": "Dari 6 orang calon pengurus OSIS, akan dipilih 4 orang untuk menjabat sebagai ketua, wakil ketua, sekretaris, dan bendahara. Banyaknya susunan pengurus yang mungkin adalah...",
     "pilihan": ["120", "240", "360", "480", "720"],
     "jawaban": "C",
-    "pembahasan": "Karena jabatan dibedakan, gunakan permutasi 4 dari 6: $P(6,4) = \\frac{6!}{(6-4)!} = 6 \\times 5 \\times 4 \\times 3 = 360$."
+    "pembahasan": "**Langkah 1: Identifikasi jenis masalah**\n\nKarena jabatan dibedakan (ketua, wakil, sekretaris, bendahara), gunakan **permutasi**.\n\n**Langkah 2: Hitung permutasi 4 dari 6**\n\n$$\n\\begin{aligned}\nP(6,4) &= \\frac{6!}{(6-4)!} \\\\\n&= \\frac{6!}{2!} \\\\\n&= 6 \\times 5 \\times 4 \\times 3 \\\\\n&= 360\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyaknya susunan pengurus yang mungkin adalah **$360$** (Jawaban: **C**)."
   },
   {
     "id": 9,
@@ -69,7 +69,7 @@
     "pertanyaan": "Sebuah kotak berisi 10 bola, di mana 3 bola berwarna merah dan sisanya berwarna putih. Jika diambil 3 bola sekaligus secara acak, peluang terambilnya minimal 1 bola merah adalah...",
     "pilihan": ["3/10", "1/2", "1/3", "1/4", "17/24"],
     "jawaban": "E",
-    "pembahasan": "Gunakan komplemen (1 - Peluang 0 merah). $n(S) = C(10,3) = 120$. Cara ambil 3 putih dari 7 putih = $C(7,3) = 35$. Peluang 0 merah = $35/120 = 7/24$. Peluang minimal 1 merah = $1 - 7/24 = 17/24$."
+    "pembahasan": "**Langkah 1: Gunakan konsep komplemen**\n\nPeluang minimal 1 bola merah = $1 -$ peluang 0 bola merah (semua putih).\n\n**Langkah 2: Hitung total cara mengambil 3 bola dari 10**\n\n$$\n\\begin{aligned}\nn(S) &= C(10,3) \\\\\n&= \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} \\\\\n&= 120\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung cara mengambil 3 bola putih dari 7**\n\n$$\n\\begin{aligned}\nC(7,3) &= \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} \\\\\n&= 35\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung peluang 0 merah**\n\n$$\nP(0 \\text{ merah}) = \\frac{35}{120} = \\frac{7}{24}\n$$\n\n**Langkah 5: Hitung peluang minimal 1 merah**\n\n$$\n\\begin{aligned}\nP(\\text{minimal 1 merah}) &= 1 - \\frac{7}{24} \\\\\n&= \\frac{17}{24}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya minimal 1 bola merah adalah **$\\frac{17}{24}$** (Jawaban: **E**)."
   },
   {
     "id": 10,
@@ -77,7 +77,7 @@
     "pertanyaan": "Variansi (ragam) dari data: 5, 6, 7, 8, 9 adalah...",
     "pilihan": ["1.5", "2", "2.5", "3", "3.5"],
     "jawaban": "B",
-    "pembahasan": "Rata-rata $\\bar{x} = 7$. Variansi $s^2 = \\frac{\\sum(x_i - \\bar{x})^2}{n} = \\frac{(5-7)^2+(6-7)^2+(7-7)^2+(8-7)^2+(9-7)^2}{5} = \\frac{4+1+0+1+4}{5} = 10/5 = 2$."
+    "pembahasan": "**Langkah 1: Hitung rata-rata data**\n\n$$\n\\begin{aligned}\n\\bar{x} &= \\frac{5 + 6 + 7 + 8 + 9}{5} \\\\\n&= \\frac{35}{5} \\\\\n&= 7\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung simpangan kuadrat setiap data**\n\n$$\n\\begin{aligned}\n(5-7)^2 &= 4 \\\\\n(6-7)^2 &= 1 \\\\\n(7-7)^2 &= 0 \\\\\n(8-7)^2 &= 1 \\\\\n(9-7)^2 &= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung variansi**\n\n$$\n\\begin{aligned}\ns^2 &= \\frac{\\sum(x_i - \\bar{x})^2}{n} \\\\\n&= \\frac{4 + 1 + 0 + 1 + 4}{5} \\\\\n&= \\frac{10}{5} \\\\\n&= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, variansi dari data tersebut adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 11,
@@ -85,7 +85,7 @@
     "pertanyaan": "Jika diketahui $P(A) = 0.5$, $P(B) = 0.6$, dan $P(A \\cup B) = 0.8$, maka nilai dari $P(A \\cap B)$ adalah...",
     "pilihan": ["0.1", "0.2", "0.3", "0.4", "0.5"],
     "jawaban": "C",
-    "pembahasan": "Rumus: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$. $0.8 = 0.5 + 0.6 - P(A \\cap B)$. Maka $P(A \\cap B) = 1.1 - 0.8 = 0.3$."
+    "pembahasan": "**Langkah 1: Gunakan rumus peluang gabungan**\n\n$$\nP(A \\cup B) = P(A) + P(B) - P(A \\cap B)\n$$\n\n**Langkah 2: Substitusikan nilai yang diketahui**\n\n$$\n\\begin{aligned}\n0{,}8 &= 0{,}5 + 0{,}6 - P(A \\cap B) \\\\\n0{,}8 &= 1{,}1 - P(A \\cap B) \\\\\nP(A \\cap B) &= 1{,}1 - 0{,}8 \\\\\n&= 0{,}3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $P(A \\cap B)$ adalah **$0{,}3$** (Jawaban: **C**)."
   },
   {
     "id": 12,
@@ -93,7 +93,7 @@
     "pertanyaan": "Sebuah kantong berisi 4 kelereng merah dan 6 kelereng putih. Jika diambil 2 kelereng secara acak sekaligus, peluang terambilnya kelereng dengan warna yang berbeda adalah...",
     "pilihan": ["4/15", "8/15", "1/2", "3/5", "7/15"],
     "jawaban": "B",
-    "pembahasan": "$n(S) = C(10,2) = 45$. Kejadian berbeda warna (1M dan 1P) = $C(4,1) \\times C(6,1) = 4 \\times 6 = 24$. Peluang = $24/45 = 8/15$."
+    "pembahasan": "**Langkah 1: Hitung total cara mengambil 2 kelereng dari 10**\n\n$$\n\\begin{aligned}\nn(S) &= C(10,2) \\\\\n&= \\frac{10 \\times 9}{2} \\\\\n&= 45\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung cara mengambil 1 merah dan 1 putih**\n\n$$\n\\begin{aligned}\nn(A) &= C(4,1) \\times C(6,1) \\\\\n&= 4 \\times 6 \\\\\n&= 24\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung peluang**\n\n$$\n\\begin{aligned}\nP(A) &= \\frac{24}{45} \\\\\n&= \\frac{8}{15}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya kelereng berbeda warna adalah **$\\frac{8}{15}$** (Jawaban: **B**)."
   },
   {
     "id": 13,
@@ -101,7 +101,7 @@
     "pertanyaan": "Dari 100 orang, diketahui 45 gemar Matematika, 35 gemar Fisika, dan 10 gemar keduanya. Banyaknya orang yang hanya gemar Fisika adalah...",
     "pilihan": ["10", "15", "20", "25", "30"],
     "jawaban": "D",
-    "pembahasan": "Hanya Fisika = $n(Fisika) - n(Keduanya) = 35 - 10 = 25$."
+    "pembahasan": "**Langkah 1: Identifikasi nilai yang diketahui**\n\n- $n(\\text{Matematika}) = 45$\n- $n(\\text{Fisika}) = 35$\n- $n(\\text{keduanya}) = 10$\n\n**Langkah 2: Hitung yang hanya gemar Fisika**\n\nHanya Fisika = $n(\\text{Fisika}) - n(\\text{keduanya})$:\n\n$$\n\\begin{aligned}\n\\text{Hanya Fisika} &= 35 - 10 \\\\\n&= 25\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyaknya orang yang hanya gemar Fisika adalah **$25$** (Jawaban: **D**)."
   },
   {
     "id": 14,
@@ -109,7 +109,7 @@
     "pertanyaan": "Sebuah kelompok terdiri dari 3 siswa SMA dan 4 mahasiswa. Jika akan dipilih 2 siswa SMA dan 2 mahasiswa untuk menghadiri sebuah acara, banyak cara pemilihan tersebut adalah...",
     "pilihan": ["12", "18", "24", "36", "48"],
     "jawaban": "B",
-    "pembahasan": "Memilih 2 dari 3 siswa SMA = $C(3,2) = 3$. Memilih 2 dari 4 mahasiswa = $C(4,2) = 6$. Total cara = $3 \\times 6 = 18$."
+    "pembahasan": "**Langkah 1: Hitung cara memilih 2 siswa SMA dari 3**\n\n$$\n\\begin{aligned}\nC(3,2) &= \\frac{3 \\times 2}{2} \\\\\n&= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung cara memilih 2 mahasiswa dari 4**\n\n$$\n\\begin{aligned}\nC(4,2) &= \\frac{4 \\times 3}{2} \\\\\n&= 6\n\\end{aligned}\n$$\n\n**Langkah 3: Kalikan kedua hasil**\n\n$$\n\\begin{aligned}\n\\text{Total cara} &= C(3,2) \\times C(4,2) \\\\\n&= 3 \\times 6 \\\\\n&= 18\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak cara pemilihan tersebut adalah **$18$** (Jawaban: **B**)."
   },
   {
     "id": 15,
@@ -117,7 +117,7 @@
     "pertanyaan": "Dari angka-angka 1, 2, 3, 4, 5, 6 akan dibentuk bilangan genap yang terdiri dari 3 angka berbeda. Banyaknya bilangan yang dapat dibentuk adalah...",
     "pilihan": ["30", "40", "60", "72", "120"],
     "jawaban": "C",
-    "pembahasan": "Tempatkan satuan dulu: 3 pilihan (2, 4, 6). Sisa angka untuk ratusan = 5 pilihan. Sisa angka untuk puluhan = 4 pilihan. Total = $3 \\times 5 \\times 4 = 60$."
+    "pembahasan": "**Langkah 1: Tentukan pilihan untuk angka satuan (harus genap)**\n\nAngka genap yang tersedia: $2, 4, 6$ → **3 pilihan**.\n\n**Langkah 2: Tentukan pilihan untuk angka ratusan**\n\nDari 6 angka tersedia, 1 angka sudah dipakai untuk satuan → **5 pilihan**.\n\n**Langkah 3: Tentukan pilihan untuk angka puluhan**\n\nDari 6 angka tersedia, 2 angka sudah dipakai (satuan dan ratusan) → **4 pilihan**.\n\n**Langkah 4: Kalikan seluruh pilihan**\n\n$$\n\\begin{aligned}\n\\text{Banyak bilangan} &= 3 \\times 5 \\times 4 \\\\\n&= 60\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyaknya bilangan genap yang dapat dibentuk adalah **$60$** (Jawaban: **C**)."
   },
   {
     "id": 16,
@@ -125,7 +125,7 @@
     "pertanyaan": "Rata-rata berat badan 10 siswa laki-laki adalah 60 kg, dan rata-rata berat badan 15 siswa perempuan adalah 50 kg. Rata-rata berat badan gabungan dari seluruh siswa adalah...",
     "pilihan": ["53 kg", "54 kg", "55 kg", "56 kg", "57 kg"],
     "jawaban": "B",
-    "pembahasan": "Rata-rata gabungan = $\\frac{(10 \\times 60) + (15 \\times 50)}{10 + 15} = \\frac{600 + 750}{25} = \\frac{1350}{25} = 54$ kg."
+    "pembahasan": "**Langkah 1: Hitung total berat 10 siswa laki-laki**\n\n$$\n\\begin{aligned}\n\\text{Total berat laki-laki} &= 10 \\times 60 \\\\\n&= 600 \\text{ kg}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total berat 15 siswa perempuan**\n\n$$\n\\begin{aligned}\n\\text{Total berat perempuan} &= 15 \\times 50 \\\\\n&= 750 \\text{ kg}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung rata-rata gabungan**\n\n$$\n\\begin{aligned}\n\\bar{x}_{\\text{gabungan}} &= \\frac{600 + 750}{10 + 15} \\\\\n&= \\frac{1350}{25} \\\\\n&= 54 \\text{ kg}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rata-rata berat badan gabungan seluruh siswa adalah **$54$ kg** (Jawaban: **B**)."
   },
   {
     "id": 17,
@@ -133,7 +133,7 @@
     "pertanyaan": "Dalam suatu populasi, 20% menderita penyakit A, 30% menderita penyakit B, dan 10% menderita keduanya. Jika dipilih 1 orang secara acak, peluang orang tersebut tidak menderita penyakit A maupun penyakit B adalah...",
     "pilihan": ["0.3", "0.4", "0.5", "0.6", "0.7"],
     "jawaban": "D",
-    "pembahasan": "$P(A \\cup B) = 0.2 + 0.3 - 0.1 = 0.4$. Peluang tidak menderita keduanya (komplemen) = $1 - 0.4 = 0.6$."
+    "pembahasan": "**Langkah 1: Identifikasi nilai yang diketahui**\n\n- $P(A) = 0{,}2$\n- $P(B) = 0{,}3$\n- $P(A \\cap B) = 0{,}1$\n\n**Langkah 2: Hitung peluang menderita setidaknya satu penyakit**\n\n$$\n\\begin{aligned}\nP(A \\cup B) &= P(A) + P(B) - P(A \\cap B) \\\\\n&= 0{,}2 + 0{,}3 - 0{,}1 \\\\\n&= 0{,}4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung peluang tidak menderita keduanya (komplemen)**\n\n$$\n\\begin{aligned}\nP(\\text{tidak keduanya}) &= 1 - P(A \\cup B) \\\\\n&= 1 - 0{,}4 \\\\\n&= 0{,}6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang orang tersebut tidak menderita penyakit A maupun B adalah **$0{,}6$** (Jawaban: **D**)."
   },
   {
     "id": 18,
@@ -141,7 +141,7 @@
     "pertanyaan": "Median dari data berikut: 12, 15, 13, 16, 18, 14, 17 adalah...",
     "pilihan": ["13", "14", "15", "16", "17"],
     "jawaban": "C",
-    "pembahasan": "Data diurutkan: 12, 13, 14, 15, 16, 17, 18. Karena $n=7$ (ganjil), median adalah data ke-$(7+1)/2 = 4$. Data ke-4 adalah 15."
+    "pembahasan": "**Langkah 1: Urutkan data dari terkecil ke terbesar**\n\n$$12, 13, 14, 15, 16, 17, 18$$\n\n**Langkah 2: Tentukan posisi median**\n\nJumlah data $n = 7$ (ganjil), maka median adalah data ke-$\\frac{n+1}{2} = \\frac{7+1}{2} = 4$.\n\n**Langkah 3: Ambil data ke-4**\n\nData ke-4 adalah $15$.\n\n**Kesimpulan:** Jadi, median dari data tersebut adalah **$15$** (Jawaban: **C**)."
   },
   {
     "id": 19,
@@ -149,7 +149,7 @@
     "pertanyaan": "Dalam sebuah grup berisi 5 pria dan 4 wanita, akan dipilih 3 orang untuk menjadi anggota komite. Peluang komite tersebut berisi tepat 2 pria dan 1 wanita adalah...",
     "pilihan": ["10/21", "12/21", "14/21", "16/21", "18/21"],
     "jawaban": "A",
-    "pembahasan": "$n(S) = C(9,3) = 84$. $n(A) = C(5,2) \\times C(4,1) = 10 \\times 4 = 40$. Peluang = $40/84 = 10/21$."
+    "pembahasan": "**Langkah 1: Hitung total cara memilih 3 orang dari 9**\n\n$$\n\\begin{aligned}\nn(S) &= C(9,3) \\\\\n&= \\frac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} \\\\\n&= 84\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung cara memilih 2 pria dari 5**\n\n$$\n\\begin{aligned}\nC(5,2) &= \\frac{5 \\times 4}{2} \\\\\n&= 10\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung cara memilih 1 wanita dari 4**\n\n$$C(4,1) = 4$$\n\n**Langkah 4: Hitung banyak kejadian yang diharapkan**\n\n$$\n\\begin{aligned}\nn(A) &= C(5,2) \\times C(4,1) \\\\\n&= 10 \\times 4 \\\\\n&= 40\n\\end{aligned}\n$$\n\n**Langkah 5: Hitung peluang**\n\n$$\n\\begin{aligned}\nP(A) &= \\frac{40}{84} \\\\\n&= \\frac{10}{21}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang komite berisi tepat 2 pria dan 1 wanita adalah **$\\frac{10}{21}$** (Jawaban: **A**)."
   },
   {
     "id": 20,
@@ -157,6 +157,6 @@
     "pertanyaan": "Sebuah kotak berisi 5 kelereng merah dan 3 kelereng biru. Diambil 2 kelereng satu per satu tanpa pengembalian. Peluang terambilnya kelereng kedua berwarna biru jika diketahui kelereng pertama berwarna merah adalah...",
     "pilihan": ["1/2", "1/3", "3/8", "3/7", "5/8"],
     "jawaban": "D",
-    "pembahasan": "Ini adalah peluang bersyarat. Diketahui kelereng pertama merah, maka sisa kelereng di kotak adalah 4 merah dan 3 biru (Total 7). Peluang terambil kelereng kedua biru adalah $3/7$."
+    "pembahasan": "**Langkah 1: Identifikasi jenis peluang**\n\nIni adalah **peluang bersyarat**: peluang kelereng kedua biru dengan syarat kelereng pertama merah.\n\n**Langkah 2: Tentukan sisa kelereng setelah pengambilan pertama**\n\nKelereng pertama merah diambil, maka sisa kelereng:\n- Merah: $5 - 1 = 4$\n- Biru: $3$ (tetap)\n- Total: $4 + 3 = 7$\n\n**Langkah 3: Hitung peluang kelereng kedua biru**\n\n$$\n\\begin{aligned}\nP(B_2 \\mid M_1) &= \\frac{\\text{sisa kelereng biru}}{\\text{total sisa kelereng}} \\\\\n&= \\frac{3}{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang kelereng kedua berwarna biru adalah **$\\frac{3}{7}$** (Jawaban: **D**)."
   }
 ]
