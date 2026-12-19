@@ -11,12 +11,12 @@
       "2"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena bentuk $f(t)=(t-2)^2+3$, persamaan menjadi $(2x-1)^2=(x-2)^2$.\n\n**Langkah 2:**\n\nPisahkan $2x-1=x-2$ atau $2x-1=-x+2$.\n\n**Langkah 3:**\n\nAkar masing-masing -1 dan 1, keduanya real dan berbeda.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Ubah $f(t)$ ke bentuk kuadrat sempurna**\n\n$$\nf(t) = t^2 - 4t + 7 = (t - 2)^2 + 3\n$$\n\n**Langkah 2: Substitusi ke persamaan $f(g(x)) = f(x)$**\n\n$$\n\\begin{aligned}\n(g(x) - 2)^2 + 3 &= (x - 2)^2 + 3 \\\\\n((2x + 1) - 2)^2 &= (x - 2)^2 \\\\\n(2x - 1)^2 &= (x - 2)^2\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan dua kemungkinan tanda**\n\n- $2x - 1 = x - 2 \\Rightarrow x = -1$\n- $2x - 1 = -(x - 2) \\Rightarrow 2x - 1 = -x + 2 \\Rightarrow 3x = 3 \\Rightarrow x = 1$\n\nKedua akar ($-1$ dan $1$) bernilai real dan berbeda.\n\n**Kesimpulan:** Jadi, banyak akar real yang memenuhi adalah **$2$** (Jawaban: **E**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $\\frac{x+2}{x-1}=\\frac{y+2}{y-1}$ untuk $x,y\\ne1$. Jika $x+y=14$, berapa $xy$?",
+    "pertanyaan": "Diketahui $\\frac{x+2}{x-1}=\\frac{y+2}{y-1}$ untuk $x \\ne 1$ dan $y \\ne 1$. Jika $x+y=14$, berapa $xy$?",
     "pilihan": [
       "53",
       "45",
@@ -25,7 +25,7 @@
       "57"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKalikan silang: $(x+2)(y-1)=(y+2)(x-1)$.\n\n**Langkah 2:**\n\nKembangkan dan sederhanakan menjadi $3y=3x$, sehingga $x=y$.\n\n**Langkah 3:**\n\nJumlah 14 memberi masing-masing 7. Produk 49.\n\n**Kesimpulan:** 49."
+    "pembahasan": "**Langkah 1: Kalikan silang dan sederhanakan**\n\n$$\n\\begin{aligned}\n(x + 2)(y - 1) &= (y + 2)(x - 1) \\\\\nxy - x + 2y - 2 &= xy - y + 2x - 2 \\\\\n3y &= 3x \\\\\nx &= y\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi ke $x + y = 14$**\n\n$$\n\\begin{aligned}\nx + x &= 14 \\\\\n2x &= 14 \\Rightarrow x = 7\n\\end{aligned}\n$$\n\nDiperoleh $x = 7$ dan $y = 7$.\n\n**Langkah 3: Hitung $xy$**\n\n$$\nxy = 7 \\cdot 7 = 49\n$$\n\n**Kesimpulan:** Jadi, nilai $xy = \\mathbf{49}$ (Jawaban: **C**)."
   },
   {
     "id": 3,
@@ -39,12 +39,12 @@
       "23"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSyarat menjadi $|x-3|<x$. Ini memerlukan $x>0$.\n\n**Langkah 2:**\n\nKuadratkan: $(x-3)^2<x^2$, atau $-6x+9<0$, jadi $x>3/2$.\n\n**Langkah 3:**\n\nBilangan bulat 2 sampai 7 berjumlah 27.\n\n**Kesimpulan:** 27."
+    "pembahasan": "**Langkah 1: Sederhanakan pertidaksamaan**\n\n$$\n\\begin{aligned}\n|x - 3| + 2 &< x + 2 \\\\\n|x - 3| &< x\n\\end{aligned}\n$$\n\nKarena ruas kiri taknegatif, haruslah $x > 0$.\n\n**Langkah 2: Kuadratkan kedua ruas**\n\n$$\n\\begin{aligned}\n(x - 3)^2 &< x^2 \\\\\nx^2 - 6x + 9 &< x^2 \\\\\n-6x + 9 &< 0 \\\\\nx &> \\frac{9}{6} = \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan bilangan bulat pada $\\frac{3}{2} < x \\le 7$**\n\nBilangan bulat yang memenuhi adalah $2, 3, 4, 5, 6, 7$:\n\n$$\n2 + 3 + 4 + 5 + 6 + 7 = 27\n$$\n\n**Kesimpulan:** Jadi, jumlah semua nilai $x$ yang memenuhi adalah **$27$** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x^2-4x+2=0$, berapa nilai $(x-2/x)^2$ untuk setiap akar real $x$?",
+    "pertanyaan": "Jika $x^2-4x+2=0$, berapa nilai $\\left(x-\\frac{2}{x}\\right)^2$ untuk setiap akar real $x$?",
     "pilihan": [
       "9",
       "6",
@@ -53,7 +53,7 @@
       "8"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKarena konstanta tidak nol, akar juga tidak nol. Bagi persamaan dengan $x$: $x+2/x=4$.\n\n**Langkah 2:**\n\nIdentitas $(a-b)^2=(a+b)^2-4ab$ berlaku untuk $a=x,b=2/x$, dengan $ab=2$.\n\n**Langkah 3:**\n\nHasilnya $4^2-4(2)=8$.\n\n**Kesimpulan:** 8."
+    "pembahasan": "**Langkah 1: Bagi persamaan dengan $x$**\n\nKarena konstanta $2 \\ne 0$, maka $x \\ne 0$:\n\n$$\n\\begin{aligned}\nx - 4 + \\frac{2}{x} &= 0 \\\\\nx + \\frac{2}{x} &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan identitas aljabar $(a - b)^2 = (a + b)^2 - 4ab$**\n\nDengan $a = x$ dan $b = \\frac{2}{x}$, maka $ab = x \\cdot \\frac{2}{x} = 2$:\n\n$$\n\\begin{aligned}\n\\left(x - \\frac{2}{x}\\right)^2 &= \\left(x + \\frac{2}{x}\\right)^2 - 4(2) \\\\\n&= 4^2 - 8 \\\\\n&= 16 - 8 = 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$8$** (Jawaban: **E**)."
   },
   {
     "id": 5,
@@ -67,7 +67,7 @@
       "26"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain $9-x^2>0$. Karena basis meningkat, $9-x^2\\ge2$.\n\n**Langkah 2:**\n\nMaka $x^2\\le7$, sehingga $-\\sqrt7\\le x\\le\\sqrt7$.\n\n**Langkah 3:**\n\nPanjang $2\\sqrt7$; kuadrat panjangnya 28.\n\n**Kesimpulan:** 28."
+    "pembahasan": "**Langkah 1: Ubah pertidaksamaan logaritma ke bentuk eksponen**\n\nKarena basis $2 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n9 - x^2 &\\ge 2^1 \\\\\n9 - x^2 &\\ge 2 \\\\\nx^2 &\\le 7\n\\end{aligned}\n$$\n\n(otomatis memenuhi syarat numerus $9 - x^2 > 0$). Diperoleh interval $-\\sqrt{7} \\le x \\le \\sqrt{7}$.\n\n**Langkah 2: Hitung kuadrat panjang interval**\n\n$$\n\\begin{aligned}\n\\text{Panjang} &= \\sqrt{7} - (-\\sqrt{7}) = 2\\sqrt{7} \\\\\n\\text{Kuadrat panjang} &= (2\\sqrt{7})^2 = 4 \\cdot 7 = 28\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, kuadrat panjang intervalnya adalah **$28$** (Jawaban: **A**)."
   },
   {
     "id": 6,
@@ -81,12 +81,12 @@
       "6"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nData invers setara $f(3)=1$ dan $f(5)=7$, jadi gradien $a=3$.\n\n**Langkah 2:**\n\nSubstitusi memberi $b=-8$, sehingga $f(4)=4$.\n\n**Langkah 3:**\n\nKomposisi $f(f(4))=f(4)=4$.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Ubah bentuk invers menjadi nilai fungsi**\n\n- $f^{-1}(1) = 3 \\Rightarrow f(3) = 1$\n- $f^{-1}(7) = 5 \\Rightarrow f(5) = 7$\n\n**Langkah 2: Tentukan gradien $a$ dan konstanta $b$**\n\n$$\na = \\frac{f(5) - f(3)}{5 - 3} = \\frac{7 - 1}{2} = 3\n$$\n\nSubstitusi $f(3) = 1$:\n\n$$\n3(3) + b = 1 \\Rightarrow b = -8\n$$\n\nSehingga $f(x) = 3x - 8$.\n\n**Langkah 3: Hitung $(f \\circ f)(4)$**\n\n$$\n\\begin{aligned}\nf(4) &= 3(4) - 8 = 4 \\\\\nf(f(4)) &= f(4) = 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $(f \\circ f)(4) = \\mathbf{4}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x,y$ positif dan $2^x+2^y=10$, $2^{x+y}=16$, berapa $x^2+y^2$?",
+    "pertanyaan": "Jika $x$ dan $y$ positif dengan $2^x+2^y=10$ dan $2^{x+y}=16$, berapa $x^2+y^2$?",
     "pilihan": [
       "10",
       "8",
@@ -95,7 +95,7 @@
       "12"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTetapkan $u=2^x,v=2^y$. Maka $u+v=10$, $uv=16$.\n\n**Langkah 2:**\n\nAkar $t^2-10t+16=0$ adalah 2 dan 8.\n\n**Langkah 3:**\n\nJadi $x,y$ adalah 1 dan 3 dalam urutan mana pun. Jumlah kuadrat 10.\n\n**Kesimpulan:** 10."
+    "pembahasan": "**Langkah 1: Gunakan pemisalan $u = 2^x$ dan $v = 2^y$**\n\n$$\n\\begin{aligned}\nu + v &= 10 \\\\\nuv &= 2^{x + y} = 16\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $u$ dan $v$ melalui persamaan kuadrat**\n\n$$\n\\begin{aligned}\nt^2 - 10t + 16 &= 0 \\\\\n(t - 2)(t - 8) &= 0\n\\end{aligned}\n$$\n\nDiperoleh pasangan $(u, v) = (2, 8)$ atau $(8, 2)$, sehingga $(x, y) = (1, 3)$ atau $(3, 1)$.\n\n**Langkah 3: Hitung $x^2 + y^2$**\n\n$$\nx^2 + y^2 = 1^2 + 3^2 = 1 + 9 = 10\n$$\n\n**Kesimpulan:** Jadi, nilai $x^2 + y^2 = \\mathbf{10}$ (Jawaban: **A**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "7"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSyarat kuadrat $(x-4)(x+2)<0$ memberi $-2<x<4$.\n\n**Langkah 2:**\n\nPecahan positif untuk $x<-1$ atau $x>1$, dengan $x=1$ terlarang.\n\n**Langkah 3:**\n\nIrisan bilangan bulat hanya 2,3, jumlah 5.\n\n**Kesimpulan:** 5."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - 2x - 8 &< 0 \\\\\n(x - 4)(x + 2) &< 0 \\\\\n-2 &< x < 4\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan pecahan**\n\nDengan syarat penyebut $x \\ne 1$:\n\n$$\n\\frac{x + 1}{x - 1} > 0 \\Rightarrow x < -1 \\quad \\text{atau} \\quad x > 1\n$$\n\n**Langkah 3: Tentukan irisan dan jumlahkan bilangan bulatnya**\n\nIrisannya adalah $-2 < x < -1$ atau $1 < x < 4$. Bilangan bulat yang memenuhi hanyalah $2$ dan $3$:\n\n$$\n2 + 3 = 5\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat $x$ adalah **$5$** (Jawaban: **C**)."
   },
   {
     "id": 9,
@@ -123,21 +123,21 @@
       "$\\frac{49}{9}$"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nTerapkan $f$ pada kedua ruas: $x=f(f(4))$.\n\n**Langkah 2:**\n\nHitung $f(4)=13/2$.\n\n**Langkah 3:**\n\nSelanjutnya $f(13/2)=(39/2+1)/(13/2-2)=41/9$. Nilai sah karena semua masukan bukan 2.\n\n**Kesimpulan:** $\\frac{41}{9}$."
+    "pembahasan": "**Langkah 1: Terapkan fungsi $f$ pada kedua ruas**\n\n$$\nf(f^{-1}(x)) = f(f(4)) \\Rightarrow x = f(f(4))\n$$\n\n**Langkah 2: Hitung nilai $f(4)$**\n\n$$\nf(4) = \\frac{3(4) + 1}{4 - 2} = \\frac{13}{2}\n$$\n\n**Langkah 3: Hitung $f\\left(\\frac{13}{2}\\right)$**\n\n$$\n\\begin{aligned}\nx = f\\left(\\frac{13}{2}\\right) &= \\frac{3\\left(\\frac{13}{2}\\right) + 1}{\\frac{13}{2} - 2} \\\\\n&= \\frac{\\frac{39}{2} + \\frac{2}{2}}{\\frac{13}{2} - \\frac{4}{2}} \\\\\n&= \\frac{41}{9}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x = \\mathbf{\\frac{41}{9}}$ (Jawaban: **D**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $x,y$ bilangan real dengan $x+y=12$ dan $xy=28$. Tentukan nilai minimum dari dua bilangan $x^2$ dan $y^2$.",
+    "pertanyaan": "Diketahui $x$ dan $y$ bilangan real dengan $x+y=12$ dan $xy=28$. Tentukan nilai minimum dari dua bilangan $x^2$ dan $y^2$.",
     "pilihan": [
-      "$36 - 24 \\sqrt{2}$",
-      "$24 \\sqrt{2} + 44$",
-      "$44 - 12 \\sqrt{2}$",
-      "$44 - 24 \\sqrt{2}$",
-      "$44 - 20 \\sqrt{2}$"
+      "$36 - 24\\sqrt{2}$",
+      "$24\\sqrt{2} + 44$",
+      "$44 - 12\\sqrt{2}$",
+      "$44 - 24\\sqrt{2}$",
+      "$44 - 20\\sqrt{2}$"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDari Vieta, $x,y$ akar $t^2-12t+28=0$.\n\n**Langkah 2:**\n\nAkar $t=6\\pm\\sqrt8$; keduanya positif.\n\n**Langkah 3:**\n\nAkar kecil $6-2\\sqrt2$ menghasilkan kuadrat paling kecil, yaitu $44-24\\sqrt2$.\n\n**Kesimpulan:** $44 - 24 \\sqrt{2}$."
+    "pembahasan": "**Langkah 1: Bentuk persamaan kuadrat dengan rumus Vieta**\n\nVariabel $x$ dan $y$ adalah akar-akar dari $t^2 - 12t + 28 = 0$.\n\n**Langkah 2: Cari kedua akar dengan rumus ABC**\n\n$$\n\\begin{aligned}\nt &= \\frac{12 \\pm \\sqrt{144 - 112}}{2} \\\\\n&= \\frac{12 \\pm \\sqrt{32}}{2} \\\\\n&= 6 \\pm 2\\sqrt{2}\n\\end{aligned}\n$$\n\nKedua akar bernilai positif.\n\n**Langkah 3: Kuadratkan akar terkecil**\n\n$$\n\\begin{aligned}\n(6 - 2\\sqrt{2})^2 &= 36 - 24\\sqrt{2} + 8 \\\\\n&= 44 - 24\\sqrt{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$44 - 24\\sqrt{2}$** (Jawaban: **D**)."
   },
   {
     "id": 11,
@@ -151,7 +151,7 @@
       "7"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGunakan $(x+y)^2=2(x^2+y^2)-(x-y)^2$.\n\n**Langkah 2:**\n\nMaka $(x+y)^2=68-4=64$, jadi $x+y=\\pm8$.\n\n**Langkah 3:**\n\nKeduanya mungkin, misalnya $(5,3)$ atau $(-3,-5)$. Maksimum 8.\n\n**Kesimpulan:** 8."
+    "pembahasan": "**Langkah 1: Gunakan identitas aljabar**\n\n$$\n\\begin{aligned}\n(x + y)^2 &= 2(x^2 + y^2) - (x - y)^2 \\\\\n&= 2(34) - 2^2 \\\\\n&= 68 - 4 = 64\n\\end{aligned}\n$$\n\n**Langkah 2: Ambil nilai maksimum**\n\nDiperoleh $x + y = \\pm 8$ (keduanya valid, misalnya $(5, 3)$ dan $(-3, -5)$). Nilai maksimumnya adalah $8$.\n\n**Kesimpulan:** Jadi, nilai maksimum $x + y$ adalah **$8$** (Jawaban: **B**)."
   },
   {
     "id": 12,
@@ -165,7 +165,7 @@
       "4"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain mengharuskan $x\\ge-2$. Kedua ruas taknegatif.\n\n**Langkah 2:**\n\nKuadratkan: $x^2+1=2x+4$, sehingga $(x-3)(x+1)=0$.\n\n**Langkah 3:**\n\nAkar 3 dan -1 memenuhi domain dan persamaan awal. Jumlah 2.\n\n**Kesimpulan:** 2."
+    "pembahasan": "**Langkah 1: Tentukan domain dan kuadratkan kedua ruas**\n\nSyarat dalam akar: $2x + 4 \\ge 0 \\Rightarrow x \\ge -2$ (sementara $x^2 + 1 > 0$ selalu terpenuhi). Kuadratkan kedua ruas:\n\n$$\n\\begin{aligned}\nx^2 + 1 &= 2x + 4 \\\\\nx^2 - 2x - 3 &= 0 \\\\\n(x - 3)(x + 1) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 3$ atau $x = -1$.\n\n**Langkah 2: Verifikasi dan jumlahkan**\n\nKeduanya memenuhi domain $x \\ge -2$. Jumlahnya:\n\n$$\n3 + (-1) = 2\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ yang memenuhi adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 13,
@@ -179,7 +179,7 @@
       "14"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nJumlahkan fungsi, suku linear hilang: $f(x)+g(x)=2x^2+6$.\n\n**Langkah 2:**\n\nPada $x\\ge2$, nilai $x^2$ minimum 4 di $x=2$.\n\n**Langkah 3:**\n\nNilai minimum $2(4)+6=14$.\n\n**Kesimpulan:** 14."
+    "pembahasan": "**Langkah 1: Jumlahkan kedua fungsi**\n\n$$\n\\begin{aligned}\nf(x) + g(x) &= (x^2 - 2x + 3) + (x^2 + 2x + 3) \\\\\n&= 2x^2 + 6\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai minimum pada $x \\ge 2$**\n\nPada interval $x \\ge 2$, nilai $x^2$ paling kecil saat $x = 2$, yaitu $x^2 = 4$:\n\n$$\n2(4) + 6 = 8 + 6 = 14\n$$\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$14$** (Jawaban: **E**)."
   },
   {
     "id": 14,
@@ -193,7 +193,7 @@
       "2"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain $x\\ne0,\\pm2$. Gabungkan ruas kiri menjadi $2x/(x^2-4)$.\n\n**Langkah 2:**\n\nKalikan dengan $x(x^2-4)$: $2x^2=x^2-4$.\n\n**Langkah 3:**\n\nMaka $x^2=-4$, tidak ada akar real.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Gabungkan ruas kiri dengan syarat $x \\ne 0$ dan $x \\ne \\pm 2$**\n\n$$\n\\begin{aligned}\n\\frac{(x + 2) + (x - 2)}{(x - 2)(x + 2)} &= \\frac{1}{x} \\\\\n\\frac{2x}{x^2 - 4} &= \\frac{1}{x}\n\\end{aligned}\n$$\n\n**Langkah 2: Kalikan silang**\n\n$$\n\\begin{aligned}\n2x^2 &= x^2 - 4 \\\\\nx^2 &= -4\n\\end{aligned}\n$$\n\nKarena kuadrat bilangan real tidak pernah negatif, tidak ada solusi real yang memenuhi.\n\n**Kesimpulan:** Jadi, banyak solusi realnya adalah **$0$** (Jawaban: **C**)."
   },
   {
     "id": 15,
@@ -207,12 +207,12 @@
       "3"
     ],
     "jawaban": "A",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nSamakan: $x^2-8x+12=0$, atau $(x-2)(x-6)=0$.\n\n**Langkah 2:**\n\nAbsis titik potong 2 dan 6.\n\n**Langkah 3:**\n\nAbsis titik tengah adalah rata-rata keduanya: 4.\n\n**Kesimpulan:** 4."
+    "pembahasan": "**Langkah 1: Samakan kedua persamaan**\n\n$$\n\\begin{aligned}\nx^2 - 6x + 8 &= 2x - 4 \\\\\nx^2 - 8x + 12 &= 0 \\\\\n(x - 2)(x - 6) &= 0\n\\end{aligned}\n$$\n\nDiperoleh absis kedua titik potong $x_1 = 2$ dan $x_2 = 6$.\n\n**Langkah 2: Hitung absis titik tengah**\n\n$$\nx_m = \\frac{x_1 + x_2}{2} = \\frac{2 + 6}{2} = 4\n$$\n\n**Kesimpulan:** Jadi, absis titik tengahnya adalah **$4$** (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $a,b>0$ dan ${}^{2}\\log a+{}^{2}\\log b=6$ serta $a+b=20$, berapa nilai $|a-b|$?",
+    "pertanyaan": "Jika $a > 0$, $b > 0$, ${}^{2}\\log a+{}^{2}\\log b=6$, serta $a+b=20$, berapa nilai $|a-b|$?",
     "pilihan": [
       "10",
       "11",
@@ -221,7 +221,7 @@
       "14"
     ],
     "jawaban": "C",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nGabungkan logaritma menjadi $ab=64$.\n\n**Langkah 2:**\n\nGunakan $(a-b)^2=(a+b)^2-4ab=400-256=144$.\n\n**Langkah 3:**\n\nAkar nonnegatifnya 12.\n\n**Kesimpulan:** 12."
+    "pembahasan": "**Langkah 1: Gabungkan logaritma untuk mencari $ab$**\n\n$$\n\\begin{aligned}\n{}^{2}\\log(ab) &= 6 \\\\\nab &= 2^6 = 64\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $(a - b)^2$**\n\n$$\n\\begin{aligned}\n(a - b)^2 &= (a + b)^2 - 4ab \\\\\n&= 20^2 - 4(64) \\\\\n&= 400 - 256 = 144\n\\end{aligned}\n$$\n\n**Langkah 3: Ambil nilai mutlak (akar taknegatif)**\n\n$$\n|a - b| = \\sqrt{144} = 12\n$$\n\n**Kesimpulan:** Jadi, nilai $|a - b| = \\mathbf{12}$ (Jawaban: **C**)."
   },
   {
     "id": 17,
@@ -235,12 +235,12 @@
       "-11"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain $x\\ne-1$. Kuadratkan dan kalikan penyebut kuadrat: $(x-2)^2>(x+1)^2$.\n\n**Langkah 2:**\n\nSederhanakan $-6x+3>0$, sehingga $x<1/2$.\n\n**Langkah 3:**\n\nNilai bulat -4,-3,-2,0 (tanpa -1) berjumlah -9.\n\n**Kesimpulan:** -9."
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas dengan syarat $x \\ne -1$**\n\nKalikan kedua ruas dengan $(x + 1)^2 > 0$:\n\n$$\n\\begin{aligned}\n(x - 2)^2 &> (x + 1)^2 \\\\\nx^2 - 4x + 4 &> x^2 + 2x + 1 \\\\\n-6x + 3 &> 0 \\\\\nx &< \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Daftar dan jumlahkan bilangan bulat pada $-4 \\le x < \\frac{1}{2}$ ($x \\ne -1$)**\n\nBilangan bulat yang memenuhi adalah $-4, -3, -2, 0$:\n\n$$\n(-4) + (-3) + (-2) + 0 = -9\n$$\n\n**Kesimpulan:** Jadi, jumlah semua nilai bulat $x$ adalah **$-9$** (Jawaban: **B**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $x>0$ dan $x+4/x=6$, berapa nilai $(x-4/x)^2$?",
+    "pertanyaan": "Jika $x>0$ dan $x+\\frac{4}{x}=6$, berapa nilai $\\left(x-\\frac{4}{x}\\right)^2$?",
     "pilihan": [
       "18",
       "24",
@@ -249,7 +249,7 @@
       "22"
     ],
     "jawaban": "D",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nKuadratkan jumlah: $(x+4/x)^2=36$.\n\n**Langkah 2:**\n\nIdentitas $(a-b)^2=(a+b)^2-4ab$ dengan $a=x,b=4/x$ memberi $ab=4$.\n\n**Langkah 3:**\n\nHasil $36-16=20$.\n\n**Kesimpulan:** 20."
+    "pembahasan": "**Langkah 1: Gunakan identitas aljabar $(a - b)^2 = (a + b)^2 - 4ab$**\n\nDengan $a = x$ dan $b = \\frac{4}{x}$, maka $ab = x \\cdot \\frac{4}{x} = 4$:\n\n$$\n\\begin{aligned}\n\\left(x - \\frac{4}{x}\\right)^2 &= \\left(x + \\frac{4}{x}\\right)^2 - 4(4) \\\\\n&= 6^2 - 16 \\\\\n&= 36 - 16 = 20\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$20$** (Jawaban: **D**)."
   },
   {
     "id": 19,
@@ -263,7 +263,7 @@
       "2"
     ],
     "jawaban": "B",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nDomain $-1\\le x\\le9$. Kuadratkan: $10+2\\sqrt{(x+1)(9-x)}=16$.\n\n**Langkah 2:**\n\nMaka $(x+1)(9-x)=9$, atau $x(8-x)=0$.\n\n**Langkah 3:**\n\nAkar 0 dan 8 memenuhi persamaan asli; hasil kali 0.\n\n**Kesimpulan:** 0."
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas pada domain $-1 \\le x \\le 9$**\n\n$$\n\\begin{aligned}\n(x + 1) + 2\\sqrt{(x + 1)(9 - x)} + (9 - x) &= 16 \\\\\n10 + 2\\sqrt{(x + 1)(9 - x)} &= 16 \\\\\n2\\sqrt{(x + 1)(9 - x)} &= 6 \\\\\n\\sqrt{(x + 1)(9 - x)} &= 3\n\\end{aligned}\n$$\n\n**Langkah 2: Kuadratkan kembali untuk mencari $x$**\n\n$$\n\\begin{aligned}\n(x + 1)(9 - x) &= 9 \\\\\n9 + 8x - x^2 &= 9 \\\\\nx(8 - x) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 0$ atau $x = 8$ (keduanya valid memenuhi domain dan persamaan awal).\n\n**Langkah 3: Hitung hasil kali kedua akar**\n\n$$\n0 \\cdot 8 = 0\n$$\n\n**Kesimpulan:** Jadi, hasil kali seluruh akar realnya adalah **$0$** (Jawaban: **B**)."
   },
   {
     "id": 20,
@@ -277,6 +277,6 @@
       "7"
     ],
     "jawaban": "E",
-    "pembahasan": "### Langkah Penyelesaian:\n\n**Langkah 1:**\n\nBentuk puncak $g(x)=(x-3)^2+1$, absis puncak 3.\n\n**Langkah 2:**\n\nInvers cabang kanan ialah $g^{-1}(t)=3+\\sqrt{t-1}$.\n\n**Langkah 3:**\n\nJumlah invers $4+6=10$. Dikurangi 3 menghasilkan 7.\n\n**Kesimpulan:** 7."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk titik puncak**\n\n$$\ng(x) = (x - 3)^2 + 1\n$$\n\nAbsis puncak $g$ adalah $x_p = 3$.\n\n**Langkah 2: Tentukan fungsi invers cabang kanan ($x \\ge 3$)**\n\n$$\n\\begin{aligned}\n(x - 3)^2 &= t - 1 \\\\\nx - 3 &= \\sqrt{t - 1} \\\\\ng^{-1}(t) &= 3 + \\sqrt{t - 1}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung nilai yang diminta**\n\n- $g^{-1}(2) = 3 + \\sqrt{2 - 1} = 4$\n- $g^{-1}(10) = 3 + \\sqrt{10 - 1} = 6$\n\n$$\n(g^{-1}(2) + g^{-1}(10)) - 3 = (4 + 6) - 3 = 7\n$$\n\n**Kesimpulan:** Jadi, nilai akhirnya adalah **$7$** (Jawaban: **E**)."
   }
 ]
