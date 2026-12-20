@@ -2,47 +2,77 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $x+y=10$ dan ${}^{2}\\log (x/y)=2$, dengan $x,y>0$. Tentukan $x-y$.",
-    "pilihan": ["$7$", "$6$", "$8$", "$4$", "$5$"],
+    "pertanyaan": "Diketahui $x + y = 10$ dan ${}^{2}\\log\\left(\\frac{x}{y}\\right) = 2$, dengan $x, y > 0$. Tentukan $x - y$.",
+    "pilihan": [
+      "$7$",
+      "$6$",
+      "$8$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Ubah persamaan logaritma**\n\n$$\n{}^{2}\\log\\left(\\frac{x}{y}\\right) = 2 \\Rightarrow \\frac{x}{y} = 2^2 = 4\n$$\n\nMaka $x = 4y$.\n\n**Langkah 2: Substitusi ke $x + y = 10$**\n\n$$\n\\begin{aligned}\n4y + y &= 10 \\\\\n5y &= 10 \\\\\ny &= 2 \\\\\nx &= 4(2) = 8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x - y$**\n\n$$\nx - y = 8 - 2 = 6\n$$\n\n**Kesimpulan:** Jadi, $x - y = \\mathbf{6}$ (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan $f(x)={}^{2}\\log (16 - \\left(x - 1\\right)^{2})$. Tentukan nilai maksimum f.",
-    "pilihan": ["$4$", "$2$", "$6$", "$5$", "$3$"],
+    "pertanyaan": "Diberikan $f(x) = {}^{2}\\log\\left(16 - (x - 1)^2\\right)$. Tentukan nilai maksimum $f$.",
+    "pilihan": [
+      "$4$",
+      "$2$",
+      "$6$",
+      "$5$",
+      "$3$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Tentukan domain**\n\nNumerus harus positif:\n\n$$\n16 - (x - 1)^2 > 0 \\Rightarrow (x - 1)^2 < 16 \\Rightarrow |x - 1| < 4\n$$\n\n**Langkah 2: Cari nilai numerus maksimum**\n\nNumerus $16 - (x - 1)^2$ maksimum saat $(x - 1)^2 = 0$, yaitu $x = 1$:\n\n$$\n16 - 0 = 16\n$$\n\n**Langkah 3: Hitung nilai maksimum $f$**\n\nKarena basis $2 > 1$, $f$ maksimum saat numerus maksimum:\n\n$$\nf(1) = {}^{2}\\log 16 = 4\n$$\n\n**Kesimpulan:** Jadi, nilai maksimum $f$ adalah **$4$** (Jawaban: **A**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-5\\le x\\le7$ memenuhi ${}^{2}\\log (x+1)+{}^{2}\\log (x-3)\\le1$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$2$", "$4$", "$1$", "$3$", "$0$"],
+    "pertanyaan": "Bilangan bulat $-5 \\le x \\le 7$ memenuhi ${}^{2}\\log(x + 1) + {}^{2}\\log(x - 3) \\le 1$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$3$",
+      "$0$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n$$\nx - 3 > 0 \\Rightarrow x > 3\n$$\n\nSyarat irisan: $x > 3$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{2}\\log((x + 1)(x - 3)) \\le 1\n$$\n\nKarena basis $2 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n(x + 1)(x - 3) &\\le 2^1 \\\\\nx^2 - 2x - 3 &\\le 2 \\\\\nx^2 - 2x - 5 &\\le 0\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan akar-akar**\n\n$$\nx = \\frac{2 \\pm \\sqrt{4 + 20}}{2} = \\frac{2 \\pm \\sqrt{24}}{2} = 1 \\pm \\sqrt{6}\n$$\n\nSolusi: $1 - \\sqrt{6} \\le x \\le 1 + \\sqrt{6}$ (sekitar $-1{,}45 \\le x \\le 3{,}45$).\n\n**Langkah 4: Iriskan dengan syarat $x > 3$ dan rentang $-5 \\le x \\le 7$**\n\n$$\n3 < x \\le 1 + \\sqrt{6} \\approx 3{,}45\n$$\n\nBilangan bulat yang memenuhi: tidak ada (karena $x > 3$ dan $x \\le 3{,}45$, tidak ada bilangan bulat di antaranya).\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$0$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n$$\nx - 3 > 0 \\Rightarrow x > 3\n$$\n\nSyarat irisan: $x > 3$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{2}\\log\\big((x + 1)(x - 3)\\big) \\le 1\n$$\n\nKarena basis $2 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n(x + 1)(x - 3) &\\le 2^1 \\\\\nx^2 - 2x - 3 &\\le 2 \\\\\nx^2 - 2x - 5 &\\le 0\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan akar-akar**\n\n$$\nx = \\frac{2 \\pm \\sqrt{4 + 20}}{2} = \\frac{2 \\pm \\sqrt{24}}{2} = 1 \\pm \\sqrt{6}\n$$\n\nSolusi: $1 - \\sqrt{6} \\le x \\le 1 + \\sqrt{6}$ (sekitar $-1{,}45 \\le x \\le 3{,}45$).\n\n**Langkah 4: Iriskan dengan syarat $x > 3$ dan rentang $-5 \\le x \\le 7$**\n\n$$\n3 < x \\le 1 + \\sqrt{6} \\approx 3{,}45\n$$\n\nBilangan bulat yang memenuhi: tidak ada (karena $x > 3$ dan $x \\le 3{,}45$, tidak ada bilangan bulat di antaranya).\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$0$** (Jawaban: **E**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
     "pertanyaan": "Dua kultur A dan B berawal dari 20 dan 5 sel. Per periode A tumbuh 2 kali, B tumbuh 4 kali. Pada periode berapa jumlahnya sama?",
-    "pilihan": ["$4$", "$2$", "$3$", "$0$", "$1$"],
+    "pilihan": [
+      "$4$",
+      "$2$",
+      "$3$",
+      "$0$",
+      "$1$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Model pertumbuhan**\n\nKultur A: $A(n) = 20 \\cdot 2^n$\n\nKultur B: $B(n) = 5 \\cdot 4^n$\n\n**Langkah 2: Samakan kedua model**\n\n$$\n\\begin{aligned}\n20 \\cdot 2^n &= 5 \\cdot 4^n \\\\\n20 \\cdot 2^n &= 5 \\cdot (2^2)^n \\\\\n20 \\cdot 2^n &= 5 \\cdot 2^{2n} \\\\\n4 &= 2^n \\\\\nn &= 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlahnya sama pada periode **$2$** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Selesaikan $2^{|x-3|}=2^{2}$. Tentukan jumlah seluruh nilai $x$.",
-    "pilihan": ["$8$", "$7$", "$4$", "$6$", "$5$"],
+    "pertanyaan": "Selesaikan $2^{|x - 3|} = 2^{2}$. Tentukan jumlah seluruh nilai $x$.",
+    "pilihan": [
+      "$8$",
+      "$7$",
+      "$4$",
+      "$6$",
+      "$5$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Samakan eksponen**\n\nKarena basis $2 > 1$:\n\n$$\n|x - 3| = 2\n$$\n\n**Langkah 2: Pisahkan nilai mutlak**\n\n$$\nx - 3 = 2 \\quad \\text{atau} \\quad x - 3 = -2\n$$\n\n$$\nx = 5 \\quad \\text{atau} \\quad x = 1\n$$\n\n**Langkah 3: Jumlahkan semua nilai $x$**\n\n$$\n5 + 1 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ adalah **$6$** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $p={}^{2}\\log a$ dan $q={}^{2}\\log b$, dengan $a,b>0$, berapakah ${}^{2}\\log (ab)$?\n\n(1) $p+q=7$.\n\n(2) $p-q=1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk $p = {}^{2}\\log a$ dan $q = {}^{2}\\log b$, dengan $a, b > 0$, berapakah ${}^{2}\\log(ab)$?\n\n(1) $p + q = 7$.\n\n(2) $p - q = 1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -56,87 +86,147 @@
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\frac{2^{x}-4}{2^{x}+2}=\\frac{2}{5}$, tentukan nilai $x$.",
-    "pilihan": ["$2$", "$1$", "$3$", "$4$", "$5$"],
+    "pertanyaan": "Jika $\\frac{2^{x} - 4}{2^{x} + 2} = \\frac{2}{5}$, tentukan nilai $x$.",
+    "pilihan": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\n\\frac{t - 4}{t + 2} = \\frac{2}{5}\n$$\n\n**Langkah 2: Kalikan silang**\n\n$$\n\\begin{aligned}\n5(t - 4) &= 2(t + 2) \\\\\n5t - 20 &= 2t + 4 \\\\\n3t &= 24 \\\\\nt &= 8\n\\end{aligned}\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n2^x = 8 = 2^3 \\Rightarrow x = 3\n$$\n\n**Kesimpulan:** Jadi, $x = \\mathbf{3}$ (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{2}\\log a=2$ dan ${}^{2}\\log c=3$. Tentukan ${}^{2}\\log (a^2c^3)$.",
-    "pilihan": ["$15$", "$12$", "$11$", "$14$", "$13$"],
+    "pertanyaan": "Diketahui ${}^{2}\\log a = 2$ dan ${}^{2}\\log c = 3$. Tentukan ${}^{2}\\log(a^2c^3)$.",
+    "pilihan": [
+      "$15$",
+      "$12$",
+      "$11$",
+      "$14$",
+      "$13$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n{}^{2}\\log(a^2 c^3) = 2 \\cdot {}^{2}\\log a + 3 \\cdot {}^{2}\\log c\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= 2(2) + 3(3) \\\\\n&= 4 + 9 \\\\\n&= 13\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{2}\\log(a^2c^3) = \\mathbf{13}$ (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n{}^{2}\\log(a^2 c^3) = 2 \\cdot {}^{2}\\log a + 3 \\cdot {}^{2}\\log c\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= 2(2) + 3(3) \\\\\n&= 4 + 9 = 13\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{2}\\log(a^2c^3) = \\mathbf{13}$ (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Sampel mula-mula 1024 gram tersisa setengahnya tiap 3 jam. Berapa jam minimum (kelipatan 3) agar massanya kurang dari 32 gram?",
-    "pilihan": ["$20$", "$14$", "$16$", "$18$", "$22$"],
+    "pertanyaan": "Sampel mula-mula 1.024 gram tersisa setengahnya tiap 3 jam. Berapa jam minimum (kelipatan 3) agar massanya kurang dari 32 gram?",
+    "pilihan": [
+      "$20$",
+      "$14$",
+      "$16$",
+      "$18$",
+      "$22$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Model peluruhan**\n\n$$\nM(t) = 1024 \\cdot \\left(\\frac{1}{2}\\right)^{t/3}\n$$\n\n**Langkah 2: Cari saat $M(t) = 32$**\n\n$$\n\\begin{aligned}\n1024 \\cdot \\left(\\frac{1}{2}\\right)^{t/3} &= 32 \\\\\n\\left(\\frac{1}{2}\\right)^{t/3} &= \\frac{32}{1024} = \\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5 \\\\\n\\frac{t}{3} &= 5 \\\\\nt &= 15\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan kelipatan 3 minimum agar $< 32$**\n\nPada $t = 15$: $M = 32$ (belum kurang dari 32).\n\nPada $t = 18$: $M = 1024 \\cdot (1/2)^6 = 16 < 32$ ✓\n\n**Kesimpulan:** Jadi, waktu minimum adalah **$18$ jam** (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Model peluruhan**\n\n$$\nM(t) = 1.024 \\cdot \\left(\\frac{1}{2}\\right)^{t/3}\n$$\n\n**Langkah 2: Cari saat $M(t) = 32$**\n\n$$\n\\begin{aligned}\n1.024 \\cdot \\left(\\frac{1}{2}\\right)^{t/3} &= 32 \\\\\n\\left(\\frac{1}{2}\\right)^{t/3} &= \\frac{32}{1.024} = \\frac{1}{32} = \\left(\\frac{1}{2}\\right)^5 \\\\\n\\frac{t}{3} &= 5 \\\\\nt &= 15\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan kelipatan 3 minimum agar $< 32$**\n\nPada $t = 15$: $M = 32$ (belum kurang dari $32$).\n\nPada $t = 18$: $M = 1.024 \\cdot \\left(\\frac{1}{2}\\right)^6 = 16 < 32$ (memenuhi).\n\n**Kesimpulan:** Jadi, waktu minimum adalah **$18$ jam** (Jawaban: **D**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah lembar kertas model memiliki ketebalan 3 satuan dan tebalnya dua kali lipat setiap lipatan. Berapa selisih ketebalan setelah 5 dan 3 lipatan?",
-    "pilihan": ["$54$", "$81$", "$72$", "$90$", "$63$"],
+    "pilihan": [
+      "$54$",
+      "$81$",
+      "$72$",
+      "$90$",
+      "$63$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Model ketebalan**\n\n$$\nQ(n) = 3 \\cdot 2^n\n$$\n\n**Langkah 2: Hitung ketebalan setelah 5 dan 3 lipatan**\n\n$$\nQ(5) = 3 \\cdot 2^5 = 3 \\cdot 32 = 96\n$$\n\n$$\nQ(3) = 3 \\cdot 2^3 = 3 \\cdot 8 = 24\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\nQ(5) - Q(3) = 96 - 24 = 72\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$72$** (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Dalam rentang bulat $-5\\le x\\le7$, tentukan himpunan yang memenuhi ${}^{2}\\log (\\left(x - 4\\right) \\left(x + 2\\right))\\le3$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$0$", "$4$", "$1$", "$3$", "$2$"],
+    "pertanyaan": "Dalam rentang bulat $-5 \\le x \\le 7$, tentukan himpunan yang memenuhi ${}^{2}\\log\\big((x - 4)(x + 2)\\big) \\le 3$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$0$",
+      "$4$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\n(x - 4)(x + 2) > 0\n$$\n\nAkar: $x = 4$ dan $x = -2$. Solusi: $x < -2$ atau $x > 4$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nKarena basis $2 > 1$:\n\n$$\n\\begin{aligned}\n(x - 4)(x + 2) &\\le 2^3 = 8 \\\\\nx^2 - 2x - 8 &\\le 8 \\\\\nx^2 - 2x - 16 &\\le 0\n\\end{aligned}\n$$\n\nAkar: $x = \\frac{2 \\pm \\sqrt{4 + 64}}{2} = 1 \\pm \\sqrt{17}$.\n\nSolusi: $1 - \\sqrt{17} \\le x \\le 1 + \\sqrt{17}$ (sekitar $-3{,}12 \\le x \\le 5{,}12$).\n\n**Langkah 3: Iriskan dengan syarat numerus dan rentang**\n\nSyarat: $x < -2$ atau $x > 4$.\n\nRentang: $-5 \\le x \\le 7$.\n\nIrisan: $-3{,}12 \\le x < -2$ atau $4 < x \\le 5{,}12$.\n\nBilangan bulat yang memenuhi: $x = -3$ dan $x = 5$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$2$** (Jawaban: **E**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan $f(x)=2^{x}+5$ dan $g(x)=f(x+1)-5$. Hitung $g(3)-f(3)$.",
-    "pilihan": ["$2$", "$1$", "$5$", "$4$", "$3$"],
+    "pertanyaan": "Diberikan $f(x) = 2^{x} + 5$ dan $g(x) = f(x + 1) - 5$. Hitung $g(3) - f(3)$.",
+    "pilihan": [
+      "$2$",
+      "$1$",
+      "$5$",
+      "$4$",
+      "$3$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Sederhanakan $g(x)$**\n\n$$\n\\begin{aligned}\ng(x) &= f(x + 1) - 5 \\\\\n&= (2^{x+1} + 5) - 5 \\\\\n&= 2^{x+1}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $g(3)$ dan $f(3)$**\n\n$$\ng(3) = 2^{3+1} = 2^4 = 16\n$$\n\n$$\nf(3) = 2^3 + 5 = 8 + 5 = 13\n$$\n\n**Langkah 3: Hitung selisih**\n\n$$\ng(3) - f(3) = 16 - 13 = 3\n$$\n\n**Kesimpulan:** Jadi, $g(3) - f(3) = \\mathbf{3}$ (Jawaban: **E**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan positif $a,b$ memenuhi $ab=32$ serta $a/b=2$. Tentukan $a^{2}b$.",
-    "pilihan": ["$192$", "$256$", "$224$", "$288$", "$320$"],
+    "pertanyaan": "Bilangan positif $a, b$ memenuhi $ab = 32$ serta $\\frac{a}{b} = 2$. Tentukan $a^{2}b$.",
+    "pilihan": [
+      "$192$",
+      "$256$",
+      "$224$",
+      "$288$",
+      "$320$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Kalikan kedua persamaan**\n\n$$\n(ab)\\left(\\frac{a}{b}\\right) = 32 \\cdot 2\n$$\n\n$$\na^2 = 64 \\Rightarrow a = 8 \\quad (\\text{karena } a > 0)\n$$\n\n**Langkah 2: Cari nilai $b$**\n\n$$\nab = 32 \\Rightarrow 8b = 32 \\Rightarrow b = 4\n$$\n\n**Langkah 3: Hitung $a^2 b$**\n\n$$\na^2 b = 8^2 \\cdot 4 = 64 \\cdot 4 = 256\n$$\n\n**Kesimpulan:** Jadi, $a^2 b = \\mathbf{256}$ (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{2}\\log |x-2|=3$. Tentukan jumlah seluruh nilai $x$.",
-    "pilihan": ["$6$", "$3$", "$4$", "$5$", "$2$"],
+    "pertanyaan": "Diketahui ${}^{2}\\log |x - 2| = 3$. Tentukan jumlah seluruh nilai $x$.",
+    "pilihan": [
+      "$6$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$2$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n|x - 2| = 2^3 = 8\n$$\n\n**Langkah 2: Pisahkan nilai mutlak**\n\n$$\nx - 2 = 8 \\quad \\text{atau} \\quad x - 2 = -8\n$$\n\n$$\nx = 10 \\quad \\text{atau} \\quad x = -6\n$$\n\n**Langkah 3: Verifikasi domain**\n\nKedua nilai membuat $|x - 2| > 0$, memenuhi syarat numerus.\n\n**Langkah 4: Jumlahkan**\n\n$$\n10 + (-6) = 4\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-2\\le x\\le8$ memenuhi $2^{x}\\ge2^{2}$ dan $(\\frac1{2})^{x}>(\\frac1{2})^{4}$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$4$", "$0$", "$2$", "$1$", "$3$"],
+    "pertanyaan": "Bilangan bulat $-2 \\le x \\le 8$ memenuhi $2^{x} \\ge 2^{2}$ dan $\\left(\\frac{1}{2}\\right)^{x} > \\left(\\frac{1}{2}\\right)^{4}$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$4$",
+      "$0$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nBasis $2 > 1$:\n\n$$\n2^x \\ge 2^2 \\Rightarrow x \\ge 2\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\nBasis $1/2 < 1$, tanda berbalik:\n\n$$\n\\left(\\frac{1}{2}\\right)^x > \\left(\\frac{1}{2}\\right)^4 \\Rightarrow x < 4\n$$\n\n**Langkah 3: Iriskan**\n\n$$\n2 \\le x < 4\n$$\n\nBilangan bulat yang memenuhi: $x = 2$ dan $x = 3$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$2$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Selesaikan pertidaksamaan pertama**\n\nBasis $2 > 1$:\n\n$$\n2^x \\ge 2^2 \\Rightarrow x \\ge 2\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan kedua**\n\nBasis $\\frac{1}{2} < 1$, tanda berbalik:\n\n$$\n\\left(\\frac{1}{2}\\right)^x > \\left(\\frac{1}{2}\\right)^4 \\Rightarrow x < 4\n$$\n\n**Langkah 3: Iriskan**\n\n$$\n2 \\le x < 4\n$$\n\nBilangan bulat yang memenuhi: $x = 2$ dan $x = 3$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$2$** (Jawaban: **C**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat tidak nol $-3\\le x\\le5$, diketahui $2^{x^{2} - 2}\\le2^{x}$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$1$", "$3$", "$5$", "$4$", "$2$"],
+    "pertanyaan": "Untuk bilangan bulat tidak nol $-3 \\le x \\le 5$, diketahui $2^{x^{2} - 2} \\le 2^{x}$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$1$",
+      "$3$",
+      "$5$",
+      "$4$",
+      "$2$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $2 > 1$:\n\n$$\nx^2 - 2 \\le x\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan**\n\n$$\n\\begin{aligned}\nx^2 - x - 2 &\\le 0 \\\\\n(x - 2)(x + 1) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $-1 \\le x \\le 2$.\n\n**Langkah 3: Daftarkan bilangan bulat tidak nol dalam rentang**\n\nBilangan bulat tidak nol dalam $-1 \\le x \\le 2$: $x = -1, 1, 2$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$3$** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Suatu besaran mengikuti $N(t)=N_0\\cdot2^t$ untuk $N_0>0$. Berapakah $N(4)$?\n\n(1) $N(1)=24$.\n\n(2) $N(2)>20$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Suatu besaran mengikuti $N(t) = N_0 \\cdot 2^t$ untuk $N_0 > 0$. Berapakah $N(4)$?\n\n(1) $N(1) = 24$.\n\n(2) $N(2) > 20$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -150,24 +240,42 @@
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $0\\le x\\le8$, syarat ${}^{2}\\log (x-1)\\le2$ dan ${}^{2}\\log (x-1)\\ne0$ berlaku. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$3$", "$2$", "$1$", "$5$", "$4$"],
+    "pertanyaan": "Untuk bilangan bulat $0 \\le x \\le 8$, syarat ${}^{2}\\log(x - 1) \\le 2$ dan ${}^{2}\\log(x - 1) \\ne 0$ berlaku. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$5$",
+      "$4$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 1 > 0 \\Rightarrow x > 1\n$$\n\n**Langkah 2: Selesaikan ${}^{2}\\log(x - 1) \\le 2$**\n\nBasis $2 > 1$:\n\n$$\n\\begin{aligned}\nx - 1 &\\le 2^2 = 4 \\\\\nx &\\le 5\n\\end{aligned}\n$$\n\n**Langkah 3: Selesaikan ${}^{2}\\log(x - 1) \\ne 0$**\n\n$$\n{}^{2}\\log(x - 1) \\ne 0 \\Rightarrow x - 1 \\ne 1 \\Rightarrow x \\ne 2\n$$\n\n**Langkah 4: Iriskan semua syarat**\n\n$$\n1 < x \\le 5 \\quad \\text{dan} \\quad x \\ne 2\n$$\n\nBilangan bulat yang memenuhi: $x = 3, 4, 5$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$3$** (Jawaban: **A**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-2\\le x\\le9$ memenuhi ${}^{2}\\log (x-1)\\le{}^{2}\\log (5-x)$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$3$", "$0$", "$4$", "$2$", "$1$"],
+    "pertanyaan": "Bilangan bulat $-2 \\le x \\le 9$ memenuhi ${}^{2}\\log(x - 1) \\le {}^{2}\\log(5 - x)$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$3$",
+      "$0$",
+      "$4$",
+      "$2$",
+      "$1$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 1 > 0 \\Rightarrow x > 1\n$$\n\n$$\n5 - x > 0 \\Rightarrow x < 5\n$$\n\nSyarat irisan: $1 < x < 5$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $2 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\nx - 1 &\\le 5 - x \\\\\n2x &\\le 6 \\\\\nx &\\le 3\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan syarat numerus dan rentang**\n\n$$\n1 < x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 2$ dan $x = 3$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$2$** (Jawaban: **D**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{2}\\log 2^{x+2}+{}^{2}\\log 2^{2x}=11$, tentukan $x$.",
-    "pilihan": ["$4$", "$5$", "$1$", "$3$", "$2$"],
+    "pertanyaan": "Jika ${}^{2}\\log 2^{x+2} + {}^{2}\\log 2^{2x} = 11$, tentukan $x$.",
+    "pilihan": [
+      "$4$",
+      "$5$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Gunakan sifat ${}^{2}\\log 2^z = z$**\n\n$$\n{}^{2}\\log 2^{x+2} = x + 2\n$$\n\n$$\n{}^{2}\\log 2^{2x} = 2x\n$$\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\n(x + 2) + 2x &= 11 \\\\\n3x + 2 &= 11 \\\\\n3x &= 9 \\\\\nx &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x = \\mathbf{3}$ (Jawaban: **D**)."
   }
