@@ -11,7 +11,7 @@
       "$10$"
     ],
     "jawaban": "D",
-    "pembahasan": "Tentukan terlebih dahulu transpose dari matriks $A$:\n\n$A^T = \\begin{pmatrix} 2 & 3 \\\\ -1 & 4 \\end{pmatrix}$\n\nKarena $A^T = B$, maka diperoleh kesamaan elemen:\n\n$x + y = 2$\n$x - y = 4$\n\nDengan menggunakan identitas aljabar, nilai $x^2 - y^2$ dapat langsung dihitung tanpa mencari $x$ dan $y$ satu per satu:\n\n$x^2 - y^2 = (x + y)(x - y) = (2)(4) = 8$"
+    "pembahasan": "**Langkah 1: Tentukan transpose matriks $A$ dan kesamaan elemen**\n\n$$\nA^T = \\begin{pmatrix} 2 & 3 \\\\ -1 & 4 \\end{pmatrix}\n$$\n\nKarena $A^T = B$, diperoleh:\n\n$$\n\\begin{aligned}\nx + y &= 2 \\\\\nx - y &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $x^2 - y^2$ dengan identitas selisih kuadrat**\n\n$$\n\\begin{aligned}\nx^2 - y^2 &= (x + y)(x - y) \\\\\n&= (2)(4) = 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x^2 - y^2 = \\mathbf{8}$ (Jawaban: **D**)."
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
       "$\\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Karena $P$ adalah matriks singular, maka $\\det(P) = 0$:\n\n$(k-2)(k+2) - (3)(4) = 0$\n$k^2 - 4 - 12 = 0$\n$k^2 = 16 \\implies k = \\pm 4$\n\nKarena disyaratkan $k > 0$, maka $k = 4$. Substitusikan $k = 4$ ke matriks $Q$:\n\n$Q = \\begin{pmatrix} 4 & 7 \\\\ 2 & 4 \\end{pmatrix}$\n\nHitung determinan $Q$:\n$\\det(Q) = (4)(4) - (7)(2) = 16 - 14 = 2$\n\nMaka invers matriks $Q$ adalah:\n$Q^{-1} = \\frac{1}{2} \\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Cari nilai $k$ dari syarat matriks singular ($\\det(P) = 0$)**\n\n$$\n\\begin{aligned}\n(k - 2)(k + 2) - (3)(4) &= 0 \\\\\nk^2 - 4 - 12 &= 0 \\\\\nk^2 &= 16 \\Rightarrow k = \\pm 4\n\\end{aligned}\n$$\n\nKarena $k > 0$, maka $k = 4$.\n\n**Langkah 2: Substitusi $k = 4$ ke matriks $Q$ dan hitung inversnya**\n\n$$\nQ = \\begin{pmatrix} 4 & 7 \\\\ 2 & 4 \\end{pmatrix}\n$$\n\n$$\n\\det(Q) = (4)(4) - (7)(2) = 16 - 14 = 2\n$$\n\n$$\nQ^{-1} = \\frac{1}{2} \\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $Q^{-1} = \\frac{1}{2} \\begin{pmatrix} 4 & -7 \\\\ -2 & 4 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
       "$42$"
     ],
     "jawaban": "C",
-    "pembahasan": "Gunakan sifat-sifat determinan matriks berordo $2 \\times 2$:\n1. $\\det(kM) = k^2 \\det(M)$\n2. $\\det(M^{-1}) = \\frac{1}{\\det(M)}$\n3. $\\det(M^T) = \\det(M)$\n\nHitung masing-masing determinan:\n$\\det(A) = (3)(2) - (5)(1) = 6 - 5 = 1$\n$\\det(B) = (4)(3) - (-1)(2) = 12 + 2 = 14$\n\nMaka:\n$\\det(2A^{-1}B^T) = 2^2 \\cdot \\det(A^{-1}) \\cdot \\det(B^T)$\n$= 4 \\cdot \\frac{1}{1} \\cdot 14 = 56$"
+    "pembahasan": "**Langkah 1: Hitung $\\det(A)$ dan $\\det(B)$**\n\n$$\n\\begin{aligned}\n\\det(A) &= (3)(2) - (5)(1) = 6 - 5 = 1 \\\\\n\\det(B) &= (4)(3) - (-1)(2) = 12 + 2 = 14\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan sifat determinan matriks ordo $2 \\times 2$**\n\n$$\n\\begin{aligned}\n\\det(2A^{-1}B^T) &= 2^2 \\cdot \\det(A^{-1}) \\cdot \\det(B^T) \\\\\n&= 4 \\cdot \\frac{1}{\\det(A)} \\cdot \\det(B) \\\\\n&= 4 \\cdot \\frac{1}{1} \\cdot 14 = 56\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $\\det(2A^{-1}B^T) = \\mathbf{56}$ (Jawaban: **C**)."
   },
   {
     "id": 4,
@@ -53,7 +53,7 @@
       "$2$"
     ],
     "jawaban": "C",
-    "pembahasan": "Misalkan $A = \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix}$.\n\nKarena $XA = B$, maka $X = BA^{-1}$.\n\nHitung $\\det(A) = (3)(3) - (2)(4) = 9 - 8 = 1$.\n$A^{-1} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}$\n\nHitung matriks $X$:\n$X = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}$\n$X = \\begin{pmatrix} 15-16 & -10+12 \\\\ 3-8 & -2+6 \\end{pmatrix} = \\begin{pmatrix} -1 & 2 \\\\ -5 & 4 \\end{pmatrix}$\n\nJumlah semua elemen matriks $X$ adalah:\n$-1 + 2 + (-5) + 4 = 0$"
+    "pembahasan": "**Langkah 1: Cari invers matriks $A = \\begin{pmatrix} 3 & 2 \\\\ 4 & 3 \\end{pmatrix}$**\n\nMisalkan $B = \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix}$. Karena $XA = B$, maka $X = BA^{-1}$:\n\n$$\n\\det(A) = (3)(3) - (2)(4) = 9 - 8 = 1\n$$\n\n$$\nA^{-1} = \\frac{1}{1} \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix} = \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix}\n$$\n\n**Langkah 2: Hitung matriks $X = BA^{-1}$**\n\n$$\n\\begin{aligned}\nX &= \\begin{pmatrix} 5 & 4 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} 3 & -2 \\\\ -4 & 3 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 15 - 16 & -10 + 12 \\\\ 3 - 8 & -2 + 6 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -1 & 2 \\\\ -5 & 4 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan semua elemen matriks $X$**\n\n$$\n-1 + 2 + (-5) + 4 = 0\n$$\n\n**Kesimpulan:** Jadi, jumlah semua elemen matriks $X$ adalah **$0$** (Jawaban: **C**)."
   },
   {
     "id": 5,
@@ -67,7 +67,7 @@
       "$\\begin{pmatrix} 1 & 0 \\\\ 4052 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Cari pola perpangkatan matriks $A$:\n\n$A^1 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^3 = \\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 6 \\\\ 0 & 1 \\end{pmatrix}$\n\nSecara umum, diperoleh pola $A^n = \\begin{pmatrix} 1 & 2n \\\\ 0 & 1 \\end{pmatrix}$.\n\nUntuk $n = 2026$:\n$A^{2026} = \\begin{pmatrix} 1 & 2(2026) \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 4052 \\\\ 0 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Cari pola perpangkatan matriks $A$**\n\n$$\n\\begin{aligned}\nA^2 &= \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix} \\\\\nA^3 &= \\begin{pmatrix} 1 & 4 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 6 \\\\ 0 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\nDiperoleh pola umum $A^n = \\begin{pmatrix} 1 & 2n \\\\ 0 & 1 \\end{pmatrix}$.\n\n**Langkah 2: Substitusi $n = 2026$**\n\n$$\nA^{2026} = \\begin{pmatrix} 1 & 2(2026) \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 4052 \\\\ 0 & 1 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $A^{2026} = \\begin{pmatrix} 1 & 4052 \\\\ 0 & 1 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 6,
@@ -81,7 +81,7 @@
       "$7$"
     ],
     "jawaban": "C",
-    "pembahasan": "Berdasarkan Teorema Cayley-Hamilton, setiap matriks persegi $2 \\times 2$ memenuhi persamaan karakteristik:\n$A^2 - \\text{tr}(A)A + \\det(A)I = O$\n\nHitung trace matriks $A$ ($\\text{tr}(A)$ = jumlah elemen diagonal utama):\n$p = 2 + 2 = 4$\n\nHitung determinan matriks $A$:\n$q = \\det(A) = (2)(2) - (3)(1) = 4 - 3 = 1$\n\nSehingga:\n$p + q = 4 + 1 = 5$"
+    "pembahasan": "**Langkah 1: Gunakan Teorema Cayley-Hamilton**\n\nSetiap matriks persegi $2 \\times 2$ memenuhi:\n\n$$\nA^2 - \\operatorname{tr}(A)A + \\det(A)I = O\n$$\n\n**Langkah 2: Hitung nilai $p$ (trace) dan $q$ (determinan)**\n\n$$\n\\begin{aligned}\np &= \\operatorname{tr}(A) = 2 + 2 = 4 \\\\\nq &= \\det(A) = (2)(2) - (3)(1) = 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $p + q$**\n\n$$\np + q = 4 + 1 = 5\n$$\n\n**Kesimpulan:** Jadi, nilai $p + q = \\mathbf{5}$ (Jawaban: **C**)."
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
       "$\\begin{pmatrix} -2 & 3 \\\\ 5 & -7 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Bentuk matriks dari sistem persamaan tersebut adalah:\n$\\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ 19 \\end{pmatrix}$\n\nMisalkan $A = \\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix}$, maka $\\begin{pmatrix} x \\\\ y \\end{pmatrix} = A^{-1} \\begin{pmatrix} 8 \\\\ 19 \\end{pmatrix}$, sehingga $M = A^{-1}$.\n\nHitung $\\det(A) = (2)(7) - (3)(5) = 14 - 15 = -1$.\n\n$M = A^{-1} = \\frac{1}{-1} \\begin{pmatrix} 7 & -3 \\\\ -5 & 2 \\end{pmatrix} = \\begin{pmatrix} -7 & 3 \\\\ 5 & -2 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Ubah SPLDV ke dalam bentuk matriks**\n\n$$\n\\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 8 \\\\ 19 \\end{pmatrix}\n$$\n\nMisalkan $A = \\begin{pmatrix} 2 & 3 \\\\ 5 & 7 \\end{pmatrix}$, maka $\\begin{pmatrix} x \\\\ y \\end{pmatrix} = A^{-1} \\begin{pmatrix} 8 \\\\ 19 \\end{pmatrix}$, sehingga $M = A^{-1}$.\n\n**Langkah 2: Hitung invers $A$**\n\n$$\n\\det(A) = (2)(7) - (3)(5) = 14 - 15 = -1\n$$\n\n$$\n\\begin{aligned}\nM = A^{-1} &= \\frac{1}{-1} \\begin{pmatrix} 7 & -3 \\\\ -5 & 2 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -7 & 3 \\\\ 5 & -2 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $M = \\begin{pmatrix} -7 & 3 \\\\ 5 & -2 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "$60$"
     ],
     "jawaban": "C",
-    "pembahasan": "Diketahui $\\det(A) = ad - bc = 5$.\n\nHitung determinan matriks $B$:\n$\\det(B) = (2a+c)(3d) - (2b+d)(3c)$\n$= 6ad + 3cd - (6bc + 3cd)$\n$= 6ad + 3cd - 6bc - 3cd$\n$= 6(ad - bc)$\n\nSubstitusikan $ad - bc = 5$:\n$\\det(B) = 6(5) = 30$"
+    "pembahasan": "**Langkah 1: Jabarkan determinan matriks $B$**\n\n$$\n\\begin{aligned}\n\\det(B) &= (2a + c)(3d) - (2b + d)(3c) \\\\\n&= 6ad + 3cd - (6bc + 3cd) \\\\\n&= 6ad - 6bc \\\\\n&= 6(ad - bc)\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusi $\\det(A) = ad - bc = 5$**\n\n$$\n\\det(B) = 6(5) = 30\n$$\n\n**Kesimpulan:** Jadi, $\\det(B) = \\mathbf{30}$ (Jawaban: **C**)."
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
       "$-4$"
     ],
     "jawaban": "B",
-    "pembahasan": "Tentukan transpose dari matriks $B$:\n$B^T = \\begin{pmatrix} 0 & 2 \\\\ 2 & 3 \\end{pmatrix}$\n\nHitung $2A$:\n$2A = \\begin{pmatrix} 2 & 4 \\\\ 6 & 8 \\end{pmatrix}$\n\nHitung matriks $C = 2A - B^T$:\n$C = \\begin{pmatrix} 2-0 & 4-2 \\\\ 6-2 & 8-3 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 4 & 5 \\end{pmatrix}$\n\nHitung determinan $C$:\n$\\det(C) = (2)(5) - (2)(4) = 10 - 8 = 2$"
+    "pembahasan": "**Langkah 1: Hitung $2A$ dan $B^T$**\n\n$$\n\\begin{aligned}\n2A &= \\begin{pmatrix} 2 & 4 \\\\ 6 & 8 \\end{pmatrix} \\\\\nB^T &= \\begin{pmatrix} 0 & 2 \\\\ 2 & 3 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung matriks $C = 2A - B^T$ dan determinannya**\n\n$$\nC = \\begin{pmatrix} 2 - 0 & 4 - 2 \\\\ 6 - 2 & 8 - 3 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 4 & 5 \\end{pmatrix}\n$$\n\n$$\n\\det(C) = (2)(5) - (2)(4) = 10 - 8 = 2\n$$\n\n**Kesimpulan:** Jadi, $\\det(C) = \\mathbf{2}$ (Jawaban: **B**)."
   },
   {
     "id": 10,
@@ -137,6 +137,6 @@
       "$\\begin{pmatrix} 11 \\\\ 15 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Perhatikan bahwa vektor kolom $\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}$ merupakan penjumlahan dari dua vektor yang diketahui:\n\n$\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$\n\nGunakan sifat distributif perkalian matriks $A(u + v) = Au + Av$:\n\n$A \\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} = A \\left( \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} \\right)$\n$= A \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + A \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}$\n$= \\begin{pmatrix} 4 \\\\ 5 \\end{pmatrix} + \\begin{pmatrix} 7 \\\\ 8 \\end{pmatrix} = \\begin{pmatrix} 11 \\\\ 13 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Nyatakan vektor $\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix}$ sebagai kombinasi linear**\n\n$$\n\\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix}\n$$\n\n**Langkah 2: Gunakan sifat distributif perkalian matriks**\n\n$$\n\\begin{aligned}\nA \\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} &= A \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix} + A \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 4 \\\\ 5 \\end{pmatrix} + \\begin{pmatrix} 7 \\\\ 8 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 11 \\\\ 13 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $A \\begin{pmatrix} 3 \\\\ 5 \\end{pmatrix} = \\begin{pmatrix} 11 \\\\ 13 \\end{pmatrix}$ (Jawaban: **B**)."
   }
 ]
