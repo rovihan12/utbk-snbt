@@ -2,31 +2,49 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $x$ memenuhi $3^{x-2}+3^{2-x}\\le \\frac{10}{3}$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$4$", "$6$", "$7$", "$5$", "$8$"],
+    "pertanyaan": "Bilangan bulat $x$ memenuhi $3^{x - 2} + 3^{2 - x} \\le \\frac{10}{3}$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$4$",
+      "$6$",
+      "$7$",
+      "$5$",
+      "$8$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Misalkan $t = 3^{x-2} > 0$**\n\nMaka $3^{2-x} = 1/t$:\n\n$$\nt + \\frac{1}{t} \\le \\frac{10}{3}\n$$\n\n$$\n3t^2 - 10t + 3 \\le 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(3t - 1)(t - 3) \\le 0\n$$\n\nSolusi: $\\frac{1}{3} \\le t \\le 3$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n3^{-1} \\le 3^{x-2} \\le 3^1\n$$\n\n$$\n-1 \\le x - 2 \\le 1 \\Rightarrow 1 \\le x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 1, 2, 3$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n1 + 2 + 3 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$6$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^{x - 2} > 0$**\n\nMaka $3^{2 - x} = \\frac{1}{t}$:\n\n$$\nt + \\frac{1}{t} \\le \\frac{10}{3}\n$$\n\n$$\n3t^2 - 10t + 3 \\le 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(3t - 1)(t - 3) \\le 0\n$$\n\nSolusi: $\\frac{1}{3} \\le t \\le 3$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n3^{-1} \\le 3^{x - 2} \\le 3^1\n$$\n\n$$\n-1 \\le x - 2 \\le 1 \\Rightarrow 1 \\le x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 1, 2, 3$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n1 + 2 + 3 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$6$** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-3\\le x\\le10$ memenuhi ${}^{3}\\log (x-0)+{}^{3}\\log (x-2)\\le1$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$2$", "$1$", "$4$", "$3$", "$5$"],
+    "pertanyaan": "Bilangan bulat $-3 \\le x \\le 10$ memenuhi ${}^{3}\\log x + {}^{3}\\log(x - 2) \\le 1$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$2$",
+      "$1$",
+      "$4$",
+      "$3$",
+      "$5$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\nx - 2 > 0 \\Rightarrow x > 2\n$$\n\nSyarat irisan: $x > 2$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{3}\\log(x(x - 2)) \\le 1\n$$\n\nBasis $3 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\nx(x - 2) &\\le 3^1 = 3 \\\\\nx^2 - 2x - 3 &\\le 0 \\\\\n(x - 3)(x + 1) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $-1 \\le x \\le 3$.\n\n**Langkah 3: Iriskan dengan syarat $x > 2$**\n\n$$\n2 < x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 3$.\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$3$** (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\nx - 2 > 0 \\Rightarrow x > 2\n$$\n\nSyarat irisan: $x > 2$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{3}\\log\\big(x(x - 2)\\big) \\le 1\n$$\n\nBasis $3 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\nx(x - 2) &\\le 3^1 = 3 \\\\\nx^2 - 2x - 3 &\\le 0 \\\\\n(x - 3)(x + 1) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $-1 \\le x \\le 3$.\n\n**Langkah 3: Iriskan dengan syarat $x > 2$**\n\n$$\n2 < x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 3$.\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$3$** (Jawaban: **D**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan $f(x)={}^{3}\\log (9 - \\left(x + 1\\right)^{2})$. Tentukan absis saat nilai maksimum.",
-    "pilihan": ["$-2$", "$-3$", "$1$", "$-1$", "$0$"],
+    "pertanyaan": "Diberikan $f(x) = {}^{3}\\log\\left(9 - (x + 1)^2\\right)$. Tentukan absis saat nilai maksimum.",
+    "pilihan": [
+      "$-2$",
+      "$-3$",
+      "$1$",
+      "$-1$",
+      "$0$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Tentukan domain**\n\nNumerus harus positif:\n\n$$\n9 - (x + 1)^2 > 0 \\Rightarrow (x + 1)^2 < 9 \\Rightarrow |x + 1| < 3\n$$\n\n**Langkah 2: Cari numerus maksimum**\n\nNumerus $9 - (x + 1)^2$ maksimum saat $(x + 1)^2 = 0$, yaitu $x = -1$:\n\n$$\n9 - 0 = 9\n$$\n\n**Langkah 3: Hitung nilai maksimum $f$**\n\nKarena basis $3 > 1$, $f$ maksimum saat numerus maksimum:\n\n$$\nf(-1) = {}^{3}\\log 9 = 2\n$$\n\n**Kesimpulan:** Jadi, absis saat nilai maksimum adalah **$-1$** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x>0$, berapakah ${}^{3}\\log x$?\n\n(1) $({}^{3}\\log x)^2=4$.\n\n(2) $x>1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk $x > 0$, berapakah ${}^{3}\\log x$?\n\n(1) $({}^{3}\\log x)^2 = 4$.\n\n(2) $x > 1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -40,15 +58,21 @@
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $f(x)=3^{2x} - 6 \\cdot 3^{x} + 13$ untuk $-1\\le x\\le3$ bulat, tetapi $x\\ne1$. Berapa nilai x yang menghasilkan minimum?",
-    "pilihan": ["$-2$", "$2$", "$1$", "$-1$", "$0$"],
+    "pertanyaan": "Diketahui $f(x) = 3^{2x} - 6 \\cdot 3^x + 13$ untuk $-1 \\le x \\le 3$ bulat, tetapi $x \\ne 1$. Berapa nilai $x$ yang menghasilkan minimum?",
+    "pilihan": [
+      "$-2$",
+      "$2$",
+      "$1$",
+      "$-1$",
+      "$0$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Misalkan $t = 3^x$**\n\n$$\nf(x) = t^2 - 6t + 13 = (t - 3)^2 + 4\n$$\n\nMinimum bebas tercapai saat $t = 3$, yaitu $x = 1$. Karena $x \\ne 1$, titik ini **dikeluarkan**.\n\n**Langkah 2: Evaluasi kandidat $x$ bulat dalam $-1 \\le x \\le 3$, $x \\ne 1$**\n\n- $f(-1) = \\frac{1}{9} - 2 + 13 = \\frac{100}{9} \\approx 11{,}11$\n- $f(0) = 1 - 6 + 13 = 8$\n- $f(2) = 81 - 54 + 13 = 40$\n- $f(3) = 729 - 162 + 13 = 580$\n\n**Langkah 3: Bandingkan**\n\nNilai minimum dari kandidat adalah $8$ (pada $x = 0$).\n\n**Kesimpulan:** Jadi, nilai $x$ yang menghasilkan minimum adalah **$0$** (Jawaban: **E**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x>0$, $x\\ne1$, berapakah ${}^{x}\\log 8$?\n\n(1) $x^2=4$.\n\n(2) $x<3$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk $x > 0$, $x \\ne 1$, berapakah ${}^{x}\\log 8$?\n\n(1) $x^2 = 4$.\n\n(2) $x < 3$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -57,118 +81,202 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$x^2 = 4$ dengan $x > 0 \\Rightarrow x = 2$.\n\n$$\n{}^{2}\\log 8 = 3\n$$\n\n**CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x < 3$ dengan $x > 0$, $x \\ne 1$: bisa $x = 2$ (hasil $3$) atau $x = 1/2$ (hasil ${}^{1/2}\\log 8 = -3$). **TIDAK CUKUP**.\n\n**Kesimpulan:** Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$x^2 = 4$ dengan $x > 0 \\Rightarrow x = 2$.\n\n$$\n{}^{2}\\log 8 = 3\n$$\n\n**CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x < 3$ dengan $x > 0$, $x \\ne 1$: bisa $x = 2$ (hasil $3$) atau $x = \\frac{1}{2}$ (hasil ${}^{\\frac{1}{2}}\\log 8 = -3$). **TIDAK CUKUP**.\n\n**Kesimpulan:** Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $-1\\le x\\le9$, syarat ${}^{3}\\log (x-2)\\le1$ dan ${}^{3}\\log (x-2)\\ne0$ berlaku. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$7$", "$11$", "$8$", "$9$", "$10$"],
+    "pertanyaan": "Untuk bilangan bulat $-1 \\le x \\le 9$, syarat ${}^{3}\\log(x - 2) \\le 1$ dan ${}^{3}\\log(x - 2) \\ne 0$ berlaku. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$7$",
+      "$11$",
+      "$8$",
+      "$9$",
+      "$10$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx - 2 > 0 \\Rightarrow x > 2\n$$\n\n**Langkah 2: Selesaikan ${}^{3}\\log(x - 2) \\le 1$**\n\nBasis $3 > 1$:\n\n$$\nx - 2 \\le 3^1 = 3 \\Rightarrow x \\le 5\n$$\n\n**Langkah 3: Selesaikan ${}^{3}\\log(x - 2) \\ne 0$**\n\n$$\n{}^{3}\\log(x - 2) \\ne 0 \\Rightarrow x - 2 \\ne 1 \\Rightarrow x \\ne 3\n$$\n\n**Langkah 4: Iriskan semua syarat**\n\n$$\n2 < x \\le 5 \\quad \\text{dan} \\quad x \\ne 3\n$$\n\nBilangan bulat yang memenuhi: $x = 4, 5$.\n\n**Langkah 5: Jumlahkan**\n\n$$\n4 + 5 = 9\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$9$** (Jawaban: **D**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{3}\\log 3^{x+3}+{}^{3}\\log 3^{2x}=6$, tentukan $x^2$.",
-    "pilihan": ["$0$", "$1$", "$-1$", "$3$", "$2$"],
+    "pertanyaan": "Jika ${}^{3}\\log 3^{x + 3} + {}^{3}\\log 3^{2x} = 6$, tentukan $x^2$.",
+    "pilihan": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$3$",
+      "$2$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Gunakan sifat ${}^{3}\\log 3^z = z$**\n\n$$\n{}^{3}\\log 3^{x+3} = x + 3\n$$\n\n$$\n{}^{3}\\log 3^{2x} = 2x\n$$\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\n(x + 3) + 2x &= 6 \\\\\n3x + 3 &= 6 \\\\\n3x &= 3 \\\\\nx &= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x^2$**\n\n$$\nx^2 = 1^2 = 1\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{1}$ (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Gunakan sifat ${}^{3}\\log 3^z = z$**\n\n$$\n{}^{3}\\log 3^{x + 3} = x + 3\n$$\n\n$$\n{}^{3}\\log 3^{2x} = 2x\n$$\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\n(x + 3) + 2x &= 6 \\\\\n3x + 3 &= 6 \\\\\n3x &= 3 \\\\\nx &= 1\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x^2$**\n\n$$\nx^2 = 1^2 = 1\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{1}$ (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Dalam rentang bulat $-4\\le x\\le6$, tentukan himpunan yang memenuhi ${}^{3}\\log (\\left(x - 3\\right) \\left(x + 1\\right))\\le3$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$4$", "$7$", "$5$", "$6$", "$8$"],
+    "pertanyaan": "Dalam rentang bulat $-4 \\le x \\le 6$, tentukan himpunan yang memenuhi ${}^{3}\\log\\big((x - 3)(x + 1)\\big) \\le 3$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$4$",
+      "$7$",
+      "$5$",
+      "$6$",
+      "$8$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\n(x - 3)(x + 1) > 0\n$$\n\nAkar: $x = 3$ dan $x = -1$. Solusi: $x < -1$ atau $x > 3$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $3 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n(x - 3)(x + 1) &\\le 3^3 = 27 \\\\\nx^2 - 2x - 3 &\\le 27 \\\\\nx^2 - 2x - 30 &\\le 0\n\\end{aligned}\n$$\n\nAkar: $x = \\frac{2 \\pm \\sqrt{4 + 120}}{2} = 1 \\pm \\sqrt{31}$.\n\nSolusi: $1 - \\sqrt{31} \\le x \\le 1 + \\sqrt{31}$ (sekitar $-4{,}57 \\le x \\le 6{,}57$).\n\n**Langkah 3: Iriskan dengan syarat numerus dan rentang $-4 \\le x \\le 6$**\n\nSyarat: $x < -1$ atau $x > 3$.\n\nIrisan: $-4 \\le x < -1$ atau $3 < x \\le 6$.\n\nBilangan bulat yang memenuhi: $x = -4, -3, -2, 4, 5, 6$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n-4 + (-3) + (-2) + 4 + 5 + 6 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$6$** (Jawaban: **D**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $x$ memenuhi $3^{\\left(x - 2\\right)^{2}}\\le3^{16}$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$22$", "$20$", "$16$", "$14$", "$18$"],
+    "pertanyaan": "Bilangan bulat $x$ memenuhi $3^{(x - 2)^2} \\le 3^{16}$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$22$",
+      "$20$",
+      "$16$",
+      "$14$",
+      "$18$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $3 > 1$:\n\n$$\n(x - 2)^2 \\le 16\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\n-4 \\le x - 2 \\le 4\n$$\n\n$$\n-2 \\le x \\le 6\n$$\n\n**Langkah 3: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = -2, -1, 0, 1, 2, 3, 4, 5, 6$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n-2 + (-1) + 0 + 1 + 2 + 3 + 4 + 5 + 6 = 18\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$18$** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $3^{x+1}+4\\cdot 3^{x}=63$. Berapa $3^{2x}-3^{x}$?",
-    "pilihan": ["$90$", "$63$", "$54$", "$81$", "$72$"],
+    "pertanyaan": "Diketahui $3^{x + 1} + 4 \\cdot 3^x = 63$. Berapa $3^{2x} - 3^x$?",
+    "pilihan": [
+      "$90$",
+      "$63$",
+      "$54$",
+      "$81$",
+      "$72$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Faktorkan $3^x$**\n\n$$\n3^{x+1} + 4 \\cdot 3^x = 3^x(3 + 4) = 7 \\cdot 3^x = 63\n$$\n\n**Langkah 2: Tentukan $3^x$**\n\n$$\n3^x = \\frac{63}{7} = 9\n$$\n\n**Langkah 3: Hitung $3^{2x} - 3^x$**\n\n$$\n\\begin{aligned}\n3^{2x} - 3^x &= (3^x)^2 - 3^x \\\\\n&= 9^2 - 9 \\\\\n&= 81 - 9 \\\\\n&= 72\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $3^{2x} - 3^x = \\mathbf{72}$ (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Faktorkan $3^x$**\n\n$$\n3^{x + 1} + 4 \\cdot 3^x = 3^x(3 + 4) = 7 \\cdot 3^x = 63\n$$\n\n**Langkah 2: Tentukan $3^x$**\n\n$$\n3^x = \\frac{63}{7} = 9\n$$\n\n**Langkah 3: Hitung $3^{2x} - 3^x$**\n\n$$\n\\begin{aligned}\n3^{2x} - 3^x &= (3^x)^2 - 3^x \\\\\n&= 9^2 - 9 \\\\\n&= 81 - 9 = 72\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $3^{2x} - 3^x = \\mathbf{72}$ (Jawaban: **E**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
     "pertanyaan": "Pada awal pengamatan terdapat 90 sel. Populasi melipatganda 3 kali setiap 2 jam. Setelah berapa jam populasi pertama kali mencapai 810?",
-    "pilihan": ["$2$", "$5$", "$3$", "$6$", "$4$"],
+    "pilihan": [
+      "$2$",
+      "$5$",
+      "$3$",
+      "$6$",
+      "$4$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(t) = 90 \\cdot 3^{t/2}\n$$\n\n**Langkah 2: Cari saat $N(t) = 810$**\n\n$$\n\\begin{aligned}\n90 \\cdot 3^{t/2} &= 810 \\\\\n3^{t/2} &= 9 = 3^2 \\\\\n\\frac{t}{2} &= 2 \\\\\nt &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, waktu yang diperlukan adalah **$4$ jam** (Jawaban: **E**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $3^{2x+y}=3^{5}$ dan $3^{x-3y}=3^{6}$, tentukan $x^2+y^2$.",
-    "pilihan": ["$10$", "$12$", "$9$", "$11$", "$8$"],
+    "pertanyaan": "Jika $3^{2x + y} = 3^5$ dan $3^{x - 3y} = 3^6$, tentukan $x^2 + y^2$.",
+    "pilihan": [
+      "$10$",
+      "$12$",
+      "$9$",
+      "$11$",
+      "$8$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Samakan eksponen**\n\n$$\n2x + y = 5\n$$\n\n$$\nx - 3y = 6\n$$\n\n**Langkah 2: Eliminasi**\n\nKalikan persamaan kedua dengan 2: $2x - 6y = 12$.\n\nKurangkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n(2x + y) - (2x - 6y) &= 5 - 12 \\\\\n7y &= -7 \\\\\ny &= -1\n\\end{aligned}\n$$\n\nSubstitusi ke $2x + y = 5$: $2x = 6 \\Rightarrow x = 3$.\n\n**Langkah 3: Hitung $x^2 + y^2$**\n\n$$\nx^2 + y^2 = 3^2 + (-1)^2 = 9 + 1 = 10\n$$\n\n**Kesimpulan:** Jadi, $x^2 + y^2 = \\mathbf{10}$ (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Samakan eksponen**\n\n$$\n2x + y = 5\n$$\n\n$$\nx - 3y = 6\n$$\n\n**Langkah 2: Eliminasi**\n\nKalikan persamaan kedua dengan $2$: $2x - 6y = 12$.\n\nKurangkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n(2x + y) - (2x - 6y) &= 5 - 12 \\\\\n7y &= -7 \\\\\ny &= -1\n\\end{aligned}\n$$\n\nSubstitusi ke $2x + y = 5$: $2x = 6 \\Rightarrow x = 3$.\n\n**Langkah 3: Hitung $x^2 + y^2$**\n\n$$\nx^2 + y^2 = 3^2 + (-1)^2 = 9 + 1 = 10\n$$\n\n**Kesimpulan:** Jadi, $x^2 + y^2 = \\mathbf{10}$ (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{3}\\log a=1$ dan ${}^{3}\\log c=2$. Tentukan ${}^{3}\\log (c^2/a^3)$.",
-    "pilihan": ["$1$", "$-1$", "$2$", "$3$", "$0$"],
+    "pertanyaan": "Diketahui ${}^{3}\\log a = 1$ dan ${}^{3}\\log c = 2$. Tentukan ${}^{3}\\log\\left(\\frac{c^2}{a^3}\\right)$.",
+    "pilihan": [
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$3$",
+      "$0$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n{}^{3}\\log\\left(\\frac{c^2}{a^3}\\right) = 2 \\cdot {}^{3}\\log c - 3 \\cdot {}^{3}\\log a\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= 2(2) - 3(1) \\\\\n&= 4 - 3 \\\\\n&= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{3}\\log(c^2/a^3) = \\mathbf{1}$ (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n{}^{3}\\log\\left(\\frac{c^2}{a^3}\\right) = 2 \\cdot {}^{3}\\log c - 3 \\cdot {}^{3}\\log a\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= 2(2) - 3(1) \\\\\n&= 4 - 3 = 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{3}\\log\\left(\\frac{c^2}{a^3}\\right) = \\mathbf{1}$ (Jawaban: **A**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-5\\le x\\le9$ memenuhi ${}^{3}\\log (x+2)\\le{}^{3}\\log (3-x)$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$-2$", "$-1$", "$-3$", "$0$", "$1$"],
+    "pertanyaan": "Bilangan bulat $-5 \\le x \\le 9$ memenuhi ${}^{3}\\log(x + 2) \\le {}^{3}\\log(3 - x)$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$-2$",
+      "$-1$",
+      "$-3$",
+      "$0$",
+      "$1$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\n$$\n3 - x > 0 \\Rightarrow x < 3\n$$\n\nSyarat irisan: $-2 < x < 3$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $3 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\nx + 2 &\\le 3 - x \\\\\n2x &\\le 1 \\\\\nx &\\le \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan syarat numerus**\n\n$$\n-2 < x \\le \\frac{1}{2}\n$$\n\nBilangan bulat yang memenuhi: $x = -1, 0$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n-1 + 0 = -1\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$-1$** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{3}\\log |x-1|=2$. Berapa hasil kali seluruh nilai $x$?",
-    "pilihan": ["$-70$", "$-90$", "$-80$", "$-60$", "$-100$"],
+    "pertanyaan": "Diketahui ${}^{3}\\log|x - 1| = 2$. Berapa hasil kali seluruh nilai $x$?",
+    "pilihan": [
+      "$-70$",
+      "$-90$",
+      "$-80$",
+      "$-60$",
+      "$-100$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n|x - 1| = 3^2 = 9\n$$\n\n**Langkah 2: Pisahkan nilai mutlak**\n\n$$\nx - 1 = 9 \\quad \\text{atau} \\quad x - 1 = -9\n$$\n\n$$\nx = 10 \\quad \\text{atau} \\quad x = -8\n$$\n\n**Langkah 3: Verifikasi domain**\n\nKedua nilai membuat $|x - 1| > 0$, memenuhi syarat numerus.\n\n**Langkah 4: Hasil kali**\n\n$$\n10 \\cdot (-8) = -80\n$$\n\n**Kesimpulan:** Jadi, hasil kali seluruh nilai $x$ adalah **$-80$** (Jawaban: **C**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $-1\\le x\\le4$ bulat, berlaku $|3^{x}-3|<6$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$-1$", "$1$", "$0$", "$2$", "$-2$"],
+    "pertanyaan": "Untuk $-1 \\le x \\le 4$ bulat, berlaku $|3^x - 3| < 6$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$-1$",
+      "$1$",
+      "$0$",
+      "$2$",
+      "$-2$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Ubah pertidaksamaan nilai mutlak**\n\n$$\n-6 < 3^x - 3 < 6\n$$\n\n$$\n-3 < 3^x < 9\n$$\n\n**Langkah 2: Selesaikan**\n\n- $3^x > -3$: selalu benar\n- $3^x < 9 = 3^2 \\Rightarrow x < 2$\n\n**Langkah 3: Daftarkan bilangan bulat dalam $-1 \\le x \\le 4$**\n\nDengan $x < 2$: $x = -1, 0, 1$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n-1 + 0 + 1 = 0\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$0$** (Jawaban: **C**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Skala pH model didefinisikan $H=-{}^{10}\\log C$ untuk $C>0$. Jika H=2, tentukan C.",
-    "pilihan": ["$\\frac{1}{100}$", "$\\frac{3}{100}$", "$- \\frac{1}{100}$", "$0$", "$\\frac{1}{50}$"],
+    "pertanyaan": "Skala pH model didefinisikan $H = -{}^{10}\\log C$ untuk $C > 0$. Jika $H = 2$, tentukan $C$.",
+    "pilihan": [
+      "$\\frac{1}{100}$",
+      "$\\frac{3}{100}$",
+      "$-\\frac{1}{100}$",
+      "$0$",
+      "$\\frac{1}{50}$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Substitusi $H = 2$**\n\n$$\n2 = -{}^{10}\\log C \\Rightarrow {}^{10}\\log C = -2\n$$\n\n**Langkah 2: Ubah ke bentuk eksponen**\n\n$$\nC = 10^{-2} = \\frac{1}{100}\n$$\n\n**Kesimpulan:** Jadi, $C = \\mathbf{\\frac{1}{100}}$ (Jawaban: **A**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $x+y=12$ dan ${}^{3}\\log (x/y)=1$, dengan $x,y>0$. Tentukan $xy$.",
-    "pilihan": ["$24$", "$33$", "$27$", "$30$", "$21$"],
+    "pertanyaan": "Diketahui $x + y = 12$ dan ${}^{3}\\log\\left(\\frac{x}{y}\\right) = 1$, dengan $x, y > 0$. Tentukan $xy$.",
+    "pilihan": [
+      "$24$",
+      "$33$",
+      "$27$",
+      "$30$",
+      "$21$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Ubah persamaan logaritma**\n\n$$\n{}^{3}\\log\\left(\\frac{x}{y}\\right) = 1 \\Rightarrow \\frac{x}{y} = 3^1 = 3\n$$\n\nMaka $x = 3y$.\n\n**Langkah 2: Substitusi ke $x + y = 12$**\n\n$$\n\\begin{aligned}\n3y + y &= 12 \\\\\n4y &= 12 \\\\\ny &= 3 \\\\\nx &= 9\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $xy$**\n\n$$\nxy = 9 \\cdot 3 = 27\n$$\n\n**Kesimpulan:** Jadi, $xy = \\mathbf{27}$ (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $3^{2x}-\\frac{28}{3}\\cdot 3^{x}+3=0$, berapa hasil kali seluruh nilai $x$?",
-    "pilihan": ["$-3$", "$-2$", "$-1$", "$0$", "$-4$"],
+    "pertanyaan": "Jika $3^{2x} - \\frac{28}{3} \\cdot 3^x + 3 = 0$, berapa hasil kali seluruh nilai $x$?",
+    "pilihan": [
+      "$-3$",
+      "$-2$",
+      "$-1$",
+      "$0$",
+      "$-4$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\nt^2 - \\frac{28}{3}t + 3 = 0\n$$\n\nKalikan dengan 3:\n\n$$\n3t^2 - 28t + 9 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(3t - 1)(t - 9) = 0 \\Rightarrow t = \\frac{1}{3} \\text{ atau } t = 9\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 9 \\Rightarrow 3^x = 3^2 \\Rightarrow x = 2$\n- $t = 1/3 \\Rightarrow 3^x = 3^{-1} \\Rightarrow x = -1$\n\n**Langkah 4: Hasil kali**\n\n$$\n2 \\cdot (-1) = -2\n$$\n\n**Kesimpulan:** Jadi, hasil kali seluruh nilai $x$ adalah **$-2$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\nt^2 - \\frac{28}{3}t + 3 = 0\n$$\n\nKalikan dengan $3$:\n\n$$\n3t^2 - 28t + 9 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(3t - 1)(t - 9) = 0 \\Rightarrow t = \\frac{1}{3} \\text{ atau } t = 9\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 9 \\Rightarrow 3^x = 3^2 \\Rightarrow x = 2$\n- $t = \\frac{1}{3} \\Rightarrow 3^x = 3^{-1} \\Rightarrow x = -1$\n\n**Langkah 4: Hasil kali**\n\n$$\n2 \\cdot (-1) = -2\n$$\n\n**Kesimpulan:** Jadi, hasil kali seluruh nilai $x$ adalah **$-2$** (Jawaban: **B**)."
   }
 ]
