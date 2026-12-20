@@ -2,161 +2,281 @@
   {
     "id": 1,
     "kategori": "Mudah",
-    "pertanyaan": "Bentuk sederhana dari $(2^{3} \\times 2^{5})$ adalah...",
-    "pilihan": ["$2^{8}$", "$2^{15}$", "$4^{8}$", "$8^{8}$", "$8^{15}$"],
+    "pertanyaan": "Bentuk sederhana dari $(2^3 \\times 2^5)$ adalah...",
+    "pilihan": [
+      "$2^8$",
+      "$2^{15}$",
+      "$4^8$",
+      "$8^8$",
+      "$8^{15}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Gunakan sifat eksponen:\n$a^{m} \\times a^{n} = a^{m+n}$\n\n$2^{3} \\times 2^{5} = 2^{3+5} = 2^{8}$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen $a^m \\times a^n = a^{m + n}$**\n\n$$\n2^3 \\times 2^5 = 2^{3 + 5} = 2^8\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$2^8$** (Jawaban: **A**)."
   },
   {
     "id": 2,
     "kategori": "Mudah",
-    "pertanyaan": "Nilai dari $^{10}\\text{log } 1000$ adalah...",
-    "pilihan": ["1", "2", "3", "4", "5"],
+    "pertanyaan": "Nilai dari ${}^{10}\\log 1.000$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$10^{3} = 1000$\nMaka $^{10}\\text{log } 1000 = 3$"
+    "pembahasan": "**Langkah 1: Gunakan definisi logaritma**\n\nKarena $10^3 = 1.000$, maka:\n\n$$\n{}^{10}\\log 1.000 = 3\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$3$** (Jawaban: **C**)."
   },
   {
     "id": 3,
     "kategori": "Mudah",
-    "pertanyaan": "Jika $5^{x} = 125$, maka nilai $x$ adalah...",
-    "pilihan": ["2", "3", "4", "5", "6"],
+    "pertanyaan": "Jika $5^x = 125$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$5^{3} = 125$\nMaka $x = 3$"
+    "pembahasan": "**Langkah 1: Ubah $125$ ke bentuk pangkat basis $5$**\n\n$$\n5^x = 5^3 \\Rightarrow x = 3\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$3$** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Mudah",
-    "pertanyaan": "Bentuk logaritma dari $10^{2} = 100$ adalah...",
-    "pilihan": ["$\\log 2 = 100$", "$\\log 100 = 2$", "$^{10}\\text{log } 100 = 2$", "$^{100}\\text{log } 10 = 2$", "$^2\\text{log } 100 = 10$"],
+    "pertanyaan": "Bentuk logaritma dari $10^2 = 100$ adalah...",
+    "pilihan": [
+      "$\\log 2 = 100$",
+      "$\\log 2 = 10$",
+      "${}^{10}\\log 100 = 2$",
+      "${}^{100}\\log 10 = 2$",
+      "${}^{2}\\log 100 = 10$"
+    ],
     "jawaban": "C",
-    "pembahasan": "Bentuk umum:\n$a^{b} = c$ menjadi $^a\\text{log } c = b$\n\n$10^{2} = 100$ menjadi $^{10}\\text{log } 100 = 2$"
+    "pembahasan": "**Langkah 1: Gunakan bentuk umum konversi eksponen ke logaritma**\n\nBentuk $a^b = c$ ekuivalen dengan ${}^{a}\\log c = b$:\n\n$$\n10^2 = 100 \\Leftrightarrow {}^{10}\\log 100 = 2\n$$\n\n**Kesimpulan:** Jadi, bentuk logaritmanya adalah **${}^{10}\\log 100 = 2$** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Mudah",
-    "pertanyaan": "Nilai dari $(3^{2})^{3}$ adalah...",
-    "pilihan": ["$3^{5}$", "$3^{6}$", "$9^{5}$", "$9^{6}$", "$27^{2}$"],
+    "pertanyaan": "Nilai dari $(3^2)^3$ adalah...",
+    "pilihan": [
+      "$3^5$",
+      "$3^6$",
+      "$9^5$",
+      "$9^6$",
+      "$27^3$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Gunakan sifat eksponen:\n$(a^{m})^{n} = a^{m \\times n}$\n\n$(3^{2})^{3} = 3^{2 \\times 3} = 3^{6}$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen $(a^m)^n = a^{m \\times n}$**\n\n$$\n(3^2)^3 = 3^{2 \\times 3} = 3^6\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$3^6$** (Jawaban: **B**)."
   },
   {
     "id": 6,
     "kategori": "Sedang",
     "pertanyaan": "Jika $\\log 2 = a$ dan $\\log 3 = b$, maka $\\log 24$ adalah...",
-    "pilihan": ["$a + b$", "$2a + b$", "$a + 2b$", "$3a + b$", "$a + 3b$"],
+    "pilihan": [
+      "$a + b$",
+      "$2a + b$",
+      "$a + 2b$",
+      "$3a + b$",
+      "$a + 3b$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$\\log 24 = \\log (8 \\times 3)$\n$= \\log 8 + \\log 3$\n$= \\log 2^{3} + \\log 3$\n$= 3\\log 2 + \\log 3$\n$= 3a + b$"
+    "pembahasan": "**Langkah 1: Uraikan $24$ menjadi faktor prima**\n\n$$\n\\begin{aligned}\n\\log 24 &= \\log(8 \\times 3) \\\\\n&= \\log 2^3 + \\log 3 \\\\\n&= 3\\log 2 + \\log 3 \\\\\n&= 3a + b\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $\\log 24$ adalah **$3a + b$** (Jawaban: **D**)."
   },
   {
     "id": 7,
     "kategori": "Sedang",
-    "pertanyaan": "Jika $2^{x+1} = 32$, maka nilai $x$ adalah...",
-    "pilihan": ["2", "3", "4", "5", "6"],
+    "pertanyaan": "Jika $2^{x + 1} = 32$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$2^{x+1} = 32$\n$2^{x+1} = 2^{5}$\n$x + 1 = 5$\n$x = 4$"
+    "pembahasan": "**Langkah 1: Ubah $32$ ke bentuk pangkat basis $2$**\n\n$$\n2^{x + 1} = 2^5\n$$\n\n**Langkah 2: Samakan eksponen**\n\n$$\nx + 1 = 5 \\Rightarrow x = 4\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sedang",
     "pertanyaan": "Nilai dari $\\frac{2^{2023} + 2^{2021}}{2^{2020}}$ adalah...",
-    "pilihan": ["2", "4", "5", "8", "10"],
+    "pilihan": [
+      "$2$",
+      "$4$",
+      "$5$",
+      "$8$",
+      "$10$"
+    ],
     "jawaban": "E",
-    "pembahasan": "$\\frac{2^{2023} + 2^{2021}}{2^{2020}}$\n$= \\frac{2^{2021}(2^{2} + 1)}{2^{2020}}$\n$= 2^{2021-2020} \\times (4 + 1)$\n$= 2^{1} \\times 5 = 10$"
+    "pembahasan": "**Langkah 1: Faktorkan pembilang**\n\n$$\n\\begin{aligned}\n\\frac{2^{2023} + 2^{2021}}{2^{2020}} &= \\frac{2^{2021}(2^2 + 1)}{2^{2020}} \\\\\n&= 2^{2021 - 2020} \\times (4 + 1) \\\\\n&= 2^1 \\times 5 = 10\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$10$** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sedang",
-    "pertanyaan": "Jika $^3\\text{log } (x-2) = 2$, maka nilai $x$ adalah...",
-    "pilihan": ["7", "9", "11", "13", "15"],
+    "pertanyaan": "Jika ${}^{3}\\log(x - 2) = 2$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$7$",
+      "$9$",
+      "$11$",
+      "$13$",
+      "$15$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$^3\\text{log } (x-2) = 2$\n$x - 2 = 3^{2}$\n$x - 2 = 9$\n$x = 11$"
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx - 2 = 3^2 = 9 \\Rightarrow x = 11\n$$\n\n**Langkah 2: Periksa syarat numerus**\n\n$x - 2 = 11 - 2 = 9 > 0$ (memenuhi).\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$11$** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sedang",
-    "pertanyaan": "Penyelesaian dari persamaan $4^{x-1} = 8^{x+2}$ adalah...",
-    "pilihan": ["-7", "-8", "-9", "-10", "-11"],
+    "pertanyaan": "Penyelesaian dari persamaan $4^{x - 1} = 8^{x + 2}$ adalah...",
+    "pilihan": [
+      "$-7$",
+      "$-8$",
+      "$-9$",
+      "$-10$",
+      "$-11$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$4^{x-1} = 8^{x+2}$\n$(2^{2})^{x-1} = (2^{3})^{x+2}$\n$2^{2x-2} = 2^{3x+6}$\n$2x - 2 = 3x + 6$\n$-x = 8$\n$x = -8$"
+    "pembahasan": "**Langkah 1: Ubah semua basis ke $2$**\n\n$$\n(2^2)^{x - 1} = (2^3)^{x + 2} \\Rightarrow 2^{2x - 2} = 2^{3x + 6}\n$$\n\n**Langkah 2: Samakan eksponen**\n\n$$\n2x - 2 = 3x + 6 \\Rightarrow -x = 8 \\Rightarrow x = -8\n$$\n\n**Kesimpulan:** Jadi, penyelesaiannya adalah **$-8$** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Jika $a = \\log 5$ dan $b = \\log 7$, maka $\\log 175$ dalam $a$ dan $b$ adalah...",
-    "pilihan": ["$a + b$", "$2a + b$", "$a + 2b$", "$2a + 2b$", "$2a + b + 1$"],
+    "pilihan": [
+      "$a + b$",
+      "$2a + b$",
+      "$a + 2b$",
+      "$2a + 2b$",
+      "$2a + b + 1$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$\\log 175 = \\log (25 \\times 7)$\n$= \\log 25 + \\log 7$\n$= \\log 5^{2} + \\log 7$\n$= 2\\log 5 + \\log 7$\n$= 2a + b$"
+    "pembahasan": "**Langkah 1: Uraikan $175$ menjadi faktor prima**\n\n$$\n\\begin{aligned}\n\\log 175 &= \\log(25 \\times 7) \\\\\n&= \\log 5^2 + \\log 7 \\\\\n&= 2\\log 5 + \\log 7 \\\\\n&= 2a + b\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $\\log 175$ adalah **$2a + b$** (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $3^{x} + 3^{-x} = 5$, maka nilai $9^{x} + 9^{-x}$ adalah...",
-    "pilihan": ["23", "25", "27", "29", "31"],
+    "pertanyaan": "Jika $3^x + 3^{-x} = 5$, maka nilai $9^x + 9^{-x}$ adalah...",
+    "pilihan": [
+      "$23$",
+      "$25$",
+      "$27$",
+      "$29$",
+      "$31$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Kuadratkan kedua ruas:\n$(3^{x} + 3^{-x})^{2} = 5^{2}$\n$9^{x} + 2 + 9^{-x} = 25$\n$9^{x} + 9^{-x} = 23$"
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas**\n\n$$\n\\begin{aligned}\n(3^x + 3^{-x})^2 &= 5^2 \\\\\n9^x + 2(3^x \\cdot 3^{-x}) + 9^{-x} &= 25 \\\\\n9^x + 2 + 9^{-x} &= 25 \\\\\n9^x + 9^{-x} &= 23\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$23$** (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Jumlah semua akar persamaan $5^{x^{2}-6x+8} = 1$ adalah...",
-    "pilihan": ["4", "5", "6", "7", "8"],
+    "pertanyaan": "Jumlah semua akar persamaan $5^{x^2 - 6x + 8} = 1$ adalah...",
+    "pilihan": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$5^{x^{2}-6x+8} = 5^{0}$\n$x^{2} - 6x + 8 = 0$\n$(x-2)(x-4) = 0$\n$x = 2$ atau $x = 4$\nJumlah akar = $2 + 4 = 6$"
+    "pembahasan": "**Langkah 1: Samakan eksponen dengan $0$**\n\nKarena $5^0 = 1$, maka:\n\n$$\n\\begin{aligned}\nx^2 - 6x + 8 &= 0 \\\\\n(x - 2)(x - 4) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 2$ atau $x = 4$.\n\n**Langkah 2: Jumlahkan semua akar**\n\n$$\n2 + 4 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah semua akarnya adalah **$6$** (Jawaban: **C**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $^2\\text{log } 3 = a$, maka $^6\\text{log } 8$ adalah...",
-    "pilihan": ["$\\frac{1}{1+a}$", "$\\frac{2}{1+a}$", "$\\frac{3}{1+a}$", "$\\frac{1}{1-a}$", "$\\frac{3}{1-a}$"],
+    "pertanyaan": "Jika ${}^{2}\\log 3 = a$, maka ${}^{6}\\log 8$ adalah...",
+    "pilihan": [
+      "$\\frac{1}{1 + a}$",
+      "$\\frac{2}{1 + a}$",
+      "$\\frac{3}{1 + a}$",
+      "$\\frac{1}{1 - a}$",
+      "$\\frac{3}{1 - a}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$^6\\text{log } 8 = \\frac{^2\\text{log } 8}{^2\\text{log } 6}$\n$= \\frac{3}{^2\\text{log } (2 \\times 3)}$\n$= \\frac{3}{^2\\text{log } 2 + ^2\\text{log } 3}$\n$= \\frac{3}{1 + a}$"
+    "pembahasan": "**Langkah 1: Gunakan sifat perubahan basis logaritma**\n\n$$\n\\begin{aligned}\n{}^{6}\\log 8 &= \\frac{{}^{2}\\log 8}{{}^{2}\\log 6} \\\\\n&= \\frac{3}{{}^{2}\\log(2 \\times 3)} \\\\\n&= \\frac{3}{{}^{2}\\log 2 + {}^{2}\\log 3} \\\\\n&= \\frac{3}{1 + a}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{3}{1 + a}$** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Himpunan penyelesaian dari $2^{2x} - 5 \\cdot 2^{x} + 4 \\geq 0$ adalah...",
-    "pilihan": ["$x \\leq 0$ atau $x \\geq 2$", "$0 \\leq x \\leq 2$", "$x \\leq 1$ atau $x \\geq 2$", "$1 \\leq x \\leq 2$", "$x \\leq -2$ atau $x \\geq 0$"],
+    "pertanyaan": "Himpunan penyelesaian dari $2^{2x} - 5 \\cdot 2^x + 4 \\ge 0$ adalah...",
+    "pilihan": [
+      "$x \\le 0$ atau $x \\ge 2$",
+      "$0 \\le x \\le 2$",
+      "$x \\le 1$ atau $x \\ge 2$",
+      "$1 \\le x \\le 2$",
+      "$x \\le -2$ atau $x \\ge 0$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Misal $y = 2^{x}$\n$y^{2} - 5y + 4 \\geq 0$\n$(y-1)(y-4) \\geq 0$\n$y \\leq 1$ atau $y \\geq 4$\n\n$2^{x} \\leq 1$ atau $2^{x} \\geq 4$\n$x \\leq 0$ atau $x \\geq 2$"
+    "pembahasan": "**Langkah 1: Misalkan $y = 2^x > 0$**\n\n$$\n\\begin{aligned}\ny^2 - 5y + 4 &\\ge 0 \\\\\n(y - 1)(y - 4) &\\ge 0\n\\end{aligned}\n$$\n\nDiperoleh $y \\le 1$ atau $y \\ge 4$.\n\n**Langkah 2: Kembalikan ke $x$**\n\n- $2^x \\le 1 \\Rightarrow 2^x \\le 2^0 \\Rightarrow x \\le 0$\n- $2^x \\ge 4 \\Rightarrow 2^x \\ge 2^2 \\Rightarrow x \\ge 2$\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$x \\le 0$ atau $x \\ge 2$** (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Mudah",
-    "pertanyaan": "Nilai dari $^5\\text{log } 25 + ^3\\text{log } 9$ adalah...",
-    "pilihan": ["2", "3", "4", "5", "6"],
+    "pertanyaan": "Nilai dari ${}^{5}\\log 25 + {}^{3}\\log 9$ adalah...",
+    "pilihan": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$^5\\text{log } 25 = 2$ (karena $5^{2} = 25$)\n$^3\\text{log } 9 = 2$ (karena $3^{2} = 9$)\nTotal = $2 + 2 = 4$"
+    "pembahasan": "**Langkah 1: Hitung setiap suku**\n\n- ${}^{5}\\log 25 = 2$ (karena $5^2 = 25$)\n- ${}^{3}\\log 9 = 2$ (karena $3^2 = 9$)\n\n**Langkah 2: Jumlahkan**\n\n$$\n2 + 2 = 4\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 17,
     "kategori": "Sedang",
-    "pertanyaan": "Jika $f(x) = 3^{2x-1}$, maka nilai dari $f(2) - f(1)$ adalah...",
-    "pilihan": ["6", "9", "18", "24", "27"],
+    "pertanyaan": "Jika $f(x) = 3^{2x - 1}$, maka nilai dari $f(2) - f(1)$ adalah...",
+    "pilihan": [
+      "$6$",
+      "$9$",
+      "$18$",
+      "$24$",
+      "$27$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$f(2) = 3^{2(2)-1} = 3^{3} = 27$\n$f(1) = 3^{2(1)-1} = 3^{1} = 3$\n$f(2) - f(1) = 27 - 3 = 24$"
+    "pembahasan": "**Langkah 1: Hitung $f(2)$ dan $f(1)$**\n\n$$\nf(2) = 3^{2(2) - 1} = 3^3 = 27\n$$\n\n$$\nf(1) = 3^{2(1) - 1} = 3^1 = 3\n$$\n\n**Langkah 2: Kurangkan**\n\n$$\nf(2) - f(1) = 27 - 3 = 24\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$24$** (Jawaban: **D**)."
   },
   {
     "id": 18,
     "kategori": "Sedang",
-    "pertanyaan": "Jika $\\log (x^{2} - 4x + 4) = 0$, maka nilai $x$ yang memenuhi adalah...",
-    "pilihan": ["1", "2", "3", "1 dan 3", "2 dan 4"],
+    "pertanyaan": "Jika $\\log(x^2 - 4x + 4) = 0$, maka nilai $x$ yang memenuhi adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$1$ dan $3$",
+      "$2$ dan $4$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$\\log (x^{2} - 4x + 4) = \\log 1$\n$x^{2} - 4x + 4 = 1$\n$x^{2} - 4x + 3 = 0$\n$(x-1)(x-3) = 0$\n$x = 1$ atau $x = 3$"
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n\\begin{aligned}\nx^2 - 4x + 4 &= 10^0 = 1 \\\\\nx^2 - 4x + 3 &= 0 \\\\\n(x - 1)(x - 3) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 1$ atau $x = 3$.\n\n**Langkah 2: Periksa syarat numerus**\n\nUntuk kedua nilai, numerus $x^2 - 4x + 4 = 1 > 0$, sehingga keduanya memenuhi.\n\n**Kesimpulan:** Jadi, nilai $x$ yang memenuhi adalah **$1$ dan $3$** (Jawaban: **D**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $^x\\text{log } (\\frac{1}{8}) = -3$, maka nilai $x$ adalah...",
-    "pilihan": ["1", "2", "3", "4", "5"],
+    "pertanyaan": "Jika ${}^{x}\\log\\left(\\frac{1}{8}\\right) = -3$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$^x\\text{log } (\\frac{1}{8}) = -3$\n$x^{-3} = \\frac{1}{8}$\n$\\frac{1}{x^{3}} = \\frac{1}{8}$\n$x^{3} = 8$\n$x = 2$"
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\nx^{-3} = \\frac{1}{8} \\Rightarrow \\frac{1}{x^3} = \\frac{1}{8} \\Rightarrow x^3 = 8 \\Rightarrow x = 2\n$$\n\nKarena basis logaritma memenuhi $x > 0$ dan $x \\ne 1$, nilai $x = 2$ sah.\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $2^{x} = 3^{y} = 6^{z}$, maka nilai $\\frac{1}{x} + \\frac{1}{y}$ adalah...",
-    "pilihan": ["$\\frac{1}{z}$", "$\\frac{2}{z}$", "$\\frac{3}{z}$", "$\\frac{4}{z}$", "$\\frac{6}{z}$"],
+    "pertanyaan": "Jika $2^x = 3^y = 6^z$, maka nilai $\\frac{1}{x} + \\frac{1}{y}$ adalah...",
+    "pilihan": [
+      "$\\frac{1}{z}$",
+      "$\\frac{2}{z}$",
+      "$\\frac{3}{z}$",
+      "$\\frac{4}{z}$",
+      "$\\frac{6}{z}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "Misal $2^{x} = 3^{y} = 6^{z} = k$\n$2 = k^{1/x}$, $3 = k^{1/y}$, $6 = k^{1/z}$\n\nKarena $2 \\times 3 = 6$\n$k^{1/x} \\times k^{1/y} = k^{1/z}$\n$k^{1/x + 1/y} = k^{1/z}$\n$\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$"
+    "pembahasan": "**Langkah 1: Misalkan $2^x = 3^y = 6^z = k$**\n\n$$\n2 = k^{\\frac{1}{x}}, \\quad 3 = k^{\\frac{1}{y}}, \\quad 6 = k^{\\frac{1}{z}}\n$$\n\n**Langkah 2: Gunakan hubungan $2 \\times 3 = 6$**\n\n$$\n\\begin{aligned}\nk^{\\frac{1}{x}} \\times k^{\\frac{1}{y}} &= k^{\\frac{1}{z}} \\\\\nk^{\\frac{1}{x} + \\frac{1}{y}} &= k^{\\frac{1}{z}} \\\\\n\\frac{1}{x} + \\frac{1}{y} &= \\frac{1}{z}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{1}{z}$** (Jawaban: **A**)."
   }
 ]
