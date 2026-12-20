@@ -2,7 +2,7 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 0 & 0 & 1 \\end{pmatrix}$, maka $det(A^2)$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 0 & 0 & 1 \\end{pmatrix}$, maka $\\det(A^2)$ adalah...",
     "pilihan": [
       "$1$",
       "$2$",
@@ -11,12 +11,12 @@
       "$16$"
     ],
     "jawaban": "A",
-    "pembahasan": "Matriks A adalah matriks segitiga atas.\n\n$det(A) = 1 \\times 1 \\times 1 = 1$\n\n$det(A^2) = (det(A))^2 = 1^2 = 1$"
+    "pembahasan": "**Langkah 1: Hitung $\\det(A)$**\n\nMatriks $A$ adalah matriks segitiga atas, sehingga determinannya merupakan hasil kali elemen-elemen pada diagonal utama:\n\n$$\n\\det(A) = 1 \\cdot 1 \\cdot 1 = 1\n$$\n\n**Langkah 2: Gunakan sifat $\\det(A^2) = (\\det(A))^2$**\n\n$$\n\\det(A^2) = 1^2 = 1\n$$\n\n**Kesimpulan:** Jadi, $\\det(A^2) = \\mathbf{1}$ (Jawaban: **A**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 3 \\end{pmatrix}$. Tentukan $det(AB)$.",
+    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & 3 & 0 \\\\ 0 & 0 & 4 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 3 \\end{pmatrix}$. Tentukan $\\det(AB)$.",
     "pilihan": [
       "$6$",
       "$24$",
@@ -25,12 +25,12 @@
       "$144$"
     ],
     "jawaban": "E",
-    "pembahasan": "Kedua matriks adalah matriks diagonal.\n\n$det(A) = 2 \\times 3 \\times 4 = 24$\n\n$det(B) = 1 \\times 2 \\times 3 = 6$\n\n$det(AB) = det(A) \\times det(B) = 24 \\times 6 = 144$"
+    "pembahasan": "**Langkah 1: Hitung $\\det(A)$ dan $\\det(B)$**\n\nKarena keduanya matriks diagonal, determinannya adalah hasil kali elemen diagonal utama:\n\n$$\n\\begin{aligned}\n\\det(A) &= 2 \\cdot 3 \\cdot 4 = 24 \\\\\n\\det(B) &= 1 \\cdot 2 \\cdot 3 = 6\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan sifat $\\det(AB) = \\det(A) \\cdot \\det(B)$**\n\n$$\n\\det(AB) = 24 \\cdot 6 = 144\n$$\n\n**Kesimpulan:** Jadi, $\\det(AB) = \\mathbf{144}$ (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & 3 & 0 \\\\ 4 & 5 & 6 \\end{pmatrix}$, maka $det(A^{-1})$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & 3 & 0 \\\\ 4 & 5 & 6 \\end{pmatrix}$, maka $\\det(A^{-1})$ adalah...",
     "pilihan": [
       "$18$",
       "$-18$",
@@ -39,7 +39,7 @@
       "$\\frac{1}{2}$"
     ],
     "jawaban": "C",
-    "pembahasan": "Matriks A adalah matriks segitiga bawah.\n\n$det(A) = 1 \\times 3 \\times 6 = 18$\n\n$det(A^{-1}) = \\frac{1}{det(A)} = \\frac{1}{18}$"
+    "pembahasan": "**Langkah 1: Hitung $\\det(A)$**\n\nMatriks $A$ adalah matriks segitiga bawah, sehingga determinannya adalah hasil kali elemen diagonal utama:\n\n$$\n\\det(A) = 1 \\cdot 3 \\cdot 6 = 18\n$$\n\n**Langkah 2: Gunakan sifat $\\det(A^{-1}) = \\frac{1}{\\det(A)}$**\n\n$$\n\\det(A^{-1}) = \\frac{1}{18}\n$$\n\n**Kesimpulan:** Jadi, $\\det(A^{-1}) = \\mathbf{\\frac{1}{18}}$ (Jawaban: **C**)."
   },
   {
     "id": 4,
@@ -53,12 +53,12 @@
       "$3$"
     ],
     "jawaban": "C",
-    "pembahasan": "Gunakan metode Sarrus:\n\n$det(A) = (1\\cdot1\\cdot1) + (2\\cdot2\\cdot1) + (1\\cdot3\\cdot3)$\n\n$ - (1\\cdot1\\cdot1) - (1\\cdot2\\cdot3) - (2\\cdot3\\cdot1)$\n\n$det(A) = 1 + 4 + 9 - 1 - 6 - 6 = 14 - 13 = 1$"
+    "pembahasan": "**Langkah 1: Hitung determinan dengan metode Sarrus**\n\n$$\n\\begin{aligned}\n\\det(A) &= [(1)(1)(1) + (2)(2)(1) + (1)(3)(3)] \\\\\n&\\quad - [(1)(1)(1) + (1)(2)(3) + (2)(3)(1)] \\\\\n&= (1 + 4 + 9) - (1 + 6 + 6) \\\\\n&= 14 - 13 = 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, determinan matriks $A$ adalah **$1$** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 0 & 1 & 1 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 1 \\end{pmatrix}$, maka $det(A-B)$ adalah...",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 2 & 1 & 3 \\\\ 1 & 0 & 2 \\\\ 0 & 1 & 1 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & 1 & 1 \\end{pmatrix}$, maka $\\det(A-B)$ adalah...",
     "pilihan": [
       "$0$",
       "$-1$",
@@ -67,7 +67,7 @@
       "$-4$"
     ],
     "jawaban": "A",
-    "pembahasan": "Hitung $A-B$:\n\n$A-B = \\begin{pmatrix} 1 & 0 & 3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}$\n\nMatriks ini memiliki baris ketiga semua nol.\n\nDeterminan matriks dengan baris nol adalah 0."
+    "pembahasan": "**Langkah 1: Hitung matriks $A - B$**\n\n$$\nA - B = \\begin{pmatrix} 1 & 0 & 3 \\\\ 0 & 0 & 1 \\\\ 0 & 0 & 0 \\end{pmatrix}\n$$\n\n**Langkah 2: Tentukan determinan**\n\nKarena seluruh elemen pada baris ketiga bernilai $0$, determinan matriks tersebut adalah $0$.\n\n**Kesimpulan:** Jadi, $\\det(A - B) = \\mathbf{0}$ (Jawaban: **A**)."
   },
   {
     "id": 6,
@@ -81,7 +81,7 @@
       "$\\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Transpose matriks dilakukan dengan menukar baris dan kolom.\n\nBaris pertama menjadi kolom pertama:\n$\\begin{pmatrix} 2 \\\\ 1 \\\\ 0 \\end{pmatrix}$\n\nBaris kedua menjadi kolom kedua:\n$\\begin{pmatrix} 1 \\\\ 0 \\\\ 1 \\end{pmatrix}$\n\nBaris ketiga menjadi kolom ketiga:\n$\\begin{pmatrix} 3 \\\\ 2 \\\\ 1 \\end{pmatrix}$\n\nJadi $A^T = \\begin{pmatrix} 2 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 3 & 2 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Tukar setiap baris menjadi kolom**\n\n- Baris ke-$1$ $(2,\\; 1,\\; 3)$ menjadi kolom ke-$1$\n- Baris ke-$2$ $(1,\\; 0,\\; 2)$ menjadi kolom ke-$2$\n- Baris ke-$3$ $(0,\\; 1,\\; 1)$ menjadi kolom ke-$3$\n\n$$\nA^T = \\begin{pmatrix} 2 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 3 & 2 & 1 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $A^T = \\begin{pmatrix} 2 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 3 & 2 & 1 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
       "$9$"
     ],
     "jawaban": "B",
-    "pembahasan": "Matriks simetris memenuhi $A = A^T$.\n\n$A^T = \\begin{pmatrix} 1 & 2 & 0 \\\\ x & 3 & 4 \\\\ 0 & y & 5 \\end{pmatrix}$\n\nDari kesamaan matriks:\n\n$x = 2$\n\n$y = 4$\n\n$x + y = 2 + 4 = 6$"
+    "pembahasan": "**Langkah 1: Gunakan sifat matriks simetris ($A = A^T$)**\n\n$$\nA^T = \\begin{pmatrix} 1 & 2 & 0 \\\\ x & 3 & 4 \\\\ 0 & y & 5 \\end{pmatrix}\n$$\n\nDari kesamaan $A = A^T$, diperoleh:\n\n$$\n\\begin{aligned}\nx &= 2 \\\\\ny &= 4\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $x + y$**\n\n$$\nx + y = 2 + 4 = 6\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y = \\mathbf{6}$ (Jawaban: **B**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "$\\begin{pmatrix} 1 & 2 & 5 \\\\ 0 & 1 & 4 \\\\ 0 & 0 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Untuk matriks segitiga atas, inversnya juga matriks segitiga atas.\n\n$A^{-1} = \\begin{pmatrix} 1 & -2 & 5 \\\\ 0 & 1 & -4 \\\\ 0 & 0 & 1 \\end{pmatrix}$\n\nVerifikasi: $A \\times A^{-1} = I$"
+    "pembahasan": "**Langkah 1: Gunakan sifat invers matriks segitiga atas**\n\nInvers dari matriks segitiga atas tetap berbentuk matriks segitiga atas. Verifikasi dengan mengalikan $A$ dan opsi **A**:\n\n$$\n\\begin{aligned}\nA \\cdot A^{-1} &= \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 0 & 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & -2 & 5 \\\\ 0 & 1 & -4 \\\\ 0 & 0 & 1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 & -2 + 2 & 5 - 8 + 3 \\\\ 0 & 1 & -4 + 4 \\\\ 0 & 0 & 1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{pmatrix} = I\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A^{-1} = \\begin{pmatrix} 1 & -2 & 5 \\\\ 0 & 1 & -4 \\\\ 0 & 0 & 1 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 9,
@@ -123,12 +123,12 @@
       "$\\begin{pmatrix} 4 & 6 \\\\ 9 & 10 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Hitung $2B$ terlebih dahulu:\n\n$2B = \\begin{pmatrix} 2 & 4 \\\\ 6 & 8 \\end{pmatrix}$\n\n$A + 2B = \\begin{pmatrix} 2+2 & 1+4 \\\\ 3+6 & 2+8 \\end{pmatrix}$\n\n$A + 2B = \\begin{pmatrix} 4 & 5 \\\\ 9 & 10 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung $2B$**\n\n$$\n2B = 2 \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} = \\begin{pmatrix} 2 & 4 \\\\ 6 & 8 \\end{pmatrix}\n$$\n\n**Langkah 2: Jumlahkan $A + 2B$**\n\n$$\n\\begin{aligned}\nC = A + 2B &= \\begin{pmatrix} 2 + 2 & 1 + 4 \\\\ 3 + 6 & 2 + 8 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 4 & 5 \\\\ 9 & 10 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $C = \\begin{pmatrix} 4 & 5 \\\\ 9 & 10 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $P = \\begin{pmatrix} x & 2 \\\\ 3 & 5 \\end{pmatrix}$ dan $Q = \\begin{pmatrix} 1 & y \\\\ 3 & 5 \\end{pmatrix}$. Jika $P=Q$, maka nilai $x+y$ adalah...",
+    "pertanyaan": "Jika matriks $P = \\begin{pmatrix} x & 2 \\\\ 3 & 5 \\end{pmatrix}$ dan $Q = \\begin{pmatrix} 1 & y \\\\ 3 & 5 \\end{pmatrix}$ memenuhi $P=Q$, maka nilai $x+y$ adalah...",
     "pilihan": [
       "$5$",
       "$3$",
@@ -137,7 +137,7 @@
       "$0$"
     ],
     "jawaban": "B",
-    "pembahasan": "Dari kesamaan matriks:\n\n$x = 1$\n\n$y = 2$\n\n$x + y = 1 + 2 = 3$"
+    "pembahasan": "**Langkah 1: Cari nilai $x$ dan $y$ dari kesamaan elemen**\n\n$$\n\\begin{aligned}\nx &= 1 \\\\\ny &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $x + y$**\n\n$$\nx + y = 1 + 2 = 3\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y = \\mathbf{3}$ (Jawaban: **B**)."
   },
   {
     "id": 11,
@@ -151,12 +151,12 @@
       "$35$"
     ],
     "jawaban": "C",
-    "pembahasan": "Hitung $A^2$:\n\n$A^2 = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 4+3 & 6+6 \\\\ 2+2 & 3+4 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 7 & 12 \\\\ 4 & 7 \\end{pmatrix}$\n\n$a=7, b=12, c=4, d=7$\n\n$a+b+c+d = 7+12+4+7 = 30$"
+    "pembahasan": "**Langkah 1: Hitung $A^2$**\n\n$$\n\\begin{aligned}\nA^2 &= \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix} \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 4 + 3 & 6 + 6 \\\\ 2 + 2 & 3 + 4 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 7 & 12 \\\\ 4 & 7 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan semua elemen**\n\nDiperoleh $a = 7$, $b = 12$, $c = 4$, dan $d = 7$:\n\n$$\na + b + c + d = 7 + 12 + 4 + 7 = 30\n$$\n\n**Kesimpulan:** Jadi, nilai $a + b + c + d = \\mathbf{30}$ (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & x \\\\ 1 & 3 \\end{pmatrix}$ memiliki determinan 5, maka nilai $x$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & x \\\\ 1 & 3 \\end{pmatrix}$ memiliki determinan $5$, maka nilai $x$ adalah...",
     "pilihan": [
       "$1$",
       "$2$",
@@ -165,12 +165,12 @@
       "$5$"
     ],
     "jawaban": "A",
-    "pembahasan": "$det(A) = (2)(3) - (x)(1) = 6 - x$\n\n$6 - x = 5$\n\n$x = 1$"
+    "pembahasan": "**Langkah 1: Susun persamaan determinan**\n\n$$\n\\begin{aligned}\n\\det(A) &= 5 \\\\\n(2)(3) - (x)(1) &= 5 \\\\\n6 - x &= 5 \\\\\nx &= 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x = \\mathbf{1}$ (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$, dan $B = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$. Tentukan matriks $C = A^T - B$.",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$. Tentukan matriks $C = A^T - B$.",
     "pilihan": [
       "$\\begin{pmatrix} 1 & 1 \\\\ -2 & -2 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
@@ -179,26 +179,26 @@
       "$\\begin{pmatrix} 1 & 1 \\\\ 0 & 2 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "$A^T = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$\n\n$A^T - B = \\begin{pmatrix} 2-1 & 3-2 \\\\ 1-3 & 2-4 \\end{pmatrix}$\n\n$A^T - B = \\begin{pmatrix} 1 & 1 \\\\ -2 & -2 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Cari transpose dari $A$**\n\n$$\nA^T = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}\n$$\n\n**Langkah 2: Hitung $C = A^T - B$**\n\n$$\n\\begin{aligned}\nC &= \\begin{pmatrix} 2 - 1 & 3 - 2 \\\\ 1 - 3 & 2 - 4 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 & 1 \\\\ -2 & -2 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $C = \\begin{pmatrix} 1 & 1 \\\\ -2 & -2 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
     "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ dan $AX = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$, maka matriks $X$ adalah...",
     "pilihan": [
-      "$\\begin{pmatrix} -2 & 1 \\\\ 1.5 & -0.5 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 2 & -1 \\\\ -1.5 & 0.5 \\end{pmatrix}$",
-      "$\\begin{pmatrix} -2 & 1 \\\\ -1.5 & 0.5 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 2 & -1 \\\\ 1.5 & 0.5 \\end{pmatrix}$",
+      "$\\begin{pmatrix} -2 & 1 \\\\ 1,5 & -0,5 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & -1 \\\\ -1,5 & 0,5 \\end{pmatrix}$",
+      "$\\begin{pmatrix} -2 & 1 \\\\ -1,5 & 0,5 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & -1 \\\\ 1,5 & 0,5 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "$AX = I$, maka $X = A^{-1}$\n\n$det(A) = (1)(4) - (2)(3) = 4 - 6 = -2$\n\n$A^{-1} = \\frac{1}{-2} \\begin{pmatrix} 4 & -2 \\\\ -3 & 1 \\end{pmatrix}$\n\n$A^{-1} = \\begin{pmatrix} -2 & 1 \\\\ 1.5 & -0.5 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung determinan matriks $A$**\n\nKarena $AX = I$, maka $X = A^{-1}$:\n\n$$\n\\det(A) = (1)(4) - (2)(3) = 4 - 6 = -2\n$$\n\n**Langkah 2: Hitung invers $A$**\n\n$$\n\\begin{aligned}\nX = A^{-1} &= \\frac{1}{-2} \\begin{pmatrix} 4 & -2 \\\\ -3 & 1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -2 & 1 \\\\ 1,5 & -0,5 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $X = \\begin{pmatrix} -2 & 1 \\\\ 1,5 & -0,5 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 2 \\\\ 1 & 3 \\end{pmatrix}$, maka $det(A+B)$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 2 \\\\ 1 & 3 \\end{pmatrix}$, maka $\\det(A+B)$ adalah...",
     "pilihan": [
       "$1$",
       "$2$",
@@ -207,12 +207,12 @@
       "$5$"
     ],
     "jawaban": "C",
-    "pembahasan": "$A+B = \\begin{pmatrix} 2+1 & 1+2 \\\\ 3+1 & 2+3 \\end{pmatrix}$\n\n$A+B = \\begin{pmatrix} 3 & 3 \\\\ 4 & 5 \\end{pmatrix}$\n\n$det(A+B) = (3)(5) - (3)(4) = 15 - 12 = 3$"
+    "pembahasan": "**Langkah 1: Hitung $A + B$**\n\n$$\n\\begin{aligned}\nA + B &= \\begin{pmatrix} 2 + 1 & 1 + 2 \\\\ 3 + 1 & 2 + 3 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 3 & 3 \\\\ 4 & 5 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung determinan**\n\n$$\n\\det(A + B) = (3)(5) - (3)(4) = 15 - 12 = 3\n$$\n\n**Kesimpulan:** Jadi, $\\det(A + B) = \\mathbf{3}$ (Jawaban: **C**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$, maka $det(AB)$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$, maka $\\det(AB)$ adalah...",
     "pilihan": [
       "$1$",
       "$2$",
@@ -221,12 +221,12 @@
       "$5$"
     ],
     "jawaban": "A",
-    "pembahasan": "$det(A) = (2)(2) - (3)(1) = 4 - 3 = 1$\n\n$det(B) = (1)(1) - (0)(0) = 1$\n\n$det(AB) = det(A) \\times det(B) = 1 \\times 1 = 1$"
+    "pembahasan": "**Langkah 1: Hitung $\\det(A)$ dan $\\det(B)$**\n\n$$\n\\begin{aligned}\n\\det(A) &= (2)(2) - (3)(1) = 4 - 3 = 1 \\\\\n\\det(B) &= (1)(1) - (0)(0) = 1\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $\\det(AB)$**\n\n$$\n\\det(AB) = \\det(A) \\cdot \\det(B) = 1 \\cdot 1 = 1\n$$\n\n**Kesimpulan:** Jadi, $\\det(AB) = \\mathbf{1}$ (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ dan $B = \\begin{pmatrix} x & 2 \\\\ 3 & y \\end{pmatrix}$. Jika $AB = \\begin{pmatrix} 5 & 7 \\\\ 4 & 5 \\end{pmatrix}$, maka nilai $x+y$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ dan $B = \\begin{pmatrix} x & 2 \\\\ 3 & y \\end{pmatrix}$ memenuhi $AB = \\begin{pmatrix} 5 & 7 \\\\ 4 & 5 \\end{pmatrix}$, maka nilai $x+y$ adalah...",
     "pilihan": [
       "$5$",
       "$4$",
@@ -235,12 +235,12 @@
       "$1$"
     ],
     "jawaban": "B",
-    "pembahasan": "$AB = \\begin{pmatrix} 2x+3 & 4+y \\\\ x+3 & 2+y \\end{pmatrix}$\n\nDari kesamaan matriks:\n\n$2x+3 = 5 \\implies x = 1$\n\n$4+y = 7 \\implies y = 3$\n\n$x + y = 1 + 3 = 4$"
+    "pembahasan": "**Langkah 1: Hitung perkalian $AB$**\n\n$$\nAB = \\begin{pmatrix} 2x + 3 & 4 + y \\\\ x + 3 & 2 + y \\end{pmatrix} = \\begin{pmatrix} 5 & 7 \\\\ 4 & 5 \\end{pmatrix}\n$$\n\n**Langkah 2: Cari nilai $x$ dan $y$**\n\n$$\n\\begin{aligned}\n2x + 3 &= 5 \\Rightarrow x = 1 \\\\\n4 + y &= 7 \\Rightarrow y = 3\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 1 + 3 = 4\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y = \\mathbf{4}$ (Jawaban: **B**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, maka $det(2A)$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, maka $\\det(2A)$ adalah...",
     "pilihan": [
       "$-4$",
       "$-8$",
@@ -249,12 +249,12 @@
       "$16$"
     ],
     "jawaban": "B",
-    "pembahasan": "$det(A) = (1)(4) - (2)(3) = 4 - 6 = -2$\n\n$det(2A) = 2^2 \\times det(A) = 4 \\times (-2) = -8$"
+    "pembahasan": "**Langkah 1: Hitung $\\det(A)$**\n\n$$\n\\det(A) = (1)(4) - (2)(3) = 4 - 6 = -2\n$$\n\n**Langkah 2: Gunakan sifat $\\det(kA) = k^n \\det(A)$**\n\nKarena matriks $A$ berordo $2 \\times 2$, maka $n = 2$:\n\n$$\n\\det(2A) = 2^2 \\cdot \\det(A) = 4 \\cdot (-2) = -8\n$$\n\n**Kesimpulan:** Jadi, $\\det(2A) = \\mathbf{-8}$ (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & 2 & 0 \\\\ 3 & 4 & 3 \\end{pmatrix}$, maka $det(A)$ adalah...",
+    "pertanyaan": "Jika matriks $A = \\begin{pmatrix} 1 & 0 & 0 \\\\ 2 & 2 & 0 \\\\ 3 & 4 & 3 \\end{pmatrix}$, maka $\\det(A)$ adalah...",
     "pilihan": [
       "$1$",
       "$2$",
@@ -263,7 +263,7 @@
       "$12$"
     ],
     "jawaban": "D",
-    "pembahasan": "Matriks A adalah matriks segitiga bawah.\n\n$det(A) = 1 \\times 2 \\times 3 = 6$"
+    "pembahasan": "**Langkah 1: Kalikan elemen diagonal utama**\n\nMatriks $A$ adalah matriks segitiga bawah, sehingga determinannya merupakan hasil kali elemen-elemen pada diagonal utama:\n\n$$\n\\det(A) = 1 \\cdot 2 \\cdot 3 = 6\n$$\n\n**Kesimpulan:** Jadi, $\\det(A) = \\mathbf{6}$ (Jawaban: **D**)."
   },
   {
     "id": 20,
@@ -277,6 +277,6 @@
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Pola matriks ini:\n\n$A^1 = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^3 = \\begin{pmatrix} 1 & 3 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^n = \\begin{pmatrix} 1 & n \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^{10} = \\begin{pmatrix} 1 & 10 \\\\ 0 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Cari pola pangkat matriks $A$**\n\n$$\n\\begin{aligned}\nA^2 &= \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} \\\\\nA^3 &= \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 3 \\\\ 0 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\nTerlihat pola umum $A^n = \\begin{pmatrix} 1 & n \\\\ 0 & 1 \\end{pmatrix}$.\n\n**Langkah 2: Substitusi $n = 10$**\n\n$$\nA^{10} = \\begin{pmatrix} 1 & 10 \\\\ 0 & 1 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $A^{10} = \\begin{pmatrix} 1 & 10 \\\\ 0 & 1 \\end{pmatrix}$ (Jawaban: **A**)."
   }
 ]
