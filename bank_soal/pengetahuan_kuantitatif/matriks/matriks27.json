@@ -2,7 +2,7 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Matriks $A=\\begin{pmatrix}x & y\\\\z & t\\end{pmatrix}$ memiliki determinan 3. Matriks baru $C=\\begin{pmatrix}3 y & 2 x\\\\3 t & 2 z\\end{pmatrix}$. Berapa determinan C?",
+    "pertanyaan": "Matriks $A = \\begin{pmatrix} x & y \\\\ z & t \\end{pmatrix}$ memiliki determinan $3$. Matriks baru $C = \\begin{pmatrix} 3y & 2x \\\\ 3t & 2z \\end{pmatrix}$. Berapa determinan $C$?",
     "pilihan": [
       "$-15$",
       "$-18$",
@@ -11,12 +11,12 @@
       "$18$"
     ],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nPerubahan kolom setara perkalian kanan $C=AL$, dengan $L=\\begin{pmatrix}0 & 2\\\\3 & 0\\end{pmatrix}$.\n\nLangkah 2\nHitung $\\det(L)=-6$. Jadi $\\det(C)=\\det(A)\\det(L)$.\n\nLangkah 3\nHasil yang diminta adalah $-18$.\n\nJawaban: B — $-18$."
+    "pembahasan": "**Langkah 1: Nyatakan $C$ sebagai perkalian kanan $C = AL$**\n\n$$\n\\begin{pmatrix} 3y & 2x \\\\ 3t & 2z \\end{pmatrix} = \\begin{pmatrix} x & y \\\\ z & t \\end{pmatrix} \\begin{pmatrix} 0 & 2 \\\\ 3 & 0 \\end{pmatrix}\n$$\n\n**Langkah 2: Hitung $\\det(C) = \\det(A) \\cdot \\det(L)$**\n\n$$\n\\begin{aligned}\n\\det(L) &= (0)(0) - (2)(3) = -6 \\\\\n\\det(C) &= (3)(-6) = -18\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, determinan $C$ adalah **$-18$** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}4 & -3\\\\2 & -2\\\\-1 & 5\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}-2 & -3 & 2\\\\-3 & -1 & 3\\end{pmatrix}$.\n\nJika $C=BA$, tentukan determinan $C$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 4 & -3 \\\\ 2 & -2 \\\\ -1 & 5 \\end{pmatrix}$ serta $B = \\begin{pmatrix} -2 & -3 & 2 \\\\ -3 & -1 & 3 \\end{pmatrix}$. Jika $C = BA$, tentukan determinan $C$.",
     "pilihan": [
       "$-84$",
       "$-35$",
@@ -25,12 +25,12 @@
       "$-49$"
     ],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nB 2×3 dan A 3×2, sehingga BA berordo 2×2.\n\nLangkah 2\nHitung hasil kali baris B dan kolom A, sehingga $C=\\begin{pmatrix}-16 & 22\\\\-17 & 26\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $-42$.\n\nJawaban: D — $-42$."
+    "pembahasan": "**Langkah 1: Hitung matriks $C = BA$ (ordo $2 \\times 2$)**\n\n$$\n\\begin{aligned}\nC_{11} &= (-2)(4) + (-3)(2) + (2)(-1) = -16 \\\\\nC_{12} &= (-2)(-3) + (-3)(-2) + (2)(5) = 22 \\\\\nC_{21} &= (-3)(4) + (-1)(2) + (3)(-1) = -17 \\\\\nC_{22} &= (-3)(-3) + (-1)(-2) + (3)(5) = 26\n\\end{aligned}\n$$\n\nDiperoleh $C = \\begin{pmatrix} -16 & 22 \\\\ -17 & 26 \\end{pmatrix}$.\n\n**Langkah 2: Hitung determinan $C$**\n\n$$\n\\det(C) = (-16)(26) - (22)(-17) = -416 + 374 = -42\n$$\n\n**Kesimpulan:** Jadi, determinan $C$ adalah **$-42$** (Jawaban: **D**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}2 & 1\\\\1 & -1\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}4 & -3\\\\-3 & -2\\end{pmatrix}$.\n\nDiketahui $AXB=\\begin{pmatrix}1 & -39\\\\5 & 9\\end{pmatrix}$. Tentukan jumlah elemen diagonal utama $X$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & -1 \\end{pmatrix}$ serta $B = \\begin{pmatrix} 4 & -3 \\\\ -3 & -2 \\end{pmatrix}$. Jika $AXB = \\begin{pmatrix} 1 & -39 \\\\ 5 & 9 \\end{pmatrix}$, tentukan jumlah elemen diagonal utama $X$.",
     "pilihan": [
       "$8$",
       "$7$",
@@ -39,12 +39,12 @@
       "$14$"
     ],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nKarena A, B invertibel, kalikan kiri oleh invers A dan kanan oleh invers B: $X=A^{-1}CB^{-1}$. Di sini C adalah ruas kanan.\n\nLangkah 2\nHitung $A^{-1}C=\\begin{pmatrix}2 & -10\\\\-3 & -19\\end{pmatrix}$ lalu kalikan $B^{-1}=\\begin{pmatrix}\\frac{2}{17} & - \\frac{3}{17}\\\\- \\frac{3}{17} & - \\frac{4}{17}\\end{pmatrix}$. Hasil $X=\\begin{pmatrix}2 & 2\\\\3 & 5\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $7$.\n\nJawaban: B — $7$."
+    "pembahasan": "**Langkah 1: Kalikan dari kiri dengan $A^{-1}$**\n\n$$\n\\det(A) = (2)(-1) - (1)(1) = -3\n$$\n\n$$\n\\begin{aligned}\nXB &= -\\frac{1}{3} \\begin{pmatrix} -1 & -1 \\\\ -1 & 2 \\end{pmatrix} \\begin{pmatrix} 1 & -39 \\\\ 5 & 9 \\end{pmatrix} \\\\\n&= -\\frac{1}{3} \\begin{pmatrix} -6 & 30 \\\\ 9 & 57 \\end{pmatrix} = \\begin{pmatrix} 2 & -10 \\\\ -3 & -19 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Kalikan dari kanan dengan $B^{-1}$**\n\n$$\n\\det(B) = (4)(-2) - (-3)(-3) = -17\n$$\n\n$$\n\\begin{aligned}\nX &= -\\frac{1}{17} \\begin{pmatrix} 2 & -10 \\\\ -3 & -19 \\end{pmatrix} \\begin{pmatrix} -2 & 3 \\\\ 3 & 4 \\end{pmatrix} \\\\\n&= -\\frac{1}{17} \\begin{pmatrix} -34 & -34 \\\\ -51 & -85 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 3 & 5 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan elemen diagonal utama $X$**\n\n$$\n2 + 5 = 7\n$$\n\n**Kesimpulan:** Jadi, jumlah elemen diagonal utama $X$ adalah **$7$** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}1 & 5\\\\0 & -3\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}0 & 5\\\\-2 & 0\\end{pmatrix}$.\n\nJika $C=AB-BA$, tentukan selisih elemen $C_{12}-C_{21}$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 1 & 5 \\\\ 0 & -3 \\end{pmatrix}$ serta $B = \\begin{pmatrix} 0 & 5 \\\\ -2 & 0 \\end{pmatrix}$. Jika $C = AB - BA$, tentukan selisih elemen $C_{12} - C_{21}$.",
     "pilihan": [
       "$-12$",
       "$10$",
@@ -53,12 +53,12 @@
       "$24$"
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nHitung dua urutan terpisah: $AB=\\begin{pmatrix}-10 & 5\\\\6 & 0\\end{pmatrix}$ dan $BA=\\begin{pmatrix}0 & -15\\\\-2 & -10\\end{pmatrix}$.\n\nLangkah 2\nKurangkan dengan urutan yang diminta: $C=\\begin{pmatrix}-10 & 20\\\\8 & 10\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $12$.\n\nJawaban: C — $12$."
+    "pembahasan": "**Langkah 1: Hitung $AB$ dan $BA$**\n\n$$\n\\begin{aligned}\nAB &= \\begin{pmatrix} 1 & 5 \\\\ 0 & -3 \\end{pmatrix} \\begin{pmatrix} 0 & 5 \\\\ -2 & 0 \\end{pmatrix} = \\begin{pmatrix} -10 & 5 \\\\ 6 & 0 \\end{pmatrix} \\\\\nBA &= \\begin{pmatrix} 0 & 5 \\\\ -2 & 0 \\end{pmatrix} \\begin{pmatrix} 1 & 5 \\\\ 0 & -3 \\end{pmatrix} = \\begin{pmatrix} 0 & -15 \\\\ -2 & -10 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $C = AB - BA$ dan selisih $C_{12} - C_{21}$**\n\n$$\nC = \\begin{pmatrix} -10 & 5 \\\\ 6 & 0 \\end{pmatrix} - \\begin{pmatrix} 0 & -15 \\\\ -2 & -10 \\end{pmatrix} = \\begin{pmatrix} -10 & 20 \\\\ 8 & 10 \\end{pmatrix}\n$$\n\n$$\nC_{12} - C_{21} = 20 - 8 = 12\n$$\n\n**Kesimpulan:** Jadi, nilai $C_{12} - C_{21} = \\mathbf{12}$ (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Sebuah pabrik memerlukan tiga jenis bahan untuk dua produk. Matriks kebutuhan per unit produk adalah $\\begin{pmatrix}3 & 3\\\\2 & 5\\\\5 & 3\\end{pmatrix}$ (baris = bahan; kolom = produk). Vektor jumlah produksi yang direncanakan $\\begin{pmatrix}4\\\\3\\end{pmatrix}$. Tentukan selisih pemakaian bahan ketiga dan kedua.",
+    "pertanyaan": "Sebuah pabrik memerlukan tiga jenis bahan untuk dua produk. Matriks kebutuhan per unit produk adalah $\\begin{pmatrix} 3 & 3 \\\\ 2 & 5 \\\\ 5 & 3 \\end{pmatrix}$ (baris = bahan; kolom = produk). Vektor jumlah produksi yang direncanakan $\\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix}$. Tentukan selisih pemakaian bahan ketiga dan kedua.",
     "pilihan": [
       "$6$",
       "$5$",
@@ -67,12 +67,12 @@
       "$8$"
     ],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nKebutuhan bahan adalah hasil kali matriks kebutuhan dan vektor produksi, $AP=\\begin{pmatrix}21\\\\23\\\\29\\end{pmatrix}$.\n\nLangkah 2\nSetiap baris hasil menunjukkan satu jenis bahan. Perubahan produksi dihitung dengan mengganti vektor jumlah produksi.\n\nLangkah 3\nHasil yang diminta adalah $6$.\n\nJawaban: A — $6$."
+    "pembahasan": "**Langkah 1: Hitung vektor kebutuhan total bahan ($AP$)**\n\n$$\n\\begin{aligned}\nAP &= \\begin{pmatrix} 3 & 3 \\\\ 2 & 5 \\\\ 5 & 3 \\end{pmatrix} \\begin{pmatrix} 4 \\\\ 3 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 12 + 9 \\\\ 8 + 15 \\\\ 20 + 9 \\end{pmatrix} = \\begin{pmatrix} 21 \\\\ 23 \\\\ 29 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung selisih pemakaian bahan ketiga dan kedua**\n\n$$\n29 - 23 = 6\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$6$** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "A berordo 2×2. Berapakah jumlah elemen diagonal A?\n\n(1) $\\operatorname{tr}(2A)=12$ (tr adalah jumlah diagonal).\n\n(2) $\\det(A)=5$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pertanyaan": "$A$ berordo $2 \\times 2$. Berapakah jumlah elemen diagonal $A$?\n\n(1) $\\operatorname{tr}(2A) = 12$ ($\\operatorname{tr}$ adalah jumlah diagonal).\n\n(2) $\\det(A) = 5$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -81,12 +81,12 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\n(1) memberi tr(A)=6.\n\nLangkah 2\n(2) tidak menentukan jumlah diagonal; diag(1,5) dan diag(-1,-5) berproduk 5.\n\nLangkah 3\nHanya (1) cukup.\n\nKesimpulan: jawaban A."
+    "pembahasan": "**Langkah 1: Analisis pernyataan (1)**\n\nKarena $\\operatorname{tr}(kA) = k\\operatorname{tr}(A)$, maka:\n\n$$\n2\\operatorname{tr}(A) = 12 \\Rightarrow \\operatorname{tr}(A) = 6\n$$\n\nJadi pernyataan **(1) saja cukup**.\n\n**Langkah 2: Analisis pernyataan (2)**\n\nMengetahui $\\det(A) = 5$ tidak menentukan jumlah elemen diagonalnya (misalnya $\\operatorname{diag}(1, 5)$ memiliki $\\operatorname{tr} = 6$, sedangkan $\\operatorname{diag}(-1, -5)$ memiliki $\\operatorname{tr} = -6$). Jadi pernyataan **(2) saja tidak cukup**.\n\n**Kesimpulan:** Jadi, pernyataan **(1) SAJA cukup**, tetapi pernyataan (2) SAJA tidak cukup (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}5 & -2\\\\0 & 2\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}4 & 3\\\\0 & 2\\end{pmatrix}$.\n\nDiketahui $XA+B=\\begin{pmatrix}-6 & 1\\\\-10 & 8\\end{pmatrix}$. Tentukan jumlah seluruh elemen $X$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 5 & -2 \\\\ 0 & 2 \\end{pmatrix}$ serta $B = \\begin{pmatrix} 4 & 3 \\\\ 0 & 2 \\end{pmatrix}$. Jika $XA + B = \\begin{pmatrix} -6 & 1 \\\\ -10 & 8 \\end{pmatrix}$, tentukan jumlah seluruh elemen $X$.",
     "pilihan": [
       "$6$",
       "$-6$",
@@ -95,12 +95,12 @@
       "$-12$"
     ],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nKurangkan B dari ruas kanan: $XA=\\begin{pmatrix}-10 & -2\\\\-10 & 6\\end{pmatrix}$.\n\nLangkah 2\nKalikan kanan dengan invers A, bukan kiri. $X=\\begin{pmatrix}-2 & -3\\\\-2 & 1\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $-6$.\n\nJawaban: B — $-6$."
+    "pembahasan": "**Langkah 1: Pindahkan matriks $B$ ke ruas kanan**\n\n$$\nXA = \\begin{pmatrix} -6 & 1 \\\\ -10 & 8 \\end{pmatrix} - \\begin{pmatrix} 4 & 3 \\\\ 0 & 2 \\end{pmatrix} = \\begin{pmatrix} -10 & -2 \\\\ -10 & 6 \\end{pmatrix}\n$$\n\n**Langkah 2: Kalikan dari kanan dengan $A^{-1}$**\n\n$$\n\\det(A) = (5)(2) - (-2)(0) = 10\n$$\n\n$$\n\\begin{aligned}\nX &= \\frac{1}{10} \\begin{pmatrix} -10 & -2 \\\\ -10 & 6 \\end{pmatrix} \\begin{pmatrix} 2 & 2 \\\\ 0 & 5 \\end{pmatrix} \\\\\n&= \\frac{1}{10} \\begin{pmatrix} -20 & -30 \\\\ -20 & 10 \\end{pmatrix} = \\begin{pmatrix} -2 & -3 \\\\ -2 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 3: Jumlahkan seluruh elemen matriks $X$**\n\n$$\n-2 + (-3) + (-2) + 1 = -6\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh elemen $X$ adalah **$-6$** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Matriks $A=\\begin{pmatrix}x & 2 & 2\\\\1 & 8 & 0\\\\0 & 0 & 6\\end{pmatrix}$ memiliki $\\det(A)=324$. Tentukan $x-3$.",
+    "pertanyaan": "Matriks $A = \\begin{pmatrix} x & 2 & 2 \\\\ 1 & 8 & 0 \\\\ 0 & 0 & 6 \\end{pmatrix}$ memiliki $\\det(A) = 324$. Tentukan $x - 3$.",
     "pilihan": [
       "$3$",
       "$4$",
@@ -109,12 +109,12 @@
       "$8$"
     ],
     "jawaban": "B",
-    "pembahasan": "Langkah 1\nEkspansi sepanjang baris ketiga: $\\det(A)=48 x - 12$.\n\nLangkah 2\nSamakan dengan determinan yang diketahui, selesaikan persamaan linear dan peroleh $x=7$.\n\nLangkah 3\nHasil yang diminta adalah $4$.\n\nJawaban: B — $4$."
+    "pembahasan": "**Langkah 1: Hitung $\\det(A)$ dengan ekspansi baris ketiga**\n\n$$\n\\det(A) = 6\\det\\begin{pmatrix} x & 2 \\\\ 1 & 8 \\end{pmatrix} = 6(8x - 2) = 48x - 12\n$$\n\n**Langkah 2: Selesaikan untuk $x$ dan hitung $x - 3$**\n\n$$\n\\begin{aligned}\n48x - 12 &= 324 \\\\\n48x &= 336 \\Rightarrow x = 7 \\\\\nx - 3 &= 7 - 3 = 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x - 3 = \\mathbf{4}$ (Jawaban: **B**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}2 & -1\\\\3 & 3\\end{pmatrix}$.\n\nDiketahui $A(X^{-1})^T=\\begin{pmatrix}\\frac{5}{6} & \\frac{3}{2}\\\\-1 & 0\\end{pmatrix}$. Tentukan determinan $X$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 2 & -1 \\\\ 3 & 3 \\end{pmatrix}$. Jika $A(X^{-1})^T = \\begin{pmatrix} \\frac{5}{6} & \\frac{3}{2} \\\\ -1 & 0 \\end{pmatrix}$, tentukan determinan $X$.",
     "pilihan": [
       "$5$",
       "$-6$",
@@ -123,12 +123,12 @@
       "$12$"
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nKalikan dari kiri dengan invers A: $(X^{-1})^T=\\begin{pmatrix}\\frac{1}{6} & \\frac{1}{2}\\\\- \\frac{1}{2} & - \\frac{1}{2}\\end{pmatrix}$.\n\nLangkah 2\nTranspose lalu inverskan, menghasilkan $X=\\begin{pmatrix}-3 & 3\\\\-3 & 1\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $6$.\n\nJawaban: C — $6$."
+    "pembahasan": "**Langkah 1: Gunakan sifat determinan secara langsung**\n\n$$\n\\begin{aligned}\n\\det(A) &= (2)(3) - (-1)(3) = 9 \\\\\n\\det\\begin{pmatrix} \\frac{5}{6} & \\frac{3}{2} \\\\ -1 & 0 \\end{pmatrix} &= 0 - \\left(\\frac{3}{2}\\right)(-1) = \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $\\det(X)$**\n\nKarena $\\det((X^{-1})^T) = \\frac{1}{\\det(X)}$, maka:\n\n$$\n9 \\cdot \\frac{1}{\\det(X)} = \\frac{3}{2} \\Rightarrow \\det(X) = 9 \\cdot \\frac{2}{3} = 6\n$$\n\n**Kesimpulan:** Jadi, determinan $X$ adalah **$6$** (Jawaban: **C**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Dua cabang memesan tiga jenis produk dengan matriks $\\begin{pmatrix}2 & 1 & 1\\\\2 & 4 & 2\\end{pmatrix}$ (baris = cabang; kolom = produk). Kebutuhan dua sumber daya per unit tiap produk diberikan oleh $\\begin{pmatrix}2 & 1\\\\1 & 3\\\\1 & 2\\end{pmatrix}$ (baris = produk; kolom = sumber daya). Tentukan total kebutuhan sumber daya kedua di cabang pertama.",
+    "pertanyaan": "Dua cabang memesan tiga jenis produk dengan matriks $\\begin{pmatrix} 2 & 1 & 1 \\\\ 2 & 4 & 2 \\end{pmatrix}$ (baris = cabang; kolom = produk). Kebutuhan dua sumber daya per unit tiap produk diberikan oleh $\\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\\\ 1 & 2 \\end{pmatrix}$ (baris = produk; kolom = sumber daya). Tentukan total kebutuhan sumber daya kedua di cabang pertama.",
     "pilihan": [
       "$14$",
       "$8$",
@@ -137,12 +137,12 @@
       "$9$"
     ],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nJumlah produk cabang dikalikan kebutuhan tiap produk, sehingga matriks hasil AB berordo 2×2.\n\nLangkah 2\nHitung hasil kali baris-kolom: $AB=\\begin{pmatrix}6 & 7\\\\10 & 18\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $7$.\n\nJawaban: D — $7$."
+    "pembahasan": "**Langkah 1: Hitung elemen baris ke-$1$ kolom ke-$2$ dari $AB$**\n\n$$\n\\begin{aligned}\n(AB)_{12} &= (2)(1) + (1)(3) + (1)(2) \\\\\n&= 2 + 3 + 2 = 7\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total kebutuhan sumber daya kedua di cabang pertama adalah **$7$** (Jawaban: **D**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}-3 & 3\\\\4 & 0\\end{pmatrix}$ dan $B=\\begin{pmatrix}-3 & 3\\\\3 & -2\\end{pmatrix}$. Jika $BA\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$, tentukan $x+y$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} -3 & 3 \\\\ 4 & 0 \\end{pmatrix}$ dan $B = \\begin{pmatrix} -3 & 3 \\\\ 3 & -2 \\end{pmatrix}$. Jika $BA\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$, tentukan $x + y$.",
     "pilihan": [
       "$2$",
       "$-3$",
@@ -151,26 +151,26 @@
       "$3$"
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nKalikan kiri oleh invers B: $A\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}3\\\\4\\end{pmatrix}$.\n\nLangkah 2\nKalikan kiri oleh invers A, sehingga $\\begin{pmatrix}x\\\\y\\end{pmatrix}=\\begin{pmatrix}1\\\\2\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $3$.\n\nJawaban: E — $3$."
+    "pembahasan": "**Langkah 1: Kalikan dari kiri dengan $B^{-1}$**\n\n$$\n\\det(B) = (-3)(-2) - (3)(3) = 6 - 9 = -3\n$$\n\n$$\n\\begin{aligned}\nA\\begin{pmatrix} x \\\\ y \\end{pmatrix} &= -\\frac{1}{3} \\begin{pmatrix} -2 & -3 \\\\ -3 & -3 \\end{pmatrix} \\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix} \\\\\n&= -\\frac{1}{3} \\begin{pmatrix} -9 \\\\ -12 \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 4 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Selesaikan sistem $A\\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ 4 \\end{pmatrix}$**\n\n$$\n\\begin{aligned}\n4x &= 4 \\Rightarrow x = 1 \\\\\n-3(1) + 3y &= 3 \\Rightarrow 3y = 6 \\Rightarrow y = 2 \\\\\nx + y &= 1 + 2 = 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y = \\mathbf{3}$ (Jawaban: **E**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}2 & 1\\\\1 & 4\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}1 & 1\\\\0 & 1\\end{pmatrix}$.\n\nJika $C=(AB)^{-1}$, tentukan matriks $C$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 4 \\end{pmatrix}$ serta $B = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$. Jika $C = (AB)^{-1}$, tentukan matriks $C$.",
     "pilihan": [
-      "$\\begin{pmatrix}- \\frac{3}{7} & \\frac{5}{7}\\\\\\frac{2}{7} & - \\frac{1}{7}\\end{pmatrix}$",
-      "$\\begin{pmatrix}\\frac{5}{7} & - \\frac{1}{7}\\\\- \\frac{3}{7} & \\frac{2}{7}\\end{pmatrix}$",
-      "$\\begin{pmatrix}\\frac{10}{7} & - \\frac{6}{7}\\\\- \\frac{2}{7} & \\frac{4}{7}\\end{pmatrix}$",
-      "$\\begin{pmatrix}\\frac{5}{7} & - \\frac{3}{7}\\\\- \\frac{1}{7} & \\frac{2}{7}\\end{pmatrix}$",
-      "$\\begin{pmatrix}- \\frac{5}{7} & \\frac{3}{7}\\\\\\frac{1}{7} & - \\frac{2}{7}\\end{pmatrix}$"
+      "$\\begin{pmatrix} -\\frac{3}{7} & \\frac{5}{7} \\\\ \\frac{2}{7} & -\\frac{1}{7} \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\frac{5}{7} & -\\frac{1}{7} \\\\ -\\frac{3}{7} & \\frac{2}{7} \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\frac{10}{7} & -\\frac{6}{7} \\\\ -\\frac{2}{7} & \\frac{4}{7} \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\frac{5}{7} & -\\frac{3}{7} \\\\ -\\frac{1}{7} & \\frac{2}{7} \\end{pmatrix}$",
+      "$\\begin{pmatrix} -\\frac{5}{7} & \\frac{3}{7} \\\\ \\frac{1}{7} & -\\frac{2}{7} \\end{pmatrix}$"
     ],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nInvers hasil kali membalik urutan: $(AB)^{-1}=B^{-1}A^{-1}$.\n\nLangkah 2\nHitung $B^{-1}=\\begin{pmatrix}1 & -1\\\\0 & 1\\end{pmatrix}$ dan $A^{-1}=\\begin{pmatrix}\\frac{4}{7} & - \\frac{1}{7}\\\\- \\frac{1}{7} & \\frac{2}{7}\\end{pmatrix}$, sehingga $C=\\begin{pmatrix}\\frac{5}{7} & - \\frac{3}{7}\\\\- \\frac{1}{7} & \\frac{2}{7}\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $\\begin{pmatrix}\\frac{5}{7} & - \\frac{3}{7}\\\\- \\frac{1}{7} & \\frac{2}{7}\\end{pmatrix}$.\n\nJawaban: D — $\\begin{pmatrix}\\frac{5}{7} & - \\frac{3}{7}\\\\- \\frac{1}{7} & \\frac{2}{7}\\end{pmatrix}$."
+    "pembahasan": "**Langkah 1: Gunakan sifat $(AB)^{-1} = B^{-1}A^{-1}$**\n\n$$\n\\begin{aligned}\nB^{-1} &= \\begin{pmatrix} 1 & -1 \\\\ 0 & 1 \\end{pmatrix} \\\\\nA^{-1} &= \\frac{1}{7} \\begin{pmatrix} 4 & -1 \\\\ -1 & 2 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Kalikan $B^{-1}A^{-1}$**\n\n$$\n\\begin{aligned}\nC &= \\frac{1}{7} \\begin{pmatrix} 1 & -1 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 4 & -1 \\\\ -1 & 2 \\end{pmatrix} \\\\\n&= \\frac{1}{7} \\begin{pmatrix} 5 & -3 \\\\ -1 & 2 \\end{pmatrix} = \\begin{pmatrix} \\frac{5}{7} & -\\frac{3}{7} \\\\ -\\frac{1}{7} & \\frac{2}{7} \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $C = \\begin{pmatrix} \\frac{5}{7} & -\\frac{3}{7} \\\\ -\\frac{1}{7} & \\frac{2}{7} \\end{pmatrix}$ (Jawaban: **D**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $A=\\begin{pmatrix}1 & 4 & 3\\\\6 & x & 18\\\\3 & 12 & 11\\end{pmatrix}$ dan $\\det(A)=6$, tentukan $2x-1$.",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 4 & 3 \\\\ 6 & x & 18 \\\\ 3 & 12 & 11 \\end{pmatrix}$ dan $\\det(A) = 6$, tentukan $2x - 1$.",
     "pilihan": [
       "$53$",
       "$-53$",
@@ -179,26 +179,26 @@
       "$106$"
     ],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nKurangi baris kedua dengan 6 kali baris pertama, dan baris ketiga dengan 3 kali baris pertama; determinan tetap.\n\nLangkah 2\nBentuk menjadi $\\begin{pmatrix}1 & 4 & 3\\\\0 & x - 24 & 0\\\\0 & 0 & 2\\end{pmatrix}$, sehingga $\\det(A)=2 x - 48$. Jadi $x=27$.\n\nLangkah 3\nHasil yang diminta adalah $53$.\n\nJawaban: A — $53$."
+    "pembahasan": "**Langkah 1: Reduksi ke matriks segitiga atas dengan OBE**\n\nLakukan $B_2 \\leftarrow B_2 - 6B_1$ dan $B_3 \\leftarrow B_3 - 3B_1$:\n\n$$\n\\begin{pmatrix} 1 & 4 & 3 \\\\ 0 & x - 24 & 0 \\\\ 0 & 0 & 2 \\end{pmatrix}\n$$\n\n**Langkah 2: Cari $x$ dari $\\det(A) = 6$ dan hitung $2x - 1$**\n\n$$\n\\begin{aligned}\n1(x - 24)(2) &= 6 \\\\\n2x - 48 &= 6 \\\\\n2x &= 54 \\Rightarrow x = 27 \\\\\n2x - 1 &= 2(27) - 1 = 53\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $2x - 1 = \\mathbf{53}$ (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Dua kelompok memiliki jumlah awal $\\begin{pmatrix}140\\\\90\\end{pmatrix}$. Matriks transisi $\\begin{pmatrix}\\frac{2}{5} & \\frac{1}{5}\\\\\\frac{3}{5} & \\frac{4}{5}\\end{pmatrix}$ menyatakan proporsi perpindahan per tahap, kolom asal dan baris tujuan. Dengan model yang sama setiap tahap, tentukan perkiraan proporsi anggota kelompok pertama setelah dua tahap.",
+    "pertanyaan": "Dua kelompok memiliki jumlah awal $\\begin{pmatrix} 140 \\\\ 90 \\end{pmatrix}$. Matriks transisi $\\begin{pmatrix} \\frac{2}{5} & \\frac{1}{5} \\\\ \\frac{3}{5} & \\frac{4}{5} \\end{pmatrix}$ menyatakan proporsi perpindahan per tahap, kolom asal dan baris tujuan. Dengan model yang sama setiap tahap, tentukan perkiraan proporsi anggota kelompok pertama setelah dua tahap.",
     "pilihan": [
       "$\\frac{304}{575}$",
       "$\\frac{727}{575}$",
-      "$- \\frac{152}{575}$",
+      "$-\\frac{152}{575}$",
       "$\\frac{152}{575}$",
-      "$- \\frac{423}{575}$"
+      "$-\\frac{423}{575}$"
     ],
     "jawaban": "D",
-    "pembahasan": "Langkah 1\nKalikan matriks transisi dengan vektor awal untuk tahap pertama: $Av=\\begin{pmatrix}74\\\\156\\end{pmatrix}$.\n\nLangkah 2\nKalikan sekali lagi: $A^2v=\\begin{pmatrix}\\frac{304}{5}\\\\\\frac{846}{5}\\end{pmatrix}$. Total anggota tetap $230$.\n\nLangkah 3\nHasil yang diminta adalah $\\frac{152}{575}$.\n\nJawaban: D — $\\frac{152}{575}$."
+    "pembahasan": "**Langkah 1: Hitung jumlah anggota setelah tahap $1$ dan $2$**\n\n$$\n\\begin{aligned}\nAv &= \\begin{pmatrix} \\frac{2}{5} & \\frac{1}{5} \\\\ \\frac{3}{5} & \\frac{4}{5} \\end{pmatrix} \\begin{pmatrix} 140 \\\\ 90 \\end{pmatrix} = \\begin{pmatrix} 56 + 18 \\\\ 84 + 72 \\end{pmatrix} = \\begin{pmatrix} 74 \\\\ 156 \\end{pmatrix} \\\\\nA^2v &= \\begin{pmatrix} \\frac{2}{5} & \\frac{1}{5} \\\\ \\frac{3}{5} & \\frac{4}{5} \\end{pmatrix} \\begin{pmatrix} 74 \\\\ 156 \\end{pmatrix} = \\begin{pmatrix} \\frac{148 + 156}{5} \\\\ \\frac{222 + 624}{5} \\end{pmatrix} = \\begin{pmatrix} \\frac{304}{5} \\\\ \\frac{846}{5} \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung proporsi kelompok pertama**\n\nTotal anggota tetap $140 + 90 = 230$:\n\n$$\n\\frac{\\frac{304}{5}}{230} = \\frac{304}{1150} = \\frac{152}{575}\n$$\n\n**Kesimpulan:** Jadi, proporsinya adalah **$\\frac{152}{575}$** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}-3 & 1\\\\4 & 0\\end{pmatrix}$.\n\nDiketahui $AX^T=\\begin{pmatrix}-14 & 11\\\\16 & -8\\end{pmatrix}$. Tentukan selisih elemen $X_{12}-X_{21}$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} -3 & 1 \\\\ 4 & 0 \\end{pmatrix}$. Jika $AX^T = \\begin{pmatrix} -14 & 11 \\\\ 16 & -8 \\end{pmatrix}$, tentukan selisih elemen $X_{12} - X_{21}$.",
     "pilihan": [
       "$-2$",
       "$1$",
@@ -207,12 +207,12 @@
       "$0$"
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nKalikan dari kiri dengan invers A: $X^T=\\begin{pmatrix}4 & -2\\\\-2 & 5\\end{pmatrix}$.\n\nLangkah 2\nTranspose untuk menemukan $X=\\begin{pmatrix}4 & -2\\\\-2 & 5\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $0$.\n\nJawaban: E — $0$."
+    "pembahasan": "**Langkah 1: Kalikan dari kiri dengan $A^{-1}$**\n\n$$\n\\det(A) = (-3)(0) - (1)(4) = -4\n$$\n\n$$\n\\begin{aligned}\nX^T &= -\\frac{1}{4} \\begin{pmatrix} 0 & -1 \\\\ -4 & -3 \\end{pmatrix} \\begin{pmatrix} -14 & 11 \\\\ 16 & -8 \\end{pmatrix} \\\\\n&= -\\frac{1}{4} \\begin{pmatrix} -16 & 8 \\\\ 8 & -20 \\end{pmatrix} = \\begin{pmatrix} 4 & -2 \\\\ -2 & 5 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Transpose untuk memperoleh $X$ dan hitung $X_{12} - X_{21}$**\n\n$$\nX = \\begin{pmatrix} 4 & -2 \\\\ -2 & 5 \\end{pmatrix} \\Rightarrow X_{12} - X_{21} = -2 - (-2) = 0\n$$\n\n**Kesimpulan:** Jadi, nilai $X_{12} - X_{21} = \\mathbf{0}$ (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}1 & 5\\\\0 & 1\\end{pmatrix}$.\n\nJika $C=A^{19}-A$, tentukan jumlah seluruh elemen $C$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 1 & 5 \\\\ 0 & 1 \\end{pmatrix}$. Jika $C = A^{19} - A$, tentukan jumlah seluruh elemen $C$.",
     "pilihan": [
       "$90$",
       "$75$",
@@ -221,26 +221,26 @@
       "$-90$"
     ],
     "jawaban": "A",
-    "pembahasan": "Langkah 1\nTulis $A=I+N$, dengan $N=\\begin{pmatrix}0 & 5\\\\0 & 0\\end{pmatrix}$ dan $N^2=O$.\n\nLangkah 2\nMaka $A^k=I+kN$. Substitusi $19$ sebagai k, lalu kurangi $1A$: $C=\\begin{pmatrix}0 & 90\\\\0 & 0\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $90$.\n\nJawaban: A — $90$."
+    "pembahasan": "**Langkah 1: Gunakan pola pangkat $A^k = \\begin{pmatrix} 1 & 5k \\\\ 0 & 1 \\end{pmatrix}$**\n\n$$\n\\begin{aligned}\nA^{19} &= \\begin{pmatrix} 1 & 95 \\\\ 0 & 1 \\end{pmatrix} \\\\\nC = A^{19} - A &= \\begin{pmatrix} 1 & 95 \\\\ 0 & 1 \\end{pmatrix} - \\begin{pmatrix} 1 & 5 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 0 & 90 \\\\ 0 & 0 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan seluruh elemen matriks $C$**\n\n$$\n0 + 90 + 0 + 0 = 90\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh elemen $C$ adalah **$90$** (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}2 & 1\\\\0 & 2\\end{pmatrix}$.\n\nJika $C=A^{4}$, tentukan matriks $C$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$. Jika $C = A^4$, tentukan matriks $C$.",
     "pilihan": [
-      "$\\begin{pmatrix}32 & 16\\\\16 & 0\\end{pmatrix}$",
-      "$\\begin{pmatrix}16 & 0\\\\32 & 16\\end{pmatrix}$",
-      "$\\begin{pmatrix}16 & 32\\\\0 & 16\\end{pmatrix}$",
-      "$\\begin{pmatrix}-16 & -32\\\\0 & -16\\end{pmatrix}$",
-      "$\\begin{pmatrix}32 & 64\\\\0 & 32\\end{pmatrix}$"
+      "$\\begin{pmatrix} 32 & 16 \\\\ 16 & 0 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 16 & 0 \\\\ 32 & 16 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 16 & 32 \\\\ 0 & 16 \\end{pmatrix}$",
+      "$\\begin{pmatrix} -16 & -32 \\\\ 0 & -16 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 32 & 64 \\\\ 0 & 32 \\end{pmatrix}$"
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nTulis $A=2I+N$, dengan $N=\\begin{pmatrix}0 & 1\\\\0 & 0\\end{pmatrix}$ dan $N^2=O$.\n\nLangkah 2\nBinomial matriks memberi $A^k=2^kI+k2^{k-1}N$. Untuk k=4, $C=\\begin{pmatrix}16 & 32\\\\0 & 16\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $\\begin{pmatrix}16 & 32\\\\0 & 16\\end{pmatrix}$.\n\nJawaban: C — $\\begin{pmatrix}16 & 32\\\\0 & 16\\end{pmatrix}$."
+    "pembahasan": "**Langkah 1: Gunakan dekomposisi $A = 2I + N$**\n\nDengan $N = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$ dan $N^2 = O$, berlaku ekspansi binomial:\n\n$$\nA^k = 2^k I + k \\cdot 2^{k-1} N\n$$\n\n**Langkah 2: Substitusi $k = 4$**\n\n$$\n\\begin{aligned}\nC = A^4 &= 2^4 I + 4 \\cdot 2^3 N \\\\\n&= 16I + 32N = \\begin{pmatrix} 16 & 32 \\\\ 0 & 16 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $C = \\begin{pmatrix} 16 & 32 \\\\ 0 & 16 \\end{pmatrix}$ (Jawaban: **C**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Matriks A berordo 2×2 memiliki determinan 24 dan jumlah elemen diagonal utama 11. Jika I matriks identitas, tentukan $\\det(A-I)+\\det(A+I)$.",
+    "pertanyaan": "Matriks $A$ berordo $2 \\times 2$ memiliki determinan $24$ dan jumlah elemen diagonal utama $11$. Jika $I$ matriks identitas, tentukan $\\det(A - I) + \\det(A + I)$.",
     "pilihan": [
       "$-50$",
       "$100$",
@@ -249,12 +249,12 @@
       "$58$"
     ],
     "jawaban": "C",
-    "pembahasan": "Langkah 1\nUntuk $A=\\begin{pmatrix}x & y\\\\z & t\\end{pmatrix}$, determinan $\\det(A+kI)=(x+k)(t+k)-yz$.\n\nLangkah 2\nBuka kurung: $\\det(A+kI)=\\det(A)+k(x+t)+k^2$. $\\det(A-I)=14$ dan $\\det(A+I)=36$. Jumlahkan keduanya.\n\nLangkah 3\nHasil yang diminta adalah $50$.\n\nJawaban: C — $50$."
+    "pembahasan": "**Langkah 1: Gunakan rumus $\\det(A + kI) = \\det(A) + k\\operatorname{tr}(A) + k^2$**\n\n$$\n\\begin{aligned}\n\\det(A - I) &= 24 - 11 + 1 = 14 \\\\\n\\det(A + I) &= 24 + 11 + 1 = 36\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan keduanya**\n\n$$\n14 + 36 = 50\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$50$** (Jawaban: **C**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $A=\\begin{pmatrix}-2 & 4\\\\5 & -1\\end{pmatrix}$\n\nserta $B=\\begin{pmatrix}0 & 3\\\\1 & 5\\end{pmatrix}$.\n\nJika $C=AB+BA$, tentukan jumlah elemen diagonal utama $C$.",
+    "pertanyaan": "Diketahui $A = \\begin{pmatrix} -2 & 4 \\\\ 5 & -1 \\end{pmatrix}$ serta $B = \\begin{pmatrix} 0 & 3 \\\\ 1 & 5 \\end{pmatrix}$. Jika $C = AB + BA$, tentukan jumlah elemen diagonal utama $C$.",
     "pilihan": [
       "$-28$",
       "$24$",
@@ -263,12 +263,12 @@
       "$28$"
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\nUrutan faktor menentukan hasil. Hitung $AB=\\begin{pmatrix}4 & 14\\\\-1 & 10\\end{pmatrix}$ dan $BA=\\begin{pmatrix}15 & -3\\\\23 & -1\\end{pmatrix}$.\n\nLangkah 2\nJumlahkan dua hasil, sehingga $C=\\begin{pmatrix}19 & 11\\\\22 & 9\\end{pmatrix}$.\n\nLangkah 3\nHasil yang diminta adalah $28$.\n\nJawaban: E — $28$."
+    "pembahasan": "**Langkah 1: Hitung $AB$ dan $BA$**\n\n$$\n\\begin{aligned}\nAB &= \\begin{pmatrix} -2 & 4 \\\\ 5 & -1 \\end{pmatrix} \\begin{pmatrix} 0 & 3 \\\\ 1 & 5 \\end{pmatrix} = \\begin{pmatrix} 4 & 14 \\\\ -1 & 10 \\end{pmatrix} \\\\\nBA &= \\begin{pmatrix} 0 & 3 \\\\ 1 & 5 \\end{pmatrix} \\begin{pmatrix} -2 & 4 \\\\ 5 & -1 \\end{pmatrix} = \\begin{pmatrix} 15 & -3 \\\\ 23 & -1 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Jumlahkan dan hitung trace matriks $C$**\n\n$$\n\\begin{aligned}\nC &= AB + BA = \\begin{pmatrix} 19 & 11 \\\\ 22 & 9 \\end{pmatrix} \\\\\nC_{11} + C_{22} &= 19 + 9 = 28\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah elemen diagonal utama $C$ adalah **$28$** (Jawaban: **E**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "A matriks 2×2. Apakah A mempunyai invers?\n\n(1) Jumlah baris pertama adalah 3.\n\n(2) Jumlah baris kedua adalah 3.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
+    "pertanyaan": "$A$ matriks $2 \\times 2$. Apakah $A$ mempunyai invers?\n\n(1) Jumlah baris pertama adalah $3$.\n\n(2) Jumlah baris kedua adalah $3$.\n\nTentukan kecukupan informasi untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -277,6 +277,6 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "E",
-    "pembahasan": "Langkah 1\n(1) hanya satu batas baris.\n\nLangkah 2\n(2) juga hanya satu batas baris.\n\nLangkah 3\nGabungan mengizinkan matriks 3I yang invertibel dan matriks dua baris (1,2) yang singular.\n\nKesimpulan: jawaban E."
+    "pembahasan": "**Langkah 1: Analisis masing-masing pernyataan**\n\n- **(1) saja:** Hanya membatasi jumlah elemen baris pertama, baris kedua bebas. **Tidak cukup.**\n- **(2) saja:** Hanya membatasi jumlah elemen baris kedua, baris pertama bebas. **Tidak cukup.**\n\n**Langkah 2: Gabungkan kedua pernyataan**\n\nKedua syarat dapat dipenuhi oleh:\n\n- $\\begin{pmatrix} 3 & 0 \\\\ 0 & 3 \\end{pmatrix}$ yang **mempunyai invers** ($\\det = 9 \\neq 0$).\n- $\\begin{pmatrix} 1 & 2 \\\\ 1 & 2 \\end{pmatrix}$ yang **tidak mempunyai invers** ($\\det = 0$).\n\n**Kesimpulan:** Jadi, **pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup** (Jawaban: **E**)."
   }
 ]
