@@ -2,7 +2,7 @@
   {
     "id": 1,
     "kategori": "Mudah",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, maka $A^T$ (transpose dari A) adalah...",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, maka $A^T$ (transpose dari $A$) adalah...",
     "pilihan": [
       "$\\begin{pmatrix} 1 & 3 \\\\ 2 & 4 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$",
@@ -11,7 +11,7 @@
       "$\\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Transpose dari sebuah matriks didapatkan dengan mengubah baris menjadi kolom dan kolom menjadi baris.\n\nUntuk $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$,\n\n$A^T = \\begin{pmatrix} 1 & 3 \\\\ 2 & 4 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Ubah baris menjadi kolom**\n\nTranspose dari sebuah matriks didapatkan dengan menukar baris menjadi kolom dan kolom menjadi baris:\n\n$$\nA^T = \\begin{pmatrix} 1 & 3 \\\\ 2 & 4 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $A^T = \\begin{pmatrix} 1 & 3 \\\\ 2 & 4 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
       "$\\begin{pmatrix} 2 & 3 \\\\ 0 & 5 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Matriks diagonal adalah matriks persegi di mana semua elemen di luar diagonal utama adalah nol.\n\n$\\begin{pmatrix} 2 & 0 \\\\ 0 & 5 \\end{pmatrix}$ adalah matriks diagonal karena elemen-elemen di luar diagonal utama (0 dan 0) adalah nol."
+    "pembahasan": "**Langkah 1: Periksa elemen di luar diagonal utama**\n\nMatriks diagonal adalah matriks persegi yang semua elemen di luar diagonal utamanya bernilai $0$.\n\nPada matriks $\\begin{pmatrix} 2 & 0 \\\\ 0 & 5 \\end{pmatrix}$, elemen di luar diagonal utamanya adalah $0$ dan $0$.\n\n**Kesimpulan:** Jadi, matriks diagonal yang benar adalah $\\begin{pmatrix} 2 & 0 \\\\ 0 & 5 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
       "$2 \\times 1$"
     ],
     "jawaban": "B",
-    "pembahasan": "Ordo matriks ditentukan oleh jumlah baris dikali jumlah kolom.\n\nMatriks $B$ memiliki 3 baris dan 1 kolom.\n\nJadi, ordo matriks $B$ adalah $3 \\times 1$."
+    "pembahasan": "**Langkah 1: Hitung jumlah baris dan kolom**\n\nOrdo matriks dinyatakan dalam bentuk $\\text{baris} \\times \\text{kolom}$. Matriks $B$ memiliki $3$ baris dan $1$ kolom.\n\n**Kesimpulan:** Jadi, ordo matriks $B$ adalah **$3 \\times 1$** (Jawaban: **B**)."
   },
   {
     "id": 4,
@@ -49,11 +49,11 @@
       "$\\begin{pmatrix} 100 & 200 \\\\ 300 & 400 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 0.1 & 0.2 \\\\ 0.3 & 0.4 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0,1 & 0,2 \\\\ 0,3 & 0,4 \\end{pmatrix}$",
       "$\\begin{pmatrix} 10 & 2 \\\\ 3 & 4 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Untuk mengalikan matriks dengan skalar, kalikan setiap elemen matriks dengan skalar tersebut.\n\n$\\frac{1}{10}C = \\frac{1}{10} \\begin{pmatrix} 10 & 20 \\\\ 30 & 40 \\end{pmatrix}$\n\n$\\frac{1}{10}C = \\begin{pmatrix} \\frac{1}{10} \\times 10 & \\frac{1}{10} \\times 20 \\\\ \\frac{1}{10} \\times 30 & \\frac{1}{10} \\times 40 \\end{pmatrix}$\n\n$\\frac{1}{10}C = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Kalikan setiap elemen matriks dengan skalar $\\frac{1}{10}$**\n\n$$\n\\begin{aligned}\n\\frac{1}{10}C &= \\frac{1}{10} \\begin{pmatrix} 10 & 20 \\\\ 30 & 40 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} \\frac{1}{10} \\cdot 10 & \\frac{1}{10} \\cdot 20 \\\\ \\frac{1}{10} \\cdot 30 & \\frac{1}{10} \\cdot 40 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $\\frac{1}{10}C = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 5,
@@ -67,7 +67,7 @@
       "$\\begin{pmatrix} 0 & 1 \\\\ 0 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Penjumlahan matriks dilakukan dengan menjumlahkan elemen-elemen yang bersesuaian.\n\nMenambahkan matriks nol tidak mengubah matriks aslinya.\n\n$A+B = \\begin{pmatrix} 1+0 & 0+0 \\\\ 0+0 & 1+0 \\end{pmatrix}$\n\n$A+B = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Jumlahkan elemen yang bersesuaian**\n\nMenambahkan matriks nol tidak mengubah matriks aslinya:\n\n$$\n\\begin{aligned}\nA + B &= \\begin{pmatrix} 1 + 0 & 0 + 0 \\\\ 0 + 0 & 1 + 0 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A + B = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 6,
@@ -81,7 +81,7 @@
       "$7$"
     ],
     "jawaban": "A",
-    "pembahasan": "Determinan matriks $2 \\times 2$ dengan format $\\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ adalah $ad-bc$.\n\nUntuk $D = \\begin{pmatrix} 5 & 2 \\\\ 3 & 1 \\end{pmatrix}$,\n\n$det(D) = (5 \\times 1) - (2 \\times 3)$\n\n$det(D) = 5 - 6 = -1$"
+    "pembahasan": "**Langkah 1: Gunakan rumus determinan $2 \\times 2$ ($ad - bc$)**\n\n$$\n\\begin{aligned}\n\\det(D) &= (5 \\cdot 1) - (2 \\cdot 3) \\\\\n&= 5 - 6 \\\\\n&= -1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, determinan matriks $D$ adalah **$-1$** (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
       "$\\begin{pmatrix} 2 & 1 \\\\ -3 & 4 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Pertama, cari transpose dari $M$:\n\n$M^T = \\begin{pmatrix} 2 & 1 \\\\ -3 & 4 \\end{pmatrix}$\n\nKemudian, jumlahkan $M^T$ dengan $M$:\n\n$M^T + M = \\begin{pmatrix} 2 & 1 \\\\ -3 & 4 \\end{pmatrix} + \\begin{pmatrix} 2 & -3 \\\\ 1 & 4 \\end{pmatrix}$\n\n$M^T + M = \\begin{pmatrix} 2+2 & 1+(-3) \\\\ -3+1 & 4+4 \\end{pmatrix}$\n\n$M^T + M = \\begin{pmatrix} 4 & -2 \\\\ -2 & 8 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Cari transpose dari matriks $M$**\n\n$$\nM^T = \\begin{pmatrix} 2 & 1 \\\\ -3 & 4 \\end{pmatrix}\n$$\n\n**Langkah 2: Jumlahkan $M^T$ dengan $M$**\n\n$$\n\\begin{aligned}\nM^T + M &= \\begin{pmatrix} 2 & 1 \\\\ -3 & 4 \\end{pmatrix} + \\begin{pmatrix} 2 & -3 \\\\ 1 & 4 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 2 + 2 & 1 + (-3) \\\\ -3 + 1 & 4 + 4 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 4 & -2 \\\\ -2 & 8 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $M^T + M = \\begin{pmatrix} 4 & -2 \\\\ -2 & 8 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "5"
     ],
     "jawaban": "B",
-    "pembahasan": "Dua matriks dikatakan sama jika elemen-elemen yang bersesuaian pada posisi yang sama adalah sama.\n\nDari persamaan tersebut:\n\n$x = 4$\n\n$y = -2$\n\nJadi, $x+y = 4+(-2) = 2$"
+    "pembahasan": "**Langkah 1: Samakan elemen yang bersesuaian**\n\n$$\n\\begin{aligned}\nx &= 4 \\\\\ny &= -2\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $x + y$**\n\n$$\nx + y = 4 + (-2) = 2\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y = \\mathbf{2}$ (Jawaban: **B**)."
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
       "$\\begin{pmatrix} 2 & 0 \\\\ 0 & 5 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Matriks simetris adalah matriks di mana $A = A^T$.\n\nIni berarti elemen $a_{ij}$ harus sama dengan $a_{ji}$.\n\nUntuk $\\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}$,\n\ntransposenya adalah $\\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}$,\n\nyang sama dengan matriks aslinya.\n\nJadi, ini adalah matriks simetris."
+    "pembahasan": "**Langkah 1: Gunakan syarat matriks simetris ($A = A^T$)**\n\nPada matriks simetris, elemen $a_{ij}$ harus sama dengan $a_{ji}$.\n\nUntuk $A = \\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}$, transposenya adalah:\n\n$$\nA^T = \\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix} = A\n$$\n\n**Kesimpulan:** Jadi, matriks simetrisnya adalah $\\begin{pmatrix} 1 & 2 \\\\ 2 & 1 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 10,
@@ -137,12 +137,12 @@
       "$\\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "C",
-    "pembahasan": "$A^2 = A \\times A$\n\n$A^2 = \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} (1 \\times 1) + (1 \\times 0) & (1 \\times 1) + (1 \\times 1) \\\\ (0 \\times 1) + (1 \\times 0) & (0 \\times 1) + (1 \\times 1) \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 1+0 & 1+1 \\\\ 0+0 & 0+1 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung $A^2 = A \\cdot A$**\n\n$$\n\\begin{aligned}\nA^2 &= \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 0 & 1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1(1) + 1(0) & 1(1) + 1(1) \\\\ 0(1) + 1(0) & 0(1) + 1(1) \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A^2 = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$ (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & -1 \\\\ x & 3 \\end{pmatrix}$. Jika $det(A) = 10$, maka nilai $x$ adalah...",
+    "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} 2 & -1 \\\\ x & 3 \\end{pmatrix}$. Jika $\\det(A) = 10$, maka nilai $x$ adalah...",
     "pilihan": [
       "$-4$",
       "$-2$",
@@ -151,7 +151,7 @@
       "$4$"
     ],
     "jawaban": "E",
-    "pembahasan": "Determinan matriks $A$ adalah:\n\n$det(A) = (2 \\times 3) - (-1 \\times x)$\n\n$det(A) = 6 - (-x) = 6 + x$\n\nKarena $det(A) = 10$, maka:\n\n$6 + x = 10$\n\n$x = 10 - 6 \\implies x = 4$"
+    "pembahasan": "**Langkah 1: Susun persamaan determinan matriks $A$**\n\n$$\n\\begin{aligned}\n\\det(A) &= 10 \\\\\n(2 \\cdot 3) - ((-1) \\cdot x) &= 10 \\\\\n6 + x &= 10 \\\\\nx &= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x = \\mathbf{4}$ (Jawaban: **E**)."
   },
   {
     "id": 12,
@@ -162,10 +162,10 @@
       "$\\begin{pmatrix} 4 & 3 \\\\ 3 & 2 \\end{pmatrix}$",
       "$\\begin{pmatrix} 4 & 2 \\\\ 3 & 1 \\end{pmatrix}$",
       "$\\begin{pmatrix} -4 & 3 \\\\ -3 & 2 \\end{pmatrix}$",
-      "Tidak ada matriks Y yang memenuhi"
+      "Tidak ada matriks $Y$ yang memenuhi"
     ],
     "jawaban": "E",
-    "pembahasan": "Untuk mencari $Y$, kita perlu menghitung $Y = X^{-1} A$.\n\nTerlebih dahulu, cari invers dari $X$:\n\n$det(X) = (-1 \\times -1) - (1 \\times 1)$\n\n$det(X) = 1 - 1 = 0$\n\nKarena $det(X) = 0$, matriks $X$ adalah matriks singular dan tidak memiliki invers.\n\nOleh karena itu, tidak ada matriks $Y$ yang memenuhi $XY=A$."
+    "pembahasan": "**Langkah 1: Periksa determinan matriks $X$**\n\nUntuk mencari $Y = X^{-1} A$, matriks $X$ harus memiliki invers:\n\n$$\n\\begin{aligned}\n\\det(X) &= (-1)(-1) - (1)(1) \\\\\n&= 1 - 1 = 0\n\\end{aligned}\n$$\n\nKarena $\\det(X) = 0$, matriks $X$ adalah matriks singular dan tidak memiliki invers.\n\n**Kesimpulan:** Jadi, **tidak ada matriks $Y$ yang memenuhi** (Jawaban: **E**)."
   },
   {
     "id": 13,
@@ -179,12 +179,12 @@
       "$\\begin{pmatrix} 3 \\\\ 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Untuk mencari $C$, kita perlu menghitung $C = A^{-1} B$.\n\nCari invers dari $A$:\n\n$det(A) = (2 \\times 2) - (3 \\times 1) = 4 - 3 = 1$\n\n$A^{-1} = \\frac{1}{1} \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix} = \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix}$\n\nKemudian, kalikan $A^{-1}$ dengan $B$:\n\n$C = \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix} \\begin{pmatrix} -1 \\\\ 5 \\end{pmatrix}$\n\n$C = \\begin{pmatrix} (2 \\times -1) + (-3 \\times 5) \\\\ (-1 \\times -1) + (2 \\times 5) \\end{pmatrix}$\n\n$C = \\begin{pmatrix} -2 - 15 \\\\ 1 + 10 \\end{pmatrix}$\n\n$C = \\begin{pmatrix} -17 \\\\ 11 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Cari invers matriks $A$**\n\n$$\n\\det(A) = (2 \\cdot 2) - (3 \\cdot 1) = 4 - 3 = 1\n$$\n\n$$\nA^{-1} = \\frac{1}{1} \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix} = \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix}\n$$\n\n**Langkah 2: Hitung $C = A^{-1} B$**\n\n$$\n\\begin{aligned}\nC &= \\begin{pmatrix} 2 & -3 \\\\ -1 & 2 \\end{pmatrix} \\begin{pmatrix} -1 \\\\ 5 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 2(-1) + (-3)(5) \\\\ (-1)(-1) + 2(5) \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -2 - 15 \\\\ 1 + 10 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -17 \\\\ 11 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $C = \\begin{pmatrix} -17 \\\\ 11 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, $B = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$, maka $AB - BA$ adalah...",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$ dan $B = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$, maka $AB - BA$ adalah...",
     "pilihan": [
       "$\\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$",
       "$\\begin{pmatrix} -1 & -3 \\\\ 3 & 1 \\end{pmatrix}$",
@@ -193,7 +193,7 @@
       "$\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Pertama, hitung $AB$:\n\n$AB = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} (1 \\times 0)+(2 \\times 1) & (1 \\times 1)+(2 \\times 0) \\\\ (3 \\times 0)+(4 \\times 1) & (3 \\times 1)+(4 \\times 0) \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix}$\n\nKedua, hitung $BA$:\n\n$BA = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$\n\n$BA = \\begin{pmatrix} (0 \\times 1)+(1 \\times 3) & (0 \\times 2)+(1 \\times 4) \\\\ (1 \\times 1)+(0 \\times 3) & (1 \\times 2)+(0 \\times 4) \\end{pmatrix}$\n\n$BA = \\begin{pmatrix} 3 & 4 \\\\ 1 & 2 \\end{pmatrix}$\n\nTerakhir, hitung $AB - BA$:\n\n$AB - BA = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix} - \\begin{pmatrix} 3 & 4 \\\\ 1 & 2 \\end{pmatrix}$\n\n$AB - BA = \\begin{pmatrix} 2-3 & 1-4 \\\\ 4-1 & 3-2 \\end{pmatrix}$\n\n$AB - BA = \\begin{pmatrix} -1 & -3 \\\\ 3 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung $AB$ dan $BA$**\n\n$$\n\\begin{aligned}\nAB &= \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix} = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix} \\\\\nBA &= \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} = \\begin{pmatrix} 3 & 4 \\\\ 1 & 2 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $AB - BA$**\n\n$$\n\\begin{aligned}\nAB - BA &= \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix} - \\begin{pmatrix} 3 & 4 \\\\ 1 & 2 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 2 - 3 & 1 - 4 \\\\ 4 - 1 & 3 - 2 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -1 & -3 \\\\ 3 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $AB - BA = \\begin{pmatrix} -1 & -3 \\\\ 3 & 1 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 15,
@@ -207,7 +207,7 @@
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Mari kita hitung beberapa pangkat pertama dari $A$:\n\n$A^2 = \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 1+1 & 1+1 \\\\ 1+1 & 1+1 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix} = 2^1 \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$\n\n$A^3 = A^2 \\times A = 2 \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$\n\n$A^3 = 2 \\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix} = 2^2 \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$\n\nTerlihat pola bahwa $A^n = 2^{n-1} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$\n\nJadi, $A^{10} = 2^{10-1} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$\n\n$A^{10} = 2^9 \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 2^9 & 2^9 \\\\ 2^9 & 2^9 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Temukan pola pangkat matriks $A$**\n\n$$\n\\begin{aligned}\nA^2 &= \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix} = 2^1 \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} \\\\\nA^3 &= A^2 \\cdot A = 2^1 \\begin{pmatrix} 2 & 2 \\\\ 2 & 2 \\end{pmatrix} = 2^2 \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\nTerlihat pola umum $A^n = 2^{n - 1} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix}$.\n\n**Langkah 2: Hitung $A^{10}$**\n\n$$\nA^{10} = 2^{10 - 1} \\begin{pmatrix} 1 & 1 \\\\ 1 & 1 \\end{pmatrix} = \\begin{pmatrix} 2^9 & 2^9 \\\\ 2^9 & 2^9 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $A^{10} = \\begin{pmatrix} 2^9 & 2^9 \\\\ 2^9 & 2^9 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 16,
@@ -221,7 +221,7 @@
       "$\\begin{pmatrix} 3 & 5 \\\\ 1 & 3 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Pertama, hitung $A+B$:\n\n$A+B = \\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix} + \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$\n\n$A+B = \\begin{pmatrix} 2+1 & 3+0 \\\\ 1+0 & 4+1 \\end{pmatrix}$\n\n$A+B = \\begin{pmatrix} 3 & 3 \\\\ 1 & 5 \\end{pmatrix}$\n\nKemudian, cari transpose dari $(A+B)$:\n\n$(A+B)^T = \\begin{pmatrix} 3 & 1 \\\\ 3 & 5 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung $A + B$**\n\n$$\n\\begin{aligned}\nA + B &= \\begin{pmatrix} 2 & 3 \\\\ 1 & 4 \\end{pmatrix} + \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 3 & 3 \\\\ 1 & 5 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Transpose hasilnya**\n\n$$\n(A + B)^T = \\begin{pmatrix} 3 & 1 \\\\ 3 & 5 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $(A + B)^T = \\begin{pmatrix} 3 & 1 \\\\ 3 & 5 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 17,
@@ -235,7 +235,7 @@
       "$\\begin{pmatrix} 2 & 1 \\\\ 3 & 2 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Sistem persamaan linear dapat ditulis dalam bentuk matriks $AX=B$,\n\ndimana $A$ adalah matriks koefisien, $X$ adalah matriks variabel, dan $B$ adalah matriks konstanta.\n\nDari sistem:\n$2x - y = 5$\n$3x + 2y = 4$\n\nMatriks koefisien $A$ terdiri dari koefisien $x$ dan $y$:\n\n$A = \\begin{pmatrix} 2 & -1 \\\\ 3 & 2 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Susun sistem ke dalam bentuk $AX = B$**\n\nMatriks koefisien $A$ memuat koefisien variabel $x$ dan $y$ dari setiap persamaan:\n\n$$\n\\begin{pmatrix} 2 & -1 \\\\ 3 & 2 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ 4 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, matriks $A = \\begin{pmatrix} 2 & -1 \\\\ 3 & 2 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 18,
@@ -249,34 +249,34 @@
       "$\\begin{pmatrix} -1 \\\\ -1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Lakukan perkalian matriks:\n\n$AB = \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix} \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} (2 \\times 1) + (1 \\times -1) \\\\ (4 \\times 1) + (3 \\times -1) \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} 2 - 1 \\\\ 4 - 3 \\end{pmatrix}$\n\n$AB = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Lakukan perkalian matriks $AB$**\n\n$$\n\\begin{aligned}\nAB &= \\begin{pmatrix} 2 & 1 \\\\ 4 & 3 \\end{pmatrix} \\begin{pmatrix} 1 \\\\ -1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 2(1) + 1(-1) \\\\ 4(1) + 3(-1) \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 2 - 1 \\\\ 4 - 3 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $AB = \\begin{pmatrix} 1 \\\\ 1 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
     "pertanyaan": "Diberikan matriks $A = \\begin{pmatrix} k & 2 \\\\ 3 & 4 \\end{pmatrix}$. Jika $A$ adalah matriks singular, maka nilai $k$ adalah...",
     "pilihan": [
-      "1.5",
-      "2",
-      "2.5",
-      "3",
-      "4"
+      "$1,5$",
+      "$2$",
+      "$2,5$",
+      "$3$",
+      "$4$"
     ],
     "jawaban": "A",
-    "pembahasan": "Matriks singular adalah matriks yang determinannya sama dengan nol.\n\n$det(A) = (k \\times 4) - (2 \\times 3)$\n\n$det(A) = 4k - 6$\n\nKarena $A$ singular, $det(A) = 0$:\n\n$4k - 6 = 0$\n\n$4k = 6$\n\n$k = \\frac{6}{4} = 1.5$"
+    "pembahasan": "**Langkah 1: Gunakan syarat matriks singular ($\\det(A) = 0$)**\n\n$$\n\\begin{aligned}\n\\det(A) &= 0 \\\\\n(k \\cdot 4) - (2 \\cdot 3) &= 0 \\\\\n4k - 6 &= 0 \\\\\n4k &= 6 \\\\\nk &= \\frac{6}{4} = 1,5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $k = \\mathbf{1,5}$ (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Jika $\\begin{pmatrix} x+y & 3 \\\\ 1 & x-y \\end{pmatrix} = \\begin{pmatrix} 5 & 3 \\\\ 1 & 1 \\end{pmatrix}$, maka nilai $x$ dan $y$ adalah...",
     "pilihan": [
-      "$x=3, y=2$",
-      "$x=2, y=3$",
-      "$x=3, y=-2$",
-      "$x=-3, y=2$",
-      "$x=2, y=2$"
+      "$x = 3,\\; y = 2$",
+      "$x = 2,\\; y = 3$",
+      "$x = 3,\\; y = -2$",
+      "$x = -3,\\; y = 2$",
+      "$x = 2,\\; y = 2$"
     ],
     "jawaban": "A",
-    "pembahasan": "Dari kesamaan matriks, kita dapatkan sistem persamaan linear:\n\n1) $x+y = 5$\n\n2) $x-y = 1$\n\nJumlahkan kedua persamaan:\n\n$(x+y) + (x-y) = 5+1$\n\n$2x = 6 \\implies x = 3$\n\nSubstitusikan $x=3$ ke persamaan pertama:\n\n$3+y = 5 \\implies y = 2$\n\nJadi, $x=3$ dan $y=2$"
+    "pembahasan": "**Langkah 1: Susun sistem persamaan linear dari kesamaan elemen**\n\n$$\n\\begin{aligned}\nx + y &= 5 \\\\\nx - y &= 1\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi dengan menjumlahkan kedua persamaan**\n\n$$\n\\begin{aligned}\n(x + y) + (x - y) &= 5 + 1 \\\\\n2x &= 6 \\Rightarrow x = 3\n\\end{aligned}\n$$\n\n**Langkah 3: Substitusi $x = 3$ ke persamaan pertama**\n\n$$\n3 + y = 5 \\Rightarrow y = 2\n$$\n\n**Kesimpulan:** Jadi, $x = 3$ dan $y = 2$ (Jawaban: **A**)."
   }
 ]
