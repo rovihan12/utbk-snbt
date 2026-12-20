@@ -2,40 +2,70 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Persamaan $2^{x}+2^{-x}=\\frac{257}{16}$ berlaku. Tentukan jumlah kuadrat seluruh nilai $x$.",
-    "pilihan": ["$28$", "$32$", "$24$", "$36$", "$40$"],
+    "pertanyaan": "Persamaan $2^x + 2^{-x} = \\frac{257}{16}$ berlaku. Tentukan jumlah kuadrat seluruh nilai $x$.",
+    "pilihan": [
+      "$28$",
+      "$32$",
+      "$24$",
+      "$36$",
+      "$40$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\nt + \\frac{1}{t} = \\frac{257}{16}\n$$\n\n$$\n16t^2 - 257t + 16 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 16)(16t - 1) = 0 \\Rightarrow t = 16 \\text{ atau } t = \\frac{1}{16}\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 16 \\Rightarrow 2^x = 2^4 \\Rightarrow x = 4$\n- $t = 1/16 \\Rightarrow 2^x = 2^{-4} \\Rightarrow x = -4$\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n4^2 + (-4)^2 = 16 + 16 = 32\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$32$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\nt + \\frac{1}{t} = \\frac{257}{16}\n$$\n\n$$\n16t^2 - 257t + 16 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 16)(16t - 1) = 0 \\Rightarrow t = 16 \\text{ atau } t = \\frac{1}{16}\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 16 \\Rightarrow 2^x = 2^4 \\Rightarrow x = 4$\n- $t = \\frac{1}{16} \\Rightarrow 2^x = 2^{-4} \\Rightarrow x = -4$\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n4^2 + (-4)^2 = 16 + 16 = 32\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$32$** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{x+1}\\log 8=3$, hitung $1/x$.",
-    "pilihan": ["$2$", "$3$", "$0$", "$-1$", "$1$"],
+    "pertanyaan": "Jika ${}^{x + 1}\\log 8 = 3$, hitung $\\frac{1}{x}$.",
+    "pilihan": [
+      "$2$",
+      "$3$",
+      "$0$",
+      "$-1$",
+      "$1$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n$$\nx + 1 \\ne 1 \\Rightarrow x \\ne 0\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x+1}\\log 8 = 3 \\Rightarrow (x + 1)^3 = 8\n$$\n\n$$\nx + 1 = 2 \\Rightarrow x = 1\n$$\n\n**Langkah 3: Hitung $1/x$**\n\n$$\n\\frac{1}{x} = \\frac{1}{1} = 1\n$$\n\n**Kesimpulan:** Jadi, $1/x = \\mathbf{1}$ (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n$$\nx + 1 \\ne 1 \\Rightarrow x \\ne 0\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x + 1}\\log 8 = 3 \\Rightarrow (x + 1)^3 = 8\n$$\n\n$$\nx + 1 = 2 \\Rightarrow x = 1\n$$\n\n**Langkah 3: Hitung $\\frac{1}{x}$**\n\n$$\n\\frac{1}{x} = \\frac{1}{1} = 1\n$$\n\n**Kesimpulan:** Jadi, $\\frac{1}{x} = \\mathbf{1}$ (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Persamaan $2^{2x} - 17 \\cdot 2^{x} + 16=0$ mempunyai dua akar real. Tentukan kuadrat selisih kedua nilai $2^{x}$.",
-    "pilihan": ["$253$", "$281$", "$197$", "$225$", "$169$"],
+    "pertanyaan": "Persamaan $2^{2x} - 17 \\cdot 2^x + 16 = 0$ mempunyai dua akar real. Tentukan kuadrat selisih kedua nilai $2^x$.",
+    "pilihan": [
+      "$253$",
+      "$281$",
+      "$197$",
+      "$225$",
+      "$169$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\nt^2 - 17t + 16 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 16)(t - 1) = 0 \\Rightarrow t = 16 \\text{ atau } t = 1\n$$\n\n**Langkah 3: Kuadrat selisih**\n\n$$\n(16 - 1)^2 = 15^2 = 225\n$$\n\n**Kesimpulan:** Jadi, kuadrat selisihnya adalah **$225$** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{{}^{2}\\log (x-1)}=3$, tentukan $x^2$.",
-    "pilihan": ["$230273$", "$263169$", "$328961$", "$296065$", "$197377$"],
+    "pertanyaan": "Jika $\\sqrt{{}^{2}\\log(x - 1)} = 3$, tentukan $x^2$.",
+    "pilihan": [
+      "$230.273$",
+      "$263.169$",
+      "$328.961$",
+      "$296.065$",
+      "$197.377$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Kuadratkan kedua sisi**\n\n$$\n{}^{2}\\log(x - 1) = 9\n$$\n\n**Langkah 2: Ubah ke bentuk eksponen**\n\n$$\nx - 1 = 2^9 = 512 \\Rightarrow x = 513\n$$\n\n**Langkah 3: Hitung $x^2$**\n\n$$\n513^2 = 263169\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{263169}$ (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Kuadratkan kedua sisi**\n\n$$\n{}^{2}\\log(x - 1) = 9\n$$\n\n**Langkah 2: Ubah ke bentuk eksponen**\n\n$$\nx - 1 = 2^9 = 512 \\Rightarrow x = 513\n$$\n\n**Langkah 3: Hitung $x^2$**\n\n$$\n513^2 = 263.169\n$$\n\n**Kesimpulan:** Jadi, $x^2 = \\mathbf{263.169}$ (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $x,y$, diketahui $2^{2x+y}\\cdot 7^{x-y}=2^{9}\\cdot 7^{3}$. Berapa $x^2+y^2$?",
-    "pilihan": ["$17$", "$13$", "$19$", "$21$", "$15$"],
+    "pertanyaan": "Untuk bilangan bulat $x, y$, diketahui $2^{2x + y} \\cdot 7^{x - y} = 2^9 \\cdot 7^3$. Berapa $x^2 + y^2$?",
+    "pilihan": [
+      "$17$",
+      "$13$",
+      "$19$",
+      "$21$",
+      "$15$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Bandingkan eksponen prima**\n\n- Untuk basis $2$: $2x + y = 9$\n- Untuk basis $7$: $x - y = 3$\n\n**Langkah 2: Eliminasi**\n\nJumlahkan kedua persamaan:\n\n$$\n\\begin{aligned}\n(2x + y) + (x - y) &= 9 + 3 \\\\\n3x &= 12 \\\\\nx &= 4\n\\end{aligned}\n$$\n\nSubstitusi ke $x - y = 3$: $4 - y = 3 \\Rightarrow y = 1$.\n\n**Langkah 3: Hitung $x^2 + y^2$**\n\n$$\nx^2 + y^2 = 4^2 + 1^2 = 16 + 1 = 17\n$$\n\n**Kesimpulan:** Jadi, $x^2 + y^2 = \\mathbf{17}$ (Jawaban: **A**)."
   },
@@ -43,23 +73,41 @@
     "id": 6,
     "kategori": "Sulit",
     "pertanyaan": "Jumlah entri suatu basis data tumbuh sebesar sepertiga setiap periode. Setelah 2 periode, berapa rasio jumlah akhir terhadap awal?",
-    "pilihan": ["$\\frac{5}{3}$", "$\\frac{14}{9}$", "$\\frac{16}{9}$", "$2$", "$\\frac{17}{9}$"],
+    "pilihan": [
+      "$\\frac{5}{3}$",
+      "$\\frac{14}{9}$",
+      "$\\frac{16}{9}$",
+      "$2$",
+      "$\\frac{17}{9}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Tentukan faktor pertumbuhan**\n\nTumbuh sebesar sepertiga berarti faktor $1 + \\frac{1}{3} = \\frac{4}{3}$.\n\n**Langkah 2: Hitung faktor kumulatif 2 periode**\n\n$$\n\\left(\\frac{4}{3}\\right)^2 = \\frac{16}{9}\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$\\frac{16}{9}$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Tentukan faktor pertumbuhan**\n\nTumbuh sebesar sepertiga berarti faktor $1 + \\frac{1}{3} = \\frac{4}{3}$.\n\n**Langkah 2: Hitung faktor kumulatif $2$ periode**\n\n$$\n\\left(\\frac{4}{3}\\right)^2 = \\frac{16}{9}\n$$\n\n**Kesimpulan:** Jadi, rasionya adalah **$\\frac{16}{9}$** (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Tentukan jumlah semua nilai bulat x yang memenuhi pada himpunan $2^{x^{2} - 9 x + 24}\\le2^{2x}$.",
-    "pilihan": ["$41$", "$25$", "$33$", "$29$", "$37$"],
+    "pertanyaan": "Tentukan jumlah semua nilai bulat $x$ yang memenuhi pada himpunan $2^{x^2 - 9x + 24} \\le 2^{2x}$.",
+    "pilihan": [
+      "$41$",
+      "$25$",
+      "$33$",
+      "$29$",
+      "$37$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $2 > 1$:\n\n$$\nx^2 - 9x + 24 \\le 2x\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\nx^2 - 11x + 24 &\\le 0 \\\\\n(x - 8)(x - 3) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $3 \\le x \\le 8$.\n\n**Langkah 3: Jumlahkan bilangan bulat**\n\n$$\n3 + 4 + 5 + 6 + 7 + 8 = 33\n$$\n\n**Kesimpulan:** Jadi, jumlahnya adalah **$33$** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan $f(x)={}^{2}\\log (x-2)$ pada $x>2$. Tentukan $f^{-1}(2)^2+f^{-1}(4)^2$.",
-    "pilihan": ["$450$", "$405$", "$315$", "$360$", "$270$"],
+    "pertanyaan": "Diberikan $f(x) = {}^{2}\\log(x - 2)$ pada $x > 2$. Tentukan $f^{-1}(2)^2 + f^{-1}(4)^2$.",
+    "pilihan": [
+      "$450$",
+      "$405$",
+      "$315$",
+      "$360$",
+      "$270$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Tentukan invers $f$**\n\n$$\ny = {}^{2}\\log(x - 2) \\Rightarrow x - 2 = 2^y \\Rightarrow x = 2^y + 2\n$$\n\nJadi, $f^{-1}(y) = 2^y + 2$.\n\n**Langkah 2: Hitung $f^{-1}(2)$ dan $f^{-1}(4)$**\n\n$$\nf^{-1}(2) = 2^2 + 2 = 4 + 2 = 6\n$$\n\n$$\nf^{-1}(4) = 2^4 + 2 = 16 + 2 = 18\n$$\n\n**Langkah 3: Jumlah kuadrat**\n\n$$\n6^2 + 18^2 = 36 + 324 = 360\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **$360$** (Jawaban: **D**)."
   },
@@ -67,38 +115,62 @@
     "id": 9,
     "kategori": "Sulit",
     "pertanyaan": "Pohon pencarian bercabang lima mempunyai 125 daun pada kedalaman tertentu. Jika kedalaman ditambah 2 tingkat, berapa tambahan daun?",
-    "pilihan": ["$2250$", "$2625$", "$3375$", "$3750$", "$3000$"],
+    "pilihan": [
+      "$2.250$",
+      "$2.625$",
+      "$3.375$",
+      "$3.750$",
+      "$3.000$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Pahami struktur bercabang lima**\n\nSetiap tingkat, jumlah daun dikali 5. Dari tingkat $n$ ke tingkat $n+2$, faktor pengali $5^2 = 25$.\n\n**Langkah 2: Hitung jumlah daun baru**\n\n$$\n125 \\cdot 25 = 3125\n$$\n\n**Langkah 3: Hitung tambahan**\n\n$$\n3125 - 125 = 3000\n$$\n\n**Kesimpulan:** Jadi, tambahan daunnya adalah **$3000$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Pahami struktur bercabang lima**\n\nSetiap tingkat, jumlah daun dikali $5$. Dari tingkat $n$ ke tingkat $n + 2$, faktor pengali $5^2 = 25$.\n\n**Langkah 2: Hitung jumlah daun baru**\n\n$$\n125 \\cdot 25 = 3.125\n$$\n\n**Langkah 3: Hitung tambahan**\n\n$$\n3.125 - 125 = 3.000\n$$\n\n**Kesimpulan:** Jadi, tambahan daunnya adalah **$3.000$** (Jawaban: **E**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x>0$ berlaku $|{}^{2}\\log x-1|=2$. Tentukan jumlah kuadrat seluruh nilai $x$.",
-    "pilihan": ["$\\frac{255}{4}$", "$64$", "$\\frac{259}{4}$", "$\\frac{129}{2}$", "$\\frac{257}{4}$"],
+    "pertanyaan": "Untuk $x > 0$ berlaku $|{}^{2}\\log x - 1| = 2$. Tentukan jumlah kuadrat seluruh nilai $x$.",
+    "pilihan": [
+      "$\\frac{255}{4}$",
+      "$64$",
+      "$\\frac{259}{4}$",
+      "$\\frac{129}{2}$",
+      "$\\frac{257}{4}$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Pisahkan nilai mutlak**\n\n$$\n{}^{2}\\log x - 1 = 2 \\quad \\text{atau} \\quad {}^{2}\\log x - 1 = -2\n$$\n\n$$\n{}^{2}\\log x = 3 \\quad \\text{atau} \\quad {}^{2}\\log x = -1\n$$\n\n**Langkah 2: Kembalikan ke $x$**\n\n- ${}^{2}\\log x = 3 \\Rightarrow x = 2^3 = 8$\n- ${}^{2}\\log x = -1 \\Rightarrow x = 2^{-1} = \\frac{1}{2}$\n\n**Langkah 3: Jumlah kuadrat**\n\n$$\n8^2 + \\left(\\frac{1}{2}\\right)^2 = 64 + \\frac{1}{4} = \\frac{256}{4} + \\frac{1}{4} = \\frac{257}{4}\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$\\frac{257}{4}$** (Jawaban: **E**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $-6\\le x\\le10$ bulat, diketahui ${}^{\\frac{1}{2}}\\log (x+3)\\le{}^{\\frac{1}{2}}\\log (6-x)$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$54$", "$48$", "$66$", "$42$", "$60$"],
+    "pertanyaan": "Untuk $-6 \\le x \\le 10$ bulat, diketahui ${}^{\\frac{1}{2}}\\log(x + 3) \\le {}^{\\frac{1}{2}}\\log(6 - x)$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$54$",
+      "$48$",
+      "$66$",
+      "$42$",
+      "$60$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 3 > 0 \\Rightarrow x > -3\n$$\n\n$$\n6 - x > 0 \\Rightarrow x < 6\n$$\n\nSyarat irisan: $-3 < x < 6$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $\\frac{1}{2} < 1$, tanda berbalik:\n\n$$\n\\begin{aligned}\nx + 3 &\\ge 6 - x \\\\\n2x &\\ge 3 \\\\\nx &\\ge \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan syarat numerus**\n\n$$\n\\frac{3}{2} \\le x < 6\n$$\n\nBilangan bulat yang memenuhi: $x = 2, 3, 4, 5$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n2^2 + 3^2 + 4^2 + 5^2 = 4 + 9 + 16 + 25 = 54\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$54$** (Jawaban: **A**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $f(x)=2^{2x} - 32 \\cdot 2^{x} + 269$ untuk seluruh real $x$. Tentukan selisih nilai minimum dan nilai pada x=0 (ambil nilai mutlak).",
-    "pilihan": ["$281$", "$197$", "$225$", "$169$", "$253$"],
+    "pertanyaan": "Diketahui $f(x) = 2^{2x} - 32 \\cdot 2^x + 269$ untuk seluruh real $x$. Tentukan selisih nilai minimum dan nilai pada $x = 0$ (ambil nilai mutlak).",
+    "pilihan": [
+      "$281$",
+      "$197$",
+      "$225$",
+      "$169$",
+      "$253$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\nf(x) = t^2 - 32t + 269 = (t - 16)^2 + 13\n$$\n\nMinimum tercapai saat $t = 16$, yaitu $2^x = 16 \\Rightarrow x = 4$.\n\n$$\nf_{\\min} = 13\n$$\n\n**Langkah 2: Hitung $f(0)$**\n\n$$\nf(0) = 2^0 - 32 \\cdot 2^0 + 269 = 1 - 32 + 269 = 238\n$$\n\n**Langkah 3: Hitung selisih mutlak**\n\n$$\n|13 - 238| = 225\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$225$** (Jawaban: **C**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Berapakah $x$ real?\n\n(1) $2<3^x<30$.\n\n(2) $x$ adalah bilangan genap.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Berapakah $x$ real?\n\n(1) $2 < 3^x < 30$.\n\n(2) $x$ adalah bilangan genap.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -112,23 +184,35 @@
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $({}^{2}\\log x)^2 - {}^{2}\\log x - 6=0$, tentukan jumlah kuadrat seluruh nilai $x$.",
-    "pilihan": ["$\\frac{1025}{16}$", "$\\frac{513}{8}$", "$\\frac{1027}{16}$", "$64$", "$\\frac{1023}{16}$"],
+    "pertanyaan": "Jika $({}^{2}\\log x)^2 - {}^{2}\\log x - 6 = 0$, tentukan jumlah kuadrat seluruh nilai $x$.",
+    "pilihan": [
+      "$\\frac{1.025}{16}$",
+      "$\\frac{513}{8}$",
+      "$\\frac{1.027}{16}$",
+      "$64$",
+      "$\\frac{1.023}{16}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Misalkan $t = {}^{2}\\log x$**\n\nDengan syarat $x > 0$:\n\n$$\nt^2 - t - 6 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 3)(t + 2) = 0 \\Rightarrow t = 3 \\text{ atau } t = -2\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 3 \\Rightarrow {}^{2}\\log x = 3 \\Rightarrow x = 8$\n- $t = -2 \\Rightarrow {}^{2}\\log x = -2 \\Rightarrow x = \\frac{1}{4}$\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n8^2 + \\left(\\frac{1}{4}\\right)^2 = 64 + \\frac{1}{16} = \\frac{1024}{16} + \\frac{1}{16} = \\frac{1025}{16}\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$\\frac{1025}{16}$** (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = {}^{2}\\log x$**\n\nDengan syarat $x > 0$:\n\n$$\nt^2 - t - 6 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 3)(t + 2) = 0 \\Rightarrow t = 3 \\text{ atau } t = -2\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 3 \\Rightarrow {}^{2}\\log x = 3 \\Rightarrow x = 8$\n- $t = -2 \\Rightarrow {}^{2}\\log x = -2 \\Rightarrow x = \\frac{1}{4}$\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n8^2 + \\left(\\frac{1}{4}\\right)^2 = 64 + \\frac{1}{16} = \\frac{1.024}{16} + \\frac{1}{16} = \\frac{1.025}{16}\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$\\frac{1.025}{16}$** (Jawaban: **A**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $x$, berlaku $\\frac{2^{x}-2}{2^{x}-\\frac{1}{8}}\\le0$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$7$", "$8$", "$5$", "$6$", "$4$"],
+    "pertanyaan": "Untuk bilangan bulat $x$, berlaku $\\frac{2^x - 2}{2^x - \\frac{1}{8}} \\le 0$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$7$",
+      "$8$",
+      "$5$",
+      "$6$",
+      "$4$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\n\\frac{t - 2}{t - 1/8} \\le 0\n$$\n\n**Langkah 2: Uji tanda**\n\nTitik kritis: $t = 2$ dan $t = 1/8$ (penyebut tidak boleh nol).\n\n- $t < 1/8$: $(−)/(−) = (+)$ → tidak memenuhi\n- $1/8 < t \\le 2$: $(−)/(+) = (−)$ → **memenuhi** ✓\n- $t > 2$: $(+)/(+) = (+)$ → tidak memenuhi\n\nSolusi: $1/8 < t \\le 2$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n2^{-3} < 2^x \\le 2^1 \\Rightarrow -3 < x \\le 1\n$$\n\nBilangan bulat yang memenuhi: $x = -2, -1, 0, 1$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n(-2)^2 + (-1)^2 + 0^2 + 1^2 = 4 + 1 + 0 + 1 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$6$** (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\n\\frac{t - 2}{t - \\frac{1}{8}} \\le 0\n$$\n\n**Langkah 2: Uji tanda**\n\nTitik kritis: $t = 2$ dan $t = \\frac{1}{8}$ (penyebut tidak boleh nol).\n\n- $t < \\frac{1}{8}$: $(-) / (-) = (+)$ $\\rightarrow$ tidak memenuhi\n- $\\frac{1}{8} < t \\le 2$: $(-) / (+) = (-)$ $\\rightarrow$ **memenuhi**\n- $t > 2$: $(+) / (+) = (+)$ $\\rightarrow$ tidak memenuhi\n\nSolusi: $\\frac{1}{8} < t \\le 2$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n2^{-3} < 2^x \\le 2^1 \\Rightarrow -3 < x \\le 1\n$$\n\nBilangan bulat yang memenuhi: $x = -2, -1, 0, 1$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n(-2)^2 + (-1)^2 + 0^2 + 1^2 = 4 + 1 + 0 + 1 = 6\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$6$** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Fungsi $f(x)=a^x+c$ dengan $a>1$. Berapakah $f(3)$?\n\n(1) $f(0)=4$.\n\n(2) $c=3$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Fungsi $f(x) = a^x + c$ dengan $a > 1$. Berapakah $f(3)$?\n\n(1) $f(0) = 4$.\n\n(2) $c = 3$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -137,37 +221,61 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$f(0) = a^0 + c = 1 + c = 4 \\Rightarrow c = 3$. Tetapi $a$ belum ditentukan. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$c = 3$. Tetapi $a$ belum ditentukan. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\nKedua pernyataan hanya memberi $c = 3$. Nilai $a$ masih bebas (misal $a = 2$ → $f(3) = 11$; $a = 3$ → $f(3) = 30$). **TIDAK CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama tidak cukup (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$f(0) = a^0 + c = 1 + c = 4 \\Rightarrow c = 3$. Tetapi $a$ belum ditentukan. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n$c = 3$. Tetapi $a$ belum ditentukan. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan**\n\nKedua pernyataan hanya memberi $c = 3$. Nilai $a$ masih bebas (misal $a = 2$ $\\rightarrow$ $f(3) = 11$; $a = 3$ $\\rightarrow$ $f(3) = 30$). **TIDAK CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan bersama-sama tidak cukup (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{2}\\log x+{}^{x}\\log 2=\\frac{5}{2}$, dengan $x>0,\\ x\\ne1$. Tentukan selisih nilai terbesar dan terkecil ${}^{2}\\log x$.",
-    "pilihan": ["$\\frac{3}{2}$", "$\\frac{1}{2}$", "$2$", "$1$", "$\\frac{5}{2}$"],
+    "pertanyaan": "Diketahui ${}^{2}\\log x + {}^{x}\\log 2 = \\frac{5}{2}$, dengan $x > 0$, $x \\ne 1$. Tentukan selisih nilai terbesar dan terkecil ${}^{2}\\log x$.",
+    "pilihan": [
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$1$",
+      "$\\frac{5}{2}$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Misalkan $t = {}^{2}\\log x \\ne 0$**\n\nMaka ${}^{x}\\log 2 = \\frac{1}{t}$.\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\nt + \\frac{1}{t} &= \\frac{5}{2} \\\\\n2t^2 - 5t + 2 &= 0 \\\\\n(2t - 1)(t - 2) &= 0\n\\end{aligned}\n$$\n\n$$\nt = \\frac{1}{2} \\quad \\text{atau} \\quad t = 2\n$$\n\n**Langkah 3: Selisih nilai terbesar dan terkecil**\n\n$$\n2 - \\frac{1}{2} = \\frac{3}{2}\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$\\frac{3}{2}$** (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $2^{2x} - 288 \\cdot 2^{x} + 8192=0$ dan $x<8$. Berapa $x+1/x$?",
-    "pilihan": ["$5$", "$\\frac{26}{5}$", "$\\frac{27}{5}$", "$\\frac{24}{5}$", "$\\frac{28}{5}$"],
+    "pertanyaan": "Diketahui $2^{2x} - 288 \\cdot 2^x + 8.192 = 0$ dan $x < 8$. Berapa $x + \\frac{1}{x}$?",
+    "pilihan": [
+      "$5$",
+      "$\\frac{26}{5}$",
+      "$\\frac{27}{5}$",
+      "$\\frac{24}{5}$",
+      "$\\frac{28}{5}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\nt^2 - 288t + 8192 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 256)(t - 32) = 0 \\Rightarrow t = 256 \\text{ atau } t = 32\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 32 \\Rightarrow 2^x = 2^5 \\Rightarrow x = 5$\n- $t = 256 \\Rightarrow 2^x = 2^8 \\Rightarrow x = 8$\n\nDengan syarat $x < 8$, ambil $x = 5$.\n\n**Langkah 4: Hitung $x + 1/x$**\n\n$$\nx + \\frac{1}{x} = 5 + \\frac{1}{5} = \\frac{26}{5}\n$$\n\n**Kesimpulan:** Jadi, $x + 1/x = \\mathbf{\\frac{26}{5}}$ (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 2^x$**\n\n$$\nt^2 - 288t + 8.192 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 256)(t - 32) = 0 \\Rightarrow t = 256 \\text{ atau } t = 32\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 32 \\Rightarrow 2^x = 2^5 \\Rightarrow x = 5$\n- $t = 256 \\Rightarrow 2^x = 2^8 \\Rightarrow x = 8$\n\nDengan syarat $x < 8$, ambil $x = 5$.\n\n**Langkah 4: Hitung $x + \\frac{1}{x}$**\n\n$$\nx + \\frac{1}{x} = 5 + \\frac{1}{5} = \\frac{26}{5}\n$$\n\n**Kesimpulan:** Jadi, $x + \\frac{1}{x} = \\mathbf{\\frac{26}{5}}$ (Jawaban: **B**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{2}\\log a=4$ dan ${}^{2}\\log c=1$, tentukan ${}^{c/a}\\log c^2$.",
-    "pilihan": ["$- \\frac{1}{3}$", "$- \\frac{4}{3}$", "$0$", "$- \\frac{2}{3}$", "$-1$"],
+    "pertanyaan": "Jika ${}^{2}\\log a = 4$ dan ${}^{2}\\log c = 1$, tentukan ${}^{\\frac{c}{a}}\\log c^2$.",
+    "pilihan": [
+      "$-\\frac{1}{3}$",
+      "$-\\frac{4}{3}$",
+      "$0$",
+      "$-\\frac{2}{3}$",
+      "$-1$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Hitung basis dan numerus dalam basis 2**\n\n- ${}^{2}\\log(c/a) = {}^{2}\\log c - {}^{2}\\log a = 1 - 4 = -3$\n- ${}^{2}\\log(c^2) = 2 \\cdot {}^{2}\\log c = 2(1) = 2$\n\n**Langkah 2: Gunakan perubahan basis**\n\n$$\n{}^{c/a}\\log c^2 = \\frac{{}^{2}\\log(c^2)}{{}^{2}\\log(c/a)} = \\frac{2}{-3} = -\\frac{2}{3}\n$$\n\n**Kesimpulan:** Jadi, ${}^{c/a}\\log c^2 = \\mathbf{-\\frac{2}{3}}$ (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Hitung basis dan numerus dalam basis $2$**\n\n- ${}^{2}\\log\\left(\\frac{c}{a}\\right) = {}^{2}\\log c - {}^{2}\\log a = 1 - 4 = -3$\n- ${}^{2}\\log(c^2) = 2 \\cdot {}^{2}\\log c = 2(1) = 2$\n\n**Langkah 2: Gunakan perubahan basis**\n\n$$\n{}^{\\frac{c}{a}}\\log c^2 = \\frac{{}^{2}\\log(c^2)}{{}^{2}\\log\\left(\\frac{c}{a}\\right)} = \\frac{2}{-3} = -\\frac{2}{3}\n$$\n\n**Kesimpulan:** Jadi, ${}^{\\frac{c}{a}}\\log c^2 = \\mathbf{-\\frac{2}{3}}$ (Jawaban: **D**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $-10\\le x\\le7$ bulat, berlaku ${}^{\\frac{1}{2}}\\log (\\left(x + 2\\right)^{2})>-4$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$40$", "$52$", "$64$", "$58$", "$46$"],
+    "pertanyaan": "Untuk $-10 \\le x \\le 7$ bulat, berlaku ${}^{\\frac{1}{2}}\\log\\left((x + 2)^2\\right) > -4$. Tentukan jumlah kuadrat semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$40$",
+      "$52$",
+      "$64$",
+      "$58$",
+      "$46$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Syarat numerus**\n\n$(x + 2)^2 > 0 \\Rightarrow x \\ne -2$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $\\frac{1}{2} < 1$, tanda berbalik:\n\n$$\n\\begin{aligned}\n(x + 2)^2 &< \\left(\\frac{1}{2}\\right)^{-4} = 16 \\\\\n0 < (x + 2)^2 &< 16\n\\end{aligned}\n$$\n\n$$\n0 < |x + 2| < 4\n$$\n\n$$\n-6 < x < 2 \\quad \\text{dan} \\quad x \\ne -2\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-10 \\le x \\le 7$**\n\nBilangan bulat yang memenuhi: $x = -5, -4, -3, -1, 0, 1$.\n\n**Langkah 4: Jumlah kuadrat**\n\n$$\n(-5)^2 + (-4)^2 + (-3)^2 + (-1)^2 + 0^2 + 1^2 = 25 + 16 + 9 + 1 + 0 + 1 = 52\n$$\n\n**Kesimpulan:** Jadi, jumlah kuadratnya adalah **$52$** (Jawaban: **B**)."
   }
