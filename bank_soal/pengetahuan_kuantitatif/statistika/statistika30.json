@@ -3,160 +3,280 @@
     "id": 1,
     "kategori": "Sedang",
     "pertanyaan": "Catatan kebun menunjukkan rata-rata 58 unit dari 13 pengamatan. Satu catatan ternyata ditulis 70 padahal seharusnya 63. Berapa rata-rata setelah koreksi?",
-    "pilihan": ["748/13", "745/13", "747/13", "746/13", "749/13"],
+    "pilihan": [
+      "$\\frac{748}{13}$",
+      "$\\frac{745}{13}$",
+      "$\\frac{747}{13}$",
+      "$\\frac{746}{13}$",
+      "$\\frac{749}{13}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Hitung jumlah awal data**\n\n$$\n\\begin{aligned}\n\\text{Jumlah awal} &= 13 \\times 58 \\\\\n&= 754\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung koreksi jumlah**\n\nNilai yang salah $70$ diganti $63$, maka koreksi:\n\n$$\n\\begin{aligned}\n\\text{Koreksi} &= 63 - 70 \\\\\n&= -7\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah benar**\n\n$$\n\\begin{aligned}\n\\text{Jumlah benar} &= 754 - 7 \\\\\n&= 747\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung rata-rata setelah koreksi**\n\n$$\n\\begin{aligned}\n\\text{Rata-rata benar} &= \\frac{747}{13}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rata-rata setelah koreksi adalah **$\\frac{747}{13}$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Hitung jumlah awal data**\n\n$$\n\\begin{aligned}\n\\text{Jumlah awal} &= 13 \\times 58 = 754\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung koreksi jumlah**\n\nNilai yang salah $70$ diganti $63$, maka koreksi:\n\n$$\n\\begin{aligned}\n\\text{Koreksi} &= 63 - 70 = -7\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung jumlah benar**\n\n$$\n\\begin{aligned}\n\\text{Jumlah benar} &= 754 - 7 = 747\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung rata-rata setelah koreksi**\n\n$$\n\\begin{aligned}\n\\text{Rata-rata benar} &= \\frac{747}{13}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rata-rata setelah koreksi adalah **$\\frac{747}{13}$** (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
     "pertanyaan": "Di kebun, 150 transaksi berasal dari kanal A dan 20 dari kanal B. Sebanyak 30% transaksi A dan 20% transaksi B berhasil. Jika dipilih satu transaksi berhasil, berapa peluang berasal dari B?",
-    "pilihan": ["6/49", "5/49", "4/49", "2/49", "3/49"],
+    "pilihan": [
+      "$\\frac{6}{49}$",
+      "$\\frac{5}{49}$",
+      "$\\frac{4}{49}$",
+      "$\\frac{2}{49}$",
+      "$\\frac{3}{49}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Hitung banyak transaksi berhasil dari kanal A**\n\n$$\n\\begin{aligned}\n\\text{Berhasil A} &= 30\\% \\times 150 \\\\\n&= 45\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung banyak transaksi berhasil dari kanal B**\n\n$$\n\\begin{aligned}\n\\text{Berhasil B} &= 20\\% \\times 20 \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung total transaksi berhasil**\n\n$$\n\\begin{aligned}\n\\text{Total berhasil} &= 45 + 4 \\\\\n&= 49\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung peluang bersyarat berasal dari B**\n\n$$\n\\begin{aligned}\nP(B \\mid \\text{berhasil}) &= \\frac{\\text{Berhasil B}}{\\text{Total berhasil}} \\\\\n&= \\frac{4}{49}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang transaksi berhasil berasal dari B adalah **$\\frac{4}{49}$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Hitung banyak transaksi berhasil dari kanal A**\n\n$$\n\\begin{aligned}\n\\text{Berhasil A} &= 30\\% \\times 150 = 45\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung banyak transaksi berhasil dari kanal B**\n\n$$\n\\begin{aligned}\n\\text{Berhasil B} &= 20\\% \\times 20 = 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung total transaksi berhasil**\n\n$$\n\\begin{aligned}\n\\text{Total berhasil} &= 45 + 4 = 49\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung peluang bersyarat berasal dari B**\n\n$$\n\\begin{aligned}\nP(B \\mid \\text{berhasil}) &= \\frac{\\text{Berhasil B}}{\\text{Total berhasil}} \\\\\n&= \\frac{4}{49}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang transaksi berhasil berasal dari B adalah **$\\frac{4}{49}$** (Jawaban: **C**)."
   },
   {
     "id": 3,
     "kategori": "Sedang",
     "pertanyaan": "Dua kelompok di kebun memiliki rata-rata 44 dan 74. Rata-rata gabungannya 49. Berapa rasio banyak data kelompok pertama terhadap kedua? (Nyatakan sebagai hasil bagi.)",
-    "pilihan": ["7", "3", "6", "5", "4"],
+    "pilihan": [
+      "7",
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Misalkan banyak data kelompok pertama $x$ dan kedua $y$**\n\n**Langkah 2: Gunakan rumus rata-rata gabungan**\n\n$$\n\\frac{44x + 74y}{x + y} = 49\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n44x + 74y &= 49(x + y) \\\\\n44x + 74y &= 49x + 49y \\\\\n74y - 49y &= 49x - 44x \\\\\n25y &= 5x \\\\\n\\frac{x}{y} &= \\frac{25}{5} \\\\\n&= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio banyak data kelompok pertama terhadap kedua adalah **$5$** (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Misalkan banyak data kelompok pertama $x$ dan kedua $y$**\n\n**Langkah 2: Gunakan rumus rata-rata gabungan**\n\n$$\n\\frac{44x + 74y}{x + y} = 49\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n44x + 74y &= 49(x + y) \\\\\n44x + 74y &= 49x + 49y \\\\\n74y - 49y &= 49x - 44x \\\\\n25y &= 5x \\\\\n\\frac{x}{y} &= \\frac{25}{5} = 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, rasio banyak data kelompok pertama terhadap kedua adalah **$5$** (Jawaban: **D**)."
   },
   {
     "id": 4,
     "kategori": "Mudah",
     "pertanyaan": "Nilai tes berbobot di kebun: praktik 61 berbobot 80%, teori 41 berbobot sisanya. Berapa nilai akhir?",
-    "pilihan": ["56", "57", "58", "59", "55"],
+    "pilihan": [
+      "56",
+      "57",
+      "58",
+      "59",
+      "55"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Tentukan bobot masing-masing komponen**\n\n- Bobot praktik = $80\\% = \\frac{8}{10}$\n- Bobot teori = $100\\% - 80\\% = 20\\% = \\frac{2}{10}$\n\n**Langkah 2: Hitung nilai akhir berbobot**\n\n$$\n\\begin{aligned}\n\\text{Nilai akhir} &= (61 \\times \\frac{8}{10}) + (41 \\times \\frac{2}{10}) \\\\\n&= 48{,}8 + 8{,}2 \\\\\n&= 57\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai akhirnya adalah **$57$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Tentukan bobot masing-masing komponen**\n\n- Bobot praktik $= 80\\% = \\frac{8}{10}$\n- Bobot teori $= 100\\% - 80\\% = 20\\% = \\frac{2}{10}$\n\n**Langkah 2: Hitung nilai akhir berbobot**\n\n$$\n\\begin{aligned}\n\\text{Nilai akhir} &= \\left(61 \\times \\frac{8}{10}\\right) + \\left(41 \\times \\frac{2}{10}\\right) \\\\\n&= 48{,}8 + 8{,}2 = 57\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai akhirnya adalah **$57$** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sedang",
     "pertanyaan": "Kode rak kebun terdiri dari dua huruf berbeda yang dipilih dari 10 huruf dan satu angka dari 3 angka berbeda. Angka boleh berada di posisi mana saja. Berapa banyak kode?",
-    "pilihan": ["270", "1080", "540", "1350", "810"],
+    "pilihan": [
+      "270",
+      "1.080",
+      "540",
+      "1.350",
+      "810"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Tentukan posisi angka**\n\nKode terdiri dari 3 karakter (2 huruf + 1 angka). Angka dapat menempati **3 posisi** (depan, tengah, belakang).\n\n**Langkah 2: Hitung pilihan angka**\n\nTersedia 3 angka berbeda → **3 pilihan**.\n\n**Langkah 3: Hitung pilihan huruf berbeda**\n\n- Huruf pertama: 10 pilihan\n- Huruf kedua: 9 pilihan (harus berbeda dari huruf pertama)\n\n**Langkah 4: Kalikan seluruh pilihan**\n\n$$\n\\begin{aligned}\n\\text{Total kode} &= 3 \\times 3 \\times 10 \\times 9 \\\\\n&= 810\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak kode yang dapat dibentuk adalah **$810$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Tentukan posisi angka**\n\nKode terdiri dari $3$ karakter ($2$ huruf $+$ $1$ angka). Angka dapat menempati **$3$ posisi** (depan, tengah, belakang).\n\n**Langkah 2: Hitung pilihan angka**\n\nTersedia $3$ angka berbeda $\\rightarrow$ **$3$ pilihan**.\n\n**Langkah 3: Hitung pilihan huruf berbeda**\n\n- Huruf pertama: $10$ pilihan\n- Huruf kedua: $9$ pilihan (harus berbeda dari huruf pertama)\n\n**Langkah 4: Kalikan seluruh pilihan**\n\n$$\n\\begin{aligned}\n\\text{Total kode} &= 3 \\times 3 \\times 10 \\times 9 = 810\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak kode yang dapat dibentuk adalah **$810$** (Jawaban: **E**)."
   },
   {
     "id": 6,
     "kategori": "Sedang",
-    "pertanyaan": "Di kebun, nilai 64, 72, dan 80 memiliki frekuensi berturut-turut 3, x, dan 8. Jika total pengamatan 23, berapa frekuensi relatif nilai tengah dalam persen?",
-    "pilihan": ["1400/23%", "1300/23%", "1200/23%", "1100/23%", "1000/23%"],
+    "pertanyaan": "Di kebun, nilai 64, 72, dan 80 memiliki frekuensi berturut-turut 3, $x$, dan 8. Jika total pengamatan 23, berapa frekuensi relatif nilai tengah dalam persen?",
+    "pilihan": [
+      "$\\frac{1.400}{23}\\%$",
+      "$\\frac{1.300}{23}\\%$",
+      "$\\frac{1.200}{23}\\%$",
+      "$\\frac{1.100}{23}\\%$",
+      "$\\frac{1.000}{23}\\%$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Hitung nilai $x$ dari total frekuensi**\n\n$$\n\\begin{aligned}\n3 + x + 8 &= 23 \\\\\nx + 11 &= 23 \\\\\nx &= 12\n\\end{aligned}\n$$\n\n**Langkah 2: Identifikasi nilai tengah**\n\nNilai tengah adalah $72$ dengan frekuensi $x = 12$.\n\n**Langkah 3: Hitung frekuensi relatif dalam persen**\n\n$$\n\\begin{aligned}\n\\text{Frekuensi relatif} &= \\frac{12}{23} \\times 100\\% \\\\\n&= \\frac{1200}{23}\\%\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, frekuensi relatif nilai tengah adalah **$\\frac{1200}{23}\\%$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Hitung nilai $x$ dari total frekuensi**\n\n$$\n\\begin{aligned}\n3 + x + 8 &= 23 \\\\\nx + 11 &= 23 \\\\\nx &= 12\n\\end{aligned}\n$$\n\n**Langkah 2: Identifikasi nilai tengah**\n\nNilai tengah adalah $72$ dengan frekuensi $x = 12$.\n\n**Langkah 3: Hitung frekuensi relatif dalam persen**\n\n$$\n\\begin{aligned}\n\\text{Frekuensi relatif} &= \\frac{12}{23} \\times 100\\% = \\frac{1.200}{23}\\%\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, frekuensi relatif nilai tengah adalah **$\\frac{1.200}{23}\\%$** (Jawaban: **C**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah rak memuat 3 buku identik berwarna biru dan 3 buku identik berwarna hijau. Berapa susunan warna jika tidak ada dua buku biru berdampingan?",
-    "pilihan": ["4", "3", "2", "5", "6"],
+    "pilihan": [
+      "4",
+      "3",
+      "2",
+      "5",
+      "6"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Susun 3 buku hijau terlebih dahulu**\n\nSusunan buku hijau: $H\\ H\\ H$\n\n**Langkah 2: Tentukan celah yang tersedia untuk buku biru**\n\nDari 3 buku hijau, terdapat $3 + 1 = 4$ celah (termasuk kedua ujung):\n\n$$\\_\\ H\\ \\_\\ H\\ \\_\\ H\\ \\_$$\n\n**Langkah 3: Pilih 3 celah berbeda untuk menempatkan buku biru**\n\nKarena tidak ada dua buku biru berdampingan, setiap celah maksimal diisi 1 buku biru:\n\n$$\n\\begin{aligned}\nC(4,3) &= \\frac{4 \\times 3 \\times 2}{3 \\times 2 \\times 1} \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak susunan warna yang mungkin adalah **$4$** (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Susun 3 buku hijau terlebih dahulu**\n\nSusunan buku hijau: $H\\ H\\ H$\n\n**Langkah 2: Tentukan celah yang tersedia untuk buku biru**\n\nDari $3$ buku hijau, terdapat $3 + 1 = 4$ celah (termasuk kedua ujung):\n\n$$\n\\_\\ H\\ \\_\\ H\\ \\_\\ H\\ \\_\n$$\n\n**Langkah 3: Pilih 3 celah berbeda untuk menempatkan buku biru**\n\nKarena tidak ada dua buku biru berdampingan, setiap celah maksimal diisi $1$ buku biru:\n\n$$\n\\begin{aligned}\nC(4, 3) &= \\frac{4 \\times 3 \\times 2}{3 \\times 2 \\times 1} = 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak susunan warna yang mungkin adalah **$4$** (Jawaban: **A**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
     "pertanyaan": "Simpangan baku populasi data produksi kebun adalah 6. Setiap nilai dikalikan 7, lalu dikurangi 42. Berapa variansi populasi hasil transformasi?",
-    "pilihan": ["1848", "1722", "1764", "1680", "1806"],
+    "pilihan": [
+      "1.848",
+      "1.722",
+      "1.764",
+      "1.680",
+      "1.806"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Identifikasi sifat transformasi terhadap simpangan baku**\n\nTransformasi $y = 7x - 42$:\n- Pengali $7$ mengubah simpangan baku menjadi $7 \\times s$\n- Pengurangan konstanta $42$ **tidak mengubah** penyebaran data\n\n**Langkah 2: Hitung simpangan baku baru**\n\n$$\n\\begin{aligned}\ns_{\\text{baru}} &= 7 \\times 6 \\\\\n&= 42\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung variansi baru**\n\n$$\n\\begin{aligned}\ns^2_{\\text{baru}} &= (42)^2 \\\\\n&= 1764\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, variansi populasi hasil transformasi adalah **$1764$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Identifikasi sifat transformasi terhadap simpangan baku**\n\nTransformasi $y = 7x - 42$:\n\n- Pengali $7$ mengubah simpangan baku menjadi $7 \\times s$\n- Pengurangan konstanta $42$ **tidak mengubah** penyebaran data\n\n**Langkah 2: Hitung simpangan baku baru**\n\n$$\n\\begin{aligned}\ns_{\\text{baru}} &= 7 \\times 6 = 42\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung variansi baru**\n\n$$\n\\begin{aligned}\ns^2_{\\text{baru}} &= (42)^2 = 1.764\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, variansi populasi hasil transformasi adalah **$1.764$** (Jawaban: **C**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Dua mesin bekerja independen. Peluang mesin pertama gagal adalah 1/3, mesin kedua 1/7. Berapa peluang tepat satu mesin gagal?",
-    "pilihan": ["1/3", "10/21", "3/7", "8/21", "2/7"],
+    "pertanyaan": "Dua mesin bekerja independen. Peluang mesin pertama gagal adalah $\\frac{1}{3}$, mesin kedua $\\frac{1}{7}$. Berapa peluang tepat satu mesin gagal?",
+    "pilihan": [
+      "$\\frac{1}{3}$",
+      "$\\frac{10}{21}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{8}{21}$",
+      "$\\frac{2}{7}$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Identifikasi peluang setiap mesin**\n\n- $P(G_1) = \\frac{1}{3}$, maka $P(T_1) = \\frac{2}{3}$\n- $P(G_2) = \\frac{1}{7}$, maka $P(T_2) = \\frac{6}{7}$\n\n**Langkah 2: Hitung peluang kasus pertama (mesin 1 gagal, mesin 2 tidak)**\n\nKarena kedua mesin independen, kalikan peluangnya:\n\n$$\n\\begin{aligned}\nP(G_1 \\cap T_2) &= P(G_1) \\times P(T_2) \\\\\n&= \\frac{1}{3} \\times \\frac{6}{7} \\\\\n&= \\frac{6}{21}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung peluang kasus kedua (mesin 1 tidak, mesin 2 gagal)**\n\n$$\n\\begin{aligned}\nP(T_1 \\cap G_2) &= P(T_1) \\times P(G_2) \\\\\n&= \\frac{2}{3} \\times \\frac{1}{7} \\\\\n&= \\frac{2}{21}\n\\end{aligned}\n$$\n\n**Langkah 4: Jumlahkan kedua kasus yang saling lepas**\n\n$$\n\\begin{aligned}\nP(\\text{tepat satu gagal}) &= \\frac{6}{21} + \\frac{2}{21} \\\\\n&= \\frac{8}{21}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang tepat satu mesin gagal adalah **$\\frac{8}{21}$** (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Identifikasi peluang setiap mesin**\n\n- $P(G_1) = \\frac{1}{3}$, maka $P(T_1) = \\frac{2}{3}$\n- $P(G_2) = \\frac{1}{7}$, maka $P(T_2) = \\frac{6}{7}$\n\n**Langkah 2: Hitung peluang kasus pertama (mesin 1 gagal, mesin 2 tidak)**\n\nKarena kedua mesin independen, kalikan peluangnya:\n\n$$\n\\begin{aligned}\nP(G_1 \\cap T_2) &= P(G_1) \\times P(T_2) \\\\\n&= \\frac{1}{3} \\times \\frac{6}{7} = \\frac{6}{21}\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung peluang kasus kedua (mesin 1 tidak, mesin 2 gagal)**\n\n$$\n\\begin{aligned}\nP(T_1 \\cap G_2) &= P(T_1) \\times P(G_2) \\\\\n&= \\frac{2}{3} \\times \\frac{1}{7} = \\frac{2}{21}\n\\end{aligned}\n$$\n\n**Langkah 4: Jumlahkan kedua kasus yang saling lepas**\n\n$$\n\\begin{aligned}\nP(\\text{tepat satu gagal}) &= \\frac{6}{21} + \\frac{2}{21} = \\frac{8}{21}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang tepat satu mesin gagal adalah **$\\frac{8}{21}$** (Jawaban: **D**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
     "pertanyaan": "Dari 13 peserta, dua peserta tertentu tidak boleh berada dalam tim yang sama. Berapa cara memilih tim berisi 4 peserta?",
-    "pilihan": ["659", "661", "660", "662", "658"],
+    "pilihan": [
+      "659",
+      "661",
+      "660",
+      "662",
+      "658"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Gunakan konsep komplemen**\n\nCara sah = semua cara $-$ cara tim memuat kedua peserta tertentu.\n\n**Langkah 2: Hitung semua cara memilih 4 dari 13**\n\n$$\n\\begin{aligned}\nC(13,4) &= \\frac{13 \\times 12 \\times 11 \\times 10}{4 \\times 3 \\times 2 \\times 1} \\\\\n&= 715\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung cara tim memuat kedua peserta tertentu**\n\nKedua peserta tertentu sudah pasti masuk, maka perlu memilih $2$ peserta lagi dari $11$ peserta lainnya:\n\n$$\n\\begin{aligned}\nC(11,2) &= \\frac{11 \\times 10}{2} \\\\\n&= 55\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung cara tim yang sah**\n\n$$\n\\begin{aligned}\n\\text{Tim sah} &= 715 - 55 \\\\\n&= 660\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak cara memilih tim yang sah adalah **$660$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Gunakan konsep komplemen**\n\nCara sah $=$ semua cara $-$ cara tim memuat kedua peserta tertentu.\n\n**Langkah 2: Hitung semua cara memilih 4 dari 13**\n\n$$\n\\begin{aligned}\nC(13, 4) &= \\frac{13 \\times 12 \\times 11 \\times 10}{4 \\times 3 \\times 2 \\times 1} = 715\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung cara tim memuat kedua peserta tertentu**\n\nKedua peserta tertentu sudah pasti masuk, maka perlu memilih $2$ peserta lagi dari $11$ peserta lainnya:\n\n$$\n\\begin{aligned}\nC(11, 2) &= \\frac{11 \\times 10}{2} = 55\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung cara tim yang sah**\n\n$$\n\\begin{aligned}\n\\text{Tim sah} &= 715 - 55 = 660\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, banyak cara memilih tim yang sah adalah **$660$** (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Sebuah survei kebun memiliki 110 responden. Sebanyak 20 responden memilih opsi A. Berapa responden tambahan yang semuanya memilih A diperlukan agar proporsi A tepat 50%?",
-    "pilihan": ["75", "60", "70", "80", "65"],
+    "pilihan": [
+      "75",
+      "60",
+      "70",
+      "80",
+      "65"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Misalkan tambahan responden adalah $x$**\n\nJumlah responden baru = $110 + x$.\nJumlah pemilih A baru = $20 + x$.\n\n**Langkah 2: Susun persamaan proporsi 50%**\n\n$$\n\\frac{20 + x}{110 + x} = \\frac{1}{2}\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\nKalikan silang:\n\n$$\n\\begin{aligned}\n2(20 + x) &= 110 + x \\\\\n40 + 2x &= 110 + x \\\\\n2x - x &= 110 - 40 \\\\\nx &= 70\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, diperlukan **$70$** responden tambahan (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Misalkan tambahan responden adalah $x$**\n\nJumlah responden baru $= 110 + x$.\nJumlah pemilih A baru $= 20 + x$.\n\n**Langkah 2: Susun persamaan proporsi 50%**\n\n$$\n\\frac{20 + x}{110 + x} = \\frac{1}{2}\n$$\n\n**Langkah 3: Selesaikan persamaan**\n\nKalikan silang:\n\n$$\n\\begin{aligned}\n2(20 + x) &= 110 + x \\\\\n40 + 2x &= 110 + x \\\\\n2x - x &= 110 - 40 \\\\\nx &= 70\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, diperlukan **$70$** responden tambahan (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sedang",
     "pertanyaan": "Data terurut jumlah pesanan: 60, 64, 68, 72, 76, 80, 84. Jika nilai terbesar bertambah 4, berapa perubahan rata-rata dikurangi perubahan median?",
-    "pilihan": ["2/7", "3/7", "4/7", "5/7", "6/7"],
+    "pilihan": [
+      "$\\frac{2}{7}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{4}{7}$",
+      "$\\frac{5}{7}$",
+      "$\\frac{6}{7}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Hitung perubahan rata-rata**\n\nJumlah data $n = 7$. Nilai terbesar bertambah $4$, maka total data bertambah $4$:\n\n$$\n\\text{Perubahan rata-rata} = \\frac{4}{7}\n$$\n\n**Langkah 2: Hitung perubahan median**\n\nData terurut: $60, 64, 68, 72, 76, 80, 84$. Median adalah data ke-4, yaitu $72$.\n\nSetelah nilai terbesar bertambah menjadi $88$, data menjadi: $60, 64, 68, 72, 76, 80, 88$. Data ke-4 tetap $72$, sehingga **median tidak berubah**.\n\n$$\n\\text{Perubahan median} = 0\n$$\n\n**Langkah 3: Hitung selisih perubahan**\n\n$$\n\\begin{aligned}\n\\text{Selisih} &= \\frac{4}{7} - 0 \\\\\n&= \\frac{4}{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisih perubahan rata-rata dikurangi perubahan median adalah **$\\frac{4}{7}$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Hitung perubahan rata-rata**\n\nJumlah data $n = 7$. Nilai terbesar bertambah $4$, maka total data bertambah $4$:\n\n$$\n\\text{Perubahan rata-rata} = \\frac{4}{7}\n$$\n\n**Langkah 2: Hitung perubahan median**\n\nData terurut: $60, 64, 68, 72, 76, 80, 84$. Median adalah data ke-$4$, yaitu $72$.\n\nSetelah nilai terbesar bertambah menjadi $88$, data menjadi: $60, 64, 68, 72, 76, 80, 88$. Data ke-$4$ tetap $72$, sehingga **median tidak berubah**.\n\n$$\n\\text{Perubahan median} = 0\n$$\n\n**Langkah 3: Hitung selisih perubahan**\n\n$$\n\\begin{aligned}\n\\text{Selisih} &= \\frac{4}{7} - 0 = \\frac{4}{7}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisih perubahan rata-rata dikurangi perubahan median adalah **$\\frac{4}{7}$** (Jawaban: **C**)."
   },
   {
     "id": 13,
     "kategori": "Sedang",
-    "pertanyaan": "Suatu data memiliki kuartil bawah 50, median 59, dan kuartil atas 65. Dengan aturan pencilan atas Q3 + 1,5 IQR, berapa batas atas pencilan?",
-    "pilihan": ["177/2", "179/2", "171/2", "173/2", "175/2"],
+    "pertanyaan": "Suatu data memiliki kuartil bawah 50, median 59, dan kuartil atas 65. Dengan aturan pencilan atas $Q_3 + 1{,}5\\,\\text{IQR}$, berapa batas atas pencilan?",
+    "pilihan": [
+      "$\\frac{177}{2}$",
+      "$\\frac{179}{2}$",
+      "$\\frac{171}{2}$",
+      "$\\frac{173}{2}$",
+      "$\\frac{175}{2}$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Hitung jangkauan interkuartil (IQR)**\n\n$$\n\\begin{aligned}\n\\text{IQR} &= Q_3 - Q_1 \\\\\n&= 65 - 50 \\\\\n&= 15\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus batas atas pencilan**\n\n$$\n\\text{Batas atas} = Q_3 + 1{,}5 \\times \\text{IQR}\n$$\n\n**Langkah 3: Hitung batas atas**\n\n$$\n\\begin{aligned}\n\\text{Batas atas} &= 65 + 1{,}5 \\times 15 \\\\\n&= 65 + 22{,}5 \\\\\n&= 87{,}5 \\\\\n&= \\frac{175}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, batas atas pencilan adalah **$\\frac{175}{2}$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Hitung jangkauan interkuartil (IQR)**\n\n$$\n\\begin{aligned}\n\\text{IQR} &= Q_3 - Q_1 \\\\\n&= 65 - 50 = 15\n\\end{aligned}\n$$\n\n**Langkah 2: Gunakan rumus batas atas pencilan**\n\n$$\n\\text{Batas atas} = Q_3 + 1{,}5 \\times \\text{IQR}\n$$\n\n**Langkah 3: Hitung batas atas**\n\n$$\n\\begin{aligned}\n\\text{Batas atas} &= 65 + 1{,}5 \\times 15 \\\\\n&= 65 + 22{,}5 \\\\\n&= 87{,}5 = \\frac{175}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, batas atas pencilan adalah **$\\frac{175}{2}$** (Jawaban: **E**)."
   },
   {
     "id": 14,
     "kategori": "Sedang",
-    "pertanyaan": "Sebuah undian di kebun memberikan hadiah 63 poin dengan peluang 1/5, hadiah 6 poin dengan peluang sisanya. Berapa nilai harapan hadiah?",
-    "pilihan": ["88/5", "17", "87/5", "89/5", "86/5"],
+    "pertanyaan": "Sebuah undian di kebun memberikan hadiah 63 poin dengan peluang $\\frac{1}{5}$, hadiah 6 poin dengan peluang sisanya. Berapa nilai harapan hadiah?",
+    "pilihan": [
+      "$\\frac{88}{5}$",
+      "17",
+      "$\\frac{87}{5}$",
+      "$\\frac{89}{5}$",
+      "$\\frac{86}{5}$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Tentukan peluang masing-masing hadiah**\n\n- Peluang hadiah 63 poin = $\\frac{1}{5}$\n- Peluang hadiah 6 poin = $1 - \\frac{1}{5} = \\frac{4}{5}$\n\n**Langkah 2: Gunakan rumus nilai harapan**\n\n$$\nE(X) = \\sum x_i \\cdot P(x_i)\n$$\n\n**Langkah 3: Hitung nilai harapan**\n\n$$\n\\begin{aligned}\nE(X) &= 63 \\times \\frac{1}{5} + 6 \\times \\frac{4}{5} \\\\\n&= \\frac{63}{5} + \\frac{24}{5} \\\\\n&= \\frac{87}{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai harapan hadiah adalah **$\\frac{87}{5}$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Tentukan peluang masing-masing hadiah**\n\n- Peluang hadiah $63$ poin $= \\frac{1}{5}$\n- Peluang hadiah $6$ poin $= 1 - \\frac{1}{5} = \\frac{4}{5}$\n\n**Langkah 2: Gunakan rumus nilai harapan**\n\n$$\nE(X) = \\sum x_i \\cdot P(x_i)\n$$\n\n**Langkah 3: Hitung nilai harapan**\n\n$$\n\\begin{aligned}\nE(X) &= 63 \\times \\frac{1}{5} + 6 \\times \\frac{4}{5} \\\\\n&= \\frac{63}{5} + \\frac{24}{5} = \\frac{87}{5}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai harapan hadiah adalah **$\\frac{87}{5}$** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Mudah",
-    "pertanyaan": "Data waktu layanan di kebun memiliki median 37 menit. Seluruh waktu dikonversi dengan aturan y = 5x + 2. Berapa median data hasil konversi?",
-    "pilihan": ["189", "188", "186", "185", "187"],
+    "pertanyaan": "Data waktu layanan di kebun memiliki median 37 menit. Seluruh waktu dikonversi dengan aturan $y = 5x + 2$. Berapa median data hasil konversi?",
+    "pilihan": [
+      "189",
+      "188",
+      "186",
+      "185",
+      "187"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Identifikasi sifat transformasi linear**\n\nTransformasi $y = 5x + 2$ memiliki pengali $5 > 0$, sehingga **urutan data tidak berubah** dan median baru dapat dihitung langsung dari median lama.\n\n**Langkah 2: Hitung median baru**\n\n$$\n\\begin{aligned}\n\\text{Median baru} &= 5 \\times \\text{median lama} + 2 \\\\\n&= 5 \\times 37 + 2 \\\\\n&= 185 + 2 \\\\\n&= 187\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, median data hasil konversi adalah **$187$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Identifikasi sifat transformasi linear**\n\nTransformasi $y = 5x + 2$ memiliki pengali $5 > 0$, sehingga **urutan data tidak berubah** dan median baru dapat dihitung langsung dari median lama.\n\n**Langkah 2: Hitung median baru**\n\n$$\n\\begin{aligned}\n\\text{Median baru} &= 5 \\times \\text{median lama} + 2 \\\\\n&= 5 \\times 37 + 2 \\\\\n&= 185 + 2 = 187\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, median data hasil konversi adalah **$187$** (Jawaban: **E**)."
   },
   {
     "id": 16,
     "kategori": "Sedang",
     "pertanyaan": "Data produksi kebun selama 9 hari memiliki rata-rata 53. Pada 4 hari pertama rata-ratanya 48. Berapa selisih rata-rata hari sisanya terhadap rata-rata seluruh hari?",
-    "pilihan": ["21/5", "19/5", "18/5", "22/5", "4"],
+    "pilihan": [
+      "$\\frac{21}{5}$",
+      "$\\frac{19}{5}$",
+      "$\\frac{18}{5}$",
+      "$\\frac{22}{5}$",
+      "4"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Hitung total produksi seluruh 9 hari**\n\n$$\n\\begin{aligned}\n\\text{Total 9 hari} &= 9 \\times 53 \\\\\n&= 477\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total produksi 4 hari pertama**\n\n$$\n\\begin{aligned}\n\\text{Total 4 hari} &= 4 \\times 48 \\\\\n&= 192\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung rata-rata 5 hari sisanya**\n\n$$\n\\begin{aligned}\n\\text{Total 5 hari sisa} &= 477 - 192 \\\\\n&= 285 \\\\\n\\text{Rata-rata sisa} &= \\frac{285}{5} \\\\\n&= 57\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung selisih terhadap rata-rata seluruh hari**\n\n$$\n\\begin{aligned}\n\\text{Selisih} &= 57 - 53 \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$4$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Hitung total produksi seluruh 9 hari**\n\n$$\n\\begin{aligned}\n\\text{Total 9 hari} &= 9 \\times 53 = 477\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung total produksi 4 hari pertama**\n\n$$\n\\begin{aligned}\n\\text{Total 4 hari} &= 4 \\times 48 = 192\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung rata-rata 5 hari sisanya**\n\n$$\n\\begin{aligned}\n\\text{Total 5 hari sisa} &= 477 - 192 = 285 \\\\\n\\text{Rata-rata sisa} &= \\frac{285}{5} = 57\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung selisih terhadap rata-rata seluruh hari**\n\n$$\n\\begin{aligned}\n\\text{Selisih} &= 57 - 53 = 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$4$** (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Dua kelompok data masing-masing memiliki 14 pengamatan. Rata-rata keduanya 35 dan 45, sedangkan variansi populasi masing-masing 3 dan 5. Berapa variansi populasi gabungan?",
-    "pilihan": ["29", "31", "28", "27", "30"],
+    "pilihan": [
+      "29",
+      "31",
+      "28",
+      "27",
+      "30"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Hitung rata-rata gabungan**\n\nKarena ukuran kedua kelompok sama ($n_1 = n_2 = 14$):\n\n$$\n\\begin{aligned}\n\\bar{x}_{\\text{gab}} &= \\frac{35 + 45}{2} \\\\\n&= 40\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung rata-rata variansi dalam kelompok**\n\n$$\n\\begin{aligned}\n\\bar{s}^2_{\\text{dalam}} &= \\frac{3 + 5}{2} \\\\\n&= 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung variansi antar kelompok**\n\nSelisih rata-rata kelompok terhadap rata-rata gabungan:\n- $|35 - 40| = 5$\n- $|45 - 40| = 5$\n\nKarena jarak keduanya sama, variansi antar kelompok = $5^2 = 25$.\n\n**Langkah 4: Hitung variansi gabungan**\n\n$$\n\\begin{aligned}\ns^2_{\\text{gab}} &= \\bar{s}^2_{\\text{dalam}} + s^2_{\\text{antar}} \\\\\n&= 4 + 25 \\\\\n&= 29\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, variansi populasi gabungan adalah **$29$** (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Hitung rata-rata gabungan**\n\nKarena ukuran kedua kelompok sama ($n_1 = n_2 = 14$):\n\n$$\n\\begin{aligned}\n\\bar{x}_{\\text{gab}} &= \\frac{35 + 45}{2} = 40\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung rata-rata variansi dalam kelompok**\n\n$$\n\\begin{aligned}\n\\bar{s}^2_{\\text{dalam}} &= \\frac{3 + 5}{2} = 4\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung variansi antar kelompok**\n\nSelisih rata-rata kelompok terhadap rata-rata gabungan:\n\n- $|35 - 40| = 5$\n- $|45 - 40| = 5$\n\nKarena jarak keduanya sama, variansi antar kelompok $= 5^2 = 25$.\n\n**Langkah 4: Hitung variansi gabungan**\n\n$$\n\\begin{aligned}\ns^2_{\\text{gab}} &= \\bar{s}^2_{\\text{dalam}} + s^2_{\\text{antar}} \\\\\n&= 4 + 25 = 29\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, variansi populasi gabungan adalah **$29$** (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Mudah",
-    "pertanyaan": "Dalam diagram lingkaran pengeluaran kebun. sektor bahan baku bersudut 135° dan bernilai Rp3.150.000. Berapa rupiah total pengeluaran?",
-    "pilihan": ["8160000", "8640000", "8280000", "8520000", "8400000"],
+    "pertanyaan": "Dalam diagram lingkaran pengeluaran kebun, sektor bahan baku bersudut $135^\\circ$ dan bernilai Rp3.150.000. Berapa rupiah total pengeluaran?",
+    "pilihan": [
+      "Rp8.160.000",
+      "Rp8.640.000",
+      "Rp8.280.000",
+      "Rp8.520.000",
+      "Rp8.400.000"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Tentukan proporsi sektor bahan baku**\n\nSatu lingkaran penuh = $360^\\circ$.\n\n$$\n\\text{Proporsi} = \\frac{135}{360}\n$$\n\n**Langkah 2: Hitung total pengeluaran**\n\n$$\n\\begin{aligned}\n\\text{Total} &= \\text{nilai bagian} \\div \\text{proporsi bagian} \\\\\n&= 3{,}150{,}000 \\times \\frac{360}{135} \\\\\n&= 3{,}150{,}000 \\times \\frac{8}{3} \\\\\n&= 8{,}400{,}000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total pengeluaran adalah **Rp8.400.000** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Tentukan proporsi sektor bahan baku**\n\nSatu lingkaran penuh $= 360^\\circ$.\n\n$$\n\\text{Proporsi} = \\frac{135}{360}\n$$\n\n**Langkah 2: Hitung total pengeluaran**\n\n$$\n\\begin{aligned}\n\\text{Total} &= \\text{nilai bagian} \\div \\text{proporsi bagian} \\\\\n&= 3.150.000 \\times \\frac{360}{135} \\\\\n&= 3.150.000 \\times \\frac{8}{3} = 8.400.000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, total pengeluaran adalah **Rp8.400.000** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sedang",
     "pertanyaan": "Jumlah pelanggan kebun naik dari 130 menjadi 210, lalu turun kembali ke jumlah awal. Berapa persentase penurunan pada tahap kedua?",
-    "pilihan": ["800/21%", "200/7%", "100/3%", "300/7%", "1000/21%"],
+    "pilihan": [
+      "$\\frac{800}{21}\\%$",
+      "$\\frac{200}{7}\\%$",
+      "$\\frac{100}{3}\\%$",
+      "$\\frac{300}{7}\\%$",
+      "$\\frac{1.000}{21}\\%$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Hitung besar penurunan**\n\nDari $210$ turun kembali ke $130$:\n\n$$\n\\begin{aligned}\n\\text{Penurunan} &= 210 - 130 \\\\\n&= 80\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan dasar persentase**\n\nDasar persentase adalah jumlah **sebelum** penurunan, yaitu $210$.\n\n**Langkah 3: Hitung persentase penurunan**\n\n$$\n\\begin{aligned}\n\\text{Persentase} &= \\frac{80}{210} \\times 100\\% \\\\\n&= \\frac{8000}{210}\\% \\\\\n&= \\frac{800}{21}\\%\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, persentase penurunan pada tahap kedua adalah **$\\frac{800}{21}\\%$** (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Hitung besar penurunan**\n\nDari $210$ turun kembali ke $130$:\n\n$$\n\\begin{aligned}\n\\text{Penurunan} &= 210 - 130 = 80\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan dasar persentase**\n\nDasar persentase adalah jumlah **sebelum** penurunan, yaitu $210$.\n\n**Langkah 3: Hitung persentase penurunan**\n\n$$\n\\begin{aligned}\n\\text{Persentase} &= \\frac{80}{210} \\times 100\\% \\\\\n&= \\frac{8.000}{210}\\% = \\frac{800}{21}\\%\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, persentase penurunan pada tahap kedua adalah **$\\frac{800}{21}\\%$** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
     "pertanyaan": "Dari 13 laporan, 2 terlambat. Dua laporan dipilih tanpa pengembalian. Jika diketahui sedikitnya satu terlambat, berapa peluang keduanya terlambat?",
-    "pilihan": ["1/69", "1/23", "4/69", "5/69", "2/69"],
+    "pilihan": [
+      "$\\frac{1}{69}$",
+      "$\\frac{1}{23}$",
+      "$\\frac{4}{69}$",
+      "$\\frac{5}{69}$",
+      "$\\frac{2}{69}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Identifikasi jenis peluang**\n\nIni adalah **peluang bersyarat**: peluang keduanya terlambat dengan syarat sedikitnya satu terlambat.\n\n**Langkah 2: Hitung banyak pasangan dengan sedikitnya satu terlambat**\n\nTotal pasangan dari 13 laporan = $C(13,2)$.\nPasangan tanpa terlambat (semua dari 11 tidak terlambat) = $C(11,2)$.\n\n$$\n\\begin{aligned}\n\\text{Sedikitnya satu terlambat} &= C(13,2) - C(11,2) \\\\\n&= 78 - 55 \\\\\n&= 23\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung pasangan keduanya terlambat**\n\n$$\n\\begin{aligned}\nC(2,2) &= 1\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung peluang bersyarat**\n\n$$\n\\begin{aligned}\nP(\\text{keduanya terlambat} \\mid \\text{minimal satu}) &= \\frac{1}{23}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang keduanya terlambat adalah **$\\frac{1}{23}$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Identifikasi jenis peluang**\n\nIni adalah **peluang bersyarat**: peluang keduanya terlambat dengan syarat sedikitnya satu terlambat.\n\n**Langkah 2: Hitung banyak pasangan dengan sedikitnya satu terlambat**\n\nTotal pasangan dari $13$ laporan $= C(13, 2)$.\nPasangan tanpa terlambat (semua dari $11$ tidak terlambat) $= C(11, 2)$.\n\n$$\n\\begin{aligned}\n\\text{Sedikitnya satu terlambat} &= C(13, 2) - C(11, 2) \\\\\n&= 78 - 55 = 23\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung pasangan keduanya terlambat**\n\n$$\n\\begin{aligned}\nC(2, 2) &= 1\n\\end{aligned}\n$$\n\n**Langkah 4: Hitung peluang bersyarat**\n\n$$\n\\begin{aligned}\nP(\\text{keduanya terlambat} \\mid \\text{minimal satu}) &= \\frac{1}{23}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, peluang keduanya terlambat adalah **$\\frac{1}{23}$** (Jawaban: **B**)."
   }
 ]
