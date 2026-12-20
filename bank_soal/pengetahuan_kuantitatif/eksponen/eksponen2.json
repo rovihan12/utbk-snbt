@@ -3,160 +3,280 @@
     "id": 1,
     "kategori": "Mudah",
     "pertanyaan": "Bentuk sederhana dari $(p^3 q^2)^4$ adalah...",
-    "pilihan": ["$p^7 q^6$", "$p^{12} q^8$", "$p^{12} q^2$", "$p^3 q^8$", "$p^7 q^8$"],
+    "pilihan": [
+      "$p^7 q^6$",
+      "$p^{12} q^8$",
+      "$p^{12} q^2$",
+      "$p^3 q^8$",
+      "$p^7 q^8$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Gunakan sifat eksponen:\n$(a^m)^n = a^{m \\times n}$\n$(ab)^n = a^n b^n$\n\n$(p^3 q^2)^4 = (p^3)^4 \\times (q^2)^4$\n$= p^{12} \\times q^8 = p^{12} q^8$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen $(a^m)^n = a^{m \\times n}$ dan $(ab)^n = a^n b^n$**\n\n$$\n(p^3 q^2)^4 = (p^3)^4 \\times (q^2)^4 = p^{12} q^8\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$p^{12} q^8$** (Jawaban: **B**)."
   },
   {
     "id": 2,
     "kategori": "Mudah",
-    "pertanyaan": "Nilai dari $(\\frac{1}{2})^{-3}$ adalah...",
-    "pilihan": ["$\\frac{1}{8}$", "$\\frac{1}{6}$", "$-6$", "$-8$", "8"],
+    "pertanyaan": "Nilai dari $\\left(\\frac{1}{2}\\right)^{-3}$ adalah...",
+    "pilihan": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{6}$",
+      "$-6$",
+      "$-8$",
+      "$8$"
+    ],
     "jawaban": "E",
-    "pembahasan": "Gunakan sifat eksponen:\n$(\\frac{a}{b})^{-n} = (\\frac{b}{a})^n$\n\n$(\\frac{1}{2})^{-3} = (\\frac{2}{1})^3$\n$= 2^3 = 8$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen $\\left(\\frac{a}{b}\\right)^{-n} = \\left(\\frac{b}{a}\\right)^n$**\n\n$$\n\\left(\\frac{1}{2}\\right)^{-3} = \\left(\\frac{2}{1}\\right)^3 = 2^3 = 8\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$8$** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Mudah",
-    "pertanyaan": "Bentuk akar dari $x^{3/5}$ adalah...",
-    "pilihan": ["$\\sqrt[3]{x^5}$", "$\\sqrt[5]{x^3}$", "$3\\sqrt{x^5}$", "$5\\sqrt{x^3}$", "$x\\sqrt[3]{5}$"],
+    "pertanyaan": "Bentuk akar dari $x^{\\frac{3}{5}}$ adalah...",
+    "pilihan": [
+      "$\\sqrt[3]{x^5}$",
+      "$\\sqrt[5]{x^3}$",
+      "$3\\sqrt{x^5}$",
+      "$5\\sqrt{x^3}$",
+      "$x\\sqrt[3]{5}$"
+    ],
     "jawaban": "B",
-    "pembahasan": "Gunakan sifat eksponen pecahan:\n$a^{m/n} = \\sqrt[n]{a^m}$\n\n$x^{3/5} = \\sqrt[5]{x^3}$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen pecahan $a^{\\frac{m}{n}} = \\sqrt[n]{a^m}$**\n\n$$\nx^{\\frac{3}{5}} = \\sqrt[5]{x^3}\n$$\n\n**Kesimpulan:** Jadi, bentuk akarnya adalah **$\\sqrt[5]{x^3}$** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Mudah",
-    "pertanyaan": "Jika $^x\\log 25 = 2$, maka nilai $x$ adalah...",
-    "pilihan": ["2", "3", "4", "5", "6"],
+    "pertanyaan": "Jika ${}^{x}\\log 25 = 2$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
     "jawaban": "D",
-    "pembahasan": "Bentuk logaritma:\n$^b\\log a = c$ ekuivalen dengan $b^c = a$\n\n$^x\\log 25 = 2$\n$x^2 = 25$\n$x = 5$ (basis positif)"
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\nBentuk ${}^{b}\\log a = c$ ekuivalen dengan $b^c = a$:\n\n$$\n{}^{x}\\log 25 = 2 \\Leftrightarrow x^2 = 25\n$$\n\nKarena basis logaritma harus memenuhi $x > 0$ dan $x \\ne 1$, maka $x = 5$.\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$5$** (Jawaban: **D**)."
   },
   {
     "id": 5,
     "kategori": "Mudah",
-    "pertanyaan": "Hasil dari $\\log 1000$ adalah...",
-    "pilihan": ["1", "2", "3", "10", "100"],
+    "pertanyaan": "Hasil dari $\\log 1.000$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$10$",
+      "$100$"
+    ],
     "jawaban": "C",
-    "pembahasan": "Logaritma basis 10:\n$\\log 1000 = ^{10}\\log 1000$\n$10^3 = 1000$\nJadi $\\log 1000 = 3$"
+    "pembahasan": "**Langkah 1: Gunakan definisi logaritma basis $10$**\n\n$$\n\\log 1.000 = {}^{10}\\log 1.000 = 3\n$$\n\n(karena $10^3 = 1.000$).\n\n**Kesimpulan:** Jadi, hasilnya adalah **$3$** (Jawaban: **C**)."
   },
   {
     "id": 6,
     "kategori": "Sedang",
     "pertanyaan": "Bentuk sederhana dari $(3a^2 b^{-3})^{-2}$ adalah...",
-    "pilihan": ["$\\frac{9b^6}{a^4}$", "$\\frac{b^6}{9a^4}$", "$\\frac{a^4}{9b^6}$", "$\\frac{1}{9a^4 b^6}$", "$9a^4 b^6$"],
+    "pilihan": [
+      "$\\frac{9b^6}{a^4}$",
+      "$\\frac{b^6}{9a^4}$",
+      "$\\frac{a^4}{9b^6}$",
+      "$\\frac{1}{9a^4 b^6}$",
+      "$9a^4 b^6$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$(3a^2 b^{-3})^{-2} = 3^{-2} \\times (a^2)^{-2} \\times (b^{-3})^{-2}$\n$= \\frac{1}{9} \\times a^{-4} \\times b^6$\n$= \\frac{b^6}{9a^4}$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen $(xyz)^n = x^n y^n z^n$ dan $(a^m)^n = a^{mn}$**\n\n$$\n\\begin{aligned}\n(3a^2 b^{-3})^{-2} &= 3^{-2} \\times (a^2)^{-2} \\times (b^{-3})^{-2} \\\\\n&= \\frac{1}{9} \\times a^{-4} \\times b^6 \\\\\n&= \\frac{b^6}{9a^4}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$\\frac{b^6}{9a^4}$** (Jawaban: **B**)."
   },
   {
     "id": 7,
     "kategori": "Sedang",
-    "pertanyaan": "Jika $5^{x-2} = 125$, maka nilai $x$ adalah...",
-    "pilihan": ["3", "4", "5", "6", "7"],
+    "pertanyaan": "Jika $5^{x - 2} = 125$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$125 = 5^3$\n$5^{x-2} = 5^3$\nBasis sama, eksponen sama:\n$x - 2 = 3$\n$x = 5$"
+    "pembahasan": "**Langkah 1: Ubah $125$ ke bentuk pangkat basis $5$**\n\n$$\n5^{x - 2} = 5^3\n$$\n\n**Langkah 2: Samakan eksponen**\n\n$$\nx - 2 = 3 \\Rightarrow x = 5\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$5$** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sedang",
-    "pertanyaan": "Hasil dari $^3\\log 9 + ^3\\log (\\frac{9}{3}) - ^3\\log 1$ adalah...",
-    "pilihan": ["1", "2", "3", "4", "5"],
+    "pertanyaan": "Hasil dari ${}^{3}\\log 9 + {}^{3}\\log\\left(\\frac{9}{3}\\right) - {}^{3}\\log 1$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$^3\\log 9 + ^3\\log 3 - ^3\\log 1$\n$= ^3\\log (9 \\times 3) - 0$\n$= ^3\\log 27 = 3$\n(karena $3^3 = 27$)"
+    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n\\begin{aligned}\n{}^{3}\\log 9 + {}^{3}\\log 3 - {}^{3}\\log 1 &= {}^{3}\\log(9 \\times 3) - 0 \\\\\n&= {}^{3}\\log 27 = 3\n\\end{aligned}\n$$\n\n(karena $3^3 = 27$).\n\n**Kesimpulan:** Jadi, hasilnya adalah **$3$** (Jawaban: **C**)."
   },
   {
     "id": 9,
     "kategori": "Sedang",
-    "pertanyaan": "Nilai dari $^4\\log 64 + ^2\\log (\\frac{1}{8})$ adalah...",
-    "pilihan": ["$-1$", "0", "1", "2", "3"],
+    "pertanyaan": "Nilai dari ${}^{4}\\log 64 + {}^{2}\\log\\left(\\frac{1}{8}\\right)$ adalah...",
+    "pilihan": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$^4\\log 64 = 3$ (karena $4^3 = 64$)\n$^2\\log (\\frac{1}{8}) = -3$ (karena $2^{-3} = \\frac{1}{8}$)\n$3 + (-3) = 0$"
+    "pembahasan": "**Langkah 1: Hitung setiap suku**\n\n- ${}^{4}\\log 64 = 3$ (karena $4^3 = 64$)\n- ${}^{2}\\log\\left(\\frac{1}{8}\\right) = -3$ (karena $2^{-3} = \\frac{1}{8}$)\n\n**Langkah 2: Jumlahkan**\n\n$$\n3 + (-3) = 0\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$0$** (Jawaban: **B**)."
   },
   {
     "id": 10,
     "kategori": "Sedang",
-    "pertanyaan": "Bentuk sederhana dari $\\frac{x^5 y^{-3} z^2}{x^2 y^4 z^{-1}}$ adalah...",
-    "pilihan": ["$x^3 y^{-7} z^3$", "$x^3 y^7 z^3$", "$x^{-3} y^{-7} z^{-3}$", "$\\frac{x^3 z^3}{y^7}$", "$\\frac{y^7}{x^3 z^3}$"],
+    "pertanyaan": "Bentuk sederhana dengan pangkat positif dari $\\frac{x^5 y^{-3} z^2}{x^2 y^4 z^{-1}}$ adalah...",
+    "pilihan": [
+      "$x^3 y^7 z^{-3}$",
+      "$x^3 y^7 z^3$",
+      "$x^{-3} y^{-7} z^{-3}$",
+      "$\\frac{x^3 z^3}{y^7}$",
+      "$\\frac{y^7}{x^3 z^3}$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$x^{5-2} y^{-3-4} z^{2-(-1)}$\n$= x^3 y^{-7} z^3$\n$= \\frac{x^3 z^3}{y^7}$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen $\\frac{a^m}{a^n} = a^{m - n}$**\n\n$$\nx^{5 - 2} y^{-3 - 4} z^{2 - (-1)} = x^3 y^{-7} z^3\n$$\n\n**Langkah 2: Ubah ke bentuk pangkat positif**\n\n$$\nx^3 y^{-7} z^3 = \\frac{x^3 z^3}{y^7}\n$$\n\n**Kesimpulan:** Jadi, bentuk sederhananya adalah **$\\frac{x^3 z^3}{y^7}$** (Jawaban: **D**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $^2\\log (x^2-x-2) = 2$, maka nilai $x$ yang memenuhi adalah...",
-    "pilihan": ["$-1$ atau $2$", "$-2$ atau $3$", "$-3$ atau $2$", "$-2$ atau $1$", "$3$ atau $-2$"],
+    "pertanyaan": "Jika ${}^{2}\\log(x^2 - x - 2) = 2$, maka nilai $x$ yang memenuhi adalah...",
+    "pilihan": [
+      "$-1$ atau $2$",
+      "$-1$ atau $3$",
+      "$-3$ atau $2$",
+      "$-2$ atau $1$",
+      "$3$ atau $-2$"
+    ],
     "jawaban": "E",
-    "pembahasan": "$x^2-x-2 = 2^2 = 4$\n$x^2-x-6 = 0$\n$(x-3)(x+2) = 0$\n$x = 3$ atau $x = -2$\n\nPeriksa syarat:\n$x^2-x-2 > 0$\nUntuk $x=3$: $9-3-2=4>0$\nUntuk $x=-2$: $4+2-2=4>0$\nKedua nilai memenuhi"
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n\\begin{aligned}\nx^2 - x - 2 &= 2^2 = 4 \\\\\nx^2 - x - 6 &= 0 \\\\\n(x - 3)(x + 2) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 3$ atau $x = -2$.\n\n**Langkah 2: Periksa syarat numerus**\n\n- Untuk $x = 3$: $9 - 3 - 2 = 4 > 0$ (memenuhi)\n- Untuk $x = -2$: $4 + 2 - 2 = 4 > 0$ (memenuhi)\n\n**Kesimpulan:** Jadi, nilai $x$ yang memenuhi adalah **$3$ atau $-2$** (Jawaban: **E**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Nilai dari $(27^{1/3} + 16^{1/4})^2$ adalah...",
-    "pilihan": ["9", "16", "25", "49", "81"],
+    "pertanyaan": "Nilai dari $\\left(27^{\\frac{1}{3}} + 16^{\\frac{1}{4}}\\right)^2$ adalah...",
+    "pilihan": [
+      "$9$",
+      "$16$",
+      "$25$",
+      "$49$",
+      "$81$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$27^{1/3} = \\sqrt[3]{27} = 3$\n$16^{1/4} = \\sqrt[4]{16} = 2$\n$(3 + 2)^2 = 5^2 = 25$"
+    "pembahasan": "**Langkah 1: Hitung nilai di dalam kurung**\n\n$$\n27^{\\frac{1}{3}} = \\sqrt[3]{27} = 3, \\quad 16^{\\frac{1}{4}} = \\sqrt[4]{16} = 2\n$$\n\n**Langkah 2: Kuadratkan**\n\n$$\n(3 + 2)^2 = 5^2 = 25\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$25$** (Jawaban: **C**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Jika $2^x = 3$ dan $3^y = 5$, maka nilai dari $2^{xy}$ adalah...",
-    "pilihan": ["5", "6", "8", "9", "15"],
+    "pilihan": [
+      "$5$",
+      "$6$",
+      "$8$",
+      "$9$",
+      "$15$"
+    ],
     "jawaban": "A",
-    "pembahasan": "$2^x = 3$\n$3^y = 5$\nSubstitusi: $(2^x)^y = 5$\n$2^{xy} = 5$"
+    "pembahasan": "**Langkah 1: Substitusi $3 = 2^x$ ke persamaan kedua**\n\n$$\n(2^x)^y = 5 \\Rightarrow 2^{xy} = 5\n$$\n\n**Kesimpulan:** Jadi, nilai $2^{xy}$ adalah **$5$** (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Penyelesaian dari persamaan $2^{3x-1} = 4^{x+2}$ adalah...",
-    "pilihan": ["$-5$", "$-7$", "$7$", "$5$", "$9$"],
+    "pertanyaan": "Penyelesaian dari persamaan $2^{3x - 1} = 4^{x + 2}$ adalah...",
+    "pilihan": [
+      "$-5$",
+      "$-7$",
+      "$7$",
+      "$5$",
+      "$9$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$4 = 2^2$\n$2^{3x-1} = (2^2)^{x+2}$\n$2^{3x-1} = 2^{2x+4}$\n$3x-1 = 2x+4$\n$x = 5$"
+    "pembahasan": "**Langkah 1: Ubah basis $4$ menjadi basis $2$**\n\n$$\n2^{3x - 1} = (2^2)^{x + 2} \\Rightarrow 2^{3x - 1} = 2^{2x + 4}\n$$\n\n**Langkah 2: Samakan eksponen**\n\n$$\n3x - 1 = 2x + 4 \\Rightarrow x = 5\n$$\n\n**Kesimpulan:** Jadi, penyelesaiannya adalah **$5$** (Jawaban: **D**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $^2\\log (x^2+2x+1) = 2$, maka nilai $x$ adalah...",
-    "pilihan": ["$1$ atau $3$", "$-1$ atau $3$", "$1$ atau $-3$", "$-1$ atau $-3$", "$2$ atau $-4$"],
+    "pertanyaan": "Jika ${}^{2}\\log(x^2 + 2x + 1) = 2$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$1$ atau $3$",
+      "$-1$ atau $3$",
+      "$1$ atau $-3$",
+      "$-1$ atau $-3$",
+      "$2$ atau $-4$"
+    ],
     "jawaban": "C",
-    "pembahasan": "$x^2+2x+1 = 2^2 = 4$\n$x^2+2x-3 = 0$\n$(x+3)(x-1) = 0$\n$x = -3$ atau $x = 1$\n\nPeriksa syarat:\n$x^2+2x+1 = (x+1)^2 > 0$\nKedua nilai memenuhi"
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n\\begin{aligned}\nx^2 + 2x + 1 &= 2^2 = 4 \\\\\nx^2 + 2x - 3 &= 0 \\\\\n(x + 3)(x - 1) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = -3$ atau $x = 1$.\n\n**Langkah 2: Periksa syarat numerus**\n\nUntuk kedua nilai, numerus $x^2 + 2x + 1 = (x + 1)^2 = 4 > 0$, sehingga keduanya memenuhi.\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$1$ atau $-3$** (Jawaban: **C**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $^2\\log (x-1) + ^2\\log (x+1) = ^2\\log 3$, maka nilai $x$ adalah...",
-    "pilihan": ["1", "2", "3", "4", "5"],
+    "pertanyaan": "Jika ${}^{2}\\log(x - 1) + {}^{2}\\log(x + 1) = {}^{2}\\log 3$, maka nilai $x$ adalah...",
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$^2\\log ((x-1)(x+1)) = ^2\\log 3$\n$(x-1)(x+1) = 3$\n$x^2-1 = 3$\n$x^2 = 4$\n$x = 2$ atau $x = -2$\n\nSyarat:\n$x-1 > 0$ dan $x+1 > 0$\n$x > 1$\nJadi $x = 2$"
+    "pembahasan": "**Langkah 1: Gabungkan logaritma**\n\n$$\n{}^{2}\\log\\left((x - 1)(x + 1)\\right) = {}^{2}\\log 3\n$$\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\n(x - 1)(x + 1) &= 3 \\\\\nx^2 - 1 &= 3 \\\\\nx^2 &= 4\n\\end{aligned}\n$$\n\nDiperoleh $x = 2$ atau $x = -2$.\n\n**Langkah 3: Periksa syarat numerus**\n\nSyarat: $x - 1 > 0$ dan $x + 1 > 0$, sehingga $x > 1$. Nilai yang memenuhi adalah $x = 2$.\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$2$** (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
     "pertanyaan": "Nilai dari $e^{\\ln 5}$ adalah...",
-    "pilihan": ["1", "2", "3", "4", "5"],
+    "pilihan": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "E",
-    "pembahasan": "Sifat logaritma natural:\n$e^{\\ln x} = x$\nJadi $e^{\\ln 5} = 5$"
+    "pembahasan": "**Langkah 1: Gunakan sifat logaritma alami**\n\nUntuk setiap $x > 0$, berlaku $e^{\\ln x} = x$:\n\n$$\ne^{\\ln 5} = 5\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$5$** (Jawaban: **E**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $5^{x} = 8$, maka nilai dari $5^{x+2}$ adalah...",
-    "pilihan": ["8", "16", "40", "200", "400"],
+    "pertanyaan": "Jika $5^x = 8$, maka nilai dari $5^{x + 2}$ adalah...",
+    "pilihan": [
+      "$8$",
+      "$16$",
+      "$40$",
+      "$200$",
+      "$400$"
+    ],
     "jawaban": "D",
-    "pembahasan": "$5^{x+2} = 5^x \\times 5^2$\n$= 8 \\times 25 = 200$"
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen $a^{m + n} = a^m a^n$**\n\n$$\n5^{x + 2} = 5^x \\times 5^2 = 8 \\times 25 = 200\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$200$** (Jawaban: **D**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Tentukan nilai $x$ dari persamaan $3^{x^2-x-2} = 1$.",
-    "pilihan": ["$-1$ atau $2$", "$1$ atau $-2$", "$-1$ saja", "$2$ saja", "Tidak ada solusi"],
+    "pertanyaan": "Tentukan nilai $x$ dari persamaan $3^{x^2 - x - 2} = 1$.",
+    "pilihan": [
+      "$-1$ atau $2$",
+      "$1$ atau $-2$",
+      "$-1$ saja",
+      "$2$ saja",
+      "Tidak ada solusi"
+    ],
     "jawaban": "A",
-    "pembahasan": "$3^{x^2-x-2} = 3^0$\n$x^2-x-2 = 0$\n$(x-2)(x+1) = 0$\n$x = 2$ atau $x = -1$"
+    "pembahasan": "**Langkah 1: Samakan eksponen dengan $0$**\n\nKarena $3^0 = 1$, maka:\n\n$$\n\\begin{aligned}\nx^2 - x - 2 &= 0 \\\\\n(x - 2)(x + 1) &= 0\n\\end{aligned}\n$$\n\nDiperoleh $x = 2$ atau $x = -1$.\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$-1$ atau $2$** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $^2\\log 3 = a$, maka $^8\\log 9$ adalah...",
-    "pilihan": ["$\\frac{a}{2}$", "$\\frac{2a}{3}$", "$a$", "$\\frac{3a}{2}$", "$2a$"],
+    "pertanyaan": "Jika ${}^{2}\\log 3 = a$, maka ${}^{8}\\log 9$ adalah...",
+    "pilihan": [
+      "$\\frac{a}{2}$",
+      "$\\frac{2a}{3}$",
+      "$a$",
+      "$\\frac{3a}{2}$",
+      "$2a$"
+    ],
     "jawaban": "B",
-    "pembahasan": "$^8\\log 9 = \\frac{^2\\log 9}{^2\\log 8}$\n$= \\frac{^2\\log 3^2}{^2\\log 2^3}$\n$= \\frac{2 \\cdot ^2\\log 3}{3}$\n$= \\frac{2a}{3}$"
+    "pembahasan": "**Langkah 1: Gunakan sifat perubahan basis logaritma**\n\n$$\n{}^{8}\\log 9 = \\frac{{}^{2}\\log 9}{{}^{2}\\log 8} = \\frac{{}^{2}\\log 3^2}{{}^{2}\\log 2^3} = \\frac{2 \\cdot {}^{2}\\log 3}{3} = \\frac{2a}{3}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$\\frac{2a}{3}$** (Jawaban: **B**)."
   }
 ]
