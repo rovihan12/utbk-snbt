@@ -2,143 +2,245 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $2^{\\left(x - 2\\right)^{2}}=2^{9}$, tentukan jumlah seluruh nilai $x$.",
-    "pilihan": ["$5$", "$3$", "$4$", "$6$", "$2$"],
+    "pertanyaan": "Jika $2^{(x - 2)^2} = 2^9$, tentukan jumlah seluruh nilai $x$.",
+    "pilihan": [
+      "$5$",
+      "$3$",
+      "$4$",
+      "$6$",
+      "$2$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Samakan eksponen**\n\nKarena basis $2 > 1$:\n\n$$\n(x - 2)^2 = 9\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\nx - 2 = \\pm 3\n$$\n\n$$\nx = 2 + 3 = 5 \\quad \\text{atau} \\quad x = 2 - 3 = -1\n$$\n\n**Langkah 3: Jumlahkan semua nilai $x$**\n\n$$\n5 + (-1) = 4\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $-3\\le x\\le12$ bulat, diketahui ${}^{\\frac{1}{2}}\\log (x-0)\\le{}^{\\frac{1}{2}}\\log (8-x)$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$6$", "$4$", "$3$", "$5$", "$2$"],
+    "pertanyaan": "Untuk $-3 \\le x \\le 12$ bulat, diketahui ${}^{\\frac{1}{2}}\\log x \\le {}^{\\frac{1}{2}}\\log(8 - x)$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$6$",
+      "$4$",
+      "$3$",
+      "$5$",
+      "$2$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\n8 - x > 0 \\Rightarrow x < 8\n$$\n\nSyarat irisan: $0 < x < 8$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $1/2 < 1$, tanda berbalik:\n\n$$\n\\begin{aligned}\nx &\\ge 8 - x \\\\\n2x &\\ge 8 \\\\\nx &\\ge 4\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan syarat numerus**\n\n$$\n4 \\le x < 8\n$$\n\nBilangan bulat yang memenuhi: $x = 4, 5, 6, 7$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$4$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\n8 - x > 0 \\Rightarrow x < 8\n$$\n\nSyarat irisan: $0 < x < 8$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $\\frac{1}{2} < 1$, tanda berbalik:\n\n$$\n\\begin{aligned}\nx &\\ge 8 - x \\\\\n2x &\\ge 8 \\\\\nx &\\ge 4\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan syarat numerus**\n\n$$\n4 \\le x < 8\n$$\n\nBilangan bulat yang memenuhi: $x = 4, 5, 6, 7$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$4$** (Jawaban: **B**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Fungsi $f(x)=2^{-\\left(x - 2\\right)^{2}}$ dibatasi pada $-2\\le x\\le3$ bulat. Tentukan nilai maksimum.",
-    "pilihan": ["$3$", "$1$", "$4$", "$0$", "$2$"],
+    "pertanyaan": "Fungsi $f(x) = 2^{-(x - 2)^2}$ dibatasi pada $-2 \\le x \\le 3$ bulat. Tentukan nilai maksimum.",
+    "pilihan": [
+      "$3$",
+      "$1$",
+      "$4$",
+      "$0$",
+      "$2$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Analisis eksponen**\n\nEksponen $-\\left(x - 2\\right)^{2}$ bernilai paling besar saat $(x - 2)^2$ paling kecil, yaitu $x = 2$ (eksponen $= 0$).\n\n**Langkah 2: Hitung nilai maksimum**\n\n$$\nf(2) = 2^{-(2 - 2)^2} = 2^0 = 1\n$$\n\n**Langkah 3: Verifikasi dengan titik lain**\n\nUntuk $x = -2$: $f(-2) = 2^{-16} = \\frac{1}{65536}$ (sangat kecil).\n\nNilai maksimum $= 1$.\n\n**Kesimpulan:** Jadi, nilai maksimumnya adalah **$1$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Analisis eksponen**\n\nEksponen $-(x - 2)^2$ bernilai paling besar saat $(x - 2)^2$ paling kecil, yaitu $x = 2$ (eksponen $= 0$).\n\n**Langkah 2: Hitung nilai maksimum**\n\n$$\nf(2) = 2^{-(2 - 2)^2} = 2^0 = 1\n$$\n\n**Langkah 3: Verifikasi dengan titik lain**\n\nUntuk $x = -2$: $f(-2) = 2^{-16} = \\frac{1}{65.536}$ (sangat kecil).\n\nNilai maksimum $= 1$.\n\n**Kesimpulan:** Jadi, nilai maksimumnya adalah **$1$** (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $-4\\le x\\le5$, berlaku $2^{2x} - \\frac{17 \\cdot 2^{x}}{2} + 4>0$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$6$", "$5$", "$7$", "$4$", "$3$"],
+    "pertanyaan": "Untuk bilangan bulat $-4 \\le x \\le 5$, berlaku $2^{2x} - \\frac{17 \\cdot 2^x}{2} + 4 > 0$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$6$",
+      "$5$",
+      "$7$",
+      "$4$",
+      "$3$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\n2^{2x} - \\frac{17 \\cdot 2^x}{2} + 4 > 0\n$$\n\n$$\nt^2 - \\frac{17}{2}t + 4 > 0\n$$\n\n**Langkah 2: Kalikan dengan 2 dan faktorkan**\n\n$$\n\\begin{aligned}\n2t^2 - 17t + 8 &> 0 \\\\\n(2t - 1)(t - 8) &> 0\n\\end{aligned}\n$$\n\nSolusi: $t < \\frac{1}{2}$ atau $t > 8$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t < \\frac{1}{2} \\Rightarrow 2^x < 2^{-1} \\Rightarrow x < -1$\n- $t > 8 \\Rightarrow 2^x > 2^3 \\Rightarrow x > 3$\n\n**Langkah 4: Daftarkan bilangan bulat dalam rentang $-4 \\le x \\le 5$**\n\n$x < -1$: $x = -4, -3, -2$.\n\n$x > 3$: $x = 4, 5$.\n\nTotal: $5$ bilangan bulat.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$5$** (Jawaban: **B**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{2}\\log x+{}^{x}\\log 2=\\frac{5}{2}$, dengan $x>0,\\ x\\ne1$. Tentukan jumlah kedua nilai ${}^{2}\\log x$.",
-    "pilihan": ["$\\frac{5}{2}$", "$\\frac{3}{2}$", "$2$", "$\\frac{7}{2}$", "$3$"],
+    "pertanyaan": "Diketahui ${}^{2}\\log x + {}^{x}\\log 2 = \\frac{5}{2}$, dengan $x > 0,\\ x \\ne 1$. Tentukan jumlah kedua nilai ${}^{2}\\log x$.",
+    "pilihan": [
+      "$\\frac{5}{2}$",
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$\\frac{7}{2}$",
+      "$3$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Misalkan $t = {}^{2}\\log x \\ne 0$**\n\nMaka ${}^{x}\\log 2 = \\frac{1}{t}$.\n\n**Langkah 2: Selesaikan persamaan**\n\n$$\n\\begin{aligned}\nt + \\frac{1}{t} &= \\frac{5}{2} \\\\\n2t^2 - 5t + 2 &= 0 \\\\\n(2t - 1)(t - 2) &= 0\n\\end{aligned}\n$$\n\n$$\nt = \\frac{1}{2} \\quad \\text{atau} \\quad t = 2\n$$\n\n**Langkah 3: Jumlahkan kedua nilai $t$**\n\n$$\n\\frac{1}{2} + 2 = \\frac{5}{2}\n$$\n\n**Kesimpulan:** Jadi, jumlah kedua nilai ${}^{2}\\log x$ adalah **$\\frac{5}{2}$** (Jawaban: **A**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x>0$ berlaku $|{}^{2}\\log x-2|=1$. Tentukan jumlah seluruh nilai $x$.",
-    "pilihan": ["$11$", "$8$", "$12$", "$10$", "$9$"],
+    "pertanyaan": "Untuk $x > 0$ berlaku $|{}^{2}\\log x - 2| = 1$. Tentukan jumlah seluruh nilai $x$.",
+    "pilihan": [
+      "$11$",
+      "$8$",
+      "$12$",
+      "$10$",
+      "$9$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Pisahkan nilai mutlak**\n\n$$\n{}^{2}\\log x - 2 = 1 \\quad \\text{atau} \\quad {}^{2}\\log x - 2 = -1\n$$\n\n$$\n{}^{2}\\log x = 3 \\quad \\text{atau} \\quad {}^{2}\\log x = 1\n$$\n\n**Langkah 2: Kembalikan ke $x$**\n\n- ${}^{2}\\log x = 3 \\Rightarrow x = 2^3 = 8$\n- ${}^{2}\\log x = 1 \\Rightarrow x = 2^1 = 2$\n\n**Langkah 3: Jumlahkan**\n\n$$\n8 + 2 = 10\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ adalah **$10$** (Jawaban: **D**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Jumlah peserta awal 100, tiap tahap menjadi 2 kali lipat. Berapa tahap bulat minimum agar jumlahnya lebih dari 1600?",
-    "pilihan": ["$3$", "$7$", "$5$", "$6$", "$4$"],
+    "pertanyaan": "Jumlah peserta awal 100, tiap tahap menjadi 2 kali lipat. Berapa tahap bulat minimum agar jumlahnya lebih dari 1.600?",
+    "pilihan": [
+      "$3$",
+      "$7$",
+      "$5$",
+      "$6$",
+      "$4$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(n) = 100 \\cdot 2^n\n$$\n\n**Langkah 2: Cari saat $N(n) > 1600$**\n\n$$\n\\begin{aligned}\n100 \\cdot 2^n &> 1600 \\\\\n2^n &> 16 \\\\\n2^n &> 2^4 \\\\\nn &> 4\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan tahap bulat minimum**\n\nKarena $n > 4$, tahap bulat minimum adalah $n = 5$.\n\nVerifikasi: $N(4) = 1600$ (belum lebih), $N(5) = 3200 > 1600$ ✓\n\n**Kesimpulan:** Jadi, tahap minimum adalah **$5$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(n) = 100 \\cdot 2^n\n$$\n\n**Langkah 2: Cari saat $N(n) > 1.600$**\n\n$$\n\\begin{aligned}\n100 \\cdot 2^n &> 1.600 \\\\\n2^n &> 16 \\\\\n2^n &> 2^4 \\\\\nn &> 4\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan tahap bulat minimum**\n\nKarena $n > 4$, tahap bulat minimum adalah $n = 5$.\n\nVerifikasi: $N(4) = 1.600$ (belum lebih), $N(5) = 3.200 > 1.600$ (memenuhi).\n\n**Kesimpulan:** Jadi, tahap minimum adalah **$5$** (Jawaban: **C**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $({}^{2}\\log x)^2 - 4 {}^{2}\\log x + 3=0$, tentukan jumlah seluruh nilai $x$.",
-    "pilihan": ["$9$", "$8$", "$11$", "$12$", "$10$"],
+    "pertanyaan": "Jika $({}^{2}\\log x)^2 - 4 \\cdot {}^{2}\\log x + 3 = 0$, tentukan jumlah seluruh nilai $x$.",
+    "pilihan": [
+      "$9$",
+      "$8$",
+      "$11$",
+      "$12$",
+      "$10$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Misalkan $t = {}^{2}\\log x$**\n\nDengan syarat $x > 0$:\n\n$$\nt^2 - 4t + 3 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 3)(t - 1) = 0 \\Rightarrow t = 3 \\text{ atau } t = 1\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 3 \\Rightarrow {}^{2}\\log x = 3 \\Rightarrow x = 8$\n- $t = 1 \\Rightarrow {}^{2}\\log x = 1 \\Rightarrow x = 2$\n\n**Langkah 4: Jumlahkan**\n\n$$\n8 + 2 = 10\n$$\n\n**Kesimpulan:** Jadi, jumlah seluruh nilai $x$ adalah **$10$** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Fungsi $f(x)=\\frac{4}{2^{x}+4}$ didefinisikan pada $1\\le x\\le4$. Berapa nilai maksimum?",
-    "pilihan": ["$\\frac{4}{3}$", "$\\frac{1}{3}$", "$0$", "$1$", "$\\frac{2}{3}$"],
+    "pertanyaan": "Fungsi $f(x) = \\frac{4}{2^x + 4}$ didefinisikan pada $1 \\le x \\le 4$. Berapa nilai maksimum?",
+    "pilihan": [
+      "$\\frac{4}{3}$",
+      "$\\frac{1}{3}$",
+      "$0$",
+      "$1$",
+      "$\\frac{2}{3}$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Analisis kemonotonan**\n\nPembilang tetap $4$, penyebut $2^x + 4$ meningkat terhadap $x$. Maka $f(x)$ **menurun** terhadap $x$.\n\n**Langkah 2: Nilai maksimum pada $x$ terkecil**\n\n$$\nf(1) = \\frac{4}{2^1 + 4} = \\frac{4}{6} = \\frac{2}{3}\n$$\n\n**Langkah 3: Verifikasi dengan $x = 4$**\n\n$$\nf(4) = \\frac{4}{2^4 + 4} = \\frac{4}{20} = \\frac{1}{5}\n$$\n\nNilai maksimum $= \\frac{2}{3}$.\n\n**Kesimpulan:** Jadi, nilai maksimumnya adalah **$\\frac{2}{3}$** (Jawaban: **E**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{2}\\log a=3$ dan ${}^{2}\\log c=1$, tentukan ${}^{ac}\\log a^2$.",
-    "pilihan": ["$\\frac{1}{2}$", "$1$", "$\\frac{5}{2}$", "$\\frac{3}{2}$", "$2$"],
+    "pertanyaan": "Jika ${}^{2}\\log a = 3$ dan ${}^{2}\\log c = 1$, tentukan ${}^{ac}\\log a^2$.",
+    "pilihan": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{5}{2}$",
+      "$\\frac{3}{2}$",
+      "$2$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Gunakan sifat perubahan basis**\n\n$$\n{}^{ac}\\log a^2 = \\frac{{}^{2}\\log a^2}{{}^{2}\\log(ac)} = \\frac{2 \\cdot {}^{2}\\log a}{{}^{2}\\log a + {}^{2}\\log c}\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= \\frac{2(3)}{3 + 1} \\\\\n&= \\frac{6}{4} \\\\\n&= \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{ac}\\log a^2 = \\mathbf{\\frac{3}{2}}$ (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Gunakan sifat perubahan basis**\n\n$$\n{}^{ac}\\log a^2 = \\frac{{}^{2}\\log a^2}{{}^{2}\\log(ac)} = \\frac{2 \\cdot {}^{2}\\log a}{{}^{2}\\log a + {}^{2}\\log c}\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= \\frac{2(3)}{3 + 1} \\\\\n&= \\frac{6}{4} = \\frac{3}{2}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{ac}\\log a^2 = \\mathbf{\\frac{3}{2}}$ (Jawaban: **D**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $f(x)=2^{x}+256\\cdot 2^{-x}$ dengan $-2\\le x\\le3$ bulat. Berapa minimum f(x)?",
-    "pilihan": ["$35$", "$50$", "$40$", "$30$", "$45$"],
+    "pertanyaan": "Diketahui $f(x) = 2^x + 256 \\cdot 2^{-x}$ dengan $-2 \\le x \\le 3$ bulat. Berapa minimum $f(x)$?",
+    "pilihan": [
+      "$35$",
+      "$50$",
+      "$40$",
+      "$30$",
+      "$45$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Evaluasi $f(x)$ untuk setiap bilangan bulat**\n\n- $f(-2) = 2^{-2} + 256 \\cdot 2^2 = \\frac{1}{4} + 1024 = 1024{,}25$\n- $f(-1) = 2^{-1} + 256 \\cdot 2^1 = 0{,}5 + 512 = 512{,}5$\n- $f(0) = 1 + 256 = 257$\n- $f(1) = 2 + 128 = 130$\n- $f(2) = 4 + 64 = 68$\n- $f(3) = 8 + 32 = 40$\n\n**Langkah 2: Bandingkan nilai**\n\nNilai minimum dari daftar di atas adalah $40$ (pada $x = 3$).\n\n**Kesimpulan:** Jadi, nilai minimum $f(x)$ adalah **$40$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Evaluasi $f(x)$ untuk setiap bilangan bulat**\n\n- $f(-2) = 2^{-2} + 256 \\cdot 2^2 = \\frac{1}{4} + 1.024 = 1.024{,}25$\n- $f(-1) = 2^{-1} + 256 \\cdot 2^1 = 0{,}5 + 512 = 512{,}5$\n- $f(0) = 1 + 256 = 257$\n- $f(1) = 2 + 128 = 130$\n- $f(2) = 4 + 64 = 68$\n- $f(3) = 8 + 32 = 40$\n\n**Langkah 2: Bandingkan nilai**\n\nNilai minimum dari daftar di atas adalah $40$ (pada $x = 3$).\n\n**Kesimpulan:** Jadi, nilai minimum $f(x)$ adalah **$40$** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $f(x)=- 2^{2x} + 8 \\cdot 2^{x} + 4$, tentukan nilai maksimum.",
-    "pilihan": ["$22$", "$24$", "$18$", "$16$", "$20$"],
+    "pertanyaan": "Untuk $f(x) = -2^{2x} + 8 \\cdot 2^x + 4$, tentukan nilai maksimum.",
+    "pilihan": [
+      "$22$",
+      "$24$",
+      "$18$",
+      "$16$",
+      "$20$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Misalkan $t = 2^x > 0$**\n\n$$\nf(x) = -t^2 + 8t + 4\n$$\n\n**Langkah 2: Lengkapi kuadrat sempurna**\n\n$$\n\\begin{aligned}\n-t^2 + 8t + 4 &= -(t^2 - 8t) + 4 \\\\\n&= -(t - 4)^2 + 16 + 4 \\\\\n&= 20 - (t - 4)^2\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan nilai maksimum**\n\nKarena $(t - 4)^2 \\ge 0$, nilai maksimum $20$ tercapai saat $t = 4$, yaitu $2^x = 4 \\Rightarrow x = 2$.\n\n**Kesimpulan:** Jadi, nilai maksimumnya adalah **$20$** (Jawaban: **E**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{x+1}\\log 4=2$, hitung $x$.",
-    "pilihan": ["$1$", "$3$", "$0$", "$2$", "$-1$"],
+    "pertanyaan": "Jika ${}^{x+1}\\log 4 = 2$, hitung $x$.",
+    "pilihan": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$2$",
+      "$-1$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n$$\nx + 1 \\ne 1 \\Rightarrow x \\ne 0\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x+1}\\log 4 = 2 \\Rightarrow (x + 1)^2 = 4\n$$\n\n$$\nx + 1 = \\pm 2\n$$\n\n**Langkah 3: Tentukan nilai $x$**\n\n- $x + 1 = 2 \\Rightarrow x = 1$ ✓ (memenuhi syarat)\n- $x + 1 = -2 \\Rightarrow x = -3$ ✗ (tidak memenuhi $x > -1$)\n\n**Kesimpulan:** Jadi, $x = \\mathbf{1}$ (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n$$\nx + 1 \\ne 1 \\Rightarrow x \\ne 0\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x+1}\\log 4 = 2 \\Rightarrow (x + 1)^2 = 4\n$$\n\n$$\nx + 1 = \\pm 2\n$$\n\n**Langkah 3: Tentukan nilai $x$**\n\n- $x + 1 = 2 \\Rightarrow x = 1$ (memenuhi syarat)\n- $x + 1 = -2 \\Rightarrow x = -3$ (tidak memenuhi $x > -1$)\n\n**Kesimpulan:** Jadi, $x = \\mathbf{1}$ (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $-4\\le x\\le8$ bulat, berlaku ${}^{\\frac{1}{2}}\\log (\\left(x - 2\\right)^{2})>-3$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$2$", "$5$", "$4$", "$3$", "$6$"],
+    "pertanyaan": "Untuk $-4 \\le x \\le 8$ bulat, berlaku ${}^{\\frac{1}{2}}\\log\\left((x - 2)^2\\right) > -3$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$2$",
+      "$5$",
+      "$4$",
+      "$3$",
+      "$6$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\n(x - 2)^2 > 0 \\Rightarrow x \\ne 2\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $1/2 < 1$, tanda berbalik:\n\n$$\n\\begin{aligned}\n{}^{1/2}\\log((x - 2)^2) &> -3 \\\\\n(x - 2)^2 &< \\left(\\frac{1}{2}\\right)^{-3} = 8\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan interval**\n\n$$\n0 < (x - 2)^2 < 8\n$$\n\n$$\n0 < |x - 2| < 2\\sqrt{2} \\approx 2{,}83\n$$\n\n$$\n2 - 2{,}83 < x < 2 + 2{,}83 \\quad \\text{dan} \\quad x \\ne 2\n$$\n\n$$\n-0{,}83 < x < 4{,}83 \\quad \\text{dan} \\quad x \\ne 2\n$$\n\n**Langkah 4: Daftarkan bilangan bulat dalam rentang $-4 \\le x \\le 8$**\n\nBilangan bulat yang memenuhi: $x = 0, 1, 3, 4$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$4$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\n(x - 2)^2 > 0 \\Rightarrow x \\ne 2\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $\\frac{1}{2} < 1$, tanda berbalik:\n\n$$\n\\begin{aligned}\n{}^{\\frac{1}{2}}\\log\\left((x - 2)^2\\right) &> -3 \\\\\n(x - 2)^2 &< \\left(\\frac{1}{2}\\right)^{-3} = 8\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan interval**\n\n$$\n0 < (x - 2)^2 < 8\n$$\n\n$$\n0 < |x - 2| < 2\\sqrt{2} \\approx 2{,}83\n$$\n\n$$\n2 - 2{,}83 < x < 2 + 2{,}83 \\quad \\text{dan} \\quad x \\ne 2\n$$\n\n$$\n-0{,}83 < x < 4{,}83 \\quad \\text{dan} \\quad x \\ne 2\n$$\n\n**Langkah 4: Daftarkan bilangan bulat dalam rentang $-4 \\le x \\le 8$**\n\nBilangan bulat yang memenuhi: $x = 0, 1, 3, 4$.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan $f(x)={}^{2}\\log (x-1)$ pada $x>1$. Tentukan $f^{-1}(2)+f^{-1}(3)$.",
-    "pilihan": ["$14$", "$16$", "$13$", "$12$", "$15$"],
+    "pertanyaan": "Diberikan $f(x) = {}^{2}\\log(x - 1)$ pada $x > 1$. Tentukan $f^{-1}(2) + f^{-1}(3)$.",
+    "pilihan": [
+      "$14$",
+      "$16$",
+      "$13$",
+      "$12$",
+      "$15$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Tentukan invers $f$**\n\n$$\ny = {}^{2}\\log(x - 1) \\Rightarrow x - 1 = 2^y \\Rightarrow x = 1 + 2^y\n$$\n\nJadi, $f^{-1}(y) = 1 + 2^y$.\n\n**Langkah 2: Hitung $f^{-1}(2)$ dan $f^{-1}(3)$**\n\n$$\nf^{-1}(2) = 1 + 2^2 = 1 + 4 = 5\n$$\n\n$$\nf^{-1}(3) = 1 + 2^3 = 1 + 8 = 9\n$$\n\n**Langkah 3: Jumlahkan**\n\n$$\n5 + 9 = 14\n$$\n\n**Kesimpulan:** Jadi, $f^{-1}(2) + f^{-1}(3) = \\mathbf{14}$ (Jawaban: **A**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $\\sqrt{{}^{2}\\log (x-3)}=1$, tentukan $x$.",
-    "pilihan": ["$3$", "$5$", "$4$", "$7$", "$6$"],
+    "pertanyaan": "Jika $\\sqrt{{}^{2}\\log(x - 3)} = 1$, tentukan $x$.",
+    "pilihan": [
+      "$3$",
+      "$5$",
+      "$4$",
+      "$7$",
+      "$6$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Kuadratkan kedua sisi**\n\n$$\n{}^{2}\\log(x - 3) = 1^2 = 1\n$$\n\n**Langkah 2: Ubah ke bentuk eksponen**\n\n$$\n\\begin{aligned}\nx - 3 &= 2^1 = 2 \\\\\nx &= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Verifikasi domain**\n\n$x - 3 = 2 > 0$ ✓ dan ${}^{2}\\log 2 = 1 \\ge 0$ ✓\n\n**Kesimpulan:** Jadi, $x = \\mathbf{5}$ (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Kuadratkan kedua sisi**\n\n$$\n{}^{2}\\log(x - 3) = 1^2 = 1\n$$\n\n**Langkah 2: Ubah ke bentuk eksponen**\n\n$$\n\\begin{aligned}\nx - 3 &= 2^1 = 2 \\\\\nx &= 5\n\\end{aligned}\n$$\n\n**Langkah 3: Verifikasi domain**\n\n$x - 3 = 2 > 0$ (memenuhi) dan ${}^{2}\\log 2 = 1 \\ge 0$ (memenuhi).\n\n**Kesimpulan:** Jadi, $x = \\mathbf{5}$ (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Fungsi $f(x)=2^{x+3}$. Tentukan $f^{-1}(4)$.",
-    "pilihan": ["$-2$", "$-3$", "$1$", "$0$", "$-1$"],
+    "pertanyaan": "Fungsi $f(x) = 2^{x+3}$. Tentukan $f^{-1}(4)$.",
+    "pilihan": [
+      "$-2$",
+      "$-3$",
+      "$1$",
+      "$0$",
+      "$-1$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Tentukan invers $f$**\n\n$$\ny = 2^{x+3} \\Rightarrow x + 3 = {}^{2}\\log y \\Rightarrow x = {}^{2}\\log y - 3\n$$\n\nJadi, $f^{-1}(y) = {}^{2}\\log y - 3$.\n\n**Langkah 2: Hitung $f^{-1}(4)$**\n\n$$\nf^{-1}(4) = {}^{2}\\log 4 - 3 = 2 - 3 = -1\n$$\n\n**Kesimpulan:** Jadi, $f^{-1}(4) = \\mathbf{-1}$ (Jawaban: **E**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x>0$, apakah ${}^{x}\\log 4$ terdefinisi?\n\n(1) $x>1$.\n\n(2) $x\\ne1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk $x > 0$, apakah ${}^{x}\\log 4$ terdefinisi?\n\n(1) $x > 1$.\n\n(2) $x \\ne 1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -152,15 +254,21 @@
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui bilangan bulat $x$ memenuhi $2^{-2}<2^{x}\\le2^{4}$. Berapa banyak bilangan bulat yang memenuhi?",
-    "pilihan": ["$6$", "$8$", "$7$", "$4$", "$5$"],
+    "pertanyaan": "Diketahui bilangan bulat $x$ memenuhi $2^{-2} < 2^x \\le 2^4$. Berapa banyak bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$6$",
+      "$8$",
+      "$7$",
+      "$4$",
+      "$5$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $2 > 1$, fungsi eksponen meningkat:\n\n$$\n-2 < x \\le 4\n$$\n\n**Langkah 2: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = -1, 0, 1, 2, 3, 4$.\n\n**Langkah 3: Hitung banyaknya**\n\nAda $6$ bilangan bulat.\n\n**Kesimpulan:** Jadi, banyak bilangan bulat yang memenuhi adalah **$6$** (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $x>0$, berapakah $({}^{2}\\log x)^2$ (kuadrat hasil logaritma)?\n\n(1) ${}^{2}\\log x=3$.\n\n(2) $x=1/8$ atau $x=8$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk $x > 0$, berapakah $({}^{2}\\log x)^2$ (kuadrat hasil logaritma)?\n\n(1) ${}^{2}\\log x = 3$.\n\n(2) $x = \\frac{1}{8}$ atau $x = 8$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -169,6 +277,6 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n${}^{2}\\log x = 3 \\Rightarrow ({}^{2}\\log x)^2 = 3^2 = 9$. **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n- $x = 1/8 \\Rightarrow {}^{2}\\log(1/8) = -3 \\Rightarrow (-3)^2 = 9$\n- $x = 8 \\Rightarrow {}^{2}\\log 8 = 3 \\Rightarrow 3^2 = 9$\n\nKedua nilai memberikan hasil yang sama, yaitu $9$. **CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan masing-masing cukup (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n${}^{2}\\log x = 3 \\Rightarrow ({}^{2}\\log x)^2 = 3^2 = 9$. **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\n- $x = \\frac{1}{8} \\Rightarrow {}^{2}\\log\\left(\\frac{1}{8}\\right) = -3 \\Rightarrow (-3)^2 = 9$\n- $x = 8 \\Rightarrow {}^{2}\\log 8 = 3 \\Rightarrow 3^2 = 9$\n\nKedua nilai memberikan hasil yang sama, yaitu $9$. **CUKUP**.\n\n**Kesimpulan:** Kedua pernyataan masing-masing cukup (Jawaban: **D**)."
   }
 ]
