@@ -11,7 +11,7 @@
       "$\\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$"
     ],
     "jawaban": "C",
-    "pembahasan": "Matriks baris adalah matriks yang hanya memiliki satu baris.\n\n$\\begin{pmatrix} 1 & 2 & 3 \\end{pmatrix}$ adalah matriks baris karena hanya memiliki 1 baris dan 3 kolom."
+    "pembahasan": "**Langkah 1: Identifikasi definisi matriks baris**\n\nMatriks baris adalah matriks yang hanya memiliki satu baris (berordo $1 \\times n$).\n\nMatriks $\\begin{pmatrix} 1 & 2 & 3 \\end{pmatrix}$ hanya memiliki $1$ baris dan $3$ kolom.\n\n**Kesimpulan:** Jadi, matriks baris yang benar adalah $\\begin{pmatrix} 1 & 2 & 3 \\end{pmatrix}$ (Jawaban: **C**)."
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Untuk mengalikan matriks dengan skalar, kalikan setiap elemen matriks dengan skalar tersebut.\n\n$-1 \\times P = -1 \\times \\begin{pmatrix} -2 & 3 \\\\ 1 & -4 \\end{pmatrix}$\n\n$-1 \\times P = \\begin{pmatrix} (-1)\\times(-2) & (-1)\\times 3 \\\\ (-1)\\times 1 & (-1)\\times(-4) \\end{pmatrix}$\n\n$-1 \\times P = \\begin{pmatrix} 2 & -3 \\\\ -1 & 4 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Kalikan setiap elemen matriks $P$ dengan $-1$**\n\n$$\n\\begin{aligned}\n-1 \\cdot P &= -1 \\begin{pmatrix} -2 & 3 \\\\ 1 & -4 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} (-1)(-2) & (-1)(3) \\\\ (-1)(1) & (-1)(-4) \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 2 & -3 \\\\ -1 & 4 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $-1 \\cdot P = \\begin{pmatrix} 2 & -3 \\\\ -1 & 4 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 3,
@@ -39,7 +39,7 @@
       "Segitiga Bawah"
     ],
     "jawaban": "C",
-    "pembahasan": "Matriks diagonal adalah matriks persegi di mana semua elemen di luar diagonal utama adalah nol.\n\n$\\begin{pmatrix} 5 & 0 \\\\ 0 & 5 \\end{pmatrix}$ adalah matriks diagonal karena elemen di luar diagonal utama adalah nol.\n\nLebih spesifik, ini adalah matriks skalar yang merupakan jenis khusus dari matriks diagonal."
+    "pembahasan": "**Langkah 1: Periksa elemen di luar diagonal utama**\n\nMatriks diagonal adalah matriks persegi yang semua elemen di luar diagonal utamanya bernilai $0$.\n\nPada $X = \\begin{pmatrix} 5 & 0 \\\\ 0 & 5 \\end{pmatrix}$, elemen di luar diagonal utamanya adalah $0$. Lebih spesifik lagi, ini adalah matriks skalar yang merupakan jenis khusus dari matriks diagonal.\n\n**Kesimpulan:** Jadi, matriks tersebut adalah matriks **Diagonal** (Jawaban: **C**)."
   },
   {
     "id": 4,
@@ -53,7 +53,7 @@
       "$\\begin{pmatrix} 3 & 8 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Penjumlahan matriks dilakukan dengan menjumlahkan elemen-elemen yang bersesuaian.\n\n$A+B = \\begin{pmatrix} 1+3 & 2+4 \\end{pmatrix}$\n\n$A+B = \\begin{pmatrix} 4 & 6 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Jumlahkan elemen-elemen yang bersesuaian**\n\n$$\n\\begin{aligned}\nA + B &= \\begin{pmatrix} 1 + 3 & 2 + 4 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 4 & 6 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A + B = \\begin{pmatrix} 4 & 6 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 5,
@@ -67,12 +67,12 @@
       "Tidak ada"
     ],
     "jawaban": "C",
-    "pembahasan": "Elemen $a_{ij}$ mengacu pada elemen di baris ke-$i$ dan kolom ke-$j$.\n\n$a_{21}$ adalah elemen di baris ke-2 dan kolom ke-1.\n\nJadi, $a_{21} = 3$"
+    "pembahasan": "**Langkah 1: Tentukan posisi baris dan kolom**\n\nNotasi $a_{ij}$ menyatakan elemen pada baris ke-$i$ dan kolom ke-$j$. Dengan demikian, $a_{21}$ adalah elemen pada baris ke-$2$ dan kolom ke-$1$, yaitu $3$.\n\n**Kesimpulan:** Jadi, $a_{21} = \\mathbf{3}$ (Jawaban: **C**)."
   },
   {
     "id": 6,
     "kategori": "Sedang",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & -1 \\\\ 2 & 3 \\end{pmatrix}$, maka $det(A^T)$ adalah...",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & -1 \\\\ 2 & 3 \\end{pmatrix}$, maka $\\det(A^T)$ adalah...",
     "pilihan": [
       "$5$",
       "$-5$",
@@ -81,7 +81,7 @@
       "$0$"
     ],
     "jawaban": "A",
-    "pembahasan": "Determinan dari matriks transpose sama dengan determinan dari matriks aslinya.\n\n$det(A) = (1 \\times 3) - (-1 \\times 2)$\n\n$det(A) = 3 - (-2) = 3 + 2 = 5$\n\nJadi, $det(A^T) = 5$"
+    "pembahasan": "**Langkah 1: Gunakan sifat $\\det(A^T) = \\det(A)$**\n\nDeterminan matriks transpose selalu sama dengan determinan matriks aslinya:\n\n$$\n\\begin{aligned}\n\\det(A^T) = \\det(A) &= (1 \\cdot 3) - ((-1) \\cdot 2) \\\\\n&= 3 - (-2) \\\\\n&= 5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $\\det(A^T) = \\mathbf{5}$ (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -95,7 +95,7 @@
       "$\\begin{pmatrix} 1 & 1 \\\\ 1 & 5 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Perkalian matriks $XY$:\n\n$XY = \\begin{pmatrix} 2 & 0 \\\\ 1 & 3 \\end{pmatrix} \\begin{pmatrix} -1 & 1 \\\\ 0 & 2 \\end{pmatrix}$\n\n$XY = \\begin{pmatrix} (2 \\times -1) + (0 \\times 0) & (2 \\times 1) + (0 \\times 2) \\\\ (1 \\times -1) + (3 \\times 0) & (1 \\times 1) + (3 \\times 2) \\end{pmatrix}$\n\n$XY = \\begin{pmatrix} -2+0 & 2+0 \\\\ -1+0 & 1+6 \\end{pmatrix}$\n\n$XY = \\begin{pmatrix} -2 & 2 \\\\ -1 & 7 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Lakukan perkalian matriks $XY$**\n\n$$\n\\begin{aligned}\nXY &= \\begin{pmatrix} 2 & 0 \\\\ 1 & 3 \\end{pmatrix} \\begin{pmatrix} -1 & 1 \\\\ 0 & 2 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 2(-1) + 0(0) & 2(1) + 0(2) \\\\ 1(-1) + 3(0) & 1(1) + 3(2) \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -2 + 0 & 2 + 0 \\\\ -1 + 0 & 1 + 6 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -2 & 2 \\\\ -1 & 7 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $XY = \\begin{pmatrix} -2 & 2 \\\\ -1 & 7 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 8,
@@ -109,7 +109,7 @@
       "10"
     ],
     "jawaban": "D",
-    "pembahasan": "Dari kesamaan matriks, kita dapatkan:\n\n$x+1 = 5 \\implies x = 4$\n\n$4 = y-1 \\implies y = 5$\n\nJadi, $x+y = 4+5 = 9$"
+    "pembahasan": "**Langkah 1: Cari nilai $x$ dan $y$ dari kesamaan elemen**\n\n$$\n\\begin{aligned}\nx + 1 &= 5 \\Rightarrow x = 4 \\\\\ny - 1 &= 4 \\Rightarrow y = 5\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $x + y$**\n\n$$\nx + y = 4 + 5 = 9\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y = \\mathbf{9}$ (Jawaban: **D**)."
   },
   {
     "id": 9,
@@ -123,7 +123,7 @@
       "Tidak memiliki invers"
     ],
     "jawaban": "A",
-    "pembahasan": "Invers dari matriks identitas adalah matriks identitas itu sendiri.\n\n$det(I) = (1 \\times 1) - (0 \\times 0) = 1$\n\n$I^{-1} = \\frac{1}{1} \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$\n\n$I^{-1} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung determinan dan invers matriks identitas**\n\n$$\n\\det(I) = (1 \\cdot 1) - (0 \\cdot 0) = 1\n$$\n\n$$\nI^{-1} = \\frac{1}{1} \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, invers dari matriks identitas adalah $\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 10,
@@ -137,7 +137,7 @@
       "0"
     ],
     "jawaban": "D",
-    "pembahasan": "Kofaktor $C_{ij} = (-1)^{i+j} M_{ij}$, di mana $M_{ij}$ adalah minor.\n\nMinor $M_{11}$ adalah determinan matriks setelah menghilangkan baris 1 dan kolom 1.\n\n$M_{11} = det(4) = 4$\n\nKofaktor $C_{11} = (-1)^{1+1} \\times 4$\n\n$C_{11} = (-1)^2 \\times 4 = 1 \\times 4 = 4$"
+    "pembahasan": "**Langkah 1: Tentukan minor $M_{11}$**\n\nMinor $M_{11}$ diperoleh dengan menghapus baris ke-$1$ dan kolom ke-$1$:\n\n$$\nM_{11} = \\det(4) = 4\n$$\n\n**Langkah 2: Hitung kofaktor $C_{11}$**\n\n$$\n\\begin{aligned}\nC_{11} &= (-1)^{1 + 1} \\cdot M_{11} \\\\\n&= (-1)^2 \\cdot 4 = 4\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, kofaktor elemen $a_{11}$ adalah **$4$** (Jawaban: **D**)."
   },
   {
     "id": 11,
@@ -151,7 +151,7 @@
       "$\\begin{pmatrix} 2 & 1 & 1 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Jika $AX = I$, maka $X$ adalah invers dari $A$, yaitu $X = A^{-1}$.\n\nDeterminan $A = 2(1\\times2 - 1\\times1) - 1(1\\times2 - 1\\times1) + 1(1\\times1 - 1\\times1)$\n\n$det(A) = 2(2-1) - 1(2-1) + 1(1-1)$\n\n$det(A) = 2(1) - 1(1) + 1(0) = 2 - 1 = 1$\n\nMatriks kofaktor $C$ dari $A$:\n\n$C = \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}$\n\nAdjoin $A$ adalah transpose dari matriks kofaktor:\n\n$adj(A) = C^T = \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}$\n\n$A^{-1} = \\frac{1}{det(A)} adj(A) = \\frac{1}{1} \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}$\n\n$A^{-1} = \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung determinan matriks $A$**\n\nKarena $AX = I$, maka $X = A^{-1}$. Ekspansi baris pertama:\n\n$$\n\\begin{aligned}\n\\det(A) &= 2(1 \\cdot 2 - 1 \\cdot 1) - 1(1 \\cdot 2 - 1 \\cdot 1) + 1(1 \\cdot 1 - 1 \\cdot 1) \\\\\n&= 2(1) - 1(1) + 1(0) = 1\n\\end{aligned}\n$$\n\n**Langkah 2: Tentukan matriks kofaktor dan adjoin $A$**\n\n$$\nC = \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}\n$$\n\nKarena $C$ simetris, maka $\\operatorname{adj}(A) = C^T = C$.\n\n**Langkah 3: Hitung $X = A^{-1} = \\frac{1}{\\det(A)} \\operatorname{adj}(A)$**\n\n$$\nX = \\frac{1}{1} \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix} = \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, matriks $X = \\begin{pmatrix} 1 & -1 & 0 \\\\ -1 & 3 & -1 \\\\ 0 & -1 & 1 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 12,
@@ -161,30 +161,30 @@
       "$\\begin{pmatrix} 0 & 4 & 3 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 3 & 1 \\\\ 2 & 1 & 2 \\\\ 3 & 0 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 3 & 1 \\\\ 2 & 1 & 2 \\\\ 3 & 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & 3 & 3 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$",
       "$\\begin{pmatrix} 0 & 3 & 3 \\\\ 2 & 1 & 1 \\\\ 1 & 3 & 2 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Pertama, cari transpose dari $B$:\n\n$B^T = \\begin{pmatrix} -1 & 2 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & -1 & 1 \\end{pmatrix}$\n\nKemudian, jumlahkan $A$ dengan $B^T$:\n\n$A+B^T = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 0 \\\\ 1 & 2 & 1 \\end{pmatrix} + \\begin{pmatrix} -1 & 2 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & -1 & 1 \\end{pmatrix}$\n\n$A+B^T = \\begin{pmatrix} 1-1 & 2+2 & 3+0 \\\\ 0+1 & 1+0 & 0+1 \\\\ 1+0 & 2-1 & 1+1 \\end{pmatrix}$\n\n$A+B^T = \\begin{pmatrix} 0 & 4 & 3 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Cari transpose matriks $B$**\n\n$$\nB^T = \\begin{pmatrix} -1 & 2 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & -1 & 1 \\end{pmatrix}\n$$\n\n**Langkah 2: Jumlahkan $A$ dan $B^T$**\n\n$$\n\\begin{aligned}\nA + B^T &= \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 0 \\\\ 1 & 2 & 1 \\end{pmatrix} + \\begin{pmatrix} -1 & 2 & 0 \\\\ 1 & 0 & 1 \\\\ 0 & -1 & 1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 - 1 & 2 + 2 & 3 + 0 \\\\ 0 + 1 & 1 + 0 & 0 + 1 \\\\ 1 + 0 & 2 - 1 & 1 + 1 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 0 & 4 & 3 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A + B^T = \\begin{pmatrix} 0 & 4 & 3 \\\\ 1 & 1 & 1 \\\\ 1 & 1 & 2 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
     "pertanyaan": "Tentukan $x$ dan $y$ jika $\\begin{pmatrix} 1 & x \\\\ y & 1 \\end{pmatrix} \\begin{pmatrix} 2 \\\\ 3 \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ 7 \\end{pmatrix}$.",
     "pilihan": [
-      "$x=1, y=2$",
-      "$x=1, y=3$",
-      "$x=2, y=1$",
-      "$x=3, y=1$",
-      "$x=3, y=2$"
+      "$x = 1,\\; y = 2$",
+      "$x = 1,\\; y = 3$",
+      "$x = 2,\\; y = 1$",
+      "$x = 3,\\; y = 1$",
+      "$x = 3,\\; y = 2$"
     ],
     "jawaban": "A",
-    "pembahasan": "Lakukan perkalian matriks di sisi kiri:\n\n$\\begin{pmatrix} (1 \\times 2) + (x \\times 3) \\\\ (y \\times 2) + (1 \\times 3) \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ 7 \\end{pmatrix}$\n\n$\\begin{pmatrix} 2+3x \\\\ 2y+3 \\end{pmatrix} = \\begin{pmatrix} 5 \\\\ 7 \\end{pmatrix}$\n\nDari kesamaan elemen:\n\n$2+3x = 5 \\implies 3x = 3 \\implies x = 1$\n\n$2y+3 = 7 \\implies 2y = 4 \\implies y = 2$\n\nJadi, $x=1$ dan $y=2$"
+    "pembahasan": "**Langkah 1: Kalikan matriks di sisi kiri**\n\n$$\n\\begin{aligned}\n\\begin{pmatrix} 1(2) + x(3) \\\\ y(2) + 1(3) \\end{pmatrix} &= \\begin{pmatrix} 5 \\\\ 7 \\end{pmatrix} \\\\\n\\begin{pmatrix} 2 + 3x \\\\ 2y + 3 \\end{pmatrix} &= \\begin{pmatrix} 5 \\\\ 7 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $x$ dan $y$ dari kesamaan elemen**\n\n$$\n\\begin{aligned}\n2 + 3x &= 5 \\Rightarrow 3x = 3 \\Rightarrow x = 1 \\\\\n2y + 3 &= 7 \\Rightarrow 2y = 4 \\Rightarrow y = 2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $x = 1$ dan $y = 2$ (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 2 & 0 \\\\ 3 & 1 & 1 \\\\ 0 & 2 & 1 \\end{pmatrix}$, maka $adj(A)$ (adjoin dari A) adalah...",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 1 & 2 & 0 \\\\ 3 & 1 & 1 \\\\ 0 & 2 & 1 \\end{pmatrix}$, maka $\\operatorname{adj}(A)$ (adjoin dari $A$) adalah...",
     "pilihan": [
       "$\\begin{pmatrix} -1 & -2 & 2 \\\\ -3 & 1 & -1 \\\\ 6 & -2 & -5 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 3 & 0 \\\\ 2 & 1 & 2 \\\\ 0 & 1 & 1 \\end{pmatrix}$",
@@ -193,7 +193,7 @@
       "$\\begin{pmatrix} 1 & 2 & 0 \\\\ 3 & 1 & 1 \\\\ 0 & 2 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Adjoin dari matriks 3x3 adalah transpose dari matriks kofaktornya.\n\nMatriks kofaktor $C$ dari $A$:\n\n$C = \\begin{pmatrix} -1 & -3 & 6 \\\\ -2 & 1 & -2 \\\\ 2 & -1 & -5 \\end{pmatrix}$\n\nAdjoin $A$ adalah transpose dari matriks kofaktor:\n\n$adj(A) = C^T = \\begin{pmatrix} -1 & -2 & 2 \\\\ -3 & 1 & -1 \\\\ 6 & -2 & -5 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung matriks kofaktor $C$ dari $A$**\n\n$$\nC = \\begin{pmatrix} -1 & -3 & 6 \\\\ -2 & 1 & -2 \\\\ 2 & -1 & -5 \\end{pmatrix}\n$$\n\n**Langkah 2: Transpose matriks kofaktor untuk memperoleh adjoin**\n\n$$\n\\operatorname{adj}(A) = C^T = \\begin{pmatrix} -1 & -2 & 2 \\\\ -3 & 1 & -1 \\\\ 6 & -2 & -5 \\end{pmatrix}\n$$\n\n**Kesimpulan:** Jadi, $\\operatorname{adj}(A) = \\begin{pmatrix} -1 & -2 & 2 \\\\ -3 & 1 & -1 \\\\ 6 & -2 & -5 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 15,
@@ -207,7 +207,7 @@
       "$\\begin{pmatrix} 1 & -6 \\\\ 0 & 9 \\end{pmatrix}$"
     ],
     "jawaban": "D",
-    "pembahasan": "Pertama, hitung $A^2$:\n\n$A^2 = \\begin{pmatrix} 1 & -2 \\\\ 0 & 3 \\end{pmatrix} \\begin{pmatrix} 1 & -2 \\\\ 0 & 3 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} (1 \\times 1)+(-2 \\times 0) & (1 \\times -2)+(-2 \\times 3) \\\\ (0 \\times 1)+(3 \\times 0) & (0 \\times -2)+(3 \\times 3) \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 1 & -8 \\\\ 0 & 9 \\end{pmatrix}$\n\nKedua, hitung $2A$:\n\n$2A = 2 \\begin{pmatrix} 1 & -2 \\\\ 0 & 3 \\end{pmatrix} = \\begin{pmatrix} 2 & -4 \\\\ 0 & 6 \\end{pmatrix}$\n\nTerakhir, hitung $A^2 - 2A$:\n\n$\\begin{pmatrix} 1 & -8 \\\\ 0 & 9 \\end{pmatrix} - \\begin{pmatrix} 2 & -4 \\\\ 0 & 6 \\end{pmatrix}$\n\n$= \\begin{pmatrix} 1-2 & -8-(-4) \\\\ 0-0 & 9-6 \\end{pmatrix}$\n\n$= \\begin{pmatrix} -1 & -4 \\\\ 0 & 3 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung $A^2$ dan $2A$**\n\n$$\n\\begin{aligned}\nA^2 &= \\begin{pmatrix} 1 & -2 \\\\ 0 & 3 \\end{pmatrix} \\begin{pmatrix} 1 & -2 \\\\ 0 & 3 \\end{pmatrix} = \\begin{pmatrix} 1 & -8 \\\\ 0 & 9 \\end{pmatrix} \\\\\n2A &= 2 \\begin{pmatrix} 1 & -2 \\\\ 0 & 3 \\end{pmatrix} = \\begin{pmatrix} 2 & -4 \\\\ 0 & 6 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $A^2 - 2A$**\n\n$$\n\\begin{aligned}\nA^2 - 2A &= \\begin{pmatrix} 1 & -8 \\\\ 0 & 9 \\end{pmatrix} - \\begin{pmatrix} 2 & -4 \\\\ 0 & 6 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 - 2 & -8 - (-4) \\\\ 0 - 0 & 9 - 6 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} -1 & -4 \\\\ 0 & 3 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A^2 - 2A = \\begin{pmatrix} -1 & -4 \\\\ 0 & 3 \\end{pmatrix}$ (Jawaban: **D**)."
   },
   {
     "id": 16,
@@ -221,21 +221,21 @@
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & -1 \\end{pmatrix}$"
     ],
     "jawaban": "B",
-    "pembahasan": "Pertama, hitung $A^2$:\n\n$A^2 = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} (1 \\times 1) + (2 \\times 3) & (1 \\times 2) + (2 \\times 4) \\\\ (3 \\times 1) + (4 \\times 3) & (3 \\times 2) + (4 \\times 4) \\end{pmatrix}$\n\n$A^2 = \\begin{pmatrix} 7 & 10 \\\\ 15 & 22 \\end{pmatrix}$\n\nKedua, hitung $3A$:\n\n$3A = 3 \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} = \\begin{pmatrix} 3 & 6 \\\\ 9 & 12 \\end{pmatrix}$\n\nTerakhir, hitung $f(A) = A^2 - 3A$:\n\n$f(A) = \\begin{pmatrix} 7 & 10 \\\\ 15 & 22 \\end{pmatrix} - \\begin{pmatrix} 3 & 6 \\\\ 9 & 12 \\end{pmatrix}$\n\n$f(A) = \\begin{pmatrix} 7-3 & 10-6 \\\\ 15-9 & 22-12 \\end{pmatrix}$\n\n$f(A) = \\begin{pmatrix} 4 & 4 \\\\ 6 & 10 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung $A^2$ dan $3A$**\n\n$$\n\\begin{aligned}\nA^2 &= \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} = \\begin{pmatrix} 7 & 10 \\\\ 15 & 22 \\end{pmatrix} \\\\\n3A &= 3 \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} = \\begin{pmatrix} 3 & 6 \\\\ 9 & 12 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung $f(A) = A^2 - 3A$**\n\n$$\n\\begin{aligned}\nf(A) &= \\begin{pmatrix} 7 & 10 \\\\ 15 & 22 \\end{pmatrix} - \\begin{pmatrix} 3 & 6 \\\\ 9 & 12 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 4 & 4 \\\\ 6 & 10 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $f(A) = \\begin{pmatrix} 4 & 4 \\\\ 6 & 10 \\end{pmatrix}$ (Jawaban: **B**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $A = \\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} x & y \\\\ z & w \\end{pmatrix}$. Jika $AB = I$ (matriks identitas), maka matriks $B$ adalah...",
+    "pertanyaan": "Jika $A = \\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$ dan $B = \\begin{pmatrix} x & y \\\\ z & w \\end{pmatrix}$ memenuhi $AB = I$ (matriks identitas), maka matriks $B$ adalah...",
     "pilihan": [
-      "$\\begin{pmatrix} 1/2 & 0 \\\\ 0 & 1/2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} \\end{pmatrix}$",
       "$\\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
       "$\\begin{pmatrix} -2 & 0 \\\\ 0 & -2 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 0 & 1/2 \\\\ 1/2 & 0 \\end{pmatrix}$"
+      "$\\begin{pmatrix} 0 & \\frac{1}{2} \\\\ \\frac{1}{2} & 0 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Jika $AB = I$, maka $B$ adalah invers dari $A$, yaitu $B = A^{-1}$.\n\n$det(A) = (2 \\times 2) - (0 \\times 0) = 4 - 0 = 4$\n\n$A^{-1} = \\frac{1}{det(A)} \\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}$\n\n$A^{-1} = \\frac{1}{4} \\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix}$\n\n$A^{-1} = \\begin{pmatrix} 2/4 & 0/4 \\\\ 0/4 & 2/4 \\end{pmatrix}$\n\n$A^{-1} = \\begin{pmatrix} 1/2 & 0 \\\\ 0 & 1/2 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Hitung determinan matriks $A$**\n\nKarena $AB = I$, maka $B = A^{-1}$:\n\n$$\n\\det(A) = (2 \\cdot 2) - (0 \\cdot 0) = 4\n$$\n\n**Langkah 2: Hitung invers $A$**\n\n$$\n\\begin{aligned}\nB = A^{-1} &= \\frac{1}{4} \\begin{pmatrix} 2 & 0 \\\\ 0 & 2 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} \\frac{2}{4} & 0 \\\\ 0 & \\frac{2}{4} \\end{pmatrix} \\\\\n&= \\begin{pmatrix} \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, matriks $B = \\begin{pmatrix} \\frac{1}{2} & 0 \\\\ 0 & \\frac{1}{2} \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 18,
@@ -249,7 +249,7 @@
       "$2$"
     ],
     "jawaban": "B",
-    "pembahasan": "Lakukan perkalian matriks di sisi kiri:\n\n$\\begin{pmatrix} (x \\times 3) + (1 \\times 4) \\\\ (2 \\times 3) + (y \\times 4) \\end{pmatrix} = \\begin{pmatrix} 10 \\\\ 18 \\end{pmatrix}$\n\n$\\begin{pmatrix} 3x+4 \\\\ 6+4y \\end{pmatrix} = \\begin{pmatrix} 10 \\\\ 18 \\end{pmatrix}$\n\nDari kesamaan elemen:\n\n$3x+4 = 10 \\implies 3x = 6 \\implies x = 2$\n\n$6+4y = 18 \\implies 4y = 12 \\implies y = 3$\n\nJadi, $x-y = 2-3 = -1$"
+    "pembahasan": "**Langkah 1: Kalikan matriks di sisi kiri**\n\n$$\n\\begin{aligned}\n\\begin{pmatrix} x(3) + 1(4) \\\\ 2(3) + y(4) \\end{pmatrix} &= \\begin{pmatrix} 10 \\\\ 18 \\end{pmatrix} \\\\\n\\begin{pmatrix} 3x + 4 \\\\ 6 + 4y \\end{pmatrix} &= \\begin{pmatrix} 10 \\\\ 18 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Langkah 2: Cari nilai $x$ dan $y$**\n\n$$\n\\begin{aligned}\n3x + 4 &= 10 \\Rightarrow 3x = 6 \\Rightarrow x = 2 \\\\\n6 + 4y &= 18 \\Rightarrow 4y = 12 \\Rightarrow y = 3\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x - y$**\n\n$$\nx - y = 2 - 3 = -1\n$$\n\n**Kesimpulan:** Jadi, nilai $x - y = \\mathbf{-1}$ (Jawaban: **B**)."
   },
   {
     "id": 19,
@@ -259,11 +259,11 @@
       "$\\begin{pmatrix} 1 & 1 & 1 \\\\ 3 & 1 & 1 \\\\ 1 & 3 & 1 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & -1 & 1 \\\\ 1 & 1 & 1 \\\\ -1 & 1 & 1 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & 1 & 0 \\\\ 1 & 0 & 1 \\\\ 1 & 1 & 1 \\end{pmatrix}$",
-      "$\\begin{pmatrix} 1 & 1 & 1 \\\\ 3 & 1 & 1 \\\\ 1 & 3 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 1 & 1 \\\\ 3 & 1 & 1 \\\\ 1 & 3 & 0 \\end{pmatrix}$",
       "$\\begin{pmatrix} 1 & -1 & 1 \\\\ 3 & 1 & -1 \\\\ -1 & 3 & 1 \\end{pmatrix}$"
     ],
     "jawaban": "A",
-    "pembahasan": "Penjumlahan matriks dilakukan dengan menjumlahkan elemen-elemen yang bersesuaian:\n\n$A+B = \\begin{pmatrix} 1+0 & 0+1 & 1+0 \\\\ 2+1 & 1+0 & 0+1 \\\\ 0+1 & 2+1 & 1+0 \\end{pmatrix}$\n\n$A+B = \\begin{pmatrix} 1 & 1 & 1 \\\\ 3 & 1 & 1 \\\\ 1 & 3 & 1 \\end{pmatrix}$"
+    "pembahasan": "**Langkah 1: Jumlahkan elemen-elemen yang bersesuaian**\n\n$$\n\\begin{aligned}\nA + B &= \\begin{pmatrix} 1 + 0 & 0 + 1 & 1 + 0 \\\\ 2 + 1 & 1 + 0 & 0 + 1 \\\\ 0 + 1 & 2 + 1 & 1 + 0 \\end{pmatrix} \\\\\n&= \\begin{pmatrix} 1 & 1 & 1 \\\\ 3 & 1 & 1 \\\\ 1 & 3 & 1 \\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, $A + B = \\begin{pmatrix} 1 & 1 & 1 \\\\ 3 & 1 & 1 \\\\ 1 & 3 & 1 \\end{pmatrix}$ (Jawaban: **A**)."
   },
   {
     "id": 20,
@@ -277,6 +277,6 @@
       "$8$"
     ],
     "jawaban": "C",
-    "pembahasan": "Pertama, cari transpose dari $A$:\n\n$A^T = \\begin{pmatrix} 1 & 0 & 1 \\\\ 2 & 1 & 0 \\\\ 0 & 1 & 2 \\end{pmatrix}$\n\nPersamaan matriks menjadi:\n\n$\\begin{pmatrix} 1 & 0 & 1 \\\\ 2 & 1 & 0 \\\\ 0 & 1 & 2 \\end{pmatrix} \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} 6 \\\\ 8 \\\\ 4 \\end{pmatrix}$\n\nIni menghasilkan sistem persamaan linear:\n\n$x + z = 6$ (1)\n\n$2x + y = 8$ (2)\n\n$y + 2z = 4$ (3)\n\nDari (2), $y = 8-2x$\n\nSubstitusikan ke (3): $(8-2x) + 2z = 4 \\implies -2x+2z=-4 \\implies -x+z=-2$ (4)\n\nJumlahkan (1) dan (4): $(x+z)+(-x+z) = 6+(-2) \\implies 2z=4 \\implies z=2$\n\nSubstitusikan $z=2$ ke (1): $x+2=6 \\implies x=4$\n\nSubstitusikan $x=4$ ke (2): $2(4)+y=8 \\implies 8+y=8 \\implies y=0$\n\nJadi, $x=4, y=0, z=2$\n\nMaka, $x+y+z=4+0+2=6$"
+    "pembahasan": "**Langkah 1: Cari transpose $A$ dan susun SPLTV**\n\n$$\nA^T = \\begin{pmatrix} 1 & 0 & 1 \\\\ 2 & 1 & 0 \\\\ 0 & 1 & 2 \\end{pmatrix}\n$$\n\nDari perkalian $A^T \\begin{pmatrix} x \\\\ y \\\\ z \\end{pmatrix} = \\begin{pmatrix} 6 \\\\ 8 \\\\ 4 \\end{pmatrix}$, diperoleh:\n\n$$\n\\begin{aligned}\nx + z &= 6 \\quad (1) \\\\\n2x + y &= 8 \\quad (2) \\\\\ny + 2z &= 4 \\quad (3)\n\\end{aligned}\n$$\n\n**Langkah 2: Eliminasi variabel $y$ dan $x$**\n\nDari $(2)$, substitusi $y = 8 - 2x$ ke $(3)$:\n\n$$\n\\begin{aligned}\n(8 - 2x) + 2z &= 4 \\\\\n-2x + 2z &= -4 \\\\\n-x + z &= -2 \\quad (4)\n\\end{aligned}\n$$\n\nJumlahkan $(1)$ dan $(4)$:\n\n$$\n2z = 4 \\Rightarrow z = 2\n$$\n\n**Langkah 3: Cari nilai $x$ dan $y$, lalu jumlahkan**\n\n- Dari $(1)$: $x + 2 = 6 \\Rightarrow x = 4$\n- Dari $(2)$: $2(4) + y = 8 \\Rightarrow y = 0$\n\n$$\nx + y + z = 4 + 0 + 2 = 6\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y + z = \\mathbf{6}$ (Jawaban: **C**)."
   }
 ]
