@@ -2,23 +2,35 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Tentukan panjang interval penyelesaian pada himpunan $5^{x^{2} + x - 2}\\le5^{2x}$.",
-    "pilihan": ["$4$", "$5$", "$1$", "$3$", "$2$"],
+    "pertanyaan": "Tentukan panjang interval penyelesaian pada himpunan $5^{x^2 + x - 2} \\le 5^{2x}$.",
+    "pilihan": [
+      "$4$",
+      "$5$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $5 > 1$:\n\n$$\nx^2 + x - 2 \\le 2x\n$$\n\n**Langkah 2: Sederhanakan**\n\n$$\n\\begin{aligned}\nx^2 - x - 2 &\\le 0 \\\\\n(x - 2)(x + 1) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $-1 \\le x \\le 2$.\n\n**Langkah 3: Hitung panjang interval**\n\n$$\n2 - (-1) = 3\n$$\n\n**Kesimpulan:** Jadi, panjang intervalnya adalah **$3$** (Jawaban: **D**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Sebuah inventaris mengalami penyusutan 25% jumlahnya setiap pekan. Sesudah 2 pekan tersisa 4500 unit. Berapa jumlah semula?",
-    "pilihan": ["$9000$", "$7000$", "$10000$", "$6000$", "$8000$"],
+    "pertanyaan": "Sebuah inventaris mengalami penyusutan 25% jumlahnya setiap pekan. Sesudah 2 pekan tersisa 4.500 unit. Berapa jumlah semula?",
+    "pilihan": [
+      "$9.000$",
+      "$7.000$",
+      "$10.000$",
+      "$6.000$",
+      "$8.000$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Model penyusutan**\n\nPenyusutan 25% berarti tersisa 75% = $\\frac{3}{4}$ tiap pekan:\n\n$$\nN(t) = N_0 \\cdot \\left(\\frac{3}{4}\\right)^t\n$$\n\n**Langkah 2: Substitusi $t = 2$ dan $N(2) = 4500$**\n\n$$\n\\begin{aligned}\n4500 &= N_0 \\cdot \\left(\\frac{3}{4}\\right)^2 \\\\\n4500 &= N_0 \\cdot \\frac{9}{16} \\\\\nN_0 &= 4500 \\cdot \\frac{16}{9} \\\\\nN_0 &= 500 \\cdot 16 = 8000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah semula adalah **$8000$ unit** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Model penyusutan**\n\nPenyusutan $25\\%$ berarti tersisa $75\\% = \\frac{3}{4}$ tiap pekan:\n\n$$\nN(t) = N_0 \\cdot \\left(\\frac{3}{4}\\right)^t\n$$\n\n**Langkah 2: Substitusi $t = 2$ dan $N(2) = 4.500$**\n\n$$\n\\begin{aligned}\n4.500 &= N_0 \\cdot \\left(\\frac{3}{4}\\right)^2 \\\\\n4.500 &= N_0 \\cdot \\frac{9}{16} \\\\\nN_0 &= 4.500 \\cdot \\frac{16}{9} \\\\\nN_0 &= 500 \\cdot 16 = 8.000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah semula adalah **$8.000$ unit** (Jawaban: **E**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Berapakah $2^x+2^y$ untuk real $x,y$?\n\n(1) $2^{x+y}=16$.\n\n(2) $2^{2x}+2^{2y}+2^{x+y+1}=100$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Berapakah $2^x + 2^y$ untuk real $x, y$?\n\n(1) $2^{x + y} = 16$.\n\n(2) $2^{2x} + 2^{2y} + 2^{x + y + 1} = 100$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -27,124 +39,208 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$2^{x+y} = 16 \\Rightarrow 2^x \\cdot 2^y = 16$. Jumlah $2^x + 2^y$ belum tentu tetap (misal $4 + 4 = 8$ atau $2 + 8 = 10$). **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\nPerhatikan bahwa:\n\n$$\n(2^x + 2^y)^2 = 2^{2x} + 2^{2y} + 2 \\cdot 2^x \\cdot 2^y = 2^{2x} + 2^{2y} + 2^{x+y+1}\n$$\n\nJadi $(2^x + 2^y)^2 = 100$. Karena $2^x + 2^y > 0$, maka $2^x + 2^y = 10$. **CUKUP**.\n\n**Kesimpulan:** Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$2^{x + y} = 16 \\Rightarrow 2^x \\cdot 2^y = 16$. Jumlah $2^x + 2^y$ belum tentu tetap (misal $4 + 4 = 8$ atau $2 + 8 = 10$). **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2)**\n\nPerhatikan bahwa:\n\n$$\n(2^x + 2^y)^2 = 2^{2x} + 2^{2y} + 2 \\cdot 2^x \\cdot 2^y = 2^{2x} + 2^{2y} + 2^{x + y + 1}\n$$\n\nJadi $(2^x + 2^y)^2 = 100$. Karena $2^x + 2^y > 0$, maka $2^x + 2^y = 10$. **CUKUP**.\n\n**Kesimpulan:** Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup (Jawaban: **B**)."
   },
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{5}\\log |x-3|=1$. Berapa selisih nilai terbesar dan terkecil $x$?",
-    "pilihan": ["$8$", "$12$", "$10$", "$11$", "$9$"],
+    "pertanyaan": "Diketahui ${}^{5}\\log|x - 3| = 1$. Berapa selisih nilai terbesar dan terkecil $x$?",
+    "pilihan": [
+      "$8$",
+      "$12$",
+      "$10$",
+      "$11$",
+      "$9$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n|x - 3| = 5^1 = 5\n$$\n\n**Langkah 2: Pisahkan nilai mutlak**\n\n$$\nx - 3 = 5 \\quad \\text{atau} \\quad x - 3 = -5\n$$\n\n$$\nx = 8 \\quad \\text{atau} \\quad x = -2\n$$\n\n**Langkah 3: Verifikasi domain**\n\nKedua nilai membuat $|x - 3| > 0$, memenuhi syarat numerus.\n\n**Langkah 4: Hitung selisih**\n\n$$\n8 - (-2) = 10\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$10$** (Jawaban: **C**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Dalam rentang bulat $-2\\le x\\le8$, tentukan himpunan yang memenuhi ${}^{5}\\log (\\left(x - 5\\right) \\left(x - 1\\right))\\le1$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": ["$4$", "$8$", "$6$", "$5$", "$7$"],
+    "pertanyaan": "Dalam rentang bulat $-2 \\le x \\le 8$, tentukan himpunan yang memenuhi ${}^{5}\\log\\big((x - 5)(x - 1)\\big) \\le 1$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$4$",
+      "$8$",
+      "$6$",
+      "$5$",
+      "$7$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\n(x - 5)(x - 1) > 0\n$$\n\nAkar: $x = 5$ dan $x = 1$. Solusi: $x < 1$ atau $x > 5$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $5 > 1$:\n\n$$\n\\begin{aligned}\n(x - 5)(x - 1) &\\le 5^1 = 5 \\\\\nx^2 - 6x + 5 &\\le 5 \\\\\nx^2 - 6x &\\le 0 \\\\\nx(x - 6) &\\le 0\n\\end{aligned}\n$$\n\nSolusi: $0 \\le x \\le 6$.\n\n**Langkah 3: Iriskan dengan syarat numerus dan rentang $-2 \\le x \\le 8$**\n\nSyarat: $x < 1$ atau $x > 5$.\n\nIrisan: $0 \\le x < 1$ atau $5 < x \\le 6$.\n\nBilangan bulat yang memenuhi: $x = 0$ dan $x = 6$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $6$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$6$** (Jawaban: **C**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Persamaan $5^{2x} - \\frac{626 \\cdot 5^{x}}{5} + 25=0$ mempunyai dua akar real. Tentukan jumlah kebalikan kedua nilai $5^{x}$.",
-    "pilihan": ["$\\frac{626}{125}$", "$\\frac{627}{125}$", "$\\frac{624}{125}$", "$5$", "$\\frac{628}{125}$"],
+    "pertanyaan": "Persamaan $5^{2x} - \\frac{626 \\cdot 5^x}{5} + 25 = 0$ mempunyai dua akar real. Tentukan jumlah kebalikan kedua nilai $5^x$.",
+    "pilihan": [
+      "$\\frac{626}{125}$",
+      "$\\frac{627}{125}$",
+      "$\\frac{624}{125}$",
+      "$5$",
+      "$\\frac{628}{125}$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Misalkan $t = 5^x$**\n\n$$\nt^2 - \\frac{626}{5}t + 25 = 0\n$$\n\nKalikan dengan 5:\n\n$$\n5t^2 - 626t + 125 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(5t - 1)(t - 125) = 0\n$$\n\nAkar $t = \\frac{1}{5}$ atau $t = 125$.\n\n**Langkah 3: Jumlah kebalikan**\n\n$$\n\\frac{1}{1/5} + \\frac{1}{125} = 5 + \\frac{1}{125} = \\frac{625 + 1}{125} = \\frac{626}{125}\n$$\n\n**Kesimpulan:** Jadi, jumlah kebalikannya adalah **$\\frac{626}{125}$** (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 5^x$**\n\n$$\nt^2 - \\frac{626}{5}t + 25 = 0\n$$\n\nKalikan dengan $5$:\n\n$$\n5t^2 - 626t + 125 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(5t - 1)(t - 125) = 0\n$$\n\nAkar $t = \\frac{1}{5}$ atau $t = 125$.\n\n**Langkah 3: Jumlah kebalikan**\n\n$$\n\\frac{1}{1/5} + \\frac{1}{125} = 5 + \\frac{1}{125} = \\frac{625 + 1}{125} = \\frac{626}{125}\n$$\n\n**Kesimpulan:** Jadi, jumlah kebalikannya adalah **$\\frac{626}{125}$** (Jawaban: **A**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $x+y=30$ dan ${}^{5}\\log (x/y)=-1$, dengan $x,y>0$. Tentukan $x^2+y^2$.",
-    "pilihan": ["$488$", "$731$", "$812$", "$650$", "$569$"],
+    "pertanyaan": "Diketahui $x + y = 30$ dan ${}^{5}\\log\\left(\\frac{x}{y}\\right) = -1$, dengan $x, y > 0$. Tentukan $x^2 + y^2$.",
+    "pilihan": [
+      "$488$",
+      "$731$",
+      "$812$",
+      "$650$",
+      "$569$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Ubah persamaan logaritma**\n\n$$\n{}^{5}\\log\\left(\\frac{x}{y}\\right) = -1 \\Rightarrow \\frac{x}{y} = 5^{-1} = \\frac{1}{5}\n$$\n\nMaka $y = 5x$.\n\n**Langkah 2: Substitusi ke $x + y = 30$**\n\n$$\n\\begin{aligned}\nx + 5x &= 30 \\\\\n6x &= 30 \\\\\nx &= 5 \\\\\ny &= 25\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x^2 + y^2$**\n\n$$\nx^2 + y^2 = 5^2 + 25^2 = 25 + 625 = 650\n$$\n\n**Kesimpulan:** Jadi, $x^2 + y^2 = \\mathbf{650}$ (Jawaban: **D**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Jika ${}^{5}\\log 5^{x+2}+{}^{5}\\log 5^{2x}=8$, tentukan $x-2$.",
-    "pilihan": ["$-2$", "$2$", "$-1$", "$1$", "$0$"],
+    "pertanyaan": "Jika ${}^{5}\\log 5^{x + 2} + {}^{5}\\log 5^{2x} = 8$, tentukan $x - 2$.",
+    "pilihan": [
+      "$-2$",
+      "$2$",
+      "$-1$",
+      "$1$",
+      "$0$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Gunakan sifat ${}^{5}\\log 5^z = z$**\n\n$$\n{}^{5}\\log 5^{x+2} = x + 2\n$$\n\n$$\n{}^{5}\\log 5^{2x} = 2x\n$$\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\n(x + 2) + 2x &= 8 \\\\\n3x + 2 &= 8 \\\\\n3x &= 6 \\\\\nx &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x - 2$**\n\n$$\nx - 2 = 2 - 2 = 0\n$$\n\n**Kesimpulan:** Jadi, $x - 2 = \\mathbf{0}$ (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Gunakan sifat ${}^{5}\\log 5^z = z$**\n\n$$\n{}^{5}\\log 5^{x + 2} = x + 2\n$$\n\n$$\n{}^{5}\\log 5^{2x} = 2x\n$$\n\n**Langkah 2: Jumlahkan**\n\n$$\n\\begin{aligned}\n(x + 2) + 2x &= 8 \\\\\n3x + 2 &= 8 \\\\\n3x &= 6 \\\\\nx &= 2\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung $x - 2$**\n\n$$\nx - 2 = 2 - 2 = 0\n$$\n\n**Kesimpulan:** Jadi, $x - 2 = \\mathbf{0}$ (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $x$, berlaku $\\frac{5^{x}-125}{5^{x}-\\frac{1}{5}}\\le0$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": ["$2$", "$4$", "$1$", "$5$", "$3$"],
+    "pertanyaan": "Untuk bilangan bulat $x$, berlaku $\\frac{5^x - 125}{5^x - \\frac{1}{5}} \\le 0$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$2$",
+      "$4$",
+      "$1$",
+      "$5$",
+      "$3$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Misalkan $t = 5^x > 0$**\n\n$$\n\\frac{t - 125}{t - 1/5} \\le 0\n$$\n\n**Langkah 2: Uji tanda**\n\nTitik kritis: $t = 125$ dan $t = 1/5$ (penyebut tidak boleh nol).\n\n- $t < 1/5$: $(−)/(−) = (+)$ → tidak memenuhi\n- $1/5 < t \\le 125$: $(−)/(+) = (−)$ → **memenuhi** ✓\n- $t > 125$: $(+)/(+) = (+)$ → tidak memenuhi\n\nSolusi: $1/5 < t \\le 125$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n5^{-1} < 5^x \\le 5^3 \\Rightarrow -1 < x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 0, 1, 2, 3$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $3$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$3$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 5^x > 0$**\n\n$$\n\\frac{t - 125}{t - \\frac{1}{5}} \\le 0\n$$\n\n**Langkah 2: Uji tanda**\n\nTitik kritis: $t = 125$ dan $t = \\frac{1}{5}$ (penyebut tidak boleh nol).\n\n- $t < \\frac{1}{5}$: $(-) / (-) = (+)$ $\\rightarrow$ tidak memenuhi\n- $\\frac{1}{5} < t \\le 125$: $(-) / (+) = (-)$ $\\rightarrow$ **memenuhi**\n- $t > 125$: $(+) / (+) = (+)$ $\\rightarrow$ tidak memenuhi\n\nSolusi: $\\frac{1}{5} < t \\le 125$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n$$\n5^{-1} < 5^x \\le 5^3 \\Rightarrow -1 < x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 0, 1, 2, 3$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $3$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$3$** (Jawaban: **E**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $f(x)=5^{2x} - 10 \\cdot 5^{x} + 34$ untuk seluruh real $x$. Tentukan nilai fungsi pada x satu satuan lebih besar daripada titik minimum.",
-    "pilihan": ["$511$", "$460$", "$409$", "$358$", "$307$"],
+    "pertanyaan": "Diketahui $f(x) = 5^{2x} - 10 \\cdot 5^x + 34$ untuk seluruh real $x$. Tentukan nilai fungsi pada $x$ satu satuan lebih besar daripada titik minimum.",
+    "pilihan": [
+      "$511$",
+      "$460$",
+      "$409$",
+      "$358$",
+      "$307$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Misalkan $t = 5^x > 0$**\n\n$$\nf(x) = t^2 - 10t + 34 = (t - 5)^2 + 9\n$$\n\nMinimum tercapai saat $t = 5$, yaitu $5^x = 5 \\Rightarrow x = 1$.\n\n**Langkah 2: Tentukan $x$ satu satuan lebih besar**\n\n$$\nx = 1 + 1 = 2\n$$\n\n**Langkah 3: Hitung $f(2)$**\n\n$$\n\\begin{aligned}\nf(2) &= 5^{2(2)} - 10 \\cdot 5^2 + 34 \\\\\n&= 5^4 - 10 \\cdot 25 + 34 \\\\\n&= 625 - 250 + 34 \\\\\n&= 409\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$409$** (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 5^x > 0$**\n\n$$\nf(x) = t^2 - 10t + 34 = (t - 5)^2 + 9\n$$\n\nMinimum tercapai saat $t = 5$, yaitu $5^x = 5 \\Rightarrow x = 1$.\n\n**Langkah 2: Tentukan $x$ satu satuan lebih besar**\n\n$$\nx = 1 + 1 = 2\n$$\n\n**Langkah 3: Hitung $f(2)$**\n\n$$\n\\begin{aligned}\nf(2) &= 5^{2(2)} - 10 \\cdot 5^2 + 34 \\\\\n&= 5^4 - 10 \\cdot 25 + 34 \\\\\n&= 625 - 250 + 34 = 409\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$409$** (Jawaban: **C**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
     "pertanyaan": "Daftar berisi 64 elemen dibelah dua setiap tahap. Berapa kali jumlah elemen menyusut dibanding awal setelah 4 tahap?",
-    "pilihan": ["$20$", "$16$", "$12$", "$18$", "$14$"],
+    "pilihan": [
+      "$20$",
+      "$16$",
+      "$12$",
+      "$18$",
+      "$14$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Model penyusutan**\n\nSetiap tahap, ukuran dibagi 2. Setelah $n$ tahap:\n\n$$\n\\text{ukuran} = \\frac{64}{2^n}\n$$\n\n**Langkah 2: Hitung untuk $n = 4$**\n\n$$\n\\text{ukuran} = \\frac{64}{2^4} = \\frac{64}{16} = 4\n$$\n\n**Langkah 3: Hitung berapa kali menyusut**\n\n$$\n\\frac{64}{4} = 16\n$$\n\n**Kesimpulan:** Jadi, menyusut **$16$ kali** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Model penyusutan**\n\nSetiap tahap, ukuran dibagi $2$. Setelah $n$ tahap:\n\n$$\n\\text{ukuran} = \\frac{64}{2^n}\n$$\n\n**Langkah 2: Hitung untuk $n = 4$**\n\n$$\n\\text{ukuran} = \\frac{64}{2^4} = \\frac{64}{16} = 4\n$$\n\n**Langkah 3: Hitung berapa kali menyusut**\n\n$$\n\\frac{64}{4} = 16\n$$\n\n**Kesimpulan:** Jadi, menyusut **$16$ kali** (Jawaban: **B**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-4\\le x\\le8$ memenuhi ${}^{5}\\log (x+2)+{}^{5}\\log (x-1)\\le1$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": ["$0$", "$1$", "$3$", "$2$", "$4$"],
+    "pertanyaan": "Bilangan bulat $-4 \\le x \\le 8$ memenuhi ${}^{5}\\log(x + 2) + {}^{5}\\log(x - 1) \\le 1$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$0$",
+      "$1$",
+      "$3$",
+      "$2$",
+      "$4$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\n$$\nx - 1 > 0 \\Rightarrow x > 1\n$$\n\nSyarat irisan: $x > 1$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{5}\\log((x + 2)(x - 1)) \\le 1\n$$\n\nBasis $5 > 1$:\n\n$$\n\\begin{aligned}\n(x + 2)(x - 1) &\\le 5^1 = 5 \\\\\nx^2 + x - 2 &\\le 5 \\\\\nx^2 + x - 7 &\\le 0\n\\end{aligned}\n$$\n\nAkar: $x = \\frac{-1 \\pm \\sqrt{1 + 28}}{2} = \\frac{-1 \\pm \\sqrt{29}}{2}$.\n\nSolusi: $\\frac{-1 - \\sqrt{29}}{2} \\le x \\le \\frac{-1 + \\sqrt{29}}{2}$ (sekitar $-3{,}19 \\le x \\le 2{,}19$).\n\n**Langkah 3: Iriskan dengan syarat $x > 1$ dan rentang $-4 \\le x \\le 8$**\n\n$$\n1 < x \\le 2{,}19\n$$\n\nBilangan bulat yang memenuhi: $x = 2$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $2$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$2$** (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\n$$\nx - 1 > 0 \\Rightarrow x > 1\n$$\n\nSyarat irisan: $x > 1$.\n\n**Langkah 2: Gabungkan logaritma**\n\n$$\n{}^{5}\\log\\big((x + 2)(x - 1)\\big) \\le 1\n$$\n\nBasis $5 > 1$:\n\n$$\n\\begin{aligned}\n(x + 2)(x - 1) &\\le 5^1 = 5 \\\\\nx^2 + x - 2 &\\le 5 \\\\\nx^2 + x - 7 &\\le 0\n\\end{aligned}\n$$\n\nAkar: $x = \\frac{-1 \\pm \\sqrt{1 + 28}}{2} = \\frac{-1 \\pm \\sqrt{29}}{2}$.\n\nSolusi: $\\frac{-1 - \\sqrt{29}}{2} \\le x \\le \\frac{-1 + \\sqrt{29}}{2}$ (sekitar $-3{,}19 \\le x \\le 2{,}19$).\n\n**Langkah 3: Iriskan dengan syarat $x > 1$ dan rentang $-4 \\le x \\le 8$**\n\n$$\n1 < x \\le 2{,}19\n$$\n\nBilangan bulat yang memenuhi: $x = 2$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $2$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$2$** (Jawaban: **D**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $-4\\le x\\le7$, syarat ${}^{5}\\log (x+2)\\le1$ dan ${}^{5}\\log (x+2)\\ne0$ berlaku. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": ["$5$", "$3$", "$1$", "$4$", "$2$"],
+    "pertanyaan": "Untuk bilangan bulat $-4 \\le x \\le 7$, syarat ${}^{5}\\log(x + 2) \\le 1$ dan ${}^{5}\\log(x + 2) \\ne 0$ berlaku. Berapa nilai terbesar bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$5$",
+      "$3$",
+      "$1$",
+      "$4$",
+      "$2$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx + 2 > 0 \\Rightarrow x > -2\n$$\n\n**Langkah 2: Selesaikan ${}^{5}\\log(x + 2) \\le 1$**\n\nBasis $5 > 1$:\n\n$$\nx + 2 \\le 5^1 = 5 \\Rightarrow x \\le 3\n$$\n\n**Langkah 3: Selesaikan ${}^{5}\\log(x + 2) \\ne 0$**\n\n$$\n{}^{5}\\log(x + 2) \\ne 0 \\Rightarrow x + 2 \\ne 1 \\Rightarrow x \\ne -1\n$$\n\n**Langkah 4: Iriskan semua syarat**\n\n$$\n-2 < x \\le 3 \\quad \\text{dan} \\quad x \\ne -1\n$$\n\nBilangan bulat yang memenuhi: $x = 0, 1, 2, 3$.\n\n**Langkah 5: Nilai terbesar**\n\nNilai terbesar adalah $3$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$3$** (Jawaban: **B**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $5^{2x} - 150 \\cdot 5^{x} + 3125=0$ dan $x<3$. Berapa $5^{2x}$?",
-    "pilihan": ["$781$", "$469$", "$625$", "$547$", "$703$"],
+    "pertanyaan": "Diketahui $5^{2x} - 150 \\cdot 5^x + 3.125 = 0$ dan $x < 3$. Berapa $5^{2x}$?",
+    "pilihan": [
+      "$781$",
+      "$469$",
+      "$625$",
+      "$547$",
+      "$703$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Misalkan $t = 5^x$**\n\n$$\nt^2 - 150t + 3125 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 25)(t - 125) = 0 \\Rightarrow t = 25 \\text{ atau } t = 125\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 25 \\Rightarrow 5^x = 5^2 \\Rightarrow x = 2$\n- $t = 125 \\Rightarrow 5^x = 5^3 \\Rightarrow x = 3$\n\nDengan syarat $x < 3$, ambil $x = 2$.\n\n**Langkah 4: Hitung $5^{2x}$**\n\n$$\n5^{2x} = 5^{2(2)} = 5^4 = 625\n$$\n\n**Kesimpulan:** Jadi, $5^{2x} = \\mathbf{625}$ (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 5^x$**\n\n$$\nt^2 - 150t + 3.125 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 25)(t - 125) = 0 \\Rightarrow t = 25 \\text{ atau } t = 125\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 25 \\Rightarrow 5^x = 5^2 \\Rightarrow x = 2$\n- $t = 125 \\Rightarrow 5^x = 5^3 \\Rightarrow x = 3$\n\nDengan syarat $x < 3$, ambil $x = 2$.\n\n**Langkah 4: Hitung $5^{2x}$**\n\n$$\n5^{2x} = 5^{2(2)} = 5^4 = 625\n$$\n\n**Kesimpulan:** Jadi, $5^{2x} = \\mathbf{625}$ (Jawaban: **C**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Diberikan $f(x)={}^{5}\\log (125 - \\left(x - 2\\right)^{2})$. Tentukan kuadrat panjang domain f.",
-    "pilihan": ["$624$", "$376$", "$438$", "$500$", "$562$"],
+    "pertanyaan": "Diberikan $f(x) = {}^{5}\\log\\left(125 - (x - 2)^2\\right)$. Tentukan kuadrat panjang domain $f$.",
+    "pilihan": [
+      "$624$",
+      "$376$",
+      "$438$",
+      "$500$",
+      "$562$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Tentukan domain**\n\nNumerus harus positif:\n\n$$\n125 - (x - 2)^2 > 0 \\Rightarrow (x - 2)^2 < 125 \\Rightarrow |x - 2| < 5\\sqrt{5}\n$$\n\n$$\n2 - 5\\sqrt{5} < x < 2 + 5\\sqrt{5}\n$$\n\n**Langkah 2: Hitung panjang domain**\n\n$$\n\\text{Panjang} = (2 + 5\\sqrt{5}) - (2 - 5\\sqrt{5}) = 10\\sqrt{5}\n$$\n\n**Langkah 3: Hitung kuadrat panjang domain**\n\n$$\n(10\\sqrt{5})^2 = 100 \\cdot 5 = 500\n$$\n\n**Kesimpulan:** Jadi, kuadrat panjang domainnya adalah **$500$** (Jawaban: **D**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-2\\le x\\le11$ memenuhi ${}^{5}\\log (x-0)\\le{}^{5}\\log (6-x)$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
-    "pilihan": ["$3$", "$2$", "$5$", "$4$", "$1$"],
+    "pertanyaan": "Bilangan bulat $-2 \\le x \\le 11$ memenuhi ${}^{5}\\log x \\le {}^{5}\\log(6 - x)$. Berapa nilai terbesar bilangan bulat yang memenuhi?",
+    "pilihan": [
+      "$3$",
+      "$2$",
+      "$5$",
+      "$4$",
+      "$1$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Tentukan syarat numerus**\n\n$$\nx > 0\n$$\n\n$$\n6 - x > 0 \\Rightarrow x < 6\n$$\n\nSyarat irisan: $0 < x < 6$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $5 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\nx &\\le 6 - x \\\\\n2x &\\le 6 \\\\\nx &\\le 3\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan syarat numerus**\n\n$$\n0 < x \\le 3\n$$\n\nBilangan bulat yang memenuhi: $x = 1, 2, 3$.\n\n**Langkah 4: Nilai terbesar**\n\nNilai terbesar adalah $3$.\n\n**Kesimpulan:** Jadi, nilai terbesar adalah **$3$** (Jawaban: **A**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $x,y$, diketahui $3^{2x+y}\\cdot 7^{x-y}=3^{7}\\cdot 7^{-1}$. Berapa $xy$?",
-    "pilihan": ["$6$", "$5$", "$8$", "$4$", "$7$"],
+    "pertanyaan": "Untuk bilangan bulat $x, y$, diketahui $3^{2x + y} \\cdot 7^{x - y} = 3^7 \\cdot 7^{-1}$. Berapa $xy$?",
+    "pilihan": [
+      "$6$",
+      "$5$",
+      "$8$",
+      "$4$",
+      "$7$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Bandingkan eksponen prima yang bersesuaian**\n\nKarena $3$ dan $7$ prima berbeda, eksponen masing-masing harus sama:\n\n- Untuk basis $3$: $2x + y = 7$\n- Untuk basis $7$: $x - y = -1$\n\n**Langkah 2: Eliminasi**\n\nJumlahkan kedua persamaan:\n\n$$\n\\begin{aligned}\n(2x + y) + (x - y) &= 7 + (-1) \\\\\n3x &= 6 \\\\\nx &= 2\n\\end{aligned}\n$$\n\nSubstitusi ke $x - y = -1$: $2 - y = -1 \\Rightarrow y = 3$.\n\n**Langkah 3: Hitung $xy$**\n\n$$\nxy = 2 \\cdot 3 = 6\n$$\n\n**Kesimpulan:** Jadi, $xy = \\mathbf{6}$ (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk real $x$ dengan $x>0$, berapakah ${}^{2}\\log x$?\n\n(1) $x$ adalah kuadrat bilangan bulat positif.\n\n(2) $8<x<20$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk real $x$ dengan $x > 0$, berapakah ${}^{2}\\log x$?\n\n(1) $x$ adalah kuadrat bilangan bulat positif.\n\n(2) $8 < x < 20$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -158,17 +254,29 @@
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{5}\\log a=1$ dan ${}^{5}\\log c=2$. Tentukan ${}^{5}\\log ((a/c)^2)$.",
-    "pilihan": ["$-2$", "$-4$", "$-1$", "$0$", "$-3$"],
+    "pertanyaan": "Diketahui ${}^{5}\\log a = 1$ dan ${}^{5}\\log c = 2$. Tentukan ${}^{5}\\log\\left(\\left(\\frac{a}{c}\\right)^2\\right)$.",
+    "pilihan": [
+      "$-2$",
+      "$-4$",
+      "$-1$",
+      "$0$",
+      "$-3$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n{}^{5}\\log\\left(\\left(\\frac{a}{c}\\right)^2\\right) = 2 \\cdot {}^{5}\\log\\left(\\frac{a}{c}\\right) = 2({}^{5}\\log a - {}^{5}\\log c)\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= 2(1 - 2) \\\\\n&= 2(-1) \\\\\n&= -2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{5}\\log((a/c)^2) = \\mathbf{-2}$ (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Gunakan sifat logaritma**\n\n$$\n{}^{5}\\log\\left(\\left(\\frac{a}{c}\\right)^2\\right) = 2 \\cdot {}^{5}\\log\\left(\\frac{a}{c}\\right) = 2({}^{5}\\log a - {}^{5}\\log c)\n$$\n\n**Langkah 2: Substitusi nilai**\n\n$$\n\\begin{aligned}\n&= 2(1 - 2) \\\\\n&= 2(-1) = -2\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, ${}^{5}\\log\\left(\\left(\\frac{a}{c}\\right)^2\\right) = \\mathbf{-2}$ (Jawaban: **A**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Persamaan $5^{x}+5^{-x}=\\frac{26}{5}$ berlaku. Berapa selisih nilai terbesar dan terkecil $x$?",
-    "pilihan": ["$0$", "$2$", "$1$", "$4$", "$3$"],
+    "pertanyaan": "Persamaan $5^x + 5^{-x} = \\frac{26}{5}$ berlaku. Berapa selisih nilai terbesar dan terkecil $x$?",
+    "pilihan": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$4$",
+      "$3$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Misalkan $t = 5^x > 0$**\n\n$$\nt + \\frac{1}{t} = \\frac{26}{5}\n$$\n\n$$\n5t^2 - 26t + 5 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(5t - 1)(t - 5) = 0 \\Rightarrow t = \\frac{1}{5} \\text{ atau } t = 5\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 5 \\Rightarrow 5^x = 5^1 \\Rightarrow x = 1$\n- $t = 1/5 \\Rightarrow 5^x = 5^{-1} \\Rightarrow x = -1$\n\n**Langkah 4: Hitung selisih**\n\n$$\n1 - (-1) = 2\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$2$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Misalkan $t = 5^x > 0$**\n\n$$\nt + \\frac{1}{t} = \\frac{26}{5}\n$$\n\n$$\n5t^2 - 26t + 5 = 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(5t - 1)(t - 5) = 0 \\Rightarrow t = \\frac{1}{5} \\text{ atau } t = 5\n$$\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t = 5 \\Rightarrow 5^x = 5^1 \\Rightarrow x = 1$\n- $t = \\frac{1}{5} \\Rightarrow 5^x = 5^{-1} \\Rightarrow x = -1$\n\n**Langkah 4: Hitung selisih**\n\n$$\n1 - (-1) = 2\n$$\n\n**Kesimpulan:** Jadi, selisihnya adalah **$2$** (Jawaban: **B**)."
   }
 ]
