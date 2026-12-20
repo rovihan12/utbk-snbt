@@ -2,23 +2,35 @@
   {
     "id": 1,
     "kategori": "Sulit",
-    "pertanyaan": "Logaritma bersarang ${}^{3}\\log ({}^{3}\\log x)=1$ diketahui. Tentukan logaritma x pada basis kuadrat dari basis semula, yaitu ${}^{9}\\log x$.",
-    "pilihan": ["$\\frac{1}{2}$", "$\\frac{5}{2}$", "$\\frac{3}{2}$", "$2$", "$1$"],
+    "pertanyaan": "Logaritma bersarang ${}^{3}\\log({}^{3}\\log x) = 1$ diketahui. Tentukan logaritma $x$ pada basis kuadrat dari basis semula, yaitu ${}^{9}\\log x$.",
+    "pilihan": [
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{2}$",
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$1$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Selesaikan logaritma bersarang**\n\n$$\n{}^{3}\\log({}^{3}\\log x) = 1 \\Rightarrow {}^{3}\\log x = 3^1 = 3\n$$\n\n**Langkah 2: Ubah ke basis 9**\n\nKarena $9 = 3^2$, maka ${}^{9}\\log x = \\frac{{}^{3}\\log x}{{}^{3}\\log 9} = \\frac{3}{2}$.\n\n**Kesimpulan:** Jadi, ${}^{9}\\log x = \\mathbf{\\frac{3}{2}}$ (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Selesaikan logaritma bersarang**\n\n$$\n{}^{3}\\log({}^{3}\\log x) = 1 \\Rightarrow {}^{3}\\log x = 3^1 = 3\n$$\n\n**Langkah 2: Ubah ke basis $9$**\n\nKarena $9 = 3^2$, maka ${}^{9}\\log x = \\frac{{}^{3}\\log x}{{}^{3}\\log 9} = \\frac{3}{2}$.\n\n**Kesimpulan:** Jadi, ${}^{9}\\log x = \\mathbf{\\frac{3}{2}}$ (Jawaban: **C**)."
   },
   {
     "id": 2,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $2\\,{}^{3}\\log x+{}^{3}\\log y=4$ dan ${}^{3}\\log x-2\\,{}^{3}\\log y=-3$, hitung $xy$.",
-    "pilihan": ["$30$", "$33$", "$21$", "$27$", "$24$"],
+    "pertanyaan": "Jika $2\\,{}^{3}\\log x + {}^{3}\\log y = 4$ dan ${}^{3}\\log x - 2\\,{}^{3}\\log y = -3$, hitung $xy$.",
+    "pilihan": [
+      "$30$",
+      "$33$",
+      "$21$",
+      "$27$",
+      "$24$"
+    ],
     "jawaban": "D",
-    "pembahasan": "**Langkah 1: Misalkan $u = {}^{3}\\log x$ dan $v = {}^{3}\\log y$**\n\n$$\n\\begin{cases}\n2u + v = 4 \\\\\nu - 2v = -3\n\\end{cases}\n$$\n\n**Langkah 2: Eliminasi**\n\nKalikan persamaan kedua dengan 2: $2u - 4v = -6$.\n\nKurangkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n(2u + v) - (2u - 4v) &= 4 - (-6) \\\\\n5v &= 10 \\\\\nv &= 2\n\\end{aligned}\n$$\n\nSubstitusi ke $2u + v = 4$: $2u = 2 \\Rightarrow u = 1$.\n\n**Langkah 3: Kembalikan ke $x$ dan $y$**\n\n$$\nx = 3^1 = 3, \\quad y = 3^2 = 9\n$$\n\n$$\nxy = 3 \\cdot 9 = 27\n$$\n\n**Kesimpulan:** Jadi, $xy = \\mathbf{27}$ (Jawaban: **D**)."
+    "pembahasan": "**Langkah 1: Misalkan $u = {}^{3}\\log x$ dan $v = {}^{3}\\log y$**\n\n$$\n\\begin{cases}\n2u + v = 4 \\\\\nu - 2v = -3\n\\end{cases}\n$$\n\n**Langkah 2: Eliminasi**\n\nKalikan persamaan kedua dengan $2$: $2u - 4v = -6$.\n\nKurangkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n(2u + v) - (2u - 4v) &= 4 - (-6) \\\\\n5v &= 10 \\\\\nv &= 2\n\\end{aligned}\n$$\n\nSubstitusi ke $2u + v = 4$: $2u = 2 \\Rightarrow u = 1$.\n\n**Langkah 3: Kembalikan ke $x$ dan $y$**\n\n$$\nx = 3^1 = 3, \\quad y = 3^2 = 9\n$$\n\n$$\nxy = 3 \\cdot 9 = 27\n$$\n\n**Kesimpulan:** Jadi, $xy = \\mathbf{27}$ (Jawaban: **D**)."
   },
   {
     "id": 3,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $a>0$, $a\\ne1$, tentukan ${}^{a}\\log 16$.\n\n(1) $a^2=4$.\n\n(2) $a^4=16$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk $a > 0$, $a \\ne 1$, tentukan ${}^{a}\\log 16$.\n\n(1) $a^2 = 4$.\n\n(2) $a^4 = 16$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -32,7 +44,7 @@
   {
     "id": 4,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk real $x$, apakah $3^x>4$?\n\n(1) $3^{x+1}>12$.\n\n(2) $x>1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
+    "pertanyaan": "Untuk real $x$, apakah $3^x > 4$?\n\n(1) $3^{x + 1} > 12$.\n\n(2) $x > 1$.\n\nPutuskan apakah informasi tersebut cukup untuk menjawab pertanyaan.",
     "pilihan": [
       "Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup.",
       "Pernyataan (2) SAJA cukup, tetapi (1) SAJA tidak cukup.",
@@ -41,134 +53,230 @@
       "Pernyataan (1) dan (2) BERSAMA-SAMA tidak cukup."
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$$\n3^{x+1} > 12 \\Rightarrow 3 \\cdot 3^x > 12 \\Rightarrow 3^x > 4\n$$\n\n**CUKUP** (menjawab \"ya\").\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x > 1 \\Rightarrow 3^x > 3$. Belum tentu $3^x > 4$ (misal $x = 1{,}1$: $3^{1{,}1} \\approx 3{,}35 < 4$). **TIDAK CUKUP**.\n\n**Kesimpulan:** Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1)**\n\n$$\n3^{x + 1} > 12 \\Rightarrow 3 \\cdot 3^x > 12 \\Rightarrow 3^x > 4\n$$\n\n**CUKUP** (menjawab \"ya\").\n\n**Langkah 2: Uji pernyataan (2)**\n\n$x > 1 \\Rightarrow 3^x > 3$. Belum tentu $3^x > 4$ (misal $x = 1{,}1$: $3^{1{,}1} \\approx 3{,}35 < 4$). **TIDAK CUKUP**.\n\n**Kesimpulan:** Pernyataan (1) SAJA cukup, tetapi (2) SAJA tidak cukup (Jawaban: **A**)."
   },
   {
     "id": 5,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $-3\\le x\\le9$, $f(x)=\\frac{1}{{}^{3}\\log (x-2)}$ terdefinisi. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$47$", "$43$", "$35$", "$39$", "$31$"],
+    "pertanyaan": "Untuk bilangan bulat $-3 \\le x \\le 9$, $f(x) = \\frac{1}{{}^{3}\\log(x - 2)}$ terdefinisi. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$47$",
+      "$43$",
+      "$35$",
+      "$39$",
+      "$31$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Syarat numerus logaritma**\n\n$$\nx - 2 > 0 \\Rightarrow x > 2\n$$\n\n**Langkah 2: Syarat penyebut tidak nol**\n\n$$\n{}^{3}\\log(x - 2) \\ne 0 \\Rightarrow x - 2 \\ne 1 \\Rightarrow x \\ne 3\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-3 \\le x \\le 9$**\n\nDengan $x > 2$ dan $x \\ne 3$: $x = 4, 5, 6, 7, 8, 9$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n4 + 5 + 6 + 7 + 8 + 9 = 39\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$39$** (Jawaban: **D**)."
   },
   {
     "id": 6,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk bilangan bulat $-1\\le x\\le7$, berlaku $3^{2x} - 84 \\cdot 3^{x} + 243>0$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$13$", "$15$", "$21$", "$17$", "$19$"],
+    "pertanyaan": "Untuk bilangan bulat $-1 \\le x \\le 7$, berlaku $3^{2x} - 84 \\cdot 3^x + 243 > 0$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$13$",
+      "$15$",
+      "$21$",
+      "$17$",
+      "$19$"
+    ],
     "jawaban": "D",
     "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\nt^2 - 84t + 243 > 0\n$$\n\n**Langkah 2: Faktorkan**\n\n$$\n(t - 81)(t - 3) > 0\n$$\n\nSolusi: $t < 3$ atau $t > 81$.\n\n**Langkah 3: Kembalikan ke $x$**\n\n- $t < 3 \\Rightarrow 3^x < 3^1 \\Rightarrow x < 1$\n- $t > 81 \\Rightarrow 3^x > 3^4 \\Rightarrow x > 4$\n\n**Langkah 4: Daftarkan bilangan bulat dalam rentang $-1 \\le x \\le 7$**\n\n$x < 1$: $x = -1, 0$.\n\n$x > 4$: $x = 5, 6, 7$.\n\n**Langkah 5: Jumlahkan**\n\n$$\n-1 + 0 + 5 + 6 + 7 = 17\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$17$** (Jawaban: **D**)."
   },
   {
     "id": 7,
     "kategori": "Sulit",
-    "pertanyaan": "Fungsi $f(x)=\\frac{9}{3^{x}+9}$ didefinisikan pada $1\\le x\\le4$. Berapa nilai minimum?",
-    "pilihan": ["$\\frac{3}{10}$", "$\\frac{1}{10}$", "$0$", "$\\frac{1}{5}$", "$- \\frac{1}{10}$"],
+    "pertanyaan": "Fungsi $f(x) = \\frac{9}{3^x + 9}$ didefinisikan pada $1 \\le x \\le 4$. Berapa nilai minimum?",
+    "pilihan": [
+      "$\\frac{3}{10}$",
+      "$\\frac{1}{10}$",
+      "$0$",
+      "$\\frac{1}{5}$",
+      "$-\\frac{1}{10}$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Analisis kemonotonan**\n\nPembilang tetap $9$, penyebut $3^x + 9$ meningkat terhadap $x$. Maka $f(x)$ **menurun**.\n\n**Langkah 2: Nilai minimum pada $x$ terbesar**\n\n$$\nf(4) = \\frac{9}{3^4 + 9} = \\frac{9}{81 + 9} = \\frac{9}{90} = \\frac{1}{10}\n$$\n\n**Langkah 3: Verifikasi dengan $x = 1$**\n\n$$\nf(1) = \\frac{9}{3 + 9} = \\frac{9}{12} = \\frac{3}{4}\n$$\n\nNilai minimum $= \\frac{1}{10}$.\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$\\frac{1}{10}$** (Jawaban: **B**)."
   },
   {
     "id": 8,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $-7\\le x\\le5$ bulat, berlaku ${}^{3}\\log (\\left(x + 1\\right)^{2})>2$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$-8$", "$-5$", "$-4$", "$-7$", "$-6$"],
+    "pertanyaan": "Untuk $-7 \\le x \\le 5$ bulat, berlaku ${}^{3}\\log\\left((x + 1)^2\\right) > 2$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$-8$",
+      "$-5$",
+      "$-4$",
+      "$-7$",
+      "$-6$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Syarat numerus**\n\n$(x + 1)^2 > 0 \\Rightarrow x \\ne -1$.\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $3 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n(x + 1)^2 &> 3^2 = 9 \\\\\n|x + 1| &> 3\n\\end{aligned}\n$$\n\n$$\nx + 1 < -3 \\quad \\text{atau} \\quad x + 1 > 3\n$$\n\n$$\nx < -4 \\quad \\text{atau} \\quad x > 2\n$$\n\n**Langkah 3: Daftarkan bilangan bulat dalam rentang $-7 \\le x \\le 5$**\n\n$x < -4$: $x = -7, -6, -5$.\n\n$x > 2$: $x = 3, 4, 5$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n-7 + (-6) + (-5) + 3 + 4 + 5 = -6\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$-6$** (Jawaban: **E**)."
   },
   {
     "id": 9,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui ${}^{x}\\log 3=\\frac{1}{4}$. Tentukan $x+1$.",
-    "pilihan": ["$82$", "$72$", "$62$", "$92$", "$102$"],
+    "pertanyaan": "Diketahui ${}^{x}\\log 3 = \\frac{1}{4}$. Tentukan $x + 1$.",
+    "pilihan": [
+      "$82$",
+      "$72$",
+      "$62$",
+      "$92$",
+      "$102$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx > 0, \\quad x \\ne 1\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x}\\log 3 = \\frac{1}{4} \\Rightarrow x^{1/4} = 3\n$$\n\n**Langkah 3: Selesaikan**\n\nPangkatkan kedua ruas dengan 4:\n\n$$\nx = 3^4 = 81\n$$\n\n**Langkah 4: Hitung $x + 1$**\n\n$$\nx + 1 = 81 + 1 = 82\n$$\n\n**Kesimpulan:** Jadi, $x + 1 = \\mathbf{82}$ (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Tentukan syarat basis**\n\n$$\nx > 0, \\quad x \\ne 1\n$$\n\n**Langkah 2: Gunakan definisi logaritma**\n\n$$\n{}^{x}\\log 3 = \\frac{1}{4} \\Rightarrow x^{1/4} = 3\n$$\n\n**Langkah 3: Selesaikan**\n\nPangkatkan kedua ruas dengan $4$:\n\n$$\nx = 3^4 = 81\n$$\n\n**Langkah 4: Hitung $x + 1$**\n\n$$\nx + 1 = 81 + 1 = 82\n$$\n\n**Kesimpulan:** Jadi, $x + 1 = \\mathbf{82}$ (Jawaban: **A**)."
   },
   {
     "id": 10,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui $f(x)=3^{x}+6561\\cdot 3^{-x}$ dengan $-3\\le x\\le1$ bulat. Berapa nilai x yang meminimumkan f(x)?",
-    "pilihan": ["$2$", "$1$", "$3$", "$-1$", "$0$"],
+    "pertanyaan": "Diketahui $f(x) = 3^x + 6.561 \\cdot 3^{-x}$ dengan $-3 \\le x \\le 1$ bulat. Berapa nilai $x$ yang meminimumkan $f(x)$?",
+    "pilihan": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$-1$",
+      "$0$"
+    ],
     "jawaban": "B",
-    "pembahasan": "**Langkah 1: Evaluasi $f(x)$ untuk setiap bilangan bulat**\n\n- $f(-3) = 3^{-3} + 6561 \\cdot 3^3 = \\frac{1}{27} + 177147 \\approx 177147{,}04$\n- $f(-2) = 3^{-2} + 6561 \\cdot 3^2 = \\frac{1}{9} + 59049 \\approx 59049{,}11$\n- $f(-1) = 3^{-1} + 6561 \\cdot 3^1 = \\frac{1}{3} + 19683 \\approx 19683{,}33$\n- $f(0) = 1 + 6561 = 6562$\n- $f(1) = 3 + 6561 \\cdot 3^{-1} = 3 + 2187 = 2190$\n\n**Langkah 2: Bandingkan nilai**\n\nNilai minimum dari daftar di atas adalah $2190$ (pada $x = 1$).\n\n**Kesimpulan:** Jadi, nilai $x$ yang meminimumkan $f(x)$ adalah **$1$** (Jawaban: **B**)."
+    "pembahasan": "**Langkah 1: Evaluasi $f(x)$ untuk setiap bilangan bulat**\n\n- $f(-3) = 3^{-3} + 6.561 \\cdot 3^3 = \\frac{1}{27} + 177.147 \\approx 177.147{,}04$\n- $f(-2) = 3^{-2} + 6.561 \\cdot 3^2 = \\frac{1}{9} + 59.049 \\approx 59.049{,}11$\n- $f(-1) = 3^{-1} + 6.561 \\cdot 3^1 = \\frac{1}{3} + 19.683 \\approx 19.683{,}33$\n- $f(0) = 1 + 6.561 = 6.562$\n- $f(1) = 3 + 6.561 \\cdot 3^{-1} = 3 + 2.187 = 2.190$\n\n**Langkah 2: Bandingkan nilai**\n\nNilai minimum dari daftar di atas adalah $2.190$ (pada $x = 1$).\n\n**Kesimpulan:** Jadi, nilai $x$ yang meminimumkan $f(x)$ adalah **$1$** (Jawaban: **B**)."
   },
   {
     "id": 11,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $x$ memenuhi $0\\le{}^{3}\\log (x-2)<2$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$64$", "$46$", "$52$", "$40$", "$58$"],
+    "pertanyaan": "Bilangan bulat $x$ memenuhi $0 \\le {}^{3}\\log(x - 2) < 2$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$64$",
+      "$46$",
+      "$52$",
+      "$40$",
+      "$58$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Ubah batas logaritma**\n\nBasis $3 > 1$, tanda tetap:\n\n$$\n3^0 \\le x - 2 < 3^2\n$$\n\n$$\n1 \\le x - 2 < 9\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\n3 \\le x < 11\n$$\n\n**Langkah 3: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = 3, 4, 5, 6, 7, 8, 9, 10$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 52\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$52$** (Jawaban: **C**)."
   },
   {
     "id": 12,
     "kategori": "Sulit",
-    "pertanyaan": "Produksi awal 80 unit. Setiap periode menjadi 3 kali lipat. Berapa periode bulat paling akhir agar produksi tidak melebihi 2160?",
-    "pilihan": ["$4$", "$5$", "$2$", "$1$", "$3$"],
+    "pertanyaan": "Produksi awal 80 unit. Setiap periode menjadi 3 kali lipat. Berapa periode bulat paling akhir agar produksi tidak melebihi 2.160?",
+    "pilihan": [
+      "$4$",
+      "$5$",
+      "$2$",
+      "$1$",
+      "$3$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(n) = 80 \\cdot 3^n\n$$\n\n**Langkah 2: Cari saat $N(n) \\le 2160$**\n\n$$\n\\begin{aligned}\n80 \\cdot 3^n &\\le 2160 \\\\\n3^n &\\le 27 \\\\\n3^n &\\le 3^3 \\\\\nn &\\le 3\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan periode bulat paling akhir**\n\n$n = 3$: $N(3) = 80 \\cdot 27 = 2160$ (tepat di batas, memenuhi \"tidak melebihi\").\n\n$n = 4$: $N(4) = 6480 > 2160$ ✗\n\n**Kesimpulan:** Jadi, periode bulat paling akhir adalah **$3$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Model pertumbuhan**\n\n$$\nN(n) = 80 \\cdot 3^n\n$$\n\n**Langkah 2: Cari saat $N(n) \\le 2.160$**\n\n$$\n\\begin{aligned}\n80 \\cdot 3^n &\\le 2.160 \\\\\n3^n &\\le 27 \\\\\n3^n &\\le 3^3 \\\\\nn &\\le 3\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan periode bulat paling akhir**\n\n$n = 3$: $N(3) = 80 \\cdot 27 = 2.160$ (tepat di batas, memenuhi \"tidak melebihi\").\n\n$n = 4$: $N(4) = 6.480 > 2.160$ (melebihi batas).\n\n**Kesimpulan:** Jadi, periode bulat paling akhir adalah **$3$** (Jawaban: **E**)."
   },
   {
     "id": 13,
     "kategori": "Sulit",
-    "pertanyaan": "Untuk $f(x)=- 3^{2x} + 6 \\cdot 3^{x} + 7$, tentukan nilai x yang memaksimalkan fungsi.",
-    "pilihan": ["$1$", "$-1$", "$3$", "$0$", "$2$"],
+    "pertanyaan": "Untuk $f(x) = -3^{2x} + 6 \\cdot 3^x + 7$, tentukan nilai $x$ yang memaksimalkan fungsi.",
+    "pilihan": [
+      "$1$",
+      "$-1$",
+      "$3$",
+      "$0$",
+      "$2$"
+    ],
     "jawaban": "A",
     "pembahasan": "**Langkah 1: Misalkan $t = 3^x > 0$**\n\n$$\nf(x) = -t^2 + 6t + 7\n$$\n\n**Langkah 2: Lengkapi kuadrat sempurna**\n\n$$\n\\begin{aligned}\n-t^2 + 6t + 7 &= -(t^2 - 6t) + 7 \\\\\n&= -(t - 3)^2 + 9 + 7 \\\\\n&= 16 - (t - 3)^2\n\\end{aligned}\n$$\n\n**Langkah 3: Tentukan nilai maksimum**\n\nNilai maksimum $16$ tercapai saat $t = 3$, yaitu $3^x = 3 \\Rightarrow x = 1$.\n\n**Kesimpulan:** Jadi, nilai $x$ yang memaksimalkan fungsi adalah **$1$** (Jawaban: **A**)."
   },
   {
     "id": 14,
     "kategori": "Sulit",
-    "pertanyaan": "Diketahui bilangan bulat $x$ memenuhi $3^{0}<3^{x}\\le3^{5}$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$17$", "$15$", "$14$", "$16$", "$13$"],
+    "pertanyaan": "Diketahui bilangan bulat $x$ memenuhi $3^0 < 3^x \\le 3^5$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$17$",
+      "$15$",
+      "$14$",
+      "$16$",
+      "$13$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Samakan basis**\n\nBasis $3 > 1$, fungsi eksponen meningkat:\n\n$$\n0 < x \\le 5\n$$\n\n**Langkah 2: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = 1, 2, 3, 4, 5$.\n\n**Langkah 3: Jumlahkan**\n\n$$\n1 + 2 + 3 + 4 + 5 = 15\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$15$** (Jawaban: **B**)."
   },
   {
     "id": 15,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $-3\\le x\\le13$ memenuhi ${}^{3}\\log \\sqrt{x+1}<2$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$113$", "$91$", "$69$", "$102$", "$80$"],
+    "pertanyaan": "Bilangan bulat $-3 \\le x \\le 13$ memenuhi ${}^{3}\\log\\sqrt{x + 1} < 2$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$113$",
+      "$91$",
+      "$69$",
+      "$102$",
+      "$80$"
+    ],
     "jawaban": "B",
     "pembahasan": "**Langkah 1: Syarat numerus**\n\n$$\nx + 1 > 0 \\Rightarrow x > -1\n$$\n\n**Langkah 2: Selesaikan pertidaksamaan logaritma**\n\nBasis $3 > 1$, tanda tetap:\n\n$$\n\\begin{aligned}\n{}^{3}\\log\\sqrt{x + 1} &< 2 \\\\\n\\sqrt{x + 1} &< 3^2 = 9 \\\\\nx + 1 &< 81 \\\\\nx &< 80\n\\end{aligned}\n$$\n\n**Langkah 3: Iriskan dengan rentang $-3 \\le x \\le 13$**\n\n$$\n-1 < x \\le 13\n$$\n\nBilangan bulat yang memenuhi: $x = 0, 1, 2, \\dots, 13$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n0 + 1 + 2 + \\dots + 13 = \\frac{13 \\cdot 14}{2} = 91\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$91$** (Jawaban: **B**)."
   },
   {
     "id": 16,
     "kategori": "Sulit",
-    "pertanyaan": "Fungsi $f(x)=3^{-\\left(x - 1\\right)^{2}}$ dibatasi pada $0\\le x\\le4$ bulat. Tentukan nilai minimum.",
-    "pilihan": ["$\\frac{1}{6561}$", "$0$", "$- \\frac{1}{19683}$", "$\\frac{2}{19683}$", "$\\frac{1}{19683}$"],
+    "pertanyaan": "Fungsi $f(x) = 3^{-(x - 1)^2}$ dibatasi pada $0 \\le x \\le 4$ bulat. Tentukan nilai minimum.",
+    "pilihan": [
+      "$\\frac{1}{6.561}$",
+      "$0$",
+      "$-\\frac{1}{19.683}$",
+      "$\\frac{2}{19.683}$",
+      "$\\frac{1}{19.683}$"
+    ],
     "jawaban": "E",
-    "pembahasan": "**Langkah 1: Analisis eksponen**\n\nEksponen $-(x - 1)^2$ paling kecil saat $(x - 1)^2$ paling besar, yaitu pada $x = 4$ (jarak terjauh dari $x = 1$):\n\n$$\n-(4 - 1)^2 = -9\n$$\n\n**Langkah 2: Hitung nilai minimum**\n\n$$\nf(4) = 3^{-9} = \\frac{1}{3^9} = \\frac{1}{19683}\n$$\n\n**Langkah 3: Verifikasi dengan titik lain**\n\nUntuk $x = 0$: $f(0) = 3^{-1} = \\frac{1}{3}$ (lebih besar).\n\nNilai minimum $= \\frac{1}{19683}$.\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$\\frac{1}{19683}$** (Jawaban: **E**)."
+    "pembahasan": "**Langkah 1: Analisis eksponen**\n\nEksponen $-(x - 1)^2$ paling kecil saat $(x - 1)^2$ paling besar, yaitu pada $x = 4$ (jarak terjauh dari $x = 1$):\n\n$$\n-(4 - 1)^2 = -9\n$$\n\n**Langkah 2: Hitung nilai minimum**\n\n$$\nf(4) = 3^{-9} = \\frac{1}{3^9} = \\frac{1}{19.683}\n$$\n\n**Langkah 3: Verifikasi dengan titik lain**\n\nUntuk $x = 0$: $f(0) = 3^{-1} = \\frac{1}{3}$ (lebih besar).\n\nNilai minimum $= \\frac{1}{19.683}$.\n\n**Kesimpulan:** Jadi, nilai minimumnya adalah **$\\frac{1}{19.683}$** (Jawaban: **E**)."
   },
   {
     "id": 17,
     "kategori": "Sulit",
-    "pertanyaan": "Fungsi $f(x)=3^{x-2}$. Tentukan $f(f^{-1}(3)+1)$.",
-    "pilihan": ["$9$", "$10$", "$11$", "$7$", "$8$"],
+    "pertanyaan": "Fungsi $f(x) = 3^{x - 2}$. Tentukan $f(f^{-1}(3) + 1)$.",
+    "pilihan": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$7$",
+      "$8$"
+    ],
     "jawaban": "A",
-    "pembahasan": "**Langkah 1: Tentukan invers $f$**\n\n$$\ny = 3^{x-2} \\Rightarrow x - 2 = {}^{3}\\log y \\Rightarrow x = {}^{3}\\log y + 2\n$$\n\nJadi, $f^{-1}(y) = {}^{3}\\log y + 2$.\n\n**Langkah 2: Hitung $f^{-1}(3)$**\n\n$$\nf^{-1}(3) = {}^{3}\\log 3 + 2 = 1 + 2 = 3\n$$\n\n**Langkah 3: Hitung $f(f^{-1}(3) + 1)$**\n\n$$\nf(3 + 1) = f(4) = 3^{4-2} = 3^2 = 9\n$$\n\n**Kesimpulan:** Jadi, $f(f^{-1}(3) + 1) = \\mathbf{9}$ (Jawaban: **A**)."
+    "pembahasan": "**Langkah 1: Tentukan invers $f$**\n\n$$\ny = 3^{x - 2} \\Rightarrow x - 2 = {}^{3}\\log y \\Rightarrow x = {}^{3}\\log y + 2\n$$\n\nJadi, $f^{-1}(y) = {}^{3}\\log y + 2$.\n\n**Langkah 2: Hitung $f^{-1}(3)$**\n\n$$\nf^{-1}(3) = {}^{3}\\log 3 + 2 = 1 + 2 = 3\n$$\n\n**Langkah 3: Hitung $f(f^{-1}(3) + 1)$**\n\n$$\nf(3 + 1) = f(4) = 3^{4 - 2} = 3^2 = 9\n$$\n\n**Kesimpulan:** Jadi, $f(f^{-1}(3) + 1) = \\mathbf{9}$ (Jawaban: **A**)."
   },
   {
     "id": 18,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan bulat $x$ memenuhi $-2\\le{}^{\\frac{1}{3}}\\log (x-1)<0$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
-    "pilihan": ["$64$", "$58$", "$46$", "$40$", "$52$"],
+    "pertanyaan": "Bilangan bulat $x$ memenuhi $-2 \\le {}^{\\frac{1}{3}}\\log(x - 1) < 0$. Tentukan jumlah semua bilangan bulat yang memenuhi.",
+    "pilihan": [
+      "$64$",
+      "$58$",
+      "$46$",
+      "$40$",
+      "$52$"
+    ],
     "jawaban": "E",
     "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\nBasis $\\frac{1}{3} < 1$, tanda pertidaksamaan **berbalik**:\n\n$$\n\\left(\\frac{1}{3}\\right)^{-2} \\ge x - 1 > \\left(\\frac{1}{3}\\right)^0\n$$\n\n$$\n9 \\ge x - 1 > 1\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\n1 < x - 1 \\le 9 \\Rightarrow 2 < x \\le 10\n$$\n\n**Langkah 3: Daftarkan bilangan bulat**\n\nBilangan bulat yang memenuhi: $x = 3, 4, 5, 6, 7, 8, 9, 10$.\n\n**Langkah 4: Jumlahkan**\n\n$$\n3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 52\n$$\n\n**Kesimpulan:** Jadi, jumlah semua bilangan bulat yang memenuhi adalah **$52$** (Jawaban: **E**)."
   },
   {
     "id": 19,
     "kategori": "Sulit",
-    "pertanyaan": "Jika $3^{\\left(x + 1\\right)^{2}}=3^{16}$, berapa hasil kali seluruh nilai $x$?",
-    "pilihan": ["$-16$", "$-17$", "$-15$", "$-13$", "$-14$"],
+    "pertanyaan": "Jika $3^{(x + 1)^2} = 3^{16}$, berapa hasil kali seluruh nilai $x$?",
+    "pilihan": [
+      "$-16$",
+      "$-17$",
+      "$-15$",
+      "$-13$",
+      "$-14$"
+    ],
     "jawaban": "C",
     "pembahasan": "**Langkah 1: Samakan eksponen**\n\nBasis $3 > 1$:\n\n$$\n(x + 1)^2 = 16\n$$\n\n**Langkah 2: Selesaikan**\n\n$$\nx + 1 = \\pm 4\n$$\n\n$$\nx = 3 \\quad \\text{atau} \\quad x = -5\n$$\n\n**Langkah 3: Hasil kali**\n\n$$\n3 \\cdot (-5) = -15\n$$\n\n**Kesimpulan:** Jadi, hasil kali seluruh nilai $x$ adalah **$-15$** (Jawaban: **C**)."
   },
   {
     "id": 20,
     "kategori": "Sulit",
-    "pertanyaan": "Bilangan positif $x,y$ memenuhi ${}^{3}\\log (xy)=3$ dan ${}^{3}\\log (x/y)=1$. Tentukan $x/y$.",
-    "pilihan": ["$1$", "$5$", "$3$", "$2$", "$4$"],
+    "pertanyaan": "Bilangan positif $x, y$ memenuhi ${}^{3}\\log(xy) = 3$ dan ${}^{3}\\log\\left(\\frac{x}{y}\\right) = 1$. Tentukan $\\frac{x}{y}$.",
+    "pilihan": [
+      "$1$",
+      "$5$",
+      "$3$",
+      "$2$",
+      "$4$"
+    ],
     "jawaban": "C",
-    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n{}^{3}\\log(xy) = 3 \\Rightarrow xy = 3^3 = 27\n$$\n\n$$\n{}^{3}\\log\\left(\\frac{x}{y}\\right) = 1 \\Rightarrow \\frac{x}{y} = 3^1 = 3\n$$\n\n**Langkah 2: Nilai yang ditanyakan**\n\n$x/y$ sudah langsung diketahui dari persamaan kedua, yaitu $3$.\n\n**Kesimpulan:** Jadi, $x/y = \\mathbf{3}$ (Jawaban: **C**)."
+    "pembahasan": "**Langkah 1: Ubah ke bentuk eksponen**\n\n$$\n{}^{3}\\log(xy) = 3 \\Rightarrow xy = 3^3 = 27\n$$\n\n$$\n{}^{3}\\log\\left(\\frac{x}{y}\\right) = 1 \\Rightarrow \\frac{x}{y} = 3^1 = 3\n$$\n\n**Langkah 2: Nilai yang ditanyakan**\n\n$\\frac{x}{y}$ sudah langsung diketahui dari persamaan kedua, yaitu $3$.\n\n**Kesimpulan:** Jadi, $\\frac{x}{y} = \\mathbf{3}$ (Jawaban: **C**)."
   }
 ]
