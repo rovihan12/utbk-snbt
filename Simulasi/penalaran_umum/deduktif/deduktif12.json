@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Pengelolaan pohon koleksi. Perhatikan aturan dan fakta berikut.\n\n1. Jika (pohon diberi penanda atau pohon difoto (atau keduanya)), maka pohon masuk basis data.\n2. Jika pohon masuk basis data, maka pohon mendapat kode lokasi.\n3. Pohon tidak mendapat kode lokasi.\n\nManakah pernyataan yang pasti salah berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Pohon tidak masuk basis data.",
+      "Pohon tidak difoto.",
+      "Pohon tidak diberi penanda.",
+      "Pohon masuk basis data atau pohon tidak mendapat kode lokasi (atau keduanya).",
+      "Pohon difoto atau pohon mendapat kode lokasi (atau keduanya)."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 3. Pernyataan jawaban akan bertentangan dengan sedikitnya satu premis dalam setiap keadaan yang memenuhi aturan.\n\nPremis yang relevan: (1) jika (pohon diberi penanda atau pohon difoto (atau keduanya)), maka pohon masuk basis data; (2) jika pohon masuk basis data, maka pohon mendapat kode lokasi; (3) pohon tidak mendapat kode lokasi.\n\nKeadaan yang dipastikan oleh keseluruhan premis: pohon tidak diberi penanda; pohon tidak difoto; pohon tidak masuk basis data; pohon tidak mendapat kode lokasi. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban salah pada semuanya.\n\n**Kesimpulan:** Jawaban **E** — Pohon difoto atau pohon mendapat kode lokasi (atau keduanya)."
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Di dalam konteks penyediaan konsumsi, terdapat pernyataan berikut:\n\n\"Makanan tersedia atau minuman tersedia (atau keduanya).\"\n\nPernyataan yang merupakan negasinya adalah ...",
+    "pilihan": [
+      "Minuman tersedia atau makanan tidak tersedia (atau keduanya).",
+      "Minuman tersedia dan makanan tidak tersedia.",
+      "Makanan tidak tersedia dan minuman tidak tersedia.",
+      "Makanan tersedia jika dan hanya jika minuman tersedia.",
+      "Minuman tersedia."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Negasi disjungsi inklusif: kedua bagian harus salah. Ini adalah hukum De Morgan.\n\n**Kesimpulan:** Jawaban **C** — Makanan tidak tersedia dan minuman tidak tersedia."
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Empat perangkat diletakkan pada empat laci berbeda. Daftar subjek: Kamera, Kompas, GPS, Termometer. Daftar pasangan: Laci biru, Laci hijau, Laci merah, Laci putih. Setiap pilihan digunakan tepat sekali. Ketentuannya:\n\n1. Kamera tidak dipasangkan dengan Laci biru.\n2. Kompas dipasangkan dengan Laci hijau atau Laci merah.\n3. GPS dipasangkan dengan Laci putih.\n4. Termometer tidak dipasangkan dengan Laci merah.\n\nTambahan: Kompas dipasangkan dengan Laci merah.\n\nManakah pasangan yang pasti benar?",
+    "pilihan": [
+      "Termometer dipasangkan dengan Laci hijau.",
+      "Kamera dipasangkan dengan Laci hijau.",
+      "GPS dipasangkan dengan Laci merah.",
+      "Kamera dipasangkan dengan Laci putih.",
+      "Termometer dipasangkan dengan Laci putih."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Empat pilihan yang digunakan tepat sekali menghasilkan 24 susunan awal. Setelah semua syarat diterapkan, tersisa 1 pembagian sah.\n\n- Kamera — Laci hijau; Kompas — Laci merah; GPS — Laci putih; Termometer — Laci biru\n\nPernyataan jawaban terpenuhi pada setiap pembagian.\n\n**Kesimpulan:** Jawaban **B** — Kamera dipasangkan dengan Laci hijau."
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Pemilihan kotak hadiah. Perhatikan aturan dan fakta berikut.\n\n1. Kotak masuk kategori K jika dan hanya jika (kotak berukuran besar dan kotak mempunyai sekat).\n2. Jika kotak masuk kategori K, maka kotak diberi stiker K.\n3. Kotak berukuran besar.\n4. Kotak tidak mempunyai sekat.\n\nDalam kondisi tersebut, hasil yang pasti berlaku adalah ...",
+    "pilihan": [
+      "Kotak tidak diberi stiker K.",
+      "Kotak tidak berukuran besar.",
+      "Kotak diberi stiker K.",
+      "Kotak masuk kategori K.",
+      "Kotak tidak masuk kategori K."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) kotak masuk kategori K jika dan hanya jika (kotak berukuran besar dan kotak mempunyai sekat); (4) kotak tidak mempunyai sekat.\n\nKeadaan yang dipastikan oleh keseluruhan premis: kotak berukuran besar; kotak tidak mempunyai sekat; kotak tidak masuk kategori K. Dari 16 kombinasi nilai benar/salah, ada 2 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **E** — Kotak tidak masuk kategori K."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Pengujian sambungan audio. Perhatikan aturan dan fakta berikut.\n\n1. Jika rekaman dinilai layak, maka sinyal tidak terputus.\n2. Jika kabel telah diuji, maka rekaman dinilai layak.\n3. Jika sinyal tidak terputus, maka pengaturan kanal tersimpan.\n4. Kabel telah diuji.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Pengaturan kanal tersimpan.",
+      "Pengaturan kanal tidak tersimpan.",
+      "Tidak benar bahwa sinyal tidak terputus.",
+      "Kabel belum diuji.",
+      "Tidak benar bahwa rekaman dinilai layak."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 3, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika rekaman dinilai layak, maka sinyal tidak terputus; (2) jika kabel telah diuji, maka rekaman dinilai layak; (3) jika sinyal tidak terputus, maka pengaturan kanal tersimpan; (4) kabel telah diuji.\n\nKeadaan yang dipastikan oleh keseluruhan premis: rekaman dinilai layak; sinyal tidak terputus; kabel telah diuji; pengaturan kanal tersimpan. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **A** — Pengaturan kanal tersimpan."
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Panitia memilih tiga pembawa acara cadangan. Pilihan yang tersedia: Raka, Lina, Miko, Dewi, Ari, Nina. Ketentuannya:\n\n1. Jika Raka dipilih, maka Lina dipilih.\n2. Jika Miko dipilih, maka Raka tidak dipilih.\n3. Tepat satu yang benar: Dewi dipilih atau Ari dipilih.\n4. Jika Nina dipilih, maka Ari tidak dipilih.\n\nManakah pernyataan yang pasti salah?",
+    "pilihan": [
+      "Ari dipilih dan Lina tidak dipilih.",
+      "Lina dipilih atau Dewi tidak dipilih (atau keduanya).",
+      "Miko dipilih dan Ari tidak dipilih.",
+      "Dewi dipilih dan Ari tidak dipilih.",
+      "Lina dipilih dan Ari tidak dipilih."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Pilih tepat 3 dari enam alternatif dan singkirkan kelompok yang melanggar aturan. Dari 20 kemungkinan awal, terdapat 6 pilihan sah.\n\nKombinasi yang sah:\n- Miko, Dewi, Nina\n- Lina, Dewi, Nina\n- Lina, Miko, Ari\n- Lina, Miko, Dewi\n- Raka, Lina, Ari\n- Raka, Lina, Dewi\n\nPernyataan jawaban tidak berlaku pada satu pun kombinasi sah.\n\n**Kesimpulan:** Jawaban **A** — Ari dipilih dan Lina tidak dipilih."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Lima pengumuman dibacakan satu demi satu. Objek yang diurutkan: Jadwal, Keamanan, Layanan, Transportasi, Penutupan. Ketentuannya:\n\n1. Jadwal berada sebelum Transportasi.\n2. Keamanan berada sebelum Layanan.\n3. Penutupan berada pada posisi ke-5.\n4. Jadwal tidak berada pada posisi ke-1.\n\nPernyataan mana yang tidak mungkin benar?",
+    "pilihan": [
+      "Jadwal berada pada posisi ke-2.",
+      "Keamanan berada pada posisi ke-1.",
+      "Jadwal berada pada posisi ke-4.",
+      "Layanan berada pada posisi ke-2.",
+      "Transportasi berada pada posisi ke-3."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Urutan harus memenuhi seluruh ketentuan. Dari 120 susunan awal, tersisa 3 susunan yang memenuhi syarat.\n\nSusunan yang mungkin:\n- Keamanan – Jadwal – Layanan – Transportasi – Penutupan\n- Keamanan – Jadwal – Transportasi – Layanan – Penutupan\n- Keamanan – Layanan – Jadwal – Transportasi – Penutupan\n\nPernyataan jawaban tidak terpenuhi pada satu pun susunan tersebut.\n\n**Kesimpulan:** Jawaban **C** — Jadwal berada pada posisi ke-4."
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Perhatikan premis berikut.\n\n1. Semua kereta wisata termasuk kendaraan dengan jadwal khusus.\n2. Semua kendaraan yang tercantum di papan termasuk kereta wisata.\n3. Tidak ada kendaraan yang tercantum di papan yang termasuk kendaraan barang.\n4. Setidaknya satu kendaraan yang tercantum di papan ada dalam kelompok yang dibahas.\n\nManakah simpulan yang pasti benar?",
+    "pilihan": [
+      "Setidaknya satu kendaraan yang tercantum di papan tidak termasuk kendaraan barang.",
+      "Setidaknya satu kendaraan barang tidak termasuk kendaraan dengan jadwal khusus.",
+      "Setidaknya satu kendaraan yang tercantum di papan tidak termasuk kendaraan dengan jadwal khusus.",
+      "Setidaknya satu kendaraan yang tercantum di papan tidak termasuk kereta wisata.",
+      "Setidaknya satu kendaraan dengan jadwal khusus tidak termasuk kereta wisata."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Gunakan premis 3, 4: Tidak ada kendaraan yang tercantum di papan yang termasuk kendaraan barang; Setidaknya satu kendaraan yang tercantum di papan ada dalam kelompok yang dibahas.\n\nPremis menjamin sedikitnya satu anggota yang tidak memenuhi kategori kedua. Hindari membalik hubungan kategori atau menganggap semua anggota dari kategori yang lebih luas memenuhi kategori yang lebih sempit.\n\n**Kesimpulan:** Jawaban **A** — Setidaknya satu kendaraan yang tercantum di papan tidak termasuk kendaraan barang."
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Pengaturan peralatan kemah. Berlaku aturan berikut (setiap kondisi dapat bernilai benar atau salah).\n\n1. Jika kompor dibawa, maka lampu dibawa.\n2. Jika tenda dibawa, maka matras dibawa.\n3. Kompor tidak dibawa atau tenda tidak dibawa (atau keduanya).\n\nManakah kombinasi keadaan yang mungkin terjadi tanpa melanggar aturan?",
+    "pilihan": [
+      "Kompor dibawa; lampu tidak dibawa; tenda tidak dibawa; matras tidak dibawa.",
+      "Kompor tidak dibawa; lampu dibawa; tenda dibawa; matras tidak dibawa.",
+      "Kompor dibawa; lampu dibawa; tenda dibawa; matras tidak dibawa.",
+      "Kompor tidak dibawa; lampu tidak dibawa; tenda tidak dibawa; matras dibawa.",
+      "Kompor dibawa; lampu dibawa; tenda dibawa; matras dibawa."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Pada kondisi yang benar, setiap fakta memenuhi seluruh aturan. Aturan 1: jika kompor dibawa, maka lampu dibawa; Aturan 2: jika tenda dibawa, maka matras dibawa; Aturan 3: kompor tidak dibawa atau tenda tidak dibawa (atau keduanya). Dari 16 kombinasi status awal, 8 memenuhi semua aturan. Empat kombinasi pilihan lain masing-masing melanggar sedikitnya satu aturan.\n\n**Kesimpulan:** Jawaban **D** — Kompor tidak dibawa; lampu tidak dibawa; tenda tidak dibawa; matras dibawa."
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Pengiriman undangan rapat. Perhatikan aturan dan fakta berikut.\n\n1. Jika (undangan dikirim melalui surat atau undangan dikirim melalui pesan (atau keduanya)), maka undangan diterima.\n2. Jika undangan diterima, maka kehadiran dapat dikonfirmasi.\n\nManakah implikasi yang sah secara logis berdasarkan seluruh premis?",
+    "pilihan": [
+      "Jika undangan diterima, maka undangan dikirim melalui surat.",
+      "Jika undangan dikirim melalui pesan, maka undangan dikirim melalui surat.",
+      "Jika kehadiran dapat dikonfirmasi, maka undangan diterima.",
+      "Jika undangan dikirim melalui pesan, maka kehadiran dapat dikonfirmasi.",
+      "Jika kehadiran dapat dikonfirmasi, maka undangan dikirim melalui surat."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2. Premis ini memaksa implikasi tersebut berlaku: jika bagian awal benar, bagian akhirnya tidak dapat salah.\n\nPremis yang relevan: (1) jika (undangan dikirim melalui surat atau undangan dikirim melalui pesan (atau keduanya)), maka undangan diterima; (2) jika undangan diterima, maka kehadiran dapat dikonfirmasi. Dari 16 kombinasi nilai benar/salah, ada 6 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **D** — Jika undangan dikirim melalui pesan, maka kehadiran dapat dikonfirmasi."
+  }
+]

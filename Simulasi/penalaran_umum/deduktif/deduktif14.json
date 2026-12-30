@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Panitia memilih tiga dari enam tema sesi pelatihan. Pilihan yang tersedia: Desain, Fotografi, Animasi, Penulisan, Audio, Pemasaran. Ketentuannya:\n\n1. Jika Desain dipilih, maka Fotografi dipilih.\n2. Jika Animasi dipilih, maka Penulisan dipilih.\n3. Tepat satu yang benar: Audio dipilih atau Pemasaran dipilih.\n4. Jika Penulisan dipilih, maka Fotografi tidak dipilih.\n\nKelompok pilihan mana yang dapat dibentuk?",
+    "pilihan": [
+      "Fotografi, Animasi, Pemasaran",
+      "Penulisan, Audio, Pemasaran",
+      "Fotografi, Audio, Pemasaran",
+      "Desain, Penulisan, Audio",
+      "Desain, Fotografi, Pemasaran"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Desain, Fotografi, Pemasaran berjumlah 3 dan memenuhi setiap aturan. Dari 20 kombinasi berukuran 3, ada 4 kombinasi sah. Setiap alternatif lain melanggar setidaknya satu aturan.\n\n**Kesimpulan:** Jawaban **E** — Desain, Fotografi, Pemasaran"
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Pengaturan gerai tanaman. Berlaku aturan berikut (setiap kondisi dapat bernilai benar atau salah).\n\n1. Jika gerai menjual kaktus, maka gerai menjual pakis.\n2. Jika gerai menjual pakis, maka rak teduh disediakan.\n3. Jika rak terbuka disediakan, maka rak teduh tidak disediakan.\n\nManakah kombinasi keadaan yang mungkin terjadi tanpa melanggar aturan?",
+    "pilihan": [
+      "Gerai menjual kaktus; tidak benar bahwa gerai menjual pakis; rak terbuka disediakan; rak teduh tidak disediakan.",
+      "Tidak benar bahwa gerai menjual kaktus; tidak benar bahwa gerai menjual pakis; rak tidak terbuka disediakan; rak teduh disediakan.",
+      "Gerai menjual kaktus; gerai menjual pakis; rak terbuka disediakan; rak teduh tidak disediakan.",
+      "Tidak benar bahwa gerai menjual kaktus; gerai menjual pakis; rak terbuka disediakan; rak teduh tidak disediakan.",
+      "Tidak benar bahwa gerai menjual kaktus; tidak benar bahwa gerai menjual pakis; rak terbuka disediakan; rak teduh disediakan."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Pada kondisi yang benar, setiap fakta memenuhi seluruh aturan. Aturan 1: jika gerai menjual kaktus, maka gerai menjual pakis; Aturan 2: jika gerai menjual pakis, maka rak teduh disediakan; Aturan 3: jika rak terbuka disediakan, maka rak teduh tidak disediakan. Dari 16 kombinasi status awal, 5 memenuhi semua aturan. Empat kombinasi pilihan lain masing-masing melanggar sedikitnya satu aturan.\n\n**Kesimpulan:** Jawaban **B** — Tidak benar bahwa gerai menjual kaktus; tidak benar bahwa gerai menjual pakis; rak tidak terbuka disediakan; rak teduh disediakan."
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Klasifikasi produk logam. Perhatikan aturan dan fakta berikut.\n\n1. Jika produk dilapisi pelindung, maka produk dikemas khusus.\n2. Jika produk dikemas khusus, maka produk dicatat di rak B.\n3. Jika produk dicatat di rak B, maka produk diberi kode.\n\nManakah implikasi yang sah secara logis berdasarkan seluruh premis?",
+    "pilihan": [
+      "Jika produk dicatat di rak B, maka produk dilapisi pelindung.",
+      "Jika produk diberi kode, maka produk dilapisi pelindung.",
+      "Jika produk diberi kode, maka produk dikemas khusus.",
+      "Jika produk dicatat di rak B, maka produk dikemas khusus.",
+      "Jika produk dikemas khusus, maka produk diberi kode."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 2, 3. Premis ini memaksa implikasi tersebut berlaku: jika bagian awal benar, bagian akhirnya tidak dapat salah.\n\nPremis yang relevan: (2) jika produk dikemas khusus, maka produk dicatat di rak B; (3) jika produk dicatat di rak B, maka produk diberi kode. Dari 16 kombinasi nilai benar/salah, ada 5 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **E** — Jika produk dikemas khusus, maka produk diberi kode."
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Perhatikan premis berikut.\n\n1. Semua peserta program magang termasuk pemegang akun kerja.\n2. Tidak ada pemegang akun kerja yang termasuk pegawai tetap.\n3. Setidaknya satu peserta program magang termasuk peserta orientasi.\n\nManakah simpulan yang pasti benar?",
+    "pilihan": [
+      "Setidaknya satu peserta orientasi termasuk pegawai tetap.",
+      "Setidaknya satu pemegang akun kerja termasuk pegawai tetap.",
+      "Setidaknya satu pemegang akun kerja termasuk peserta orientasi.",
+      "Tidak ada peserta program magang yang termasuk peserta orientasi.",
+      "Setidaknya satu peserta program magang termasuk pegawai tetap."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Gunakan premis 1, 3: Semua peserta program magang termasuk pemegang akun kerja; Setidaknya satu peserta program magang termasuk peserta orientasi.\n\nPremis menjamin sedikitnya satu anggota yang juga memenuhi kategori kedua. Hindari membalik hubungan kategori atau menganggap semua anggota dari kategori yang lebih luas memenuhi kategori yang lebih sempit.\n\n**Kesimpulan:** Jawaban **C** — Setidaknya satu pemegang akun kerja termasuk peserta orientasi."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Empat ruangan dipakai satu komunitas berbeda. Daftar subjek: Aula, Selasar, Studio, Ruang rapat. Daftar pasangan: Teater, Paduan suara, Fotografi, Debat. Setiap pilihan digunakan tepat sekali. Ketentuannya:\n\n1. Aula tidak dipasangkan dengan Paduan suara.\n2. Selasar dipasangkan dengan Fotografi atau Debat.\n3. Studio dipasangkan dengan Teater.\n4. Ruang rapat tidak dipasangkan dengan Fotografi.\n\nTambahan: Aula dipasangkan dengan Debat.\n\nManakah pasangan yang pasti benar?",
+    "pilihan": [
+      "Selasar dipasangkan dengan Fotografi.",
+      "Selasar dipasangkan dengan Teater.",
+      "Selasar dipasangkan dengan Debat.",
+      "Studio dipasangkan dengan Paduan suara.",
+      "Aula dipasangkan dengan Paduan suara."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Empat pilihan yang digunakan tepat sekali menghasilkan 24 susunan awal. Setelah semua syarat diterapkan, tersisa 1 pembagian sah.\n\n- Aula — Debat; Selasar — Fotografi; Studio — Teater; Ruang rapat — Paduan suara\n\nPernyataan jawaban terpenuhi pada setiap pembagian.\n\n**Kesimpulan:** Jawaban **A** — Selasar dipasangkan dengan Fotografi."
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Pemeriksaan alat ukur. Perhatikan aturan dan fakta berikut.\n\n1. Jika catatan kalibrasi ada, maka alat telah dikalibrasi.\n2. Jika alat diberi izin pakai, maka catatan kalibrasi ada.\n3. Jika alat dibawa ke lapangan, maka alat diberi izin pakai.\n4. Alat belum dikalibrasi.\n\nDalam kondisi tersebut, hasil yang pasti berlaku adalah ...",
+    "pilihan": [
+      "Alat dibawa ke lapangan.",
+      "Alat tidak dibawa ke lapangan.",
+      "Alat diberi izin pakai.",
+      "Alat telah dikalibrasi.",
+      "Catatan kalibrasi ada."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 3, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika catatan kalibrasi ada, maka alat telah dikalibrasi; (2) jika alat diberi izin pakai, maka catatan kalibrasi ada; (3) jika alat dibawa ke lapangan, maka alat diberi izin pakai; (4) alat belum dikalibrasi.\n\nKeadaan yang dipastikan oleh keseluruhan premis: alat belum dikalibrasi; tidak benar bahwa catatan kalibrasi ada; alat tidak diberi izin pakai; alat tidak dibawa ke lapangan. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **B** — Alat tidak dibawa ke lapangan."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Di dalam konteks pengawasan lemari, terdapat pernyataan berikut:\n\n\"Jika lemari dikunci, maka kunci disimpan petugas.\"\n\nPernyataan yang merupakan negasinya adalah ...",
+    "pilihan": [
+      "Lemari dikunci atau kunci disimpan petugas (atau keduanya).",
+      "Jika lemari dikunci, maka kunci disimpan petugas.",
+      "Lemari dikunci dan kunci tidak disimpan petugas.",
+      "Lemari dikunci.",
+      "Kunci tidak disimpan petugas."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Implikasi salah hanya ketika syarat awal terpenuhi, tetapi akibatnya tidak terjadi.\n\n**Kesimpulan:** Jawaban **C** — Lemari dikunci dan kunci tidak disimpan petugas."
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Penggunaan jaringan internal. Perhatikan aturan dan fakta berikut.\n\n1. Tepat satu yang benar: akses lewat kabel atau akses lewat perangkat nirkabel.\n2. Jika akses lewat kabel, maka akun aktif.\n3. Jika akses lewat perangkat nirkabel, maka pengguna masuk sistem.\n4. Pengguna tidak masuk sistem.\n\nManakah pernyataan yang pasti salah berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Akses lewat kabel atau pengguna masuk sistem (atau keduanya).",
+      "Tidak benar bahwa akses lewat perangkat nirkabel.",
+      "Akses lewat kabel.",
+      "Akses lewat perangkat nirkabel.",
+      "Akun aktif."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 3, 4. Pernyataan jawaban akan bertentangan dengan sedikitnya satu premis dalam setiap keadaan yang memenuhi aturan.\n\nPremis yang relevan: (3) jika akses lewat perangkat nirkabel, maka pengguna masuk sistem; (4) pengguna tidak masuk sistem.\n\nKeadaan yang dipastikan oleh keseluruhan premis: akses lewat kabel; tidak benar bahwa akses lewat perangkat nirkabel; akun aktif; pengguna tidak masuk sistem. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban salah pada semuanya.\n\n**Kesimpulan:** Jawaban **D** — Akses lewat perangkat nirkabel."
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Lima film pendek diputar dari awal hingga akhir secara berurutan. Objek yang diurutkan: Arus, Bulan, Cermin, Daun, Ekor. Ketentuannya:\n\n1. Bulan tepat sebelum Arus.\n2. Cermin dan Daun bersebelahan.\n3. Ekor berada sebelum Bulan.\n\nPernyataan mana yang tidak mungkin benar?",
+    "pilihan": [
+      "Cermin berada sebelum Ekor.",
+      "Daun berada sebelum Cermin.",
+      "Daun berada sebelum Ekor.",
+      "Bulan berada sebelum Cermin.",
+      "Bulan berada sebelum Ekor."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Urutan harus memenuhi seluruh ketentuan. Dari 120 susunan awal, tersisa 6 susunan yang memenuhi syarat.\n\nSusunan yang mungkin:\n- Ekor – Bulan – Arus – Cermin – Daun\n- Ekor – Bulan – Arus – Daun – Cermin\n- Cermin – Daun – Ekor – Bulan – Arus\n- Daun – Cermin – Ekor – Bulan – Arus\n- Ekor – Cermin – Daun – Bulan – Arus\n- Ekor – Daun – Cermin – Bulan – Arus\n\nPernyataan jawaban tidak terpenuhi pada satu pun susunan tersebut.\n\n**Kesimpulan:** Jawaban **E** — Bulan berada sebelum Ekor."
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Pengiriman dokumen notaris. Perhatikan aturan dan fakta berikut.\n\n1. Jika berkas siap dikirim, maka nomor pelacakan diterbitkan.\n2. Jika nomor pelacakan diterbitkan, maka alamat telah diverifikasi.\n3. Jika kurir ditugaskan, maka alamat telah diverifikasi.\n4. Berkas siap dikirim.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Alamat telah diverifikasi.",
+      "Kurir tidak ditugaskan.",
+      "Kurir ditugaskan.",
+      "Berkas tidak siap dikirim.",
+      "Alamat belum diverifikasi."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika berkas siap dikirim, maka nomor pelacakan diterbitkan; (2) jika nomor pelacakan diterbitkan, maka alamat telah diverifikasi; (4) berkas siap dikirim.\n\nKeadaan yang dipastikan oleh keseluruhan premis: berkas siap dikirim; nomor pelacakan diterbitkan; alamat telah diverifikasi. Dari 16 kombinasi nilai benar/salah, ada 2 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **A** — Alamat telah diverifikasi."
+  }
+]

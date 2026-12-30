@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Pengelompokan kendaraan sewa. Perhatikan aturan dan fakta berikut.\n\n1. Tepat satu yang benar: kendaraan bertipe van atau kendaraan bertipe sedan.\n2. Jika kendaraan ditugaskan untuk rombongan, maka kendaraan bertipe van.\n3. Jika kendaraan ditugaskan untuk rombongan, maka kendaraan tercatat di jadwal.\n4. Kendaraan bertipe sedan.\n\nDalam kondisi tersebut, hasil yang pasti berlaku adalah ...",
+    "pilihan": [
+      "Kendaraan tidak bertipe sedan.",
+      "Kendaraan bertipe van.",
+      "Kendaraan ditugaskan untuk rombongan.",
+      "Kendaraan tidak tercatat di jadwal.",
+      "Kendaraan tidak ditugaskan untuk rombongan."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) tepat satu yang benar: kendaraan bertipe van atau kendaraan bertipe sedan; (2) jika kendaraan ditugaskan untuk rombongan, maka kendaraan bertipe van; (4) kendaraan bertipe sedan.\n\nKeadaan yang dipastikan oleh keseluruhan premis: kendaraan tidak bertipe van; kendaraan bertipe sedan; kendaraan tidak ditugaskan untuk rombongan. Dari 16 kombinasi nilai benar/salah, ada 2 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **E** — Kendaraan tidak ditugaskan untuk rombongan."
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Pelatihan penyiaran. Berlaku aturan berikut (setiap kondisi dapat bernilai benar atau salah).\n\n1. Jika latihan suara diadakan, maka mikrofon dipakai.\n2. Jika latihan penyuntingan diadakan, maka komputer pemroses dipakai.\n3. Latihan suara diadakan atau latihan penyuntingan diadakan (atau keduanya).\n4. Komputer pemroses tidak dipakai.\n\nManakah kombinasi keadaan yang mungkin terjadi tanpa melanggar aturan?",
+    "pilihan": [
+      "Latihan suara diadakan; latihan penyuntingan diadakan; mikrofon tidak dipakai; komputer pemroses dipakai.",
+      "Latihan suara diadakan; latihan penyuntingan diadakan; mikrofon dipakai; komputer pemroses dipakai.",
+      "Latihan suara diadakan; latihan penyuntingan tidak diadakan; mikrofon dipakai; komputer pemroses tidak dipakai.",
+      "Latihan suara tidak diadakan; latihan penyuntingan tidak diadakan; mikrofon dipakai; komputer pemroses dipakai.",
+      "Latihan suara tidak diadakan; latihan penyuntingan diadakan; mikrofon tidak dipakai; komputer pemroses tidak dipakai."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Pada kondisi yang benar, setiap fakta memenuhi seluruh aturan. Aturan 1: jika latihan suara diadakan, maka mikrofon dipakai; Aturan 2: jika latihan penyuntingan diadakan, maka komputer pemroses dipakai; Aturan 3: latihan suara diadakan atau latihan penyuntingan diadakan (atau keduanya); Aturan 4: komputer pemroses tidak dipakai. Dari 16 kombinasi status awal, 1 memenuhi semua aturan. Empat kombinasi pilihan lain masing-masing melanggar sedikitnya satu aturan.\n\n**Kesimpulan:** Jawaban **C** — Latihan suara diadakan; latihan penyuntingan tidak diadakan; mikrofon dipakai; komputer pemroses tidak dipakai."
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Tim penyusun panduan memilih tiga ilustrasi. Pilihan yang tersedia: Peta, Diagram, Foto, Sketsa, Tabel, Ikon. Ketentuannya:\n\n1. Tepat satu yang benar: Peta dipilih atau Sketsa dipilih.\n2. Jika Diagram dipilih, maka Foto dipilih.\n3. Tabel dipilih atau Ikon dipilih (atau keduanya).\n4. Jika Sketsa dipilih, maka Ikon tidak dipilih.\n\nManakah pernyataan yang pasti salah?",
+    "pilihan": [
+      "Foto dipilih.",
+      "Diagram dipilih.",
+      "Ikon dipilih.",
+      "Peta dipilih.",
+      "Tabel dipilih."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Pilih tepat 3 dari enam alternatif dan singkirkan kelompok yang melanggar aturan. Dari 20 kemungkinan awal, terdapat 4 pilihan sah.\n\nKombinasi yang sah:\n- Foto, Sketsa, Tabel\n- Peta, Tabel, Ikon\n- Peta, Foto, Ikon\n- Peta, Foto, Tabel\n\nPernyataan jawaban tidak berlaku pada satu pun kombinasi sah.\n\n**Kesimpulan:** Jawaban **B** — Diagram dipilih."
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Persiapan layanan loket keliling. Perhatikan aturan dan fakta berikut.\n\n1. Jika loket dibuka, maka petugas hadir.\n2. Jika koneksi sistem tersedia, maka laporan awal terkirim.\n3. Jika petugas hadir, maka koneksi sistem tersedia.\n4. Laporan awal tidak terkirim.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Loket dibuka.",
+      "Laporan awal terkirim.",
+      "Petugas hadir.",
+      "Koneksi sistem tersedia.",
+      "Petugas tidak hadir."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 2, 3, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (2) jika koneksi sistem tersedia, maka laporan awal terkirim; (3) jika petugas hadir, maka koneksi sistem tersedia; (4) laporan awal tidak terkirim.\n\nKeadaan yang dipastikan oleh keseluruhan premis: loket tidak dibuka; petugas tidak hadir; koneksi sistem tidak tersedia; laporan awal tidak terkirim. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **E** — Petugas tidak hadir."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Perhatikan premis berikut.\n\n1. Semua peserta kelas astronomi termasuk pengguna alat optik.\n2. Semua pengguna alat optik termasuk peserta yang telah mendapat orientasi.\n3. Setidaknya satu peserta kelas astronomi termasuk peserta kelas musik.\n\nManakah simpulan yang pasti benar?",
+    "pilihan": [
+      "Tidak ada peserta kelas astronomi yang termasuk peserta yang telah mendapat orientasi.",
+      "Setidaknya satu pengguna alat optik tidak termasuk peserta kelas musik.",
+      "Setidaknya satu peserta yang telah mendapat orientasi termasuk peserta kelas musik.",
+      "Setidaknya satu peserta yang telah mendapat orientasi tidak termasuk pengguna alat optik.",
+      "Setidaknya satu peserta kelas astronomi tidak termasuk peserta kelas musik."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Gunakan premis 1, 2, 3: Semua peserta kelas astronomi termasuk pengguna alat optik; Semua pengguna alat optik termasuk peserta yang telah mendapat orientasi; Setidaknya satu peserta kelas astronomi termasuk peserta kelas musik.\n\nPremis menjamin sedikitnya satu anggota yang juga memenuhi kategori kedua. Hindari membalik hubungan kategori atau menganggap semua anggota dari kategori yang lebih luas memenuhi kategori yang lebih sempit.\n\n**Kesimpulan:** Jawaban **C** — Setidaknya satu peserta yang telah mendapat orientasi termasuk peserta kelas musik."
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Pernyataan: \"Semua perangkat audio di rak atas berfungsi.\"\n\nManakah negasi logis yang tepat dari pernyataan tersebut?",
+    "pilihan": [
+      "Tidak ada perangkat audio di rak atas yang berfungsi.",
+      "Semua perangkat audio di rak atas berfungsi.",
+      "Setidaknya satu perangkat audio di rak atas berfungsi.",
+      "Setidaknya satu perangkat audio di rak atas tidak berfungsi.",
+      "Ada perangkat audio di rak atas yang berfungsi dan ada pula yang tidak berfungsi."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Negasi dari \"semua\" adalah terdapat sedikitnya satu pengecualian, bukan tidak ada satu pun yang memenuhi.\n\n**Kesimpulan:** Jawaban **D** — Setidaknya satu perangkat audio di rak atas tidak berfungsi."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Lima tanaman diperiksa satu per satu. Objek yang diurutkan: Melati, Kenanga, Mawar, Sedap malam, Teratai. Ketentuannya:\n\n1. Kenanga berada sebelum Mawar.\n2. Sedap malam dan Melati bersebelahan.\n3. Teratai berada pada posisi ke-4.\n\nTambahan: Kenanga berada pada posisi ke-3.\n\nPernyataan mana yang pasti benar?",
+    "pilihan": [
+      "Melati berada sebelum Sedap malam.",
+      "Mawar berada sebelum Sedap malam.",
+      "Kenanga berada sebelum Melati.",
+      "Mawar berada sebelum Teratai.",
+      "Sedap malam berada sebelum Teratai."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Urutan harus memenuhi seluruh ketentuan termasuk kondisi tambahan. Dari 120 susunan awal, tersisa 2 susunan yang memenuhi syarat.\n\nSusunan yang mungkin:\n- Melati – Sedap malam – Kenanga – Teratai – Mawar\n- Sedap malam – Melati – Kenanga – Teratai – Mawar\n\nPernyataan jawaban terpenuhi pada semua susunan tersebut.\n\n**Kesimpulan:** Jawaban **E** — Sedap malam berada sebelum Teratai."
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Empat kursi diberi satu penanda warna berbeda. Daftar subjek: Kursi P, Kursi Q, Kursi R, Kursi S. Daftar pasangan: Merah, Hijau, Kuning, Biru. Setiap pilihan digunakan tepat sekali. Ketentuannya:\n\n1. Kursi P dipasangkan dengan Hijau atau Kuning.\n2. Kursi Q dipasangkan dengan Merah.\n3. Kursi R tidak dipasangkan dengan Kuning.\n4. Kursi S tidak dipasangkan dengan Biru.\n\nManakah pernyataan yang pasti salah?",
+    "pilihan": [
+      "Kursi R dipasangkan dengan Hijau.",
+      "Kursi S dipasangkan dengan Kuning.",
+      "Kursi P dipasangkan dengan Kuning.",
+      "Kursi S dipasangkan dengan Hijau.",
+      "Kursi R dipasangkan dengan Biru."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Empat pilihan yang digunakan tepat sekali menghasilkan 24 susunan awal. Setelah semua syarat diterapkan, tersisa 2 pembagian sah.\n\n- Kursi P — Hijau; Kursi Q — Merah; Kursi R — Biru; Kursi S — Kuning\n- Kursi P — Kuning; Kursi Q — Merah; Kursi R — Biru; Kursi S — Hijau\n\nPernyataan jawaban tidak terpenuhi pada pembagian mana pun.\n\n**Kesimpulan:** Jawaban **A** — Kursi R dipasangkan dengan Hijau."
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Aktivasi layanan pesan. Perhatikan aturan dan fakta berikut.\n\n1. Jika (akun tervalidasi dan notifikasi diaktifkan), maka pesan pengingat muncul.\n2. Jika pesan pengingat muncul, maka riwayat tersimpan.\n3. Notifikasi diaktifkan.\n4. Riwayat tidak tersimpan.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Akun tervalidasi dan notifikasi tidak diaktifkan.",
+      "Riwayat tersimpan atau notifikasi tidak diaktifkan (atau keduanya).",
+      "Riwayat tersimpan dan notifikasi tidak diaktifkan.",
+      "Notifikasi diaktifkan dan tidak benar bahwa akun tervalidasi.",
+      "Pesan pengingat muncul dan tidak benar bahwa akun tervalidasi."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 3, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika (akun tervalidasi dan notifikasi diaktifkan), maka pesan pengingat muncul; (2) jika pesan pengingat muncul, maka riwayat tersimpan; (3) notifikasi diaktifkan; (4) riwayat tidak tersimpan.\n\nKeadaan yang dipastikan oleh keseluruhan premis: tidak benar bahwa akun tervalidasi; notifikasi diaktifkan; tidak benar bahwa pesan pengingat muncul; riwayat tidak tersimpan. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **D** — Notifikasi diaktifkan dan tidak benar bahwa akun tervalidasi."
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Layanan pengambilan dokumen. Perhatikan aturan dan fakta berikut.\n\n1. Tepat satu yang benar: dokumen diambil sendiri atau dokumen diambil wakil.\n2. Jika dokumen diambil wakil, maka surat kuasa dibawa.\n3. Jika surat kuasa dibawa, maka identitas wakil diperiksa.\n\nManakah implikasi yang sah secara logis berdasarkan seluruh premis?",
+    "pilihan": [
+      "Jika surat kuasa tidak dibawa, maka identitas wakil diperiksa.",
+      "Jika surat kuasa dibawa, maka identitas wakil tidak diperiksa.",
+      "Jika dokumen tidak diambil sendiri, maka identitas wakil diperiksa.",
+      "Jika dokumen diambil wakil, maka identitas wakil tidak diperiksa.",
+      "Jika dokumen diambil sendiri, maka identitas wakil tidak diperiksa."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 3. Premis ini memaksa implikasi tersebut berlaku: jika bagian awal benar, bagian akhirnya tidak dapat salah.\n\nPremis yang relevan: (1) tepat satu yang benar: dokumen diambil sendiri atau dokumen diambil wakil; (2) jika dokumen diambil wakil, maka surat kuasa dibawa; (3) jika surat kuasa dibawa, maka identitas wakil diperiksa. Dari 16 kombinasi nilai benar/salah, ada 4 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **C** — Jika dokumen tidak diambil sendiri, maka identitas wakil diperiksa."
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Penyuntingan video dokumentasi. Perhatikan aturan dan fakta berikut.\n\n1. Jika (suara disunting dan gambar disunting), maka video selesai.\n2. Jika video selesai, maka video diarsipkan.\n\nManakah implikasi yang sah secara logis berdasarkan seluruh premis?",
+    "pilihan": [
+      "Jika (video selesai atau video diarsipkan (atau keduanya)), maka gambar disunting.",
+      "Jika (video selesai dan video diarsipkan), maka suara disunting.",
+      "Jika (gambar disunting dan video diarsipkan), maka video selesai.",
+      "Jika (suara disunting atau video diarsipkan (atau keduanya)), maka gambar disunting.",
+      "Jika (suara disunting dan gambar disunting), maka video diarsipkan."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2. Premis ini memaksa implikasi tersebut berlaku: jika bagian awal benar, bagian akhirnya tidak dapat salah.\n\nPremis yang relevan: (1) jika (suara disunting dan gambar disunting), maka video selesai; (2) jika video selesai, maka video diarsipkan. Dari 16 kombinasi nilai benar/salah, ada 10 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **E** — Jika (suara disunting dan gambar disunting), maka video diarsipkan."
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Standar rekaman wawancara. Perhatikan aturan dan fakta berikut.\n\n1. Jika (suara narasumber jelas dan izin rekaman tersedia), maka rekaman boleh diarsipkan.\n2. Jika rekaman boleh diarsipkan, maka rekaman diberi kode.\n3. Izin rekaman tidak tersedia.\n4. Jika rekaman boleh diarsipkan, maka izin rekaman tersedia.\n\nDalam kondisi tersebut, hasil yang pasti berlaku adalah ...",
+    "pilihan": [
+      "Suara narasumber tidak jelas.",
+      "Rekaman diberi kode.",
+      "Rekaman tidak diberi kode.",
+      "Rekaman tidak boleh diarsipkan.",
+      "Suara narasumber jelas."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 3, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (3) izin rekaman tidak tersedia; (4) jika rekaman boleh diarsipkan, maka izin rekaman tersedia.\n\nKeadaan yang dipastikan oleh keseluruhan premis: izin rekaman tidak tersedia; rekaman tidak boleh diarsipkan. Dari 16 kombinasi nilai benar/salah, ada 4 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **D** — Rekaman tidak boleh diarsipkan."
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Di dalam konteks pengisian daftar kunjungan, terdapat pernyataan berikut:\n\n\"Jika pengunjung menunjukkan tiket, maka petugas mencatat nama.\"\n\nPernyataan yang merupakan negasinya adalah ...",
+    "pilihan": [
+      "Petugas mencatat nama dan tidak benar bahwa pengunjung menunjukkan tiket.",
+      "Tidak benar bahwa pengunjung menunjukkan tiket atau tidak benar bahwa petugas mencatat nama (atau keduanya).",
+      "Pengunjung menunjukkan tiket atau petugas mencatat nama (atau keduanya).",
+      "Pengunjung menunjukkan tiket dan tidak benar bahwa petugas mencatat nama.",
+      "Petugas mencatat nama atau tidak benar bahwa pengunjung menunjukkan tiket (atau keduanya)."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Implikasi salah hanya ketika syarat awal terpenuhi, tetapi akibatnya tidak terjadi.\n\n**Kesimpulan:** Jawaban **D** — Pengunjung menunjukkan tiket dan tidak benar bahwa petugas mencatat nama."
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Akses ruang rekaman. Perhatikan aturan dan fakta berikut.\n\n1. Jika pengunjung masuk studio, maka pengunjung memegang izin.\n2. Jika pengunjung memegang izin, maka pengunjung didampingi operator.\n3. Jika ruang sedang kosong, maka pengunjung masuk studio.\n4. Pengunjung tidak didampingi operator.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Ruang sedang kosong.",
+      "Pengunjung didampingi operator.",
+      "Pengunjung memegang izin.",
+      "Pengunjung masuk studio.",
+      "Ruang tidak kosong."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 3, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika pengunjung masuk studio, maka pengunjung memegang izin; (2) jika pengunjung memegang izin, maka pengunjung didampingi operator; (3) jika ruang sedang kosong, maka pengunjung masuk studio; (4) pengunjung tidak didampingi operator.\n\nKeadaan yang dipastikan oleh keseluruhan premis: pengunjung tidak masuk studio; pengunjung tidak memegang izin; pengunjung tidak didampingi operator; ruang tidak kosong. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **E** — Ruang tidak kosong."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Empat mahasiswa mengunjungi satu tempat berbeda. Daftar subjek: Fira, Gani, Hana, Irfan. Daftar pasangan: Balai kota, Arsip, Perpustakaan, Museum. Setiap pilihan digunakan tepat sekali. Ketentuannya:\n\n1. Fira dipasangkan dengan Balai kota atau Arsip.\n2. Gani tidak dipasangkan dengan Balai kota.\n3. Hana tidak dipasangkan dengan Perpustakaan.\n4. Irfan dipasangkan dengan Museum.\n\nManakah pembagian yang mungkin?",
+    "pilihan": [
+      "Fira — Balai kota; Gani — Museum; Hana — Arsip; Irfan — Perpustakaan",
+      "Fira — Balai kota; Gani — Perpustakaan; Hana — Arsip; Irfan — Museum",
+      "Fira — Arsip; Gani — Perpustakaan; Hana — Museum; Irfan — Balai kota",
+      "Fira — Balai kota; Gani — Perpustakaan; Hana — Museum; Irfan — Arsip",
+      "Fira — Perpustakaan; Gani — Arsip; Hana — Balai kota; Irfan — Museum"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Pasangan yang tepat adalah Fira — Balai kota; Gani — Perpustakaan; Hana — Arsip; Irfan — Museum. Seluruh pasangan memenuhi ketentuan dan setiap pilihan digunakan satu kali.\n\n**Kesimpulan:** Jawaban **B** — Fira — Balai kota; Gani — Perpustakaan; Hana — Arsip; Irfan — Museum"
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Perhatikan premis berikut.\n\n1. Semua pengguna terdaftar termasuk pelanggan paket langganan.\n2. Semua penerima buletin termasuk pengguna terdaftar.\n3. Setidaknya satu penerima buletin tidak termasuk pelanggan toko fisik.\n\nManakah simpulan yang pasti benar?",
+    "pilihan": [
+      "Setidaknya satu penerima buletin tidak termasuk pelanggan paket langganan.",
+      "Setidaknya satu penerima buletin termasuk pelanggan toko fisik.",
+      "Setidaknya satu pelanggan paket langganan termasuk pengguna terdaftar.",
+      "Setidaknya satu pelanggan paket langganan termasuk pelanggan toko fisik.",
+      "Setidaknya satu pengguna terdaftar termasuk pelanggan toko fisik."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Gunakan premis 1, 2, 3: Semua pengguna terdaftar termasuk pelanggan paket langganan; Semua penerima buletin termasuk pengguna terdaftar; Setidaknya satu penerima buletin tidak termasuk pelanggan toko fisik.\n\nPremis menjamin sedikitnya satu anggota yang juga memenuhi kategori kedua. Hindari membalik hubungan kategori atau menganggap semua anggota dari kategori yang lebih luas memenuhi kategori yang lebih sempit.\n\n**Kesimpulan:** Jawaban **C** — Setidaknya satu pelanggan paket langganan termasuk pengguna terdaftar."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Penempatan stan jasa. Berlaku aturan berikut (setiap kondisi dapat bernilai benar atau salah).\n\n1. Jika stan perbaikan dipilih, maka stan konsultasi dipilih.\n2. Jika stan konsultasi dipilih, maka kursi tamu dipasang.\n3. Jika meja alat dipasang, maka kursi tamu tidak dipasang.\n\nManakah kombinasi keadaan yang mungkin terjadi tanpa melanggar aturan?",
+    "pilihan": [
+      "Stan perbaikan dipilih; stan konsultasi dipilih; meja alat tidak dipasang; kursi tamu tidak dipasang.",
+      "Stan perbaikan dipilih; stan konsultasi dipilih; meja alat dipasang; kursi tamu dipasang.",
+      "Stan perbaikan tidak dipilih; stan konsultasi dipilih; meja alat tidak dipasang; kursi tamu dipasang.",
+      "Stan perbaikan dipilih; stan konsultasi tidak dipilih; meja alat tidak dipasang; kursi tamu tidak dipasang.",
+      "Stan perbaikan dipilih; stan konsultasi dipilih; meja alat dipasang; kursi tamu tidak dipasang."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Pada kondisi yang benar, setiap fakta memenuhi seluruh aturan. Aturan 1: jika stan perbaikan dipilih, maka stan konsultasi dipilih; Aturan 2: jika stan konsultasi dipilih, maka kursi tamu dipasang; Aturan 3: jika meja alat dipasang, maka kursi tamu tidak dipasang. Dari 16 kombinasi status awal, 5 memenuhi semua aturan. Empat kombinasi pilihan lain masing-masing melanggar sedikitnya satu aturan.\n\n**Kesimpulan:** Jawaban **C** — Stan perbaikan tidak dipilih; stan konsultasi dipilih; meja alat tidak dipasang; kursi tamu dipasang."
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Penerimaan paket sumbangan. Perhatikan aturan dan fakta berikut.\n\n1. Jika (paket berisi buku atau paket berisi alat tulis (atau keduanya)), maka paket diverifikasi.\n2. Jika paket diverifikasi, maka paket diterima gudang.\n3. Paket berisi alat tulis.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Paket tidak berisi buku.",
+      "Paket diverifikasi.",
+      "Paket berisi buku.",
+      "Paket tidak berisi alat tulis.",
+      "Paket tidak diverifikasi."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 3. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika (paket berisi buku atau paket berisi alat tulis (atau keduanya)), maka paket diverifikasi; (3) paket berisi alat tulis.\n\nKeadaan yang dipastikan oleh keseluruhan premis: paket berisi alat tulis; paket diverifikasi; paket diterima gudang. Dari 16 kombinasi nilai benar/salah, ada 2 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **B** — Paket diverifikasi."
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Lima presentasi riset disampaikan satu per satu. Tolok ukur urutan adalah waktu mulai. Objek yang diurutkan: Biologi, Ekonomi, Sejarah, Fisika, Seni. Ketentuannya:\n\n1. Biologi berada sebelum Sejarah.\n2. Fisika berada sebelum Biologi.\n3. Ekonomi dan Seni bersebelahan.\n4. Biologi tidak berada pada posisi ke-1.\n\nManakah susunan dari posisi pertama hingga kelima yang mungkin?",
+    "pilihan": [
+      "Ekonomi – Seni – Fisika – Biologi – Sejarah",
+      "Sejarah – Fisika – Ekonomi – Seni – Biologi",
+      "Seni – Fisika – Biologi – Sejarah – Ekonomi",
+      "Fisika – Biologi – Seni – Sejarah – Ekonomi",
+      "Sejarah – Fisika – Biologi – Seni – Ekonomi"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Susunan yang benar memenuhi seluruh ketentuan: Ekonomi – Seni – Fisika – Biologi – Sejarah. Sebagai pemeriksaan, Biologi berada sebelum Sejarah; Fisika berada sebelum Biologi; Ekonomi dan Seni bersebelahan; Biologi tidak berada pada posisi ke-1. Terdapat 8 susunan yang memenuhi aturan dari 120 kemungkinan awal. Setiap opsi lain melanggar sedikitnya satu ketentuan.\n\n**Kesimpulan:** Jawaban **A** — Ekonomi – Seni – Fisika – Biologi – Sejarah"
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Sebuah kantin memilih empat menu dari daftar uji. Pilihan yang tersedia: Nasi, Mi, Kentang, Jagung, Ubi, Singkong. Ketentuannya:\n\n1. Tepat satu yang benar: Nasi dipilih atau Singkong dipilih.\n2. Jika Mi dipilih, maka Kentang dipilih.\n3. Jagung dipilih atau Ubi dipilih (atau keduanya).\n4. Jika Jagung dipilih, maka Mi tidak dipilih.\n\nTambahan: Jagung tidak dipilih.\n\nManakah pernyataan yang pasti benar?",
+    "pilihan": [
+      "Nasi dipilih.",
+      "Ubi dipilih.",
+      "Singkong dipilih.",
+      "Mi tidak dipilih.",
+      "Jagung dipilih."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Pilih tepat 4 dari enam alternatif dan singkirkan kelompok yang melanggar aturan. Dari 15 kemungkinan awal, terdapat 2 pilihan sah.\n\nKombinasi yang sah:\n- Mi, Kentang, Ubi, Singkong\n- Nasi, Mi, Kentang, Ubi\n\nPernyataan jawaban berlaku pada seluruh kombinasi sah.\n\n**Kesimpulan:** Jawaban **B** — Ubi dipilih."
+  }
+]

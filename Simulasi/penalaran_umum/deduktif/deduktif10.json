@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Pernyataan: \"Semua petak uji memiliki label lokasi.\"\n\nManakah negasi logis yang tepat dari pernyataan tersebut?",
+    "pilihan": [
+      "Setidaknya satu petak uji memiliki label lokasi.",
+      "Setidaknya satu petak uji tidak memiliki label lokasi.",
+      "Tidak ada petak uji yang memiliki label lokasi.",
+      "Ada petak uji yang memiliki label lokasi dan ada pula yang tidak memiliki label lokasi.",
+      "Semua petak uji memiliki label lokasi."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Negasi dari \"semua\" adalah terdapat sedikitnya satu pengecualian, bukan tidak ada satu pun yang memenuhi.\n\n**Kesimpulan:** Jawaban **B** — Setidaknya satu petak uji tidak memiliki label lokasi."
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Pengiriman dokumen rahasia. Perhatikan aturan dan fakta berikut.\n\n1. Jika surat memerlukan amplop tertutup, maka surat diserahkan langsung.\n2. Jika surat diserahkan langsung, maka surat dicatat.\n3. Jika surat dicatat, maka surat menerima tanda konfirmasi.\n4. Surat memerlukan amplop tertutup.\n\nDalam kondisi tersebut, hasil yang pasti berlaku adalah ...",
+    "pilihan": [
+      "Surat tidak menerima tanda konfirmasi.",
+      "Surat dicatat.",
+      "Surat tidak diserahkan langsung.",
+      "Surat tidak dicatat.",
+      "Surat tidak memerlukan amplop tertutup."
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika surat memerlukan amplop tertutup, maka surat diserahkan langsung; (2) jika surat diserahkan langsung, maka surat dicatat; (4) surat memerlukan amplop tertutup.\n\nKeadaan yang dipastikan oleh keseluruhan premis: surat memerlukan amplop tertutup; surat diserahkan langsung; surat dicatat; surat menerima tanda konfirmasi. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **B** — Surat dicatat."
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Lima agenda rapat dibahas satu per satu. Objek yang diurutkan: Inventaris, Anggaran, Jadwal, Usulan, Evaluasi. Ketentuannya:\n\n1. Anggaran berada sebelum Usulan.\n2. Inventaris dan Jadwal bersebelahan.\n3. Evaluasi berada pada posisi ke-2.\n\nManakah susunan dari posisi pertama hingga kelima yang mungkin?",
+    "pilihan": [
+      "Usulan – Evaluasi – Inventaris – Jadwal – Anggaran",
+      "Jadwal – Inventaris – Anggaran – Evaluasi – Usulan",
+      "Evaluasi – Anggaran – Usulan – Inventaris – Jadwal",
+      "Anggaran – Jadwal – Inventaris – Evaluasi – Usulan",
+      "Anggaran – Evaluasi – Usulan – Inventaris – Jadwal"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Susunan yang benar memenuhi seluruh ketentuan: Anggaran – Evaluasi – Usulan – Inventaris – Jadwal. Sebagai pemeriksaan, Anggaran berada sebelum Usulan; Inventaris dan Jadwal bersebelahan; Evaluasi berada pada posisi ke-2. Terdapat 4 susunan yang memenuhi aturan dari 120 kemungkinan awal. Setiap opsi lain melanggar sedikitnya satu ketentuan.\n\n**Kesimpulan:** Jawaban **E** — Anggaran – Evaluasi – Usulan – Inventaris – Jadwal"
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Perhatikan premis berikut.\n\n1. Semua peralatan pinjaman tahunan termasuk benda dengan tanda inventaris.\n2. Tidak ada benda dengan tanda inventaris yang termasuk benda sekali pakai.\n3. Setidaknya satu peralatan pinjaman tahunan termasuk benda yang dicatat pengawas.\n\nManakah simpulan yang pasti benar?",
+    "pilihan": [
+      "Setidaknya satu benda dengan tanda inventaris tidak termasuk benda yang dicatat pengawas.",
+      "Setidaknya satu benda yang dicatat pengawas tidak termasuk peralatan pinjaman tahunan.",
+      "Setidaknya satu benda yang dicatat pengawas tidak termasuk benda sekali pakai.",
+      "Setidaknya satu benda dengan tanda inventaris tidak termasuk peralatan pinjaman tahunan.",
+      "Setidaknya satu benda sekali pakai tidak termasuk benda yang dicatat pengawas."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Gunakan premis 1, 2, 3: Semua peralatan pinjaman tahunan termasuk benda dengan tanda inventaris; Tidak ada benda dengan tanda inventaris yang termasuk benda sekali pakai; Setidaknya satu peralatan pinjaman tahunan termasuk benda yang dicatat pengawas.\n\nPremis menjamin sedikitnya satu anggota yang tidak memenuhi kategori kedua. Hindari membalik hubungan kategori atau menganggap semua anggota dari kategori yang lebih luas memenuhi kategori yang lebih sempit.\n\n**Kesimpulan:** Jawaban **C** — Setidaknya satu benda yang dicatat pengawas tidak termasuk benda sekali pakai."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Seleksi pemandu wisata. Perhatikan aturan dan fakta berikut.\n\n1. Jika calon masuk daftar akhir, maka calon lulus wawancara.\n2. Jika calon mengikuti orientasi, maka calon masuk daftar akhir.\n3. Jika calon masuk daftar akhir, maka calon terdaftar untuk penugasan.\n4. Calon tidak lulus wawancara.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Calon lulus wawancara.",
+      "Calon terdaftar untuk penugasan.",
+      "Calon tidak terdaftar untuk penugasan.",
+      "Calon tidak mengikuti orientasi.",
+      "Calon masuk daftar akhir."
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) jika calon masuk daftar akhir, maka calon lulus wawancara; (2) jika calon mengikuti orientasi, maka calon masuk daftar akhir; (4) calon tidak lulus wawancara.\n\nKeadaan yang dipastikan oleh keseluruhan premis: calon tidak masuk daftar akhir; calon tidak lulus wawancara; calon tidak mengikuti orientasi. Dari 16 kombinasi nilai benar/salah, ada 2 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **D** — Calon tidak mengikuti orientasi."
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Distribusi paket prakarya. Berlaku aturan berikut (setiap kondisi dapat bernilai benar atau salah).\n\n1. Jika (kertas diberikan dan kain diberikan), maka gunting diberikan.\n2. Jika kertas diberikan, maka lem diberikan.\n3. Jika gunting diberikan, maka lem tidak diberikan.\n\nManakah kombinasi keadaan yang mungkin terjadi tanpa melanggar aturan?",
+    "pilihan": [
+      "Kertas tidak diberikan; kain tidak diberikan; gunting tidak diberikan; lem tidak diberikan.",
+      "Kertas tidak diberikan; kain tidak diberikan; gunting diberikan; lem diberikan.",
+      "Kertas diberikan; kain diberikan; gunting tidak diberikan; lem tidak diberikan.",
+      "Kertas diberikan; kain tidak diberikan; gunting diberikan; lem diberikan.",
+      "Kertas diberikan; kain diberikan; gunting diberikan; lem diberikan."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Pada kondisi yang benar, setiap fakta memenuhi seluruh aturan. Aturan 1: jika (kertas diberikan dan kain diberikan), maka gunting diberikan; Aturan 2: jika kertas diberikan, maka lem diberikan; Aturan 3: jika gunting diberikan, maka lem tidak diberikan. Dari 16 kombinasi status awal, 7 memenuhi semua aturan. Empat kombinasi pilihan lain masing-masing melanggar sedikitnya satu aturan.\n\n**Kesimpulan:** Jawaban **A** — Kertas tidak diberikan; kain tidak diberikan; gunting tidak diberikan; lem tidak diberikan."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Tim kebun sekolah memilih empat tanaman untuk petak demonstrasi. Pilihan yang tersedia: Cabai, Tomat, Bayam, Kangkung, Seledri, Selada. Ketentuannya:\n\n1. Jika Cabai dipilih, maka Tomat dipilih.\n2. Bayam dipilih atau Kangkung dipilih (atau keduanya).\n3. Tepat satu yang benar: Seledri dipilih atau Selada dipilih.\n4. Cabai tidak dipilih atau Kangkung tidak dipilih (atau keduanya).\n\nTambahan: Cabai dipilih.\n\nManakah pernyataan yang pasti benar?",
+    "pilihan": [
+      "Tomat tidak dipilih.",
+      "Cabai tidak dipilih.",
+      "Bayam tidak dipilih.",
+      "Selada tidak dipilih.",
+      "Kangkung tidak dipilih."
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Pembahasan:** Pilih tepat 4 dari enam alternatif dan singkirkan kelompok yang melanggar aturan. Dari 15 kemungkinan awal, terdapat 2 pilihan sah.\n\nKombinasi yang sah:\n- Cabai, Tomat, Bayam, Selada\n- Cabai, Tomat, Bayam, Seledri\n\nPernyataan jawaban berlaku pada seluruh kombinasi sah.\n\n**Kesimpulan:** Jawaban **E** — Kangkung tidak dipilih."
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Pencatatan pesanan makanan. Perhatikan aturan dan fakta berikut.\n\n1. Jika (pesanan melalui aplikasi atau pesanan melalui telepon (atau keduanya)), maka pesanan mendapatkan kode.\n2. Jika pesanan mendapatkan kode, maka pesanan masuk daftar produksi.\n\nManakah implikasi yang sah secara logis berdasarkan seluruh premis?",
+    "pilihan": [
+      "Jika pesanan melalui telepon, maka pesanan masuk daftar produksi.",
+      "Jika pesanan masuk daftar produksi, maka pesanan mendapatkan kode.",
+      "Jika pesanan melalui telepon, maka pesanan melalui aplikasi.",
+      "Jika pesanan melalui aplikasi, maka pesanan melalui telepon.",
+      "Jika pesanan masuk daftar produksi, maka pesanan melalui aplikasi."
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2. Premis ini memaksa implikasi tersebut berlaku: jika bagian awal benar, bagian akhirnya tidak dapat salah.\n\nPremis yang relevan: (1) jika (pesanan melalui aplikasi atau pesanan melalui telepon (atau keduanya)), maka pesanan mendapatkan kode; (2) jika pesanan mendapatkan kode, maka pesanan masuk daftar produksi. Dari 16 kombinasi nilai benar/salah, ada 6 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **A** — Jika pesanan melalui telepon, maka pesanan masuk daftar produksi."
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Penayangan materi pelatihan. Perhatikan aturan dan fakta berikut.\n\n1. Tepat satu yang benar: materi berupa video atau materi berupa infografik.\n2. Jika materi berupa video, maka materi ditinjau.\n3. Jika materi berupa infografik, maka materi dapat ditayangkan.\n4. Materi tidak ditinjau.\n\nManakah pernyataan yang pasti benar berdasarkan seluruh aturan?",
+    "pilihan": [
+      "Materi dapat ditayangkan dan tidak benar bahwa materi berupa infografik.",
+      "Materi berupa video atau tidak benar bahwa materi berupa infografik (atau keduanya).",
+      "Materi berupa infografik dan tidak benar bahwa materi berupa video.",
+      "Materi berupa video atau materi tidak dapat ditayangkan (atau keduanya).",
+      "Materi ditinjau dan materi tidak dapat ditayangkan."
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Gabungkan premis 1, 2, 4. Premis ini membatasi kondisi sehingga pernyataan jawaban selalu terpenuhi.\n\nPremis yang relevan: (1) tepat satu yang benar: materi berupa video atau materi berupa infografik; (2) jika materi berupa video, maka materi ditinjau; (4) materi tidak ditinjau.\n\nKeadaan yang dipastikan oleh keseluruhan premis: tidak benar bahwa materi berupa video; materi berupa infografik; materi tidak ditinjau; materi dapat ditayangkan. Dari 16 kombinasi nilai benar/salah, ada 1 yang konsisten. Pernyataan jawaban benar pada semuanya.\n\n**Kesimpulan:** Jawaban **C** — Materi berupa infografik dan tidak benar bahwa materi berupa video."
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Empat relawan bertanggung jawab atas empat pos yang berbeda. Daftar subjek: Rani, Miko, Tia, Reno. Daftar pasangan: Registrasi, Informasi, Konsumsi, Dokumentasi. Setiap pilihan digunakan tepat sekali. Ketentuannya:\n\n1. Rani tidak dipasangkan dengan Registrasi.\n2. Miko dipasangkan dengan Konsumsi.\n3. Tia tidak dipasangkan dengan Dokumentasi.\n4. Reno tidak dipasangkan dengan Informasi.\n\nManakah pembagian yang mungkin?",
+    "pilihan": [
+      "Rani — Informasi; Miko — Registrasi; Tia — Konsumsi; Reno — Dokumentasi",
+      "Rani — Informasi; Miko — Konsumsi; Tia — Dokumentasi; Reno — Registrasi",
+      "Rani — Dokumentasi; Miko — Konsumsi; Tia — Informasi; Reno — Registrasi",
+      "Rani — Konsumsi; Miko — Registrasi; Tia — Informasi; Reno — Dokumentasi",
+      "Rani — Konsumsi; Miko — Dokumentasi; Tia — Informasi; Reno — Registrasi"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Pembahasan:** Pasangan yang tepat adalah Rani — Dokumentasi; Miko — Konsumsi; Tia — Informasi; Reno — Registrasi. Seluruh pasangan memenuhi ketentuan dan setiap pilihan digunakan satu kali.\n\n**Kesimpulan:** Jawaban **C** — Rani — Dokumentasi; Miko — Konsumsi; Tia — Informasi; Reno — Registrasi"
+  }
+]
