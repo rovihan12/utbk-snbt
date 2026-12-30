@@ -1,4 +1,4 @@
-{
+{ 
   "sections": [
     {
       "id": "tes_potensi_skolastik",
@@ -11,14 +11,18 @@
           "durationMinutes": 10,
           "questionSource": {
             "type": "random",
-            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/bank_soal/penalaran_umum",
-            "subfolders": ["induktif", "deduktif", "kuantitatif"],
+            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_umum",
+            "subfolders": [
+              "induktif",
+              "deduktif",
+              "kuantitatif"
+            ],
             "fileCounts": {
               "induktif": 17,
               "deduktif": 17,
               "kuantitatif": 17
             },
-            "filenamePattern": "{folder}/{folder}{number}.json"
+            "filenamePattern": "{folder}/paket-{number:02}.json"
           }
         },
         {
@@ -28,12 +32,14 @@
           "durationMinutes": 15,
           "questionSource": {
             "type": "random",
-            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/bank_soal/pengetahuan_umum",
-            "subfolders": ["pengetahuan_umum"],
+            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi",
+            "subfolders": [
+              "pengetahuan_umum"
+            ],
             "fileCounts": {
               "pengetahuan_umum": 17
             },
-            "filenamePattern": "{folder}/pengetahuan_umum{number}.json"
+            "filenamePattern": "{folder}/paket-{number:02}.json"
           }
         },
         {
@@ -43,12 +49,14 @@
           "durationMinutes": 25,
           "questionSource": {
             "type": "random",
-            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/bank_soal/bacaan_menulis",
-            "subfolders": ["pemahaman_bacaan_menulis"],
+            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi",
+            "subfolders": [
+              "bacaan_menulis"
+            ],
             "fileCounts": {
-              "pemahaman_bacaan_menulis": 18
+              "bacaan_menulis": 18
             },
-            "filenamePattern": "{folder}/pemahaman_bacaan_menulis{number}.json"
+            "filenamePattern": "{folder}/paket-{number:02}.json"
           }
         },
         {
@@ -58,12 +66,14 @@
           "durationMinutes": 20,
           "questionSource": {
             "type": "random",
-            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/bank_soal/pengetahuan_kuantitatif/simulasi",
-            "subfolders": ["pengetahuan_kuantitatif"],
+            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi",
+            "subfolders": [
+              "pengetahuan_kuantitatif"
+            ],
             "fileCounts": {
               "pengetahuan_kuantitatif": 7
             },
-            "filenamePattern": "{folder}/pengetahuan_kuantitatif{number}.json"
+            "filenamePattern": "{folder}/paket-{number:02}.json"
           }
         }
       ]
@@ -79,12 +89,14 @@
           "durationMinutes": 42,
           "questionSource": {
             "type": "random",
-            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/bank_soal/bahasa_indonesia/bahasa_indonesia",
-            "subfolders": ["bahasa_indonesia"],
+            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi",
+            "subfolders": [
+              "bahasa_indonesia"
+            ],
             "fileCounts": {
               "bahasa_indonesia": 20
             },
-            "filenamePattern": "{folder}/soal_{number}.json"
+            "filenamePattern": "{folder}/paket-{number:02}.json"
           }
         },
         {
@@ -94,12 +106,14 @@
           "durationMinutes": 20,
           "questionSource": {
             "type": "random",
-            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/bank_soal/bahasa_inggris/bahasa_inggris",
-            "subfolders": ["bahasa_inggris"],
+            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi",
+            "subfolders": [
+              "bahasa_inggris"
+            ],
             "fileCounts": {
               "bahasa_inggris": 20
             },
-            "filenamePattern": "{folder}/soal_{number}.json"
+            "filenamePattern": "{folder}/paket-{number:02}.json"
           }
         }
       ]
@@ -115,12 +129,14 @@
           "durationMinutes": 43,
           "questionSource": {
             "type": "random",
-            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/bank_soal/penalaran_matematika/penalaran_matematika",
-            "subfolders": ["penalaran_matematika"],
+            "baseUrl": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi",
+            "subfolders": [
+              "penalaran_matematika"
+            ],
             "fileCounts": {
               "penalaran_matematika": 25
             },
-            "filenamePattern": "{folder}/soal_{number}.json"
+            "filenamePattern": "{folder}/paket-{number:02}.json"
           }
         }
       ]
