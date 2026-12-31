@@ -1,0 +1,652 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Toko PROSUS dan INTEN memberikan diskon berurutan pada barang. Diskon ganda diterapkan bertahap terhadap harga setelah diskon pertama.\n\nLarasati membeli celana, baju dan sepatu. Tentukan kebenaran pilihan agar biaya minimal.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah penyelesaian**\n\nHarga PROSUS (ribu): 750, 480, 960. Harga INTEN: 720, 448, 975. Pilih yang termurah untuk setiap barang.\n\n**Kesimpulan:** Salah, Benar, Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Membeli semuanya di INTEN.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Celana dan baju di INTEN, sepatu di PROSUS.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Membeli semuanya di PROSUS.",
+          "values": [
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "tabel": {
+      "header": [
+        "Barang",
+        "Harga awal",
+        "PROSUS",
+        "INTEN"
+      ],
+      "rows": [
+        [
+          "Celana",
+          "Rp1.000.000",
+          "25%",
+          "20% + 10%"
+        ],
+        [
+          "Baju",
+          "Rp800.000",
+          "40%",
+          "30% + 20%"
+        ],
+        [
+          "Sepatu",
+          "Rp1.500.000",
+          "20% + 20%",
+          "35%"
+        ],
+        [
+          "Jaket",
+          "Rp1.200.000",
+          "50%",
+          "30% + 20%"
+        ]
+      ]
+    },
+    "tabel_pembahasan": {
+      "header": [
+        "Barang",
+        "PROSUS",
+        "INTEN"
+      ],
+      "rows": [
+        [
+          "Celana",
+          "Rp750.000",
+          "Rp720.000"
+        ],
+        [
+          "Baju",
+          "Rp480.000",
+          "Rp448.000"
+        ],
+        [
+          "Sepatu",
+          "Rp960.000",
+          "Rp975.000"
+        ],
+        [
+          "Jaket",
+          "Rp600.000",
+          "Rp672.000"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Toko PROSUS dan INTEN memberikan diskon berurutan pada barang. Diskon ganda diterapkan bertahap terhadap harga setelah diskon pertama.\n\nHarga minimum celana, baju, jaket?",
+    "pilihan": [
+      "Rp 1.932.000,00",
+      "Rp 1.768.000,00",
+      "Rp 1.576.000,00",
+      "Rp 1.482.000,00",
+      "Rp 1.432.000,00"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah penyelesaian**\n\nHarga termurah masing-masing Rp720.000, Rp448.000 dan Rp600.000. Jumlah Rp1.768.000.\n\n**Kesimpulan:** Rp 1.768.000,00 (pilihan B).",
+    "tabel": {
+      "header": [
+        "Barang",
+        "Harga awal",
+        "PROSUS",
+        "INTEN"
+      ],
+      "rows": [
+        [
+          "Celana",
+          "Rp1.000.000",
+          "25%",
+          "20% + 10%"
+        ],
+        [
+          "Baju",
+          "Rp800.000",
+          "40%",
+          "30% + 20%"
+        ],
+        [
+          "Sepatu",
+          "Rp1.500.000",
+          "20% + 20%",
+          "35%"
+        ],
+        [
+          "Jaket",
+          "Rp1.200.000",
+          "50%",
+          "30% + 20%"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Toko PROSUS dan INTEN memberikan diskon berurutan pada barang. Diskon ganda diterapkan bertahap terhadap harga setelah diskon pertama.\n\nFatya memiliki Rp2 juta. Paket mana yang terjangkau?\n(1) Celana INTEN + 3 baju PROSUS.\n(2) Jaket PROSUS + 2 baju INTEN.\n(3) Jaket INTEN + 2 celana PROSUS.\n(4) Jaket, celana dan baju INTEN.",
+    "pilihan": [
+      "1, 2, dan 3",
+      "1 dan 3",
+      "2 dan 4",
+      "4",
+      "1, 2, 3, dan 4"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah penyelesaian**\n\nBiaya berturut-turut (ribu) 2160, 1496, 2172, 1840. Hanya 2 dan 4 tidak melebihi 2000.\n\n**Kesimpulan:** 2 dan 4 (pilihan C).",
+    "tabel": {
+      "header": [
+        "Barang",
+        "Harga awal",
+        "PROSUS",
+        "INTEN"
+      ],
+      "rows": [
+        [
+          "Celana",
+          "Rp1.000.000",
+          "25%",
+          "20% + 10%"
+        ],
+        [
+          "Baju",
+          "Rp800.000",
+          "40%",
+          "30% + 20%"
+        ],
+        [
+          "Sepatu",
+          "Rp1.500.000",
+          "20% + 20%",
+          "35%"
+        ],
+        [
+          "Jaket",
+          "Rp1.200.000",
+          "50%",
+          "30% + 20%"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Toko PROSUS dan INTEN memberikan diskon berurutan pada barang. Diskon ganda diterapkan bertahap terhadap harga setelah diskon pertama.\n\nSepatu dan jaket PROSUS dikenai pajak 10% sesudah diskon. Total?",
+    "pilihan": [
+      "Rp 1.732.500,00",
+      "Rp 1.716.000,00",
+      "Rp 1.560.000,00",
+      "Rp 1.528.000,00",
+      "Rp 1.404.000,00"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah penyelesaian**\n\nHarga setelah diskon Rp960.000 + Rp600.000. Setelah pajak: $1.560.000\\times1,1=1.716.000$.\n\n**Kesimpulan:** Rp 1.716.000,00 (pilihan B).",
+    "tabel": {
+      "header": [
+        "Barang",
+        "Harga awal",
+        "PROSUS",
+        "INTEN"
+      ],
+      "rows": [
+        [
+          "Celana",
+          "Rp1.000.000",
+          "25%",
+          "20% + 10%"
+        ],
+        [
+          "Baju",
+          "Rp800.000",
+          "40%",
+          "30% + 20%"
+        ],
+        [
+          "Sepatu",
+          "Rp1.500.000",
+          "20% + 20%",
+          "35%"
+        ],
+        [
+          "Jaket",
+          "Rp1.200.000",
+          "50%",
+          "30% + 20%"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Adwa berangkat ke sekolah pukul 06.15. Pada kecepatan 30 km/jam ia terlambat 10 menit, sedangkan pada 50 km/jam ia tiba 6 menit lebih awal. Kecepatan dianggap konstan.\n\nJarak rumah ke sekolah?",
+    "pilihan": [
+      "30 km",
+      "24 km",
+      "20 km",
+      "18 km",
+      "15 km"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah penyelesaian**\n\nSelisih waktu $16/60$ jam. $d/30-d/50=16/60$, sehingga $d=20$.\n\n**Kesimpulan:** 20 km (pilihan C)."
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Adwa berangkat ke sekolah pukul 06.15. Pada kecepatan 30 km/jam ia terlambat 10 menit, sedangkan pada 50 km/jam ia tiba 6 menit lebih awal. Kecepatan dianggap konstan.\n\nJam masuk sekolah?",
+    "pilihan": [
+      "06.55",
+      "07.10",
+      "06.50",
+      "07.00",
+      "06.45"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah penyelesaian**\n\nPada 30 km/jam waktu tempuh 40 menit, tiba 06.55. Kurangi keterlambatan 10 menit.\n\n**Kesimpulan:** 06.45 (pilihan E)."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Adwa berangkat ke sekolah pukul 06.15. Pada kecepatan 30 km/jam ia terlambat 10 menit, sedangkan pada 50 km/jam ia tiba 6 menit lebih awal. Kecepatan dianggap konstan.\n\nKecepatan agar tiba tepat waktu (km/jam)?",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah penyelesaian**\n\nWaktu tersedia 30 menit = 0,5 jam. $v=20/0,5=40$.\n\n**Kesimpulan:** 40.",
+    "tipe_soal": "isian_singkat",
+    "jawaban_isian": [
+      "40"
+    ],
+    "format_isian": "integer"
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Adwa berangkat ke sekolah pukul 06.15. Pada kecepatan 30 km/jam ia terlambat 10 menit, sedangkan pada 50 km/jam ia tiba 6 menit lebih awal. Kecepatan dianggap konstan.\n\nTentukan benar atau salah.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah penyelesaian**\n\nWaktu tempuh masing-masing $20/45\\times60=26,67$, 25, dan 37,5 menit. Dibandingkan 30 menit, hanya pernyataan kedua benar.\n\n**Kesimpulan:** Salah, Benar, Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Kecepatan 45 km/jam membuat Adwa tiba tepat saat jam masuk.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Kecepatan 48 km/jam membuatnya tiba 5 menit lebih awal.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Kecepatan 32 km/jam membuatnya terlambat 6 menit.",
+          "values": [
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Salah",
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Reva membuat kap lampu berupa limas persegi terpancung. Sisi alas bawah 36 cm, rusuk miring limas kecil yang dipotong 10 cm, dan rusuk miring bagian yang tersisa 20 cm. Kedua bidang persegi terbuka; kain hanya menutup empat sisi tegak.\n\nVolume kap lampu (cm³) adalah ...",
+    "pilihan": [
+      "$2496\\sqrt{7}$",
+      "$936\\sqrt{7}$",
+      "$1682\\sqrt{7}$",
+      "1482",
+      "1028"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah penyelesaian**\n\nKesebangunan memberi sisi atas $36(10/30)=12$. Tinggi tegak $h=\\sqrt{20^2-2(12)^2}=4\\sqrt7$. Volume $V=\\frac h3(36^2+36(12)+12^2)=2496\\sqrt7$.\n\n**Kesimpulan:** $2496\\sqrt{7}$ (pilihan A).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/penalaran-matematika/images/limas-terpancung.png",
+    "gambar_pembahasan": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/penalaran-matematika/images/limas-terpancung-pembahasan.png"
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Reva membuat kap lampu berupa limas persegi terpancung. Sisi alas bawah 36 cm, rusuk miring limas kecil yang dipotong 10 cm, dan rusuk miring bagian yang tersisa 20 cm. Kedua bidang persegi terbuka; kain hanya menutup empat sisi tegak.\n\nTentukan kebenaran pernyataan.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah penyelesaian**\n\nKawat $4(36+12+20)=272$ cm. Luas bidang terbuka $36^2+12^2=1440$. Sisi tegak trapesium sama kaki.\n\n**Kesimpulan:** Salah, Benar, Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Kawat yang diperlukan 136 cm.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Luas dua bidang terbuka 1.440 cm².",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Sisi tegak berbentuk trapesium siku-siku.",
+          "values": [
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Salah",
+      "Benar",
+      "Salah"
+    ],
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/penalaran-matematika/images/limas-terpancung.png"
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Reva membuat kap lampu berupa limas persegi terpancung. Sisi alas bawah 36 cm, rusuk miring limas kecil yang dipotong 10 cm, dan rusuk miring bagian yang tersisa 20 cm. Kedua bidang persegi terbuka; kain hanya menutup empat sisi tegak.\n\nLuas kain yang diperlukan (cm²) adalah ...",
+    "pilihan": [
+      "1682",
+      "1536",
+      "1482",
+      "1120",
+      "768"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah penyelesaian**\n\nTinggi trapesium $\\sqrt{20^2-12^2}=16$. Luas empat sisi $4\\times\\frac{36+12}{2}\\times16=1536$.\n\n**Kesimpulan:** 1536 (pilihan B).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/penalaran-matematika/images/limas-terpancung.png"
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Reva membuat kap lampu berupa limas persegi terpancung. Sisi alas bawah 36 cm, rusuk miring limas kecil yang dipotong 10 cm, dan rusuk miring bagian yang tersisa 20 cm. Kedua bidang persegi terbuka; kain hanya menutup empat sisi tegak.\n\nCat tersedia Rp20.000 per kaleng untuk 50 cm². Biaya minimum?",
+    "pilihan": [
+      "Rp640.000",
+      "Rp600.000",
+      "Rp620.000",
+      "Rp480.000",
+      "Rp540.000"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah penyelesaian**\n\nLuas kain 1.536 cm². Diperlukan pembulatan ke atas dari $1536/50=30,72$, yaitu 31 kaleng. Biaya $31\\times20.000=620.000$.\n\n**Kesimpulan:** Rp620.000 (pilihan C).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/penalaran-matematika/images/limas-terpancung.png"
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Perajin membutuhkan kedelai seperti diagram. 50% kedelai adalah impor untuk tempe; 60% kedelai nonimpor untuk tahu, sisanya susu. Tiap kg menghasilkan 50 tahu, atau 3 tempe 500 g, atau 6 tempe 250 g, atau 10 liter susu.\n\nProduksi susu selama tiga hari (liter)?",
+    "pilihan": [
+      "8.000",
+      "8.500",
+      "9.000",
+      "9.500",
+      "10.000"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah penyelesaian**\n\nKedelai susu = $0,5(0,4)(4500)=900$ kg. Susu = 900 × 10 = 9.000 liter.\n\n**Kesimpulan:** 9.000 (pilihan C).",
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3"
+      ],
+      "datasets": [
+        {
+          "label": "Kedelai (kg)",
+          "data": [
+            1000,
+            1500,
+            2000
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    },
+    "chart_pembahasan": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3"
+      ],
+      "datasets": [
+        {
+          "label": "Susu (liter)",
+          "data": [
+            2000,
+            3000,
+            4000
+          ],
+          "colors": [
+            "#16858B",
+            "#16858B",
+            "#16858B"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Perajin membutuhkan kedelai seperti diagram. 50% kedelai adalah impor untuk tempe; 60% kedelai nonimpor untuk tahu, sisanya susu. Tiap kg menghasilkan 50 tahu, atau 3 tempe 500 g, atau 6 tempe 250 g, atau 10 liter susu.\n\nPada hari pertama, bahan tempe dibagi sama untuk kedua ukuran. 10% tempe 250 g dan 20% tempe 500 g rusak. Harga Rp500 per 50 g. Pendapatan (juta rupiah)?",
+    "pilihan": [
+      "6,375",
+      "7,250",
+      "6,750",
+      "7,500",
+      "6,500"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah penyelesaian**\n\nMasing-masing 250 kg. Tempe besar: 750 × 80% × Rp5.000 = Rp3 juta. Tempe kecil: 1.500 × 90% × Rp2.500 = Rp3,375 juta.\n\n**Kesimpulan:** 6,375 (pilihan A).",
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3"
+      ],
+      "datasets": [
+        {
+          "label": "Kedelai (kg)",
+          "data": [
+            1000,
+            1500,
+            2000
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Perajin membutuhkan kedelai seperti diagram. 50% kedelai adalah impor untuk tempe; 60% kedelai nonimpor untuk tahu, sisanya susu. Tiap kg menghasilkan 50 tahu, atau 3 tempe 500 g, atau 6 tempe 250 g, atau 10 liter susu.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah penyelesaian**\n\nTempe hari 2 =750 kg; tahu hari 1=300 kg, separuh tempe=250 kg; susu hari 3=400 kg vs hari 1+2=500 kg.\n\n**Kesimpulan:** Benar, Salah, Benar.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Hari ke-2 kedelai untuk tempe 750 kg.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Hari ke-1 kedelai untuk tahu kurang dari separuh bahan tempe.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Hari ke-3 kedelai untuk susu lebih sedikit daripada total dua hari sebelumnya.",
+          "values": [
+            true,
+            false
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3"
+      ],
+      "datasets": [
+        {
+          "label": "Kedelai (kg)",
+          "data": [
+            1000,
+            1500,
+            2000
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "pertanyaan": "Perajin membutuhkan kedelai seperti diagram. 50% kedelai adalah impor untuk tempe; 60% kedelai nonimpor untuk tahu, sisanya susu. Tiap kg menghasilkan 50 tahu, atau 3 tempe 500 g, atau 6 tempe 250 g, atau 10 liter susu.\n\nHarga tahu Rp500/potong. Pendapatan hari ke-3 (juta rupiah)?",
+    "pilihan": [
+      "7,5",
+      "9",
+      "12",
+      "11,5",
+      "15"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah penyelesaian**\n\nBahan tahu = $2000(0,5)(0,6)=600$ kg. Pendapatan $600\\times50\\times500=15.000.000$.\n\n**Kesimpulan:** 15 (pilihan E).",
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3"
+      ],
+      "datasets": [
+        {
+          "label": "Kedelai (kg)",
+          "data": [
+            1000,
+            1500,
+            2000
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Dua tumpahan minyak berbentuk lingkaran berjarak pusat 320 m. Semula keduanya tebal 0,5 m; radius A 4 m dan B 1 m. Radius bertumbuh eksponensial: A dua kali lipat setiap 2 jam, B empat kali lipat setiap 2 jam. Volume tetap.\n\nRadius sama setelah berapa jam?",
+    "pilihan": [
+      "½",
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah penyelesaian**\n\n$r_A=4\\cdot2^{t/2}$ dan $r_B=2^t$. Samakan, sehingga $2+t/2=t$ dan $t=4$.\n\n**Kesimpulan:** 4 (pilihan D)."
+  },
+  {
+    "id": 18,
+    "pertanyaan": "Dua tumpahan minyak berbentuk lingkaran berjarak pusat 320 m. Semula keduanya tebal 0,5 m; radius A 4 m dan B 1 m. Radius bertumbuh eksponensial: A dua kali lipat setiap 2 jam, B empat kali lipat setiap 2 jam. Volume tetap.\n\nJika tebal A tiga kali tebal B, perbandingan tebal A/B satu jam kemudian?",
+    "pilihan": [
+      "1,5",
+      "3",
+      "4,5",
+      "6",
+      "9"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah penyelesaian**\n\nVolume tetap menyebabkan $h\\propto1/r^2$. Rasio $h_A/h_B=2^t$, sehingga setiap jam menjadi dua kali lipat.\n\n**Kesimpulan:** 6 (pilihan D)."
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Dua tumpahan minyak berbentuk lingkaran berjarak pusat 320 m. Semula keduanya tebal 0,5 m; radius A 4 m dan B 1 m. Radius bertumbuh eksponensial: A dua kali lipat setiap 2 jam, B empat kali lipat setiap 2 jam. Volume tetap.\n\nTebal A menjadi seperempat dalam berapa jam?",
+    "pilihan": [
+      "4",
+      "2",
+      "1",
+      "½",
+      "¼"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah penyelesaian**\n\nRadius naik dua kali dalam 2 jam, luas naik 4 kali; ketebalan turun menjadi 1/4.\n\n**Kesimpulan:** 2 (pilihan B)."
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Dua tumpahan minyak berbentuk lingkaran berjarak pusat 320 m. Semula keduanya tebal 0,5 m; radius A 4 m dan B 1 m. Radius bertumbuh eksponensial: A dua kali lipat setiap 2 jam, B empat kali lipat setiap 2 jam. Volume tetap.\n\nKedua tumpahan bersinggungan setelah berapa jam?",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah penyelesaian**\n\n$4\\cdot2^{t/2}+2^t=320$. Untuk $t=8$, radius 64 dan 256; jumlah 320. Kedua fungsi naik sehingga solusi unik.\n\n**Kesimpulan:** 8.",
+    "tipe_soal": "isian_singkat",
+    "jawaban_isian": [
+      "8"
+    ],
+    "format_isian": "integer"
+  }
+]
