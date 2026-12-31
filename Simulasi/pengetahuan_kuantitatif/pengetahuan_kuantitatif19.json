@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Kotak berisi 13 bola merah dan 11 bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
+    "pertanyaan": "Kotak berisi $13$ bola merah dan $11$ bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
     "pilihan": [
       "$\\frac{55}{276}$",
       "$\\frac{13}{24}$",
@@ -10,11 +10,11 @@
       "$\\frac{169}{576}$"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nPeluang merah pertama 13/24, setelah itu 12/23. Produk $\\frac{13}{46}$.\n\n**Kesimpulan:** Pilihan C: $\\frac{13}{46}$."
+    "pembahasan": "**Langkah 1: Hitung peluang pengambilan pertama (merah)**\n\nTerdapat $13$ bola merah dari total $13 + 11 = 24$ bola:\n\n$$\nP(M_1) = \\frac{13}{24}\n$$\n\n**Langkah 2: Hitung peluang pengambilan kedua (merah, tanpa pengembalian)**\n\nSisa bola merah $12$ dari total sisa $23$ bola:\n\n$$\nP(M_2 \\mid M_1) = \\frac{12}{23}\n$$\n\n**Langkah 3: Kalikan kedua peluang**\n\n$$\nP(M_1 \\cap M_2) = \\frac{13}{24} \\times \\frac{12}{23} = \\frac{156}{552} = \\frac{13}{46}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya kedua bola merah adalah **$\\frac{13}{46}$** (Jawaban: **C**)."
   },
   {
     "id": 2,
-    "pertanyaan": "Harga barang Rp380.000 mendapat diskon 45%. Berapa harga setelah diskon (rupiah)?",
+    "pertanyaan": "Harga barang Rp380.000 mendapat diskon $45\\%$. Berapa harga setelah diskon (rupiah)?",
     "pilihan": [
       "209000",
       "199000",
@@ -23,14 +23,14 @@
       "219000"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nBagian yang dibayar 55%. H=380000×55/100=209000.\n\n**Kesimpulan:** Pilihan A: 209000."
+    "pembahasan": "**Langkah 1: Tentukan persentase harga yang harus dibayar**\n\n$$\n100\\% - 45\\% = 55\\%\n$$\n\n**Langkah 2: Hitung harga setelah diskon**\n\n$$\n\\begin{aligned}\n\\text{Harga Akhir} &= \\frac{55}{100} \\times 380.000 \\\\\n&= 55 \\times 3.800 = 209.000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, harga setelah diskon adalah **Rp$209.000$** (Jawaban: **A**)."
   },
   {
     "id": 3,
-    "pertanyaan": "Persegi panjang memiliki sisi 11 cm dan 16 cm. Tentukan kebenaran setiap pernyataan.",
+    "pertanyaan": "Persegi panjang memiliki sisi $11\\text{ cm}$ dan $16\\text{ cm}$. Tentukan kebenaran setiap pernyataan.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nLuas a×b=176; keliling 2(a+b)=54; diagonal kuadrat a²+b²=377.\n\n**Kesimpulan:** Urutan: Benar, Salah, Benar.",
+    "pembahasan": "**Langkah 1: Hitung besaran-besaran persegi panjang ($p = 16$, $l = 11$)**\n\n- **Kuadrat diagonal:** $d^2 = p^2 + l^2 = 16^2 + 11^2 = 256 + 121 = 377\\text{ cm}^2$\n- **Keliling:** $K = 2(p + l) = 2(16 + 11) = 2(27) = 54\\text{ cm}$\n- **Luas:** $L = p \\times l = 16 \\times 11 = 176\\text{ cm}^2$\n\n**Langkah 2: Uji ketiga pernyataan**\n\n- Kuadrat diagonalnya $377\\text{ cm}^2$. **(Benar)**\n- Kelilingnya $56\\text{ cm}$ (seharusnya $54\\text{ cm}$). **(Salah)**\n- Luasnya $176\\text{ cm}^2$. **(Benar)**\n\n**Kesimpulan:** Jadi, urutan kebenaran pernyataan adalah **Benar, Salah, Benar**.",
     "checkbox_tabel": {
       "header": [
         "Benar",
@@ -38,21 +38,21 @@
       ],
       "rows": [
         {
-          "label": "Kuadrat diagonalnya 377 cm².",
+          "label": "Kuadrat diagonalnya $377\\text{ cm}^2$.",
           "values": [
             true,
             false
           ]
         },
         {
-          "label": "Kelilingnya 56 cm.",
+          "label": "Kelilingnya $56\\text{ cm}$.",
           "values": [
             false,
             true
           ]
         },
         {
-          "label": "Luasnya 176 cm².",
+          "label": "Luasnya $176\\text{ cm}^2$.",
           "values": [
             true,
             false
@@ -68,7 +68,7 @@
   },
   {
     "id": 4,
-    "pertanyaan": "Diketahui f(x)=11x+6. Jika f(t)=149, nilai t adalah ...",
+    "pertanyaan": "Diketahui $f(x) = 11x + 6$. Jika $f(t) = 149$, nilai $t$ adalah ...",
     "pilihan": [
       "13",
       "15",
@@ -77,11 +77,11 @@
       "12"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nSelesaikan 11t+6=149. Maka 11t=143, t=13.\n\n**Kesimpulan:** Pilihan A: 13."
+    "pembahasan": "**Langkah 1: Substitusikan $x = t$ ke fungsi $f(x)$**\n\n$$\nf(t) = 11t + 6 = 149\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $t$**\n\n$$\n\\begin{aligned}\n11t &= 149 - 6 \\\\\n11t &= 143 \\\\\nt &= \\frac{143}{11} = 13\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $t$ adalah **$13$** (Jawaban: **A**)."
   },
   {
     "id": 5,
-    "pertanyaan": "Barisan aritmetika memiliki suku pertama 12 dan beda 3. Jumlah 17 suku pertamanya adalah ...",
+    "pertanyaan": "Barisan aritmetika memiliki suku pertama $12$ dan beda $3$. Jumlah $17$ suku pertamanya adalah ...",
     "pilihan": [
       "1020",
       "600",
@@ -90,11 +90,11 @@
       "612"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nSuku ke-17 = 12+(17−1)×3=60. Jumlah Sₙ=n(a+Uₙ)/2=17×(12+60)/2=612.\n\n**Kesimpulan:** Pilihan E: 612."
+    "pembahasan": "**Langkah 1: Cari suku ke-17 ($U_{17}$)**\n\n$$\nU_n = a + (n - 1)b\n$$\n\n$$\nU_{17} = 12 + (17 - 1) \\times 3 = 12 + 48 = 60\n$$\n\n**Langkah 2: Hitung jumlah 17 suku pertama ($S_{17}$)**\n\n$$\n\\begin{aligned}\nS_{17} &= \\frac{n}{2}(a + U_{17}) \\\\\n&= \\frac{17}{2}(12 + 60) \\\\\n&= \\frac{17}{2}(72) = 17 \\times 36 = 612\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah $17$ suku pertamanya adalah **$612$** (Jawaban: **E**)."
   },
   {
     "id": 6,
-    "pertanyaan": "Nilai produk $\\frac{2}{3}×\\frac{3}{4}×\\cdots×\\frac{27}{28}$ adalah ...",
+    "pertanyaan": "Nilai produk $\\frac{2}{3} \\times \\frac{3}{4} \\times \\cdots \\times \\frac{27}{28}$ adalah ...",
     "pilihan": [
       "$\\frac{1}{14}$",
       "$\\frac{3}{28}$",
@@ -103,7 +103,7 @@
       "$\\frac{27}{28}$"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nSemua faktor antara 3 dan 27 saling menghapus. Tersisa 2/28.\n\n**Kesimpulan:** Pilihan A: $\\frac{1}{14}$."
+    "pembahasan": "**Langkah 1: Gunakan sifat perkalian teleskopik (saling mencoret)**\n\n$$\n\\frac{2}{\\cancel{3}} \\times \\frac{\\cancel{3}}{\\cancel{4}} \\times \\frac{\\cancel{4}}{\\cancel{5}} \\times \\cdots \\times \\frac{\\cancel{27}}{28}\n$$\n\nSemua faktor antara $3$ sampai $27$ saling menghapus.\n\n**Langkah 2: Sederhanakan sisa pecahan**\n\n$$\n\\frac{2}{28} = \\frac{1}{14}\n$$\n\n**Kesimpulan:** Jadi, nilai produk tersebut adalah **$\\frac{1}{14}$** (Jawaban: **A**)."
   },
   {
     "id": 7,
@@ -116,7 +116,7 @@
       "111"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlahkan nilai: 21+28+26+36=111.\n\n**Kesimpulan:** Pilihan E: 111.",
+    "pembahasan": "**Langkah 1: Catat jumlah kunjungan museum setiap hari dari diagram**\n\n- Senin: $21$\n- Selasa: $28$\n- Rabu: $26$\n- Kamis: $36$\n\n**Langkah 2: Jumlahkan seluruh kunjungan museum**\n\n$$\n\\text{Total} = 21 + 28 + 26 + 36 = 111\n$$\n\n**Kesimpulan:** Jadi, total kunjungan museum adalah **$111$** (Jawaban: **E**).",
     "chart": {
       "labels": [
         "Senin",
@@ -170,7 +170,7 @@
   },
   {
     "id": 8,
-    "pertanyaan": "Diketahui x²=361 dan x real.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Diketahui $x^2 = 361$ dan $x$ real.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -178,7 +178,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nx=19 atau −19. Hubungan P=Q atau P<Q.\n\n**Kesimpulan:** Pilihan D: Informasi tidak cukup.",
+    "pembahasan": "**Langkah 1: Tentukan nilai $x$ yang memenuhi $x^2 = 361$**\n\n$$\nx = \\pm\\sqrt{361} = \\pm 19 \\quad (x = 19 \\text{ atau } x = -19)\n$$\n\n**Langkah 2: Bandingkan kuantitas $P = x$ dan $Q = 19$**\n\n- Jika $x = 19$, maka $P = Q$\n- Jika $x = -19$, maka $P < Q$\n\nKarena terdapat dua kemungkinan hubungan yang berbeda, informasi tidak cukup.\n\n**Kesimpulan:** Jadi, **Informasi tidak cukup** (Jawaban: **D**).",
     "tabel": {
       "header": [
         "P",
@@ -186,7 +186,7 @@
       ],
       "rows": [
         [
-          "x",
+          "$x$",
           "19"
         ]
       ]
@@ -194,7 +194,7 @@
   },
   {
     "id": 9,
-    "pertanyaan": "Dari 13 siswa dan 11 siswi dipilih dua orang, tepat satu siswa dan satu siswi. Banyak cara memilih adalah ...",
+    "pertanyaan": "Dari $13$ siswa dan $11$ siswi dipilih dua orang, tepat satu siswa dan satu siswi. Banyak cara memilih adalah ...",
     "pilihan": [
       "130",
       "276",
@@ -203,11 +203,11 @@
       "143"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nPilih siswa 13 cara dan siswi 11 cara. Aturan perkalian memberi 143.\n\n**Kesimpulan:** Pilihan E: 143."
+    "pembahasan": "**Langkah 1: Tentukan banyak cara memilih masing-masing**\n\n- Memilih $1$ siswa dari $13$ siswa: $13$ cara\n- Memilih $1$ siswi dari $11$ siswi: $11$ cara\n\n**Langkah 2: Gunakan aturan perkalian**\n\n$$\n\\text{Total cara} = 13 \\times 11 = 143\n$$\n\n**Kesimpulan:** Jadi, banyak cara memilih adalah **$143$** (Jawaban: **E**)."
   },
   {
     "id": 10,
-    "pertanyaan": "x bilangan bulat positif. Apakah x>14?\n\n(1) x≥15\n(2) x<16\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x$ bilangan bulat positif. Apakah $x > 14$?\n\n(1) $x \\ge 15$\n(2) $x < 16$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -216,11 +216,11 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) pasti ya. (2) x dapat 14 atau 15, sehingga belum pasti.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x \\ge 15$**\n\nSemua bilangan bulat yang lebih besar atau sama dengan $15$ pasti lebih besar dari $14$ (menjawab **YA** dengan pasti). **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $x < 16$**\n\nNilai $x$ bisa berupa $15$ (menjawab **YA**, karena $15 > 14$) atau $14, 13, \\dots$ (menjawab **TIDAK**). Karena tidak konsisten, maka **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   },
   {
     "id": 11,
-    "pertanyaan": "Nilai (231+13) ÷ 11 adalah ...",
+    "pertanyaan": "Nilai $(231 + 13) \\div 11$ adalah ...",
     "pilihan": [
       "$\\frac{244}{21}$",
       "$\\frac{218}{11}$",
@@ -229,11 +229,11 @@
       "34"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nPisahkan pembilang: 231/11+13/11=21+$\\frac{13}{11}$, hasil $\\frac{244}{11}$.\n\n**Kesimpulan:** Pilihan D: $\\frac{244}{11}$."
+    "pembahasan": "**Langkah 1: Kerjakan operasi di dalam tanda kurung**\n\n$$\n231 + 13 = 244\n$$\n\n**Langkah 2: Bagi hasilnya dengan $11$**\n\n$$\n\\frac{244}{11}\n$$\n\n**Kesimpulan:** Jadi, nilai dari $(231 + 13) \\div 11$ adalah **$\\frac{244}{11}$** (Jawaban: **D**)."
   },
   {
     "id": 12,
-    "pertanyaan": "Prisma dengan alas segitiga siku-siku bersisi tegak 24 cm dan 14 cm memiliki tinggi 15 cm. Tentukan volume (cm³).",
+    "pertanyaan": "Prisma dengan alas segitiga siku-siku bersisi tegak $24\\text{ cm}$ dan $14\\text{ cm}$ memiliki tinggi $15\\text{ cm}$. Tentukan volume ($\\text{cm}^3$).",
     "pilihan": [
       "2688",
       "2856",
@@ -242,24 +242,24 @@
       "2520"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nLuas alas (24×14)/2=168. Volume = 168×15=2520.\n\n**Kesimpulan:** Pilihan E: 2520."
+    "pembahasan": "**Langkah 1: Hitung luas alas segitiga siku-siku**\n\n$$\nL_{\\text{alas}} = \\frac{1}{2} \\times 24 \\times 14 = 168\\text{ cm}^2\n$$\n\n**Langkah 2: Hitung volume prisma ($t = 15\\text{ cm}$)**\n\n$$\nV = L_{\\text{alas}} \\times t = 168 \\times 15 = 2520\\text{ cm}^3\n$$\n\n**Kesimpulan:** Jadi, volume prisma tersebut adalah **$2520\\text{ cm}^3$** (Jawaban: **E**)."
   },
   {
     "id": 13,
-    "pertanyaan": "Tentukan penyelesaian pertidaksamaan 11x+2≤112.",
+    "pertanyaan": "Tentukan penyelesaian pertidaksamaan $11x + 2 \\le 112$.",
     "pilihan": [
-      "x≤10",
-      "x<10",
-      "x≤11",
-      "x>10",
-      "x≥10"
+      "$x \\le 10$",
+      "$x < 10$",
+      "$x \\le 11$",
+      "$x > 10$",
+      "$x \\ge 10$"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nKurangi kedua ruas dengan 2 dan bagi oleh koefisien x positif. Diperoleh x≤10.\n\n**Kesimpulan:** Pilihan A: x≤10."
+    "pembahasan": "**Langkah 1: Kurangi kedua ruas dengan $2$**\n\n$$\n\\begin{aligned}\n11x + 2 - 2 &\\le 112 - 2 \\\\\n11x &\\le 110\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi kedua ruas dengan $11$**\n\nKarena $11 > 0$, tanda pertidaksamaan tidak berubah:\n\n$$\nx \\le \\frac{110}{11} \\Rightarrow x \\le 10\n$$\n\n**Kesimpulan:** Jadi, penyelesaiannya adalah **$x \\le 10$** (Jawaban: **A**)."
   },
   {
     "id": 14,
-    "pertanyaan": "Banyak bilangan bulat x yang memenuhi $-3≤(2x-1)/3<5$ adalah ...",
+    "pertanyaan": "Banyak bilangan bulat $x$ yang memenuhi $-3 \\le \\frac{2x - 1}{3} < 5$ adalah ...",
     "pilihan": [
       "14",
       "12",
@@ -268,14 +268,14 @@
       "13"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nKalikan 3: −9≤2x−1<15. Tambah 1 dan bagi 2: −4≤x<8. Bilangan −4 sampai 7, sebanyak 12.\n\n**Kesimpulan:** Pilihan B: 12."
+    "pembahasan": "**Langkah 1: Kalikan ketiga ruas dengan $3$**\n\n$$\n-9 \\le 2x - 1 < 15\n$$\n\n**Langkah 2: Tambahkan $1$ ke ketiga ruas, lalu bagi dengan $2$**\n\n$$\n\\begin{aligned}\n-8 &\\le 2x < 16 \\\\\n-4 &\\le x < 8\n\\end{aligned}\n$$\n\n**Langkah 3: Hitung banyaknya bilangan bulat $x$**\n\nBilangan bulat yang memenuhi adalah $-4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7$.\n\n$$\n\\text{Banyak bilangan} = 7 - (-4) + 1 = 12\n$$\n\n**Kesimpulan:** Jadi, banyak bilangan bulat $x$ yang memenuhi adalah **$12$** (Jawaban: **B**)."
   },
   {
     "id": 15,
-    "pertanyaan": "Bilangan x,y memenuhi 2x+3y=79 dan 3x−y=14. Tentukan x+y.",
+    "pertanyaan": "Bilangan $x, y$ memenuhi $2x + 3y = 79$ dan $3x - y = 14$. Tentukan $x + y$.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah persamaan pertama dan tiga kali persamaan kedua: 11x=121, maka x=11. y=3x−14=19. Jadi x+y=30.\n\n**Kesimpulan:** Jawaban: 30.",
+    "pembahasan": "**Langkah 1: Eliminasi variabel $y$**\n\nKalikan persamaan kedua dengan $3$, lalu jumlahkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n2x + 3y &= 79 \\\\\n9x - 3y &= 42 \\\\\n\\hline\n11x &= 121 \\\\\nx &= 11\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan $x = 11$ untuk mencari $y$**\n\n$$\ny = 3x - 14 = 3(11) - 14 = 33 - 14 = 19\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 11 + 19 = 30\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y$ adalah **$30$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "30"
@@ -293,7 +293,7 @@
       "$\\frac{46}{11}$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah frekuensi 45. Jumlah nilai berbobot 184. Rata-rata $\\frac{184}{45}$.\n\n**Kesimpulan:** Pilihan B: $\\frac{184}{45}$.",
+    "pembahasan": "**Langkah 1: Hitung jumlah frekuensi ($\\sum f$)**\n\n$$\n\\sum f = 11 + 21 + 13 = 45\n$$\n\n**Langkah 2: Hitung jumlah hasil kali nilai dan frekuensi ($\\sum x_i f_i$)**\n\n$$\n\\sum x_i f_i = (2 \\times 11) + (4 \\times 21) + (6 \\times 13) = 22 + 84 + 78 = 184\n$$\n\n**Langkah 3: Hitung rata-rata tertimbang**\n\n$$\n\\bar{x} = \\frac{\\sum x_i f_i}{\\sum f} = \\frac{184}{45}\n$$\n\n**Kesimpulan:** Jadi, rata-rata tertimbangnya adalah **$\\frac{184}{45}$** (Jawaban: **B**).",
     "tabel": {
       "header": [
         "Nilai",
@@ -317,7 +317,7 @@
   },
   {
     "id": 17,
-    "pertanyaan": "Sebuah persegi panjang memiliki panjang 48 cm dan lebar 36 cm. Panjang diagonalnya adalah ... cm.",
+    "pertanyaan": "Sebuah persegi panjang memiliki panjang $48\\text{ cm}$ dan lebar $36\\text{ cm}$. Panjang diagonalnya adalah ... cm.",
     "pilihan": [
       "72",
       "36",
@@ -326,20 +326,20 @@
       "84"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nGunakan Pythagoras: d²=48²+36²=3600, sehingga d=60.\n\n**Kesimpulan:** Pilihan D: 60."
+    "pembahasan": "**Langkah 1: Gunakan teorema Pythagoras**\n\n$$\nd^2 = p^2 + l^2\n$$\n\n**Langkah 2: Substitusikan $p = 48$ dan $l = 36$**\n\n$$\n\\begin{aligned}\nd^2 &= 48^2 + 36^2 \\\\\nd^2 &= 2304 + 1296 \\\\\nd^2 &= 3600 \\\\\nd &= \\sqrt{3600} = 60\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang diagonalnya adalah **$60$ cm** (Jawaban: **D**)."
   },
   {
     "id": 18,
-    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan 14. Jawaban boleh lebih dari satu.",
+    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan $14$. Jawaban boleh lebih dari satu.",
     "pilihan": [
-      "14²=196",
-      "15²−14²=29",
-      "14+15 adalah ganjil",
-      "14×(14+1) adalah ganjil",
-      "14²=197"
+      "$14^2 = 196$",
+      "$15^2 - 14^2 = 29$",
+      "$14 + 15$ adalah ganjil",
+      "$14 \\times (14 + 1)$ adalah ganjil",
+      "$14^2 = 197$"
     ],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nKuadrat 14 adalah 196. Jumlah dua bilangan berurutan ganjil, hasil kalinya genap. Selisih kuadrat berurutan 2n+1=29.\n\n**Kesimpulan:** Pilihan benar: A, B, C.",
+    "pembahasan": "**Langkah 1: Uji masing-masing pernyataan**\n\n- **A ($14^2 = 196$):** $14 \\times 14 = 196$. **(Benar)**\n- **B ($15^2 - 14^2 = 29$):** $225 - 196 = 29$. **(Benar)**\n- **C ($14 + 15$ ganjil):** $14 + 15 = 29$ (bilangan ganjil). **(Benar)**\n- **D ($14 \\times (14 + 1)$ ganjil):** $14 \\times 15 = 210$ (bilangan genap). **(Salah)**\n- **E ($14^2 = 197$):** Seharusnya $196$. **(Salah)**\n\n**Kesimpulan:** Jadi, pilihan yang benar adalah **A, B, dan C**.",
     "tipe_soal": "pilihan_ganda_kompleks",
     "jawaban_majemuk": [
       "A",
@@ -349,7 +349,7 @@
   },
   {
     "id": 19,
-    "pertanyaan": "Tiga bilangan positif membentuk barisan geometri. Hasil kali ketiganya 216 dan jumlah suku pertama dan ketiga 15. Selisih mutlak suku pertama dan ketiga adalah ...",
+    "pertanyaan": "Tiga bilangan positif membentuk barisan geometri. Hasil kali ketiganya $216$ dan jumlah suku pertama dan ketiga $15$. Selisih mutlak suku pertama dan ketiga adalah ...",
     "pilihan": [
       "3",
       "15",
@@ -358,11 +358,11 @@
       "9"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nSuku tengah = akar pangkat tiga 216 =6. Hasil kali suku luar 36 dan jumlah 15; selisih kuadrat =225−144=81. Selisih 9.\n\n**Kesimpulan:** Pilihan E: 9."
+    "pembahasan": "**Langkah 1: Misalkan ketiga bilangan adalah $a, b, c$ dengan $b^2 = ac$**\n\nDari hasil kali ketiganya:\n\n$$\na \\cdot b \\cdot c = b^3 = 216 \\Rightarrow b = \\sqrt[3]{216} = 6\n$$\n\nSehingga hasil kali suku pertama dan ketiga adalah $ac = b^2 = 36$.\n\n**Langkah 2: Gunakan identitas kuadrat selisih**\n\nDiketahui $a + c = 15$ dan $ac = 36$:\n\n$$\n\\begin{aligned}\n(a - c)^2 &= (a + c)^2 - 4ac \\\\\n&= 15^2 - 4(36) \\\\\n&= 225 - 144 = 81 \\\\\n|a - c| &= \\sqrt{81} = 9\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, selisih mutlak suku pertama dan ketiga adalah **$9$** (Jawaban: **E**)."
   },
   {
     "id": 20,
-    "pertanyaan": "x,y bilangan real. Berapakah x jika x+y=23?\n\n(1) x−y=3\n(2) y>9\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x, y$ bilangan real. Berapakah $x$ jika $x + y = 23$?\n\n(1) $x - y = 3$\n(2) $y > 9$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -371,6 +371,6 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) jumlah dan selisih menentukan x=13. (2) hanya batas y, sehingga x tidak tunggal.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x - y = 3$**\n\nGabungkan dengan persamaan awal $x + y = 23$:\n\n$$\n\\begin{aligned}\n(x + y) + (x - y) &= 23 + 3 \\\\\n2x &= 26 \\\\\nx &= 13\n\\end{aligned}\n$$\n\nNilai $x$ dapat ditentukan secara tunggal ($x = 13$). **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $y > 9$**\n\nDari $x + y = 23 \\Rightarrow x = 23 - y$. Karena $y > 9$, hanya diperoleh batas $x < 14$ (tidak menghasilkan satu nilai $x$ yang tunggal). **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   }
 ]
