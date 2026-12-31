@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "pertanyaan": "x bilangan bulat positif. Apakah x>12?\n\n(1) x≥13\n(2) x<14\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x$ bilangan bulat positif. Apakah $x > 12$?\n\n(1) $x \\ge 13$\n(2) $x < 14$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -10,14 +10,14 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) pasti ya. (2) x dapat 12 atau 13, sehingga belum pasti.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x \\ge 13$**\n\nSemua bilangan bulat yang lebih besar atau sama dengan $13$ pasti lebih besar dari $12$ (menjawab **YA** dengan pasti). **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $x < 14$**\n\nNilai $x$ bisa berupa $13$ (menjawab **YA**, karena $13 > 12$) atau $12, 11, \\dots$ (menjawab **TIDAK**). Karena tidak konsisten, maka **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   },
   {
     "id": 2,
-    "pertanyaan": "Persegi panjang memiliki sisi 9 cm dan 14 cm. Tentukan kebenaran setiap pernyataan.",
+    "pertanyaan": "Persegi panjang memiliki sisi $9\\text{ cm}$ dan $14\\text{ cm}$. Tentukan kebenaran setiap pernyataan.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nLuas a×b=126; keliling 2(a+b)=46; diagonal kuadrat a²+b²=277.\n\n**Kesimpulan:** Urutan: Salah, Benar, Benar.",
+    "pembahasan": "**Langkah 1: Hitung besaran-besaran persegi panjang ($p = 14$, $l = 9$)**\n\n- **Keliling:** $K = 2(p + l) = 2(14 + 9) = 2(23) = 46\\text{ cm}$\n- **Luas:** $L = p \\times l = 14 \\times 9 = 126\\text{ cm}^2$\n- **Kuadrat diagonal:** $d^2 = p^2 + l^2 = 14^2 + 9^2 = 196 + 81 = 277\\text{ cm}^2$\n\n**Langkah 2: Uji ketiga pernyataan**\n\n- Kelilingnya $48\\text{ cm}$ (seharusnya $46\\text{ cm}$). **(Salah)**\n- Luasnya $126\\text{ cm}^2$. **(Benar)**\n- Kuadrat diagonalnya $277\\text{ cm}^2$. **(Benar)**\n\n**Kesimpulan:** Jadi, urutan kebenaran pernyataan adalah **Salah, Benar, Benar**.",
     "checkbox_tabel": {
       "header": [
         "Benar",
@@ -25,21 +25,21 @@
       ],
       "rows": [
         {
-          "label": "Kelilingnya 48 cm.",
+          "label": "Kelilingnya $48\\text{ cm}$.",
           "values": [
             false,
             true
           ]
         },
         {
-          "label": "Luasnya 126 cm².",
+          "label": "Luasnya $126\\text{ cm}^2$.",
           "values": [
             true,
             false
           ]
         },
         {
-          "label": "Kuadrat diagonalnya 277 cm².",
+          "label": "Kuadrat diagonalnya $277\\text{ cm}^2$.",
           "values": [
             true,
             false
@@ -55,7 +55,7 @@
   },
   {
     "id": 3,
-    "pertanyaan": "Prisma dengan alas segitiga siku-siku bersisi tegak 20 cm dan 12 cm memiliki tinggi 13 cm. Tentukan volume (cm³).",
+    "pertanyaan": "Prisma dengan alas segitiga siku-siku bersisi tegak $20\\text{ cm}$ dan $12\\text{ cm}$ memiliki tinggi $13\\text{ cm}$. Tentukan volume ($\\text{cm}^3$).",
     "pilihan": [
       "1440",
       "1800",
@@ -64,11 +64,11 @@
       "1320"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nLuas alas (20×12)/2=120. Volume = 120×13=1560.\n\n**Kesimpulan:** Pilihan C: 1560."
+    "pembahasan": "**Langkah 1: Hitung luas alas segitiga siku-siku**\n\n$$\nL_{\\text{alas}} = \\frac{1}{2} \\times 20 \\times 12 = 120\\text{ cm}^2\n$$\n\n**Langkah 2: Hitung volume prisma ($t = 13\\text{ cm}$)**\n\n$$\nV = L_{\\text{alas}} \\times t = 120 \\times 13 = 1560\\text{ cm}^3\n$$\n\n**Kesimpulan:** Jadi, volume prisma tersebut adalah **$1560\\text{ cm}^3$** (Jawaban: **C**)."
   },
   {
     "id": 4,
-    "pertanyaan": "Jari-jari lingkaran 9 cm. Gunakan π=22/7.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Jari-jari lingkaran $9\\text{ cm}$. Gunakan $\\pi = \\frac{22}{7}$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -76,7 +76,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nL=πr². Jadi L/π=r², sama dengan Q.\n\n**Kesimpulan:** Pilihan C: P = Q.",
+    "pembahasan": "**Langkah 1: Hitung kuantitas $P = \\frac{L}{\\pi}$**\n\nRumus luas lingkaran adalah $L = \\pi r^2$, dengan $r = 9\\text{ cm}$:\n\n$$\nP = \\frac{L}{\\pi} = \\frac{\\pi r^2}{\\pi} = r^2 = 9^2 = 81\n$$\n\n**Langkah 2: Bandingkan $P$ dan $Q$**\n\nDidapat $P = 81$ dan $Q = 81$, sehingga $P = Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P = Q$** (Jawaban: **C**).",
     "tabel": {
       "header": [
         "P",
@@ -84,7 +84,7 @@
       ],
       "rows": [
         [
-          "L/π",
+          "$\\frac{L}{\\pi}$",
           "81"
         ]
       ]
@@ -92,7 +92,7 @@
   },
   {
     "id": 5,
-    "pertanyaan": "Nilai (153+11) ÷ 9 adalah ...",
+    "pertanyaan": "Nilai $(153 + 11) \\div 9$ adalah ...",
     "pilihan": [
       "28",
       "$\\frac{164}{9}$",
@@ -101,11 +101,11 @@
       "$\\frac{142}{9}$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nPisahkan pembilang: 153/9+11/9=17+$\\frac{11}{9}$, hasil $\\frac{164}{9}$.\n\n**Kesimpulan:** Pilihan B: $\\frac{164}{9}$."
+    "pembahasan": "**Langkah 1: Kerjakan operasi di dalam tanda kurung**\n\n$$\n153 + 11 = 164\n$$\n\n**Langkah 2: Bagi hasilnya dengan $9$**\n\n$$\n\\frac{164}{9}\n$$\n\n**Kesimpulan:** Jadi, nilai dari $(153 + 11) \\div 9$ adalah **$\\frac{164}{9}$** (Jawaban: **B**)."
   },
   {
     "id": 6,
-    "pertanyaan": "Diketahui f(x)=9x+4. Jika f(t)=103, nilai t adalah ...",
+    "pertanyaan": "Diketahui $f(x) = 9x + 4$. Jika $f(t) = 103$, nilai $t$ adalah ...",
     "pilihan": [
       "10",
       "11",
@@ -114,11 +114,11 @@
       "9"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nSelesaikan 9t+4=103. Maka 9t=99, t=11.\n\n**Kesimpulan:** Pilihan B: 11."
+    "pembahasan": "**Langkah 1: Substitusikan $x = t$ ke fungsi $f(x)$**\n\n$$\nf(t) = 9t + 4 = 103\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $t$**\n\n$$\n\\begin{aligned}\n9t &= 103 - 4 \\\\\n9t &= 99 \\\\\nt &= \\frac{99}{9} = 11\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $t$ adalah **$11$** (Jawaban: **B**)."
   },
   {
     "id": 7,
-    "pertanyaan": "Dari 11 siswa dan 9 siswi dipilih dua orang, tepat satu siswa dan satu siswi. Banyak cara memilih adalah ...",
+    "pertanyaan": "Dari $11$ siswa dan $9$ siswi dipilih dua orang, tepat satu siswa dan satu siswi. Banyak cara memilih adalah ...",
     "pilihan": [
       "88",
       "99",
@@ -127,11 +127,11 @@
       "190"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nPilih siswa 11 cara dan siswi 9 cara. Aturan perkalian memberi 99.\n\n**Kesimpulan:** Pilihan B: 99."
+    "pembahasan": "**Langkah 1: Tentukan banyak cara memilih masing-masing**\n\n- Memilih $1$ siswa dari $11$ siswa: $11$ cara\n- Memilih $1$ siswi dari $9$ siswi: $9$ cara\n\n**Langkah 2: Gunakan aturan perkalian**\n\n$$\n\\text{Total cara} = 11 \\times 9 = 99\n$$\n\n**Kesimpulan:** Jadi, banyak cara memilih adalah **$99$** (Jawaban: **B**)."
   },
   {
     "id": 8,
-    "pertanyaan": "Pada sebuah kelas, 60% siswa suka matematika, 45% suka fisika, dan 20% tidak suka keduanya. Persentase yang suka kedua pelajaran adalah ...",
+    "pertanyaan": "Pada sebuah kelas, $60\\%$ siswa suka matematika, $45\\%$ suka fisika, dan $20\\%$ tidak suka keduanya. Persentase yang suka kedua pelajaran adalah ...",
     "pilihan": [
       "35%",
       "15%",
@@ -140,11 +140,11 @@
       "20%"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nGabungan =80%. Gunakan inklusi-eksklusi: 60+45−80=25%.\n\n**Kesimpulan:** Pilihan D: 25%."
+    "pembahasan": "**Langkah 1: Hitung persentase siswa yang suka minimal satu pelajaran**\n\n$$\n|M \\cup F| = 100\\% - 20\\% = 80\\%\n$$\n\n**Langkah 2: Gunakan prinsip inklusi-eksklusi**\n\n$$\n\\begin{aligned}\n|M \\cup F| &= |M| + |F| - |M \\cap F| \\\\\n80\\% &= 60\\% + 45\\% - |M \\cap F| \\\\\n|M \\cap F| &= 105\\% - 80\\% = 25\\%\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, persentase siswa yang suka kedua pelajaran adalah **$25\\%$** (Jawaban: **D**)."
   },
   {
     "id": 9,
-    "pertanyaan": "Harga barang Rp340.000 mendapat diskon 35%. Berapa harga setelah diskon (rupiah)?",
+    "pertanyaan": "Harga barang Rp340.000 mendapat diskon $35\\%$. Berapa harga setelah diskon (rupiah)?",
     "pilihan": [
       "231000",
       "340000",
@@ -153,11 +153,11 @@
       "119000"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nBagian yang dibayar 65%. H=340000×65/100=221000.\n\n**Kesimpulan:** Pilihan C: 221000."
+    "pembahasan": "**Langkah 1: Tentukan persentase harga yang harus dibayar**\n\n$$\n100\\% - 35\\% = 65\\%\n$$\n\n**Langkah 2: Hitung harga setelah diskon**\n\n$$\n\\begin{aligned}\n\\text{Harga Akhir} &= \\frac{65}{100} \\times 340.000 \\\\\n&= 65 \\times 3.400 = 221.000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, harga setelah diskon adalah **Rp$221.000$** (Jawaban: **C**)."
   },
   {
     "id": 10,
-    "pertanyaan": "Sebuah persegi panjang memiliki panjang 40 cm dan lebar 30 cm. Panjang diagonalnya adalah ... cm.",
+    "pertanyaan": "Sebuah persegi panjang memiliki panjang $40\\text{ cm}$ dan lebar $30\\text{ cm}$. Panjang diagonalnya adalah ... cm.",
     "pilihan": [
       "30",
       "50",
@@ -166,20 +166,20 @@
       "70"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nGunakan Pythagoras: d²=40²+30²=2500, sehingga d=50.\n\n**Kesimpulan:** Pilihan B: 50."
+    "pembahasan": "**Langkah 1: Gunakan teorema Pythagoras**\n\n$$\nd^2 = p^2 + l^2\n$$\n\n**Langkah 2: Substitusikan $p = 40$ dan $l = 30$**\n\n$$\n\\begin{aligned}\nd^2 &= 40^2 + 30^2 \\\\\nd^2 &= 1600 + 900 \\\\\nd^2 &= 2500 \\\\\nd &= \\sqrt{2500} = 50\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang diagonalnya adalah **$50$ cm** (Jawaban: **B**)."
   },
   {
     "id": 11,
-    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan 12. Jawaban boleh lebih dari satu.",
+    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan $12$. Jawaban boleh lebih dari satu.",
     "pilihan": [
-      "12×(12+1) adalah ganjil",
-      "12+13 adalah ganjil",
-      "12²=144",
-      "12²=145",
-      "13²−12²=25"
+      "$12 \\times (12 + 1)$ adalah ganjil",
+      "$12 + 13$ adalah ganjil",
+      "$12^2 = 144$",
+      "$12^2 = 145$",
+      "$13^2 - 12^2 = 25$"
     ],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nKuadrat 12 adalah 144. Jumlah dua bilangan berurutan ganjil, hasil kalinya genap. Selisih kuadrat berurutan 2n+1=25.\n\n**Kesimpulan:** Pilihan benar: B, C, E.",
+    "pembahasan": "**Langkah 1: Uji masing-masing pernyataan**\n\n- **A ($12 \\times (12 + 1)$ ganjil):** $12 \\times 13 = 156$ (bilangan genap). **(Salah)**\n- **B ($12 + 13$ ganjil):** $12 + 13 = 25$ (bilangan ganjil). **(Benar)**\n- **C ($12^2 = 144$):** $12 \\times 12 = 144$. **(Benar)**\n- **D ($12^2 = 145$):** Seharusnya $144$. **(Salah)**\n- **E ($13^2 - 12^2 = 25$):** $169 - 144 = 25$. **(Benar)**\n\n**Kesimpulan:** Jadi, pilihan yang benar adalah **B, C, dan E**.",
     "tipe_soal": "pilihan_ganda_kompleks",
     "jawaban_majemuk": [
       "B",
@@ -189,20 +189,20 @@
   },
   {
     "id": 12,
-    "pertanyaan": "Tentukan penyelesaian pertidaksamaan 9x+2≤74.",
+    "pertanyaan": "Tentukan penyelesaian pertidaksamaan $9x + 2 \\le 74$.",
     "pilihan": [
-      "x≥8",
-      "x<8",
-      "x≤8",
-      "x>8",
-      "x≤9"
+      "$x \\ge 8$",
+      "$x < 8$",
+      "$x \\le 8$",
+      "$x > 8$",
+      "$x \\le 9$"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nKurangi kedua ruas dengan 2 dan bagi oleh koefisien x positif. Diperoleh x≤8.\n\n**Kesimpulan:** Pilihan C: x≤8."
+    "pembahasan": "**Langkah 1: Kurangi kedua ruas dengan $2$**\n\n$$\n\\begin{aligned}\n9x + 2 - 2 &\\le 74 - 2 \\\\\n9x &\\le 72\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi kedua ruas dengan $9$**\n\nKarena $9 > 0$, tanda pertidaksamaan tidak berubah:\n\n$$\nx \\le \\frac{72}{9} \\Rightarrow x \\le 8\n$$\n\n**Kesimpulan:** Jadi, penyelesaiannya adalah **$x \\le 8$** (Jawaban: **C**)."
   },
   {
     "id": 13,
-    "pertanyaan": "Kotak berisi 11 bola merah dan 9 bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
+    "pertanyaan": "Kotak berisi $11$ bola merah dan $9$ bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
     "pilihan": [
       "$\\frac{18}{95}$",
       "$\\frac{11}{38}$",
@@ -211,14 +211,14 @@
       "$\\frac{121}{400}$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nPeluang merah pertama 11/20, setelah itu 10/19. Produk $\\frac{11}{38}$.\n\n**Kesimpulan:** Pilihan B: $\\frac{11}{38}$."
+    "pembahasan": "**Langkah 1: Hitung peluang pengambilan pertama (merah)**\n\nTerdapat $11$ bola merah dari total $11 + 9 = 20$ bola:\n\n$$\nP(M_1) = \\frac{11}{20}\n$$\n\n**Langkah 2: Hitung peluang pengambilan kedua (merah, tanpa pengembalian)**\n\nSisa bola merah $10$ dari total sisa $19$ bola:\n\n$$\nP(M_2 \\mid M_1) = \\frac{10}{19}\n$$\n\n**Langkah 3: Kalikan kedua peluang**\n\n$$\nP(M_1 \\cap M_2) = \\frac{11}{20} \\times \\frac{10}{19} = \\frac{110}{380} = \\frac{11}{38}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya kedua bola merah adalah **$\\frac{11}{38}$** (Jawaban: **B**)."
   },
   {
     "id": 14,
-    "pertanyaan": "Bilangan x,y memenuhi 2x+3y=63 dan 3x−y=12. Tentukan x+y.",
+    "pertanyaan": "Bilangan $x, y$ memenuhi $2x + 3y = 63$ dan $3x - y = 12$. Tentukan $x + y$.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah persamaan pertama dan tiga kali persamaan kedua: 11x=99, maka x=9. y=3x−12=15. Jadi x+y=24.\n\n**Kesimpulan:** Jawaban: 24.",
+    "pembahasan": "**Langkah 1: Eliminasi variabel $y$**\n\nKalikan persamaan kedua dengan $3$, lalu jumlahkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n2x + 3y &= 63 \\\\\n9x - 3y &= 36 \\\\\n\\hline\n11x &= 99 \\\\\nx &= 9\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan $x = 9$ untuk mencari $y$**\n\n$$\ny = 3x - 12 = 3(9) - 12 = 27 - 12 = 15\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 9 + 15 = 24\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y$ adalah **$24$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "24"
@@ -227,7 +227,7 @@
   },
   {
     "id": 15,
-    "pertanyaan": "Barisan aritmetika memiliki suku pertama 10 dan beda 5. Jumlah 15 suku pertamanya adalah ...",
+    "pertanyaan": "Barisan aritmetika memiliki suku pertama $10$ dan beda $5$. Jumlah $15$ suku pertamanya adalah ...",
     "pilihan": [
       "680",
       "1200",
@@ -236,11 +236,11 @@
       "675"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nSuku ke-15 = 10+(15−1)×5=80. Jumlah Sₙ=n(a+Uₙ)/2=15×(10+80)/2=675.\n\n**Kesimpulan:** Pilihan E: 675."
+    "pembahasan": "**Langkah 1: Cari suku ke-15 ($U_{15}$)**\n\n$$\nU_n = a + (n - 1)b\n$$\n\n$$\nU_{15} = 10 + (15 - 1) \\times 5 = 10 + 70 = 80\n$$\n\n**Langkah 2: Hitung jumlah 15 suku pertama ($S_{15}$)**\n\n$$\n\\begin{aligned}\nS_{15} &= \\frac{n}{2}(a + U_{15}) \\\\\n&= \\frac{15}{2}(10 + 80) \\\\\n&= \\frac{15}{2}(90) = 15 \\times 45 = 675\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah $15$ suku pertamanya adalah **$675$** (Jawaban: **E**)."
   },
   {
     "id": 16,
-    "pertanyaan": "Jika $2^x+2^{-x}=5$, nilai $4^x+4^{-x}$ adalah ...",
+    "pertanyaan": "Jika $2^x + 2^{-x} = 5$, nilai $4^x + 4^{-x}$ adalah ...",
     "pilihan": [
       "23",
       "21",
@@ -249,7 +249,7 @@
       "27"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nKuadratkan persamaan: $4^x+2+4^{-x}=25$. Kurangi 2, hasil 23.\n\n**Kesimpulan:** Pilihan A: 23."
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas persamaan**\n\n$$\n\\begin{aligned}\n(2^x + 2^{-x})^2 &= 5^2 \\\\\n(2^x)^2 + 2(2^x)(2^{-x}) + (2^{-x})^2 &= 25 \\\\\n4^x + 2(1) + 4^{-x} &= 25\n\\end{aligned}\n$$\n\n**Langkah 2: Kurangi kedua ruas dengan $2$**\n\n$$\n4^x + 4^{-x} = 25 - 2 = 23\n$$\n\n**Kesimpulan:** Jadi, nilai dari $4^x + 4^{-x}$ adalah **$23$** (Jawaban: **A**)."
   },
   {
     "id": 17,
@@ -262,7 +262,7 @@
       "99"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlahkan nilai: 19+24+24+30=97.\n\n**Kesimpulan:** Pilihan B: 97.",
+    "pembahasan": "**Langkah 1: Catat jumlah unit produksi setiap hari dari diagram**\n\n- Senin: $19$\n- Selasa: $24$\n- Rabu: $24$\n- Kamis: $30$\n\n**Langkah 2: Jumlahkan seluruh unit produksi**\n\n$$\n\\text{Total} = 19 + 24 + 24 + 30 = 97\n$$\n\n**Kesimpulan:** Jadi, total unit produksi adalah **$97$** (Jawaban: **B**).",
     "chart": {
       "labels": [
         "Senin",
@@ -316,7 +316,7 @@
   },
   {
     "id": 18,
-    "pertanyaan": "Nilai produk $\\frac{2}{3}×\\frac{3}{4}×\\cdots×\\frac{23}{24}$ adalah ...",
+    "pertanyaan": "Nilai produk $\\frac{2}{3} \\times \\frac{3}{4} \\times \\cdots \\times \\frac{23}{24}$ adalah ...",
     "pilihan": [
       "$\\frac{1}{8}$",
       "$\\frac{1}{24}$",
@@ -325,11 +325,11 @@
       "$\\frac{23}{24}$"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nSemua faktor antara 3 dan 23 saling menghapus. Tersisa 2/24.\n\n**Kesimpulan:** Pilihan D: $\\frac{1}{12}$."
+    "pembahasan": "**Langkah 1: Gunakan sifat perkalian teleskopik (saling mencoret)**\n\n$$\n\\frac{2}{\\cancel{3}} \\times \\frac{\\cancel{3}}{\\cancel{4}} \\times \\frac{\\cancel{4}}{\\cancel{5}} \\times \\cdots \\times \\frac{\\cancel{23}}{24}\n$$\n\nSemua faktor antara $3$ sampai $23$ saling menghapus.\n\n**Langkah 2: Sederhanakan sisa pecahan**\n\n$$\n\\frac{2}{24} = \\frac{1}{12}\n$$\n\n**Kesimpulan:** Jadi, nilai produk tersebut adalah **$\\frac{1}{12}$** (Jawaban: **D**)."
   },
   {
     "id": 19,
-    "pertanyaan": "x,y bilangan real. Berapakah x jika x+y=19?\n\n(1) x−y=3\n(2) y>7\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x, y$ bilangan real. Berapakah $x$ jika $x + y = 19$?\n\n(1) $x - y = 3$\n(2) $y > 7$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -338,7 +338,7 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) jumlah dan selisih menentukan x=11. (2) hanya batas y, sehingga x tidak tunggal.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x - y = 3$**\n\nGabungkan dengan persamaan awal $x + y = 19$:\n\n$$\n\\begin{aligned}\n(x + y) + (x - y) &= 19 + 3 \\\\\n2x &= 22 \\\\\nx &= 11\n\\end{aligned}\n$$\n\nNilai $x$ dapat ditentukan secara tunggal ($x = 11$). **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $y > 7$**\n\nDari $x + y = 19 \\Rightarrow x = 19 - y$. Karena $y > 7$, hanya diperoleh batas $x < 12$ (tidak menghasilkan satu nilai $x$ yang tunggal). **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   },
   {
     "id": 20,
@@ -351,7 +351,7 @@
       "$\\frac{226}{37}$"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah frekuensi 37. Jumlah nilai berbobot 152. Rata-rata $\\frac{152}{37}$.\n\n**Kesimpulan:** Pilihan A: $\\frac{152}{37}$.",
+    "pembahasan": "**Langkah 1: Hitung jumlah frekuensi ($\\sum f$)**\n\n$$\n\\sum f = 9 + 17 + 11 = 37\n$$\n\n**Langkah 2: Hitung jumlah hasil kali nilai dan frekuensi ($\\sum x_i f_i$)**\n\n$$\n\\sum x_i f_i = (2 \\times 9) + (4 \\times 17) + (6 \\times 11) = 18 + 68 + 66 = 152\n$$\n\n**Langkah 3: Hitung rata-rata tertimbang**\n\n$$\n\\bar{x} = \\frac{\\sum x_i f_i}{\\sum f} = \\frac{152}{37}\n$$\n\n**Kesimpulan:** Jadi, rata-rata tertimbangnya adalah **$\\frac{152}{37}$** (Jawaban: **A**).",
     "tabel": {
       "header": [
         "Nilai",
