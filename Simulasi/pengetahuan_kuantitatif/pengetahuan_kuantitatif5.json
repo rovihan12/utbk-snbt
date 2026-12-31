@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Barisan memenuhi $2a_n=a_{n+1}+a_{n-1}$ untuk n≥2. Jika a₁=6 dan a₂=2, nilai a₅−a₄ adalah ...",
+    "pertanyaan": "Barisan memenuhi $2a_n = a_{n+1} + a_{n-1}$ untuk $n \\ge 2$. Jika $a_1 = 6$ dan $a_2 = 2$, nilai $a_5 - a_4$ adalah ...",
     "pilihan": [
       "−4",
       "−14",
@@ -10,24 +10,24 @@
       "10"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nPersamaan berarti beda tetap, sehingga setiap selisih berurutan adalah 2−6=−4.\n\n**Kesimpulan:** Pilihan A: −4."
+    "pembahasan": "**Langkah 1: Identifikasi sifat barisan dari persamaan rekursif**\n\n$$\n2a_n = a_{n+1} + a_{n-1} \\Rightarrow a_{n+1} - a_n = a_n - a_{n-1}\n$$\n\nArtinya, selisih antara dua suku berurutan (beda $b$) selalu tetap (barisan aritmetika).\n\n**Langkah 2: Hitung beda barisan**\n\n$$\na_5 - a_4 = b = a_2 - a_1 = 2 - 6 = -4\n$$\n\n**Kesimpulan:** Jadi, nilai $a_5 - a_4$ adalah **$-4$** (Jawaban: **A**)."
   },
   {
     "id": 2,
-    "pertanyaan": "Himpunan penyelesaian $(4x^2+x-3)/(x^2-3x-10)≤0$ adalah ...",
+    "pertanyaan": "Himpunan penyelesaian $\\frac{4x^2 + x - 3}{x^2 - 3x - 10} \\le 0$ adalah ...",
     "pilihan": [
-      "−2<x<5",
-      "x<−2 atau x>4",
-      "−2<x<−1 atau 3/4<x<5",
-      "x<−2 atau −1<x<3/4 atau x>5",
-      "−2<x≤−1 atau 3/4≤x<5"
+      "$-2 < x < 5$",
+      "$x < -2$ atau $x > 4$",
+      "$-2 < x < -1$ atau $\\frac{3}{4} < x < 5$",
+      "$x < -2$ atau $-1 < x < \\frac{3}{4}$ atau $x > 5$",
+      "$-2 < x \\le -1$ atau $\\frac{3}{4} \\le x < 5$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nFaktorkan $(4x-3)(x+1)/[(x-5)(x+2)]$. Titik kritis −2,−1,3/4,5. Uji tanda; pembilang nol termasuk, penyebut nol tidak.\n\n**Kesimpulan:** Pilihan E: −2<x≤−1 atau 3/4≤x<5."
+    "pembahasan": "**Langkah 1: Faktorkan pembilang dan penyebut**\n\n$$\n\\frac{(4x - 3)(x + 1)}{(x - 5)(x + 2)} \\le 0\n$$\n\n**Langkah 2: Tentukan titik kritis dan syarat penyebut**\n\n- Pembuat nol pembilang (termasuk dalam solusi karena tanda $\\le$): $x = -1$ dan $x = \\frac{3}{4}$.\n- Pembuat nol penyebut (**tidak** termasuk dalam solusi): $x = -2$ dan $x = 5$.\n\n**Langkah 3: Uji tanda pada garis bilangan**\n\nUrutan titik kritis: $-2 < -1 < \\frac{3}{4} < 5$.\n\n- Untuk $x > 5$: tanda $(+)$\n- Untuk $\\frac{3}{4} \\le x < 5$: tanda $(-)$\n- Untuk $-1 < x < \\frac{3}{4}$: tanda $(+)$\n- Untuk $-2 < x \\le -1$: tanda $(-)$\n- Untuk $x < -2$: tanda $(+)$\n\nKarena diminta $\\le 0$, pilih daerah bertanda $(-)$.\n\n**Kesimpulan:** Jadi, himpunan penyelesaiannya adalah **$-2 < x \\le -1$ atau $\\frac{3}{4} \\le x < 5$** (Jawaban: **E**)."
   },
   {
     "id": 3,
-    "pertanyaan": "Diagram alir: input p, y=p+5. Jika y ganjil, w=py+k dan z=FPB(w,y); jika y genap, z=(2p+3y)/m. k,m bilangan bulat positif, k<10. Input 7 menghasilkan 25, input 2 menghasilkan 7. Nilai 2m−4 adalah ...",
+    "pertanyaan": "Diagram alir: input $p$, $y = p + 5$. Jika $y$ ganjil, $w = py + k$ dan $z = \\text{FPB}(w, y)$; jika $y$ genap, $z = \\frac{2p + 3y}{m}$. $k, m$ bilangan bulat positif, $k < 10$. Input $7$ menghasilkan $25$, input $2$ menghasilkan $7$. Nilai $2m - 4$ adalah ...",
     "pilihan": [
       "2",
       "0",
@@ -36,12 +36,12 @@
       "6"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nUntuk p=7, y=12 genap: 25=(14+36)/m, sehingga m=2. Hasil 0.\n\n**Kesimpulan:** Pilihan B: 0.",
+    "pembahasan": "**Langkah 1: Proses input $p = 7$**\n\nHitung $y = p + 5 = 7 + 5 = 12$ (bilangan genap).\n\nKarena $y$ genap, gunakan rumus $z = \\frac{2p + 3y}{m}$ dengan output $z = 25$:\n\n$$\n25 = \\frac{2(7) + 3(12)}{m} \\Rightarrow 25 = \\frac{14 + 36}{m} \\Rightarrow 25 = \\frac{50}{m} \\Rightarrow m = 2\n$$\n\n**Langkah 2: Hitung nilai $2m - 4$**\n\n$$\n2m - 4 = 2(2) - 4 = 4 - 4 = 0\n$$\n\n**Kesimpulan:** Jadi, nilai $2m - 4$ adalah **$0$** (Jawaban: **B**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to07-diagram02.png"
   },
   {
     "id": 4,
-    "pertanyaan": "Diagram alir: input p, y=p+5. Jika y ganjil, w=py+k dan z=FPB(w,y); jika y genap, z=(2p+3y)/m. k,m bilangan bulat positif, k<10. Input 7 menghasilkan 25, input 2 menghasilkan 7. Input p=1 menghasilkan z= ...",
+    "pertanyaan": "Diagram alir: input $p$, $y = p + 5$. Jika $y$ ganjil, $w = py + k$ dan $z = \\text{FPB}(w, y)$; jika $y$ genap, $z = \\frac{2p + 3y}{m}$. $k, m$ bilangan bulat positif, $k < 10$. Input $7$ menghasilkan $25$, input $2$ menghasilkan $7$. Input $p = 1$ menghasilkan $z = \\dots$",
     "pilihan": [
       "6",
       "15",
@@ -50,12 +50,12 @@
       "20"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nm=2. y=6 genap, z=(2+18)/2=10.\n\n**Kesimpulan:** Pilihan D: 10.",
+    "pembahasan": "**Langkah 1: Gunakan nilai $m = 2$ dari proses sebelumnya**\n\n**Langkah 2: Proses input $p = 1$**\n\nHitung $y = p + 5 = 1 + 5 = 6$ (bilangan genap).\n\nKarena $y$ genap, gunakan rumus $z = \\frac{2p + 3y}{m}$:\n\n$$\nz = \\frac{2(1) + 3(6)}{2} = \\frac{2 + 18}{2} = \\frac{20}{2} = 10\n$$\n\n**Kesimpulan:** Jadi, input $p = 1$ menghasilkan **$z = 10$** (Jawaban: **D**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to07-diagram02.png"
   },
   {
     "id": 5,
-    "pertanyaan": "Diagram alir: input p, y=p+5. Jika y ganjil, w=py+k dan z=FPB(w,y); jika y genap, z=(2p+3y)/m. k,m bilangan bulat positif, k<10. Input 7 menghasilkan 25, input 2 menghasilkan 7. Input p=10 menghasilkan z= ...",
+    "pertanyaan": "Diagram alir: input $p$, $y = p + 5$. Jika $y$ ganjil, $w = py + k$ dan $z = \\text{FPB}(w, y)$; jika $y$ genap, $z = \\frac{2p + 3y}{m}$. $k, m$ bilangan bulat positif, $k < 10$. Input $7$ menghasilkan $25$, input $2$ menghasilkan $7$. Input $p = 10$ menghasilkan $z = \\dots$",
     "pilihan": [
       "1",
       "10",
@@ -64,12 +64,12 @@
       "12"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nInput 2: FPB(14+k,7)=7 dan 0<k<10, maka k=7. Input 10: y=15, w=157, FPB(157,15)=1.\n\n**Kesimpulan:** Pilihan A: 1.",
+    "pembahasan": "**Langkah 1: Cari nilai $k$ dari input $p = 2$**\n\nHitung $y = 2 + 5 = 7$ (ganjil), sehingga $w = 2(7) + k = 14 + k$.\n\nDiketahui $z = \\text{FPB}(14 + k, 7) = 7$. Artinya $14 + k$ harus kelipatan $7$. Karena $0 < k < 10$, maka satu-satunya nilai yang memenuhi adalah $k = 7$.\n\n**Langkah 2: Proses input $p = 10$**\n\nHitung $y = 10 + 5 = 15$ (ganjil), sehingga:\n\n$$\nw = 10(15) + 7 = 157\n$$\n\nHitung output $z = \\text{FPB}(157, 15)$. Karena $15 = 3 \\times 5$ dan $157$ tidak habis dibagi $3$ maupun $5$, maka:\n\n$$\nz = \\text{FPB}(157, 15) = 1\n$$\n\n**Kesimpulan:** Jadi, input $p = 10$ menghasilkan **$z = 1$** (Jawaban: **A**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to07-diagram02.png"
   },
   {
     "id": 6,
-    "pertanyaan": "Trapesium sama kaki ABCD memiliki A(1,1), B(5,1), D(0,5), AB sejajar DC, dan garis k melalui C sejajar AD. Jika C=(a,b), nilai a+b adalah ...",
+    "pertanyaan": "Trapesium sama kaki $ABCD$ memiliki $A(1, 1), B(5, 1), D(0, 5)$, $AB$ sejajar $DC$, dan garis $k$ melalui $C$ sejajar $AD$. Jika $C = (a, b)$, nilai $a + b$ adalah ...",
     "pilihan": [
       "6",
       "5",
@@ -78,56 +78,56 @@
       "9"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nKarena simetris, C memiliki absis 6 dan ordinat 5. a+b=11.\n\n**Kesimpulan:** Pilihan C: 11.",
+    "pembahasan": "**Langkah 1: Tentukan koordinat titik $C(a, b)$ menggunakan sifat simetri**\n\n- Alas bawah $AB$ berada pada $y = 1$, sedangkan $DC$ sejajar $AB$ sehingga ordinat titik $C$ sama dengan ordinat $D(0, 5)$, yaitu $b = 5$.\n- Selisih absis dari $D$ ke $A$ adalah $x_A - x_D = 1 - 0 = 1$. Karena trapesium sama kaki, selisih absis dari $B$ ke $C$ juga $1$, sehingga:\n\n$$\na = x_B + 1 = 5 + 1 = 6\n$$\n\nJadi koordinat titik $C = (6, 5)$.\n\n**Langkah 2: Hitung $a + b$**\n\n$$\na + b = 6 + 5 = 11\n$$\n\n**Kesimpulan:** Jadi, nilai $a + b$ adalah **$11$** (Jawaban: **C**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to07-diagram06.png"
   },
   {
     "id": 7,
-    "pertanyaan": "Trapesium sama kaki ABCD memiliki A(1,1), B(5,1), D(0,5), AB sejajar DC, dan garis k melalui C sejajar AD. Keliling trapesium adalah ...",
+    "pertanyaan": "Trapesium sama kaki $ABCD$ memiliki $A(1, 1), B(5, 1), D(0, 5)$, $AB$ sejajar $DC$, dan garis $k$ melalui $C$ sejajar $AD$. Keliling trapesium adalah ...",
     "pilihan": [
-      "$8+\\sqrt{17}$",
-      "$6+2\\sqrt{17}$",
-      "$10+2\\sqrt{17}$",
-      "$8+2\\sqrt5$",
+      "$8 + \\sqrt{17}$",
+      "$6 + 2\\sqrt{17}$",
+      "$10 + 2\\sqrt{17}$",
+      "$8 + 2\\sqrt{5}$",
       "20"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nAB=4, DC=6, AD=BC=$\\sqrt{1+16}=\\sqrt{17}$. Jumlah $10+2\\sqrt{17}$.\n\n**Kesimpulan:** Pilihan C: $10+2\\sqrt{17}$.",
+    "pembahasan": "**Langkah 1: Hitung panjang keempat sisi trapesium**\n\nDengan $C = (6, 5)$:\n\n- $AB = |5 - 1| = 4$\n- $DC = |6 - 0| = 6$\n- $AD = BC = \\sqrt{(1 - 0)^2 + (1 - 5)^2} = \\sqrt{1 + 16} = \\sqrt{17}$\n\n**Langkah 2: Jumlahkan seluruh sisi**\n\n$$\nK = AB + DC + AD + BC = 4 + 6 + \\sqrt{17} + \\sqrt{17} = 10 + 2\\sqrt{17}\n$$\n\n**Kesimpulan:** Jadi, keliling trapesium adalah **$10 + 2\\sqrt{17}$** (Jawaban: **C**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to07-diagram06.png"
   },
   {
     "id": 8,
-    "pertanyaan": "Trapesium sama kaki ABCD memiliki A(1,1), B(5,1), D(0,5), AB sejajar DC, dan garis k melalui C sejajar AD. Persamaan garis k adalah ...",
+    "pertanyaan": "Trapesium sama kaki $ABCD$ memiliki $A(1, 1), B(5, 1), D(0, 5)$, $AB$ sejajar $DC$, dan garis $k$ melalui $C$ sejajar $AD$. Persamaan garis $k$ adalah ...",
     "pilihan": [
-      "y=2x−7",
-      "y=4x−29",
-      "y=−4x+29",
-      "y=2x−17",
-      "y=4x−19"
+      "$y = 2x - 7$",
+      "$y = 4x - 29$",
+      "$y = -4x + 29$",
+      "$y = 2x - 17$",
+      "$y = 4x - 19$"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nGradien AD=(5−1)/(0−1)=−4. Melalui C(6,5): y−5=−4(x−6), jadi y=−4x+29.\n\n**Kesimpulan:** Pilihan C: y=−4x+29.",
+    "pembahasan": "**Langkah 1: Hitung gradien garis $AD$**\n\n$$\nm_{AD} = \\frac{y_D - y_A}{x_D - x_A} = \\frac{5 - 1}{0 - 1} = \\frac{4}{-1} = -4\n$$\n\nKarena garis $k$ sejajar $AD$, maka gradien garis $k$ adalah $m_k = -4$.\n\n**Langkah 2: Susun persamaan garis $k$ melalui $C(6, 5)$**\n\n$$\n\\begin{aligned}\ny - y_1 &= m_k(x - x_1) \\\\\ny - 5 &= -4(x - 6) \\\\\ny - 5 &= -4x + 24 \\\\\ny &= -4x + 29\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, persamaan garis $k$ adalah **$y = -4x + 29$** (Jawaban: **C**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to07-diagram06.png"
   },
   {
     "id": 9,
-    "pertanyaan": "Jika $r=1+1/3+1/9+1/27$ dan $s=1+r/3$, nilai s−r adalah ...",
+    "pertanyaan": "Jika $r = 1 + \\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27}$ dan $s = 1 + \\frac{r}{3}$, nilai $s - r$ adalah ...",
     "pilihan": [
-      "−1/81",
-      "−1/27",
-      "1/9",
-      "1/27",
-      "1/81"
+      "$-\\frac{1}{81}$",
+      "$-\\frac{1}{27}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{1}{81}$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\ns=1+1/3+1/9+1/27+1/81. Selisih 1/81.\n\n**Kesimpulan:** Pilihan E: 1/81."
+    "pembahasan": "**Langkah 1: Uraikan nilai $s = 1 + \\frac{r}{3}$**\n\n$$\n\\begin{aligned}\ns &= 1 + \\frac{1}{3}\\left(1 + \\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27}\\right) \\\\\n&= 1 + \\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27} + \\frac{1}{81}\n\\end{aligned}\n$$\n\n**Langkah 2: Hitung selisih $s - r$**\n\n$$\ns - r = \\left(1 + \\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27} + \\frac{1}{81}\\right) - \\left(1 + \\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27}\\right) = \\frac{1}{81}\n$$\n\n**Kesimpulan:** Jadi, nilai $s - r$ adalah **$\\frac{1}{81}$** (Jawaban: **E**)."
   },
   {
     "id": 10,
-    "pertanyaan": "Barisan aritmetika memiliki U₅+U₆=2 dan U₇+U₈=8. Jumlah 10 suku pertama adalah ...",
+    "pertanyaan": "Barisan aritmetika memiliki $U_5 + U_6 = 2$ dan $U_7 + U_8 = 8$. Jumlah $10$ suku pertama adalah ...",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nPasangan suku yang simetris terhadap pusat 5,5 selalu berjumlah U₅+U₆=2. Ada 5 pasangan, total 10.\n\n**Kesimpulan:** Jawaban: 10.",
+    "pembahasan": "**Langkah 1: Gunakan sifat simetri pasangan suku barisan aritmetika**\n\nPada barisan aritmetika, setiap pasangan suku yang berjarak sama dari tengah memiliki jumlah yang sama:\n\n$$\nU_1 + U_{10} = U_2 + U_9 = U_3 + U_8 = U_4 + U_7 = U_5 + U_6 = 2\n$$\n\n**Langkah 2: Hitung jumlah $10$ suku pertama ($S_{10}$)**\n\nTerdapat $5$ pasangan suku yang masing-masing berjumlah $2$:\n\n$$\nS_{10} = 5 \\times (U_5 + U_6) = 5 \\times 2 = 10\n$$\n\n**Kesimpulan:** Jadi, jumlah $10$ suku pertamanya adalah **$10$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "10"
@@ -136,7 +136,7 @@
   },
   {
     "id": 11,
-    "pertanyaan": "x,y bilangan bulat positif dan $(1/7)^x(1/8)^{12}=(1/28)^{18y}$. Nilai y−x adalah ...",
+    "pertanyaan": "$x, y$ bilangan bulat positif dan $\\left(\\frac{1}{7}\\right)^x \\left(\\frac{1}{8}\\right)^{12} = \\left(\\frac{1}{28}\\right)^{18y}$. Nilai $y - x$ adalah ...",
     "pilihan": [
       "−18",
       "−17",
@@ -145,11 +145,11 @@
       "18"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nSamakan pangkat prima 2: 36=36y, y=1. Pangkat 7: x=18y=18. y−x=−17.\n\n**Kesimpulan:** Pilihan B: −17."
+    "pembahasan": "**Langkah 1: Ubah semua bilangan ke dalam faktor prima $2$ dan $7$**\n\n$$\n\\left(7^{-1}\\right)^x \\left(2^{-3}\\right)^{12} = \\left(2^{-2} \\cdot 7^{-1}\\right)^{18y}\n$$\n\n$$\n7^{-x} \\cdot 2^{-36} = 2^{-36y} \\cdot 7^{-18y}\n$$\n\n**Langkah 2: Samakan pangkat masing-masing basis prima**\n\n- Basis $2$: $-36 = -36y \\Rightarrow y = 1$\n- Basis $7$: $-x = -18y \\Rightarrow x = 18(1) = 18$\n\n**Langkah 3: Hitung $y - x$**\n\n$$\ny - x = 1 - 18 = -17\n$$\n\n**Kesimpulan:** Jadi, nilai $y - x$ adalah **$-17$** (Jawaban: **B**)."
   },
   {
     "id": 12,
-    "pertanyaan": "Persegi besar dibagi menjadi 4 persegi panjang kongruen mengelilingi persegi kecil, seperti gambar. Keliling setiap persegi panjang 16 cm dan luas persegi besar empat kali luas persegi dalam. Luas persegi besar adalah ...",
+    "pertanyaan": "Persegi besar dibagi menjadi $4$ persegi panjang kongruen mengelilingi persegi kecil, seperti gambar. Keliling setiap persegi panjang $16\\text{ cm}$ dan luas persegi besar empat kali luas persegi dalam. Luas persegi besar adalah ...",
     "pilihan": [
       "4",
       "16",
@@ -158,12 +158,12 @@
       "256"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nJika panjang dan lebar persegi panjang a,b maka sisi persegi luar a+b=8. Luas 64 cm².\n\n**Kesimpulan:** Pilihan D: 64.",
+    "pembahasan": "**Langkah 1: Tentukan panjang sisi persegi besar**\n\nMisalkan panjang dan lebar setiap persegi panjang adalah $a$ dan $b$. Dari keliling setiap persegi panjang $16\\text{ cm}$:\n\n$$\n2(a + b) = 16 \\Rightarrow a + b = 8\\text{ cm}\n$$\n\nBerdasarkan gambar, panjang sisi persegi besar adalah $s = a + b = 8\\text{ cm}$.\n\n**Langkah 2: Hitung luas persegi besar**\n\n$$\nL = s^2 = 8^2 = 64\\text{ cm}^2\n$$\n\n**Kesimpulan:** Jadi, luas persegi besar adalah **$64\\text{ cm}^2$** (Jawaban: **D**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to07-diagram12.png"
   },
   {
     "id": 13,
-    "pertanyaan": "Empat kali angka w sama dengan w dikurangi 4. Nilai 3w adalah ...",
+    "pertanyaan": "Empat kali angka $w$ sama dengan $w$ dikurangi $4$. Nilai $3w$ adalah ...",
     "pilihan": [
       "−4",
       "−2",
@@ -172,27 +172,27 @@
       "4"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n$4w=w-4$, jadi 3w=−4.\n\n**Kesimpulan:** Pilihan A: −4."
+    "pembahasan": "**Langkah 1: Terjemahkan kalimat ke dalam persamaan matematika**\n\n$$\n4w = w - 4\n$$\n\n**Langkah 2: Kurangi kedua ruas dengan $w$**\n\n$$\n4w - w = -4 \\Rightarrow 3w = -4\n$$\n\n**Kesimpulan:** Jadi, nilai $3w$ adalah **$-4$** (Jawaban: **A**)."
   },
   {
     "id": 14,
-    "pertanyaan": "Jika $x+2y=2b+1$ dan $3x-y=b+q$, nilai 5x−4y adalah ...",
+    "pertanyaan": "Jika $x + 2y = 2b + 1$ dan $3x - y = b + q$, nilai $5x - 4y$ adalah ...",
     "pilihan": [
-      "2b+2q−1",
-      "b+q−1",
-      "q−1",
-      "2q−1",
-      "2b−1"
+      "$2b + 2q - 1$",
+      "$b + q - 1$",
+      "$q - 1$",
+      "$2q - 1$",
+      "$2b - 1$"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nKurangi dua kali persamaan kedua dengan persamaan pertama: $2(3x-y)-(x+2y)=2q-1$.\n\n**Kesimpulan:** Pilihan D: 2q−1."
+    "pembahasan": "**Langkah 1: Eliminasi variabel $b$ dengan mengombinasikan kedua persamaan**\n\nKalikan persamaan kedua dengan $2$, lalu kurangkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n2(3x - y) - (x + 2y) &= 2(b + q) - (2b + 1) \\\\\n6x - 2y - x - 2y &= 2b + 2q - 2b - 1 \\\\\n5x - 4y &= 2q - 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $5x - 4y$ adalah **$2q - 1$** (Jawaban: **D**)."
   },
   {
     "id": 15,
-    "pertanyaan": "Survei 240 keluarga: hanya sepeda 20, hanya motor 24, hanya mobil 26, sepeda dan motor 60, motor dan mobil 86, sepeda dan mobil 75, ketiganya 42 (irisan pasangan termasuk ketiganya).",
+    "pertanyaan": "Survei $240$ keluarga: hanya sepeda $20$, hanya motor $24$, hanya mobil $26$, sepeda dan motor $60$, motor dan mobil $86$, sepeda dan mobil $75$, ketiganya $42$ (irisan pasangan termasuk ketiganya).",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nTepat satu =70; tepat dua =18+44+33=95. Pemilik sepeda 20+18+33+42=113, motor 24+18+44+42=128. Tidak punya kendaraan 240−70−95−42=33.\n\n**Kesimpulan:** Urutan: Benar, Benar, Salah, Salah.",
+    "pembahasan": "**Langkah 1: Hitung banyak keluarga pada setiap bagian diagram Venn**\n\n- **Tepat satu jenis:** $20 + 24 + 26 = 70$ keluarga.\n- **Hanya dua jenis (irisan pasangan dikurangi $42$):**\n  - Hanya sepeda & motor: $60 - 42 = 18$\n  - Hanya motor & mobil: $86 - 42 = 44$\n  - Hanya sepeda & mobil: $75 - 42 = 33$\n  - **Total tepat dua jenis:** $18 + 44 + 33 = 95$ keluarga.\n- **Total pemilik sepeda:** $20 + 18 + 33 + 42 = 113$ keluarga.\n- **Total pemilik motor:** $24 + 18 + 44 + 42 = 128$ keluarga.\n- **Tidak memiliki kendaraan:** $240 - (70 + 95 + 42) = 240 - 207 = 33$ keluarga.\n\n**Langkah 2: Uji keempat pernyataan**\n\n- Pernyataan 1 ($70$ tepat satu jenis): **Benar**.\n- Pernyataan 2 ($95$ tepat dua jenis): **Benar**.\n- Pernyataan 3 (sepeda $>$ motor): $113 < 128$. **Salah**.\n- Pernyataan 4 ($34$ tidak punya kendaraan): seharusnya $33$. **Salah**.\n\n**Kesimpulan:** Jadi, urutan kebenaran pernyataan adalah **Benar, Benar, Salah, Salah**.",
     "checkbox_tabel": {
       "header": [
         "Benar",
@@ -238,7 +238,7 @@
   },
   {
     "id": 16,
-    "pertanyaan": "Manakah benar untuk semua bilangan asli a?\n(1) 2a²+2a−1 ganjil\n(2) (a−1)²+a genap\n(3) 4a²−2a genap\n(4) (2a−1)² genap",
+    "pertanyaan": "Manakah benar untuk semua bilangan asli $a$?\n(1) $2a^2 + 2a - 1$ ganjil\n(2) $(a - 1)^2 + a$ genap\n(3) $4a^2 - 2a$ genap\n(4) $(2a - 1)^2$ genap",
     "pilihan": [
       "(1), (2), dan (3)",
       "(1) dan (3)",
@@ -247,11 +247,11 @@
       "Semua pernyataan"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) genap dikurangi 1 ganjil; (2) ekspresi a²−a+1 selalu ganjil; (3) faktor 2; (4) kuadrat bilangan ganjil ganjil.\n\n**Kesimpulan:** Pilihan B: (1) dan (3)."
+    "pembahasan": "**Langkah 1: Uji paritas (ganjil/genap) masing-masing pernyataan**\n\n- **(1) $2a^2 + 2a - 1 = 2(a^2 + a) - 1$:** bilangan genap dikurangi $1$ selalu **ganjil**. **(Benar)**\n- **(2) $(a - 1)^2 + a = a^2 - a + 1 = a(a - 1) + 1$:** karena $a(a - 1)$ perkalian dua bilangan berurutan (selalu genap), ditambah $1$ hasilnya selalu **ganjil**. **(Salah)**\n- **(3) $4a^2 - 2a = 2(2a^2 - a)$:** memiliki faktor $2$, sehingga selalu **genap**. **(Benar)**\n- **(4) $(2a - 1)^2$:** kuadrat dari bilangan ganjil selalu **ganjil**. **(Salah)**\n\n**Kesimpulan:** Jadi, pernyataan yang benar adalah **(1) dan (3)** (Jawaban: **B**)."
   },
   {
     "id": 17,
-    "pertanyaan": "Segitiga sama sisi PQR sisi 8, luas L₁. S,T titik tengah PQ,QR. U berada dalam segitiga PQR, luas STU=L₂.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Segitiga sama sisi $PQR$ sisi $8$, luas $L_1$. $S, T$ titik tengah $PQ, QR$. $U$ berada dalam segitiga $PQR$, luas $STU = L_2$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -259,7 +259,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nST=PR/2. Jarak maksimum U ke ST adalah setengah tinggi PQR. Maka L₂/L₁≤1/4<1/3.\n\n**Kesimpulan:** Pilihan B: P < Q.",
+    "pembahasan": "**Langkah 1: Hubungkan alas dan tinggi $\\triangle STU$ dengan $\\triangle PQR$**\n\n- Karena $S$ dan $T$ titik tengah $PQ$ dan $QR$, maka $ST = \\frac{1}{2}PR$.\n- Karena $U$ berada di dalam $\\triangle PQR$, jarak maksimum titik $U$ ke garis $ST$ adalah $\\frac{1}{2}$ dari tinggi $\\triangle PQR$ (yaitu saat $U$ mendekati titik $Q$ atau sisi $PR$).\n\n**Langkah 2: Bandingkan $P = \\frac{L_2}{L_1}$ dan $Q = \\frac{1}{3}$**\n\n$$\n\\frac{L_2}{L_1} = \\frac{\\frac{1}{2} \\cdot ST \\cdot t_U}{\\frac{1}{2} \\cdot PR \\cdot t_{PQR}} \\le \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}\n$$\n\nKarena $\\frac{1}{4} < \\frac{1}{3}$, maka $P < Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P < Q$** (Jawaban: **B**).",
     "tabel": {
       "header": [
         "P",
@@ -267,15 +267,15 @@
       ],
       "rows": [
         [
-          "L₂/L₁",
-          "1/3"
+          "$\\frac{L_2}{L_1}$",
+          "$\\frac{1}{3}$"
         ]
       ]
     }
   },
   {
     "id": 18,
-    "pertanyaan": "Diketahui $f(x+1)=x^2-4x-32$.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Diketahui $f(x + 1) = x^2 - 4x - 32$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -283,7 +283,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nf(−3) diperoleh x=−4: 16+16−32=0. f(9) dari x=8: 64−32−32=0.\n\n**Kesimpulan:** Pilihan C: P = Q.",
+    "pembahasan": "**Langkah 1: Hitung $f(-3)$**\n\nAgar $x + 1 = -3$, ambil $x = -4$:\n\n$$\nf(-3) = (-4)^2 - 4(-4) - 32 = 16 + 16 - 32 = 0\n$$\n\n**Langkah 2: Hitung $f(9)$**\n\nAgar $x + 1 = 9$, ambil $x = 8$:\n\n$$\nf(9) = 8^2 - 4(8) - 32 = 64 - 32 - 32 = 0\n$$\n\n**Langkah 3: Bandingkan $P$ dan $Q$**\n\nUntuk kedua nilai $a$, didapat $P = 0$ dan $Q = 0$, sehingga $P = Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P = Q$** (Jawaban: **C**).",
     "tabel": {
       "header": [
         "P",
@@ -291,7 +291,7 @@
       ],
       "rows": [
         [
-          "f(a), a=−3 atau 9",
+          "$f(a),\\; a = -3 \\text{ atau } 9$",
           "0"
         ]
       ]
@@ -299,7 +299,7 @@
   },
   {
     "id": 19,
-    "pertanyaan": "Barisan 4,m,16,... . Apakah 32 salah satu sukunya?\n\n(1) m bilangan bulat genap.\n(2) Selisih antara dua suku berurutan selalu sama.\n\nTentukan kecukupan data.",
+    "pertanyaan": "Barisan $4, m, 16, \\dots$. Apakah $32$ salah satu sukunya?\n\n(1) $m$ bilangan bulat genap.\n(2) Selisih antara dua suku berurutan selalu sama.\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -308,11 +308,11 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) m genap belum menentukan aturan barisan; 32 dapat muncul atau tidak.\n\n(2) Beda aritmetika (16−4)/2=6. Persamaan 4+6(n−1)=32 tidak memiliki solusi n bulat. Jadi (2) menjawab pasti tidak.\n\n**Kesimpulan:** Pilihan B."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $m$ bilangan bulat genap**\n\nPernyataan ini belum menentukan aturan barisan (bisa geometri $4, 8, 16, 32, \\dots$ atau barisan lain yang tidak memuat $32$). **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) selisih dua suku berurutan selalu sama**\n\nIni berarti barisan tersebut adalah barisan aritmetika dengan beda:\n\n$$\nb = \\frac{16 - 4}{2} = 6\n$$\n\nCek apakah $32$ merupakan suku ke-$n$ ($n$ bilangan bulat positif):\n\n$$\n4 + 6(n - 1) = 32 \\Rightarrow 6(n - 1) = 28 \\Rightarrow n - 1 = \\frac{28}{6}\n$$\n\nKarena tidak menghasilkan $n$ bulat, maka $32$ pasti **BUKAN** salah satu sukunya (menjawab **TIDAK** dengan pasti). **CUKUP**.\n\n**Kesimpulan:** Jadi, **(2) saja cukup, (1) saja tidak cukup** (Jawaban: **B**)."
   },
   {
     "id": 20,
-    "pertanyaan": "Apakah garis y=mx+c memotong parabola $y=(x-2)^2+2$?\n\n(1) m>0\n(2) c>1\n\nTentukan kecukupan data.",
+    "pertanyaan": "Apakah garis $y = mx + c$ memotong parabola $y = (x - 2)^2 + 2$?\n\n(1) $m > 0$\n(2) $c > 1$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -321,6 +321,6 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nDiskriminan $(4+m)^2-4(6-c)$. Bahkan bersama: m=0,1,c=1,1 memberi nilai negatif, m=2,c=2 memberi nilai positif. Belum cukup.\n\n**Kesimpulan:** Pilihan E: Keduanya bersama tidak cukup."
+    "pembahasan": "**Langkah 1: Bentuk persamaan kuadrat gabungan**\n\n$$\n\\begin{aligned}\n(x - 2)^2 + 2 &= mx + c \\\\\nx^2 - 4x + 4 + 2 &= mx + c \\\\\nx^2 - (4 + m)x + (6 - c) &= 0\n\\end{aligned}\n$$\n\nDiskriminannya adalah $D = (4 + m)^2 - 4(6 - c)$.\n\n**Langkah 2: Uji kedua pernyataan bersama ($m > 0$ dan $c > 1$)**\n\n- Ambil $m = 0{,}1$ dan $c = 1{,}1$:\n\n$$\nD = (4{,}1)^2 - 4(4{,}9) = 16{,}81 - 19{,}6 = -2{,}79 < 0 \\quad (\\text{tidak memotong})\n$$\n\n- Ambil $m = 2$ dan $c = 2$:\n\n$$\nD = (6)^2 - 4(4) = 36 - 16 = 20 > 0 \\quad (\\text{memotong})\n$$\n\nKarena kedua pernyataan bersama masih memberikan hasil yang tidak konsisten, maka **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **Keduanya bersama tidak cukup** (Jawaban: **E**)."
   }
 ]
