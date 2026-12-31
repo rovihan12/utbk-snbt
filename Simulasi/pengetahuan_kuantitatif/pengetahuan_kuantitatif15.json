@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Bilangan positif p memenuhi p<15.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Bilangan positif $p$ memenuhi $p < 15$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -9,7 +9,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nKuadrat monoton naik untuk bilangan positif. p²<n².\n\n**Kesimpulan:** Pilihan B: P < Q.",
+    "pembahasan": "**Langkah 1: Kuadratkan kedua ruas pertidaksamaan**\n\nKarena $p > 0$ (positif) dan fungsi kuadrat bersifat naik untuk bilangan positif:\n\n$$\n0 < p < 15 \\Rightarrow p^2 < 15^2 \\Rightarrow p^2 < 225\n$$\n\n**Langkah 2: Bandingkan $P$ dan $Q$**\n\nDidapat $P = p^2 < 225$ dan $Q = 225$, sehingga $P < Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P < Q$** (Jawaban: **B**).",
     "tabel": {
       "header": [
         "P",
@@ -17,7 +17,7 @@
       ],
       "rows": [
         [
-          "p²",
+          "$p^2$",
           "225"
         ]
       ]
@@ -25,7 +25,7 @@
   },
   {
     "id": 2,
-    "pertanyaan": "Harga barang Rp300.000 mendapat diskon 25%. Berapa harga setelah diskon (rupiah)?",
+    "pertanyaan": "Harga barang Rp300.000 mendapat diskon $25\\%$. Berapa harga setelah diskon (rupiah)?",
     "pilihan": [
       "235000",
       "75000",
@@ -34,14 +34,14 @@
       "225000"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nBagian yang dibayar 75%. H=300000×75/100=225000.\n\n**Kesimpulan:** Pilihan E: 225000."
+    "pembahasan": "**Langkah 1: Tentukan persentase harga yang harus dibayar**\n\n$$\n100\\% - 25\\% = 75\\%\n$$\n\n**Langkah 2: Hitung harga setelah diskon**\n\n$$\n\\begin{aligned}\n\\text{Harga Akhir} &= \\frac{75}{100} \\times 300.000 \\\\\n&= 75 \\times 3.000 = 225.000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, harga setelah diskon adalah **Rp$225.000$** (Jawaban: **E**)."
   },
   {
     "id": 3,
-    "pertanyaan": "Persegi panjang memiliki sisi 7 cm dan 12 cm. Tentukan kebenaran setiap pernyataan.",
+    "pertanyaan": "Persegi panjang memiliki sisi $7\\text{ cm}$ dan $12\\text{ cm}$. Tentukan kebenaran setiap pernyataan.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nLuas a×b=84; keliling 2(a+b)=38; diagonal kuadrat a²+b²=193.\n\n**Kesimpulan:** Urutan: Benar, Benar, Salah.",
+    "pembahasan": "**Langkah 1: Hitung besaran-besaran persegi panjang ($p = 12$, $l = 7$)**\n\n- **Luas:** $L = p \\times l = 12 \\times 7 = 84\\text{ cm}^2$\n- **Kuadrat diagonal:** $d^2 = p^2 + l^2 = 12^2 + 7^2 = 144 + 49 = 193\\text{ cm}^2$\n- **Keliling:** $K = 2(p + l) = 2(12 + 7) = 2(19) = 38\\text{ cm}$\n\n**Langkah 2: Uji ketiga pernyataan**\n\n- Luasnya $84\\text{ cm}^2$. **(Benar)**\n- Kuadrat diagonalnya $193\\text{ cm}^2$. **(Benar)**\n- Kelilingnya $40\\text{ cm}$ (seharusnya $38\\text{ cm}$). **(Salah)**\n\n**Kesimpulan:** Jadi, urutan kebenaran pernyataan adalah **Benar, Benar, Salah**.",
     "checkbox_tabel": {
       "header": [
         "Benar",
@@ -49,21 +49,21 @@
       ],
       "rows": [
         {
-          "label": "Luasnya 84 cm².",
+          "label": "Luasnya $84\\text{ cm}^2$.",
           "values": [
             true,
             false
           ]
         },
         {
-          "label": "Kuadrat diagonalnya 193 cm².",
+          "label": "Kuadrat diagonalnya $193\\text{ cm}^2$.",
           "values": [
             true,
             false
           ]
         },
         {
-          "label": "Kelilingnya 40 cm.",
+          "label": "Kelilingnya $40\\text{ cm}$.",
           "values": [
             false,
             true
@@ -79,7 +79,7 @@
   },
   {
     "id": 4,
-    "pertanyaan": "x bilangan bulat positif. Apakah x>10?\n\n(1) x≥11\n(2) x<12\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x$ bilangan bulat positif. Apakah $x > 10$?\n\n(1) $x \\ge 11$\n(2) $x < 12$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -88,11 +88,11 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) pasti ya. (2) x dapat 10 atau 11, sehingga belum pasti.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x \\ge 11$**\n\nSemua bilangan bulat yang lebih besar atau sama dengan $11$ pasti lebih besar dari $10$ (menjawab **YA** dengan pasti). **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $x < 12$**\n\nNilai $x$ bisa berupa $11$ (menjawab **YA**, karena $11 > 10$) atau $10, 9, \\dots$ (menjawab **TIDAK**). Karena tidak konsisten, maka **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   },
   {
     "id": 5,
-    "pertanyaan": "Tali sepanjang 84 cm dibagi menjadi tiga bagian dalam rasio 2:3:7. Bagian terpanjang dipotong lagi menjadi dua bagian dalam rasio 3:4. Panjang bagian lebih pendek dari potongan terakhir adalah ... cm.",
+    "pertanyaan": "Tali sepanjang $84\\text{ cm}$ dibagi menjadi tiga bagian dalam rasio $2:3:7$. Bagian terpanjang dipotong lagi menjadi dua bagian dalam rasio $3:4$. Panjang bagian lebih pendek dari potongan terakhir adalah ... cm.",
     "pilihan": [
       "21",
       "14",
@@ -101,11 +101,11 @@
       "28"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nBagian terpanjang =7/12×84=49 cm. Bagian 3/7 dari 49 =21 cm.\n\n**Kesimpulan:** Pilihan A: 21."
+    "pembahasan": "**Langkah 1: Hitung panjang bagian terpanjang**\n\nTotal rasio pertama adalah $2 + 3 + 7 = 12$:\n\n$$\n\\text{Bagian terpanjang} = \\frac{7}{12} \\times 84 = 49\\text{ cm}\n$$\n\n**Langkah 2: Hitung panjang bagian lebih pendek dari potongan kedua**\n\nTotal rasio kedua adalah $3 + 4 = 7$:\n\n$$\n\\text{Bagian lebih pendek} = \\frac{3}{7} \\times 49 = 21\\text{ cm}\n$$\n\n**Kesimpulan:** Jadi, panjang bagian lebih pendek dari potongan terakhir adalah **$21$ cm** (Jawaban: **A**)."
   },
   {
     "id": 6,
-    "pertanyaan": "Nilai (91+9) ÷ 7 adalah ...",
+    "pertanyaan": "Nilai $(91 + 9) \\div 7$ adalah ...",
     "pilihan": [
       "13",
       "$\\frac{82}{7}$",
@@ -114,11 +114,11 @@
       "22"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nPisahkan pembilang: 91/7+9/7=13+$\\frac{9}{7}$, hasil $\\frac{100}{7}$.\n\n**Kesimpulan:** Pilihan D: $\\frac{100}{7}$."
+    "pembahasan": "**Langkah 1: Kerjakan operasi di dalam tanda kurung**\n\n$$\n91 + 9 = 100\n$$\n\n**Langkah 2: Bagi hasilnya dengan $7$**\n\n$$\n\\frac{100}{7}\n$$\n\n**Kesimpulan:** Jadi, nilai dari $(91 + 9) \\div 7$ adalah **$\\frac{100}{7}$** (Jawaban: **D**)."
   },
   {
     "id": 7,
-    "pertanyaan": "Barisan aritmetika memiliki suku pertama 8 dan beda 3. Jumlah 13 suku pertamanya adalah ...",
+    "pertanyaan": "Barisan aritmetika memiliki suku pertama $8$ dan beda $3$. Jumlah $13$ suku pertamanya adalah ...",
     "pilihan": [
       "572",
       "330",
@@ -127,7 +127,7 @@
       "341"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nSuku ke-13 = 8+(13−1)×3=44. Jumlah Sₙ=n(a+Uₙ)/2=13×(8+44)/2=338.\n\n**Kesimpulan:** Pilihan D: 338."
+    "pembahasan": "**Langkah 1: Cari suku ke-13 ($U_{13}$)**\n\n$$\nU_n = a + (n - 1)b\n$$\n\n$$\nU_{13} = 8 + (13 - 1) \\times 3 = 8 + 36 = 44\n$$\n\n**Langkah 2: Hitung jumlah 13 suku pertama ($S_{13}$)**\n\n$$\n\\begin{aligned}\nS_{13} &= \\frac{n}{2}(a + U_{13}) \\\\\n&= \\frac{13}{2}(8 + 44) \\\\\n&= \\frac{13}{2}(52) = 13 \\times 26 = 338\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah $13$ suku pertamanya adalah **$338$** (Jawaban: **D**)."
   },
   {
     "id": 8,
@@ -140,7 +140,7 @@
       "79"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlahkan nilai: 17+20+22+24=83.\n\n**Kesimpulan:** Pilihan A: 83.",
+    "pembahasan": "**Langkah 1: Catat jumlah pesanan kue setiap hari dari diagram**\n\n- Senin: $17$\n- Selasa: $20$\n- Rabu: $22$\n- Kamis: $24$\n\n**Langkah 2: Jumlahkan seluruh pesanan kue**\n\n$$\n\\text{Total} = 17 + 20 + 22 + 24 = 83\n$$\n\n**Kesimpulan:** Jadi, total pesanan kue adalah **$83$** (Jawaban: **A**).",
     "chart": {
       "labels": [
         "Senin",
@@ -194,7 +194,7 @@
   },
   {
     "id": 9,
-    "pertanyaan": "Prisma dengan alas segitiga siku-siku bersisi tegak 16 cm dan 10 cm memiliki tinggi 11 cm. Tentukan volume (cm³).",
+    "pertanyaan": "Prisma dengan alas segitiga siku-siku bersisi tegak $16\\text{ cm}$ dan $10\\text{ cm}$ memiliki tinggi $11\\text{ cm}$. Tentukan volume ($\\text{cm}^3$).",
     "pilihan": [
       "960",
       "800",
@@ -203,11 +203,11 @@
       "720"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nLuas alas (16×10)/2=80. Volume = 80×11=880.\n\n**Kesimpulan:** Pilihan C: 880."
+    "pembahasan": "**Langkah 1: Hitung luas alas segitiga siku-siku**\n\n$$\nL_{\\text{alas}} = \\frac{1}{2} \\times 16 \\times 10 = 80\\text{ cm}^2\n$$\n\n**Langkah 2: Hitung volume prisma ($t = 11\\text{ cm}$)**\n\n$$\nV = L_{\\text{alas}} \\times t = 80 \\times 11 = 880\\text{ cm}^3\n$$\n\n**Kesimpulan:** Jadi, volume prisma tersebut adalah **$880\\text{ cm}^3$** (Jawaban: **C**)."
   },
   {
     "id": 10,
-    "pertanyaan": "Nilai produk $\\frac{2}{3}×\\frac{3}{4}×\\cdots×\\frac{19}{20}$ adalah ...",
+    "pertanyaan": "Nilai produk $\\frac{2}{3} \\times \\frac{3}{4} \\times \\cdots \\times \\frac{19}{20}$ adalah ...",
     "pilihan": [
       "$\\frac{1}{10}$",
       "$\\frac{19}{20}$",
@@ -216,11 +216,11 @@
       "$\\frac{3}{20}$"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nSemua faktor antara 3 dan 19 saling menghapus. Tersisa 2/20.\n\n**Kesimpulan:** Pilihan A: $\\frac{1}{10}$."
+    "pembahasan": "**Langkah 1: Gunakan sifat perkalian teleskopik (saling mencoret)**\n\n$$\n\\frac{2}{\\cancel{3}} \\times \\frac{\\cancel{3}}{\\cancel{4}} \\times \\frac{\\cancel{4}}{\\cancel{5}} \\times \\cdots \\times \\frac{\\cancel{19}}{20}\n$$\n\nSemua faktor antara $3$ sampai $19$ saling menghapus.\n\n**Langkah 2: Sederhanakan sisa pecahan**\n\n$$\n\\frac{2}{20} = \\frac{1}{10}\n$$\n\n**Kesimpulan:** Jadi, nilai produk tersebut adalah **$\\frac{1}{10}$** (Jawaban: **A**)."
   },
   {
     "id": 11,
-    "pertanyaan": "x,y bilangan real. Berapakah x jika x+y=15?\n\n(1) x−y=3\n(2) y>5\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x, y$ bilangan real. Berapakah $x$ jika $x + y = 15$?\n\n(1) $x - y = 3$\n(2) $y > 5$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -229,24 +229,24 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) jumlah dan selisih menentukan x=9. (2) hanya batas y, sehingga x tidak tunggal.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x - y = 3$**\n\nGabungkan dengan persamaan awal $x + y = 15$:\n\n$$\n\\begin{aligned}\n(x + y) + (x - y) &= 15 + 3 \\\\\n2x &= 18 \\\\\nx &= 9\n\\end{aligned}\n$$\n\nNilai $x$ dapat ditentukan secara tunggal ($x = 9$). **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $y > 5$**\n\nDari $x + y = 15 \\Rightarrow x = 15 - y$. Karena $y > 5$, hanya diperoleh batas $x < 10$ (tidak menghasilkan satu nilai $x$ yang tunggal). **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   },
   {
     "id": 12,
-    "pertanyaan": "Dua dadu bersisi enam dilempar bersamaan. Jika diketahui jumlah mata dadu adalah 8, peluang bahwa tepat satu dadu menunjukkan 3 adalah ...",
+    "pertanyaan": "Dua dadu bersisi enam dilempar bersamaan. Jika diketahui jumlah mata dadu adalah $8$, peluang bahwa tepat satu dadu menunjukkan $3$ adalah ...",
     "pilihan": [
-      "1/6",
-      "3/5",
-      "1/5",
-      "2/5",
-      "1/2"
+      "$\\frac{1}{6}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{2}$"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nPasangan terurut berjumlah 8: (2,6),(3,5),(4,4),(5,3),(6,2). Dua dari lima memiliki tepat satu angka 3.\n\n**Kesimpulan:** Pilihan D: 2/5."
+    "pembahasan": "**Langkah 1: Tentukan ruang sampel bersyarat (jumlah mata dadu $= 8$)**\n\nPasangan terurut yang mungkin adalah:\n\n$$\n\\{(2, 6), (3, 5), (4, 4), (5, 3), (6, 2)\\}\n$$\n\nTerdapat $n(S) = 5$ kemungkinan.\n\n**Langkah 2: Tentukan kejadian tepat satu dadu menunjukkan $3$**\n\nPasangan yang memenuhi adalah $\\{(3, 5), (5, 3)\\}$, sehingga $n(A) = 2$.\n\n**Langkah 3: Hitung peluangnya**\n\n$$\nP(A) = \\frac{n(A)}{n(S)} = \\frac{2}{5}\n$$\n\n**Kesimpulan:** Jadi, peluangnya adalah **$\\frac{2}{5}$** (Jawaban: **D**)."
   },
   {
     "id": 13,
-    "pertanyaan": "Dari 9 siswa dan 7 siswi dipilih dua orang, tepat satu siswa dan satu siswi. Banyak cara memilih adalah ...",
+    "pertanyaan": "Dari $9$ siswa dan $7$ siswi dipilih dua orang, tepat satu siswa dan satu siswi. Banyak cara memilih adalah ...",
     "pilihan": [
       "56",
       "120",
@@ -255,7 +255,7 @@
       "54"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nPilih siswa 9 cara dan siswi 7 cara. Aturan perkalian memberi 63.\n\n**Kesimpulan:** Pilihan C: 63."
+    "pembahasan": "**Langkah 1: Tentukan banyak cara memilih masing-masing**\n\n- Memilih $1$ siswa dari $9$ siswa: $9$ cara\n- Memilih $1$ siswi dari $7$ siswi: $7$ cara\n\n**Langkah 2: Gunakan aturan perkalian**\n\n$$\n\\text{Total cara} = 9 \\times 7 = 63\n$$\n\n**Kesimpulan:** Jadi, banyak cara memilih adalah **$63$** (Jawaban: **C**)."
   },
   {
     "id": 14,
@@ -268,7 +268,7 @@
       "$\\frac{178}{29}$"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah frekuensi 29. Jumlah nilai berbobot 120. Rata-rata $\\frac{120}{29}$.\n\n**Kesimpulan:** Pilihan D: $\\frac{120}{29}$.",
+    "pembahasan": "**Langkah 1: Hitung jumlah frekuensi ($\\sum f$)**\n\n$$\n\\sum f = 7 + 13 + 9 = 29\n$$\n\n**Langkah 2: Hitung jumlah hasil kali nilai dan frekuensi ($\\sum x_i f_i$)**\n\n$$\n\\sum x_i f_i = (2 \\times 7) + (4 \\times 13) + (6 \\times 9) = 14 + 52 + 54 = 120\n$$\n\n**Langkah 3: Hitung rata-rata tertimbang**\n\n$$\n\\bar{x} = \\frac{\\sum x_i f_i}{\\sum f} = \\frac{120}{29}\n$$\n\n**Kesimpulan:** Jadi, rata-rata tertimbangnya adalah **$\\frac{120}{29}$** (Jawaban: **D**).",
     "tabel": {
       "header": [
         "Nilai",
@@ -292,7 +292,7 @@
   },
   {
     "id": 15,
-    "pertanyaan": "Kotak berisi 9 bola merah dan 7 bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
+    "pertanyaan": "Kotak berisi $9$ bola merah dan $7$ bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
     "pilihan": [
       "$\\frac{7}{40}$",
       "$\\frac{81}{256}$",
@@ -301,24 +301,24 @@
       "$\\frac{3}{10}$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nPeluang merah pertama 9/16, setelah itu 8/15. Produk $\\frac{3}{10}$.\n\n**Kesimpulan:** Pilihan E: $\\frac{3}{10}$."
+    "pembahasan": "**Langkah 1: Hitung peluang pengambilan pertama (merah)**\n\nTerdapat $9$ bola merah dari total $9 + 7 = 16$ bola:\n\n$$\nP(M_1) = \\frac{9}{16}\n$$\n\n**Langkah 2: Hitung peluang pengambilan kedua (merah, tanpa pengembalian)**\n\nSisa bola merah $8$ dari total sisa $15$ bola:\n\n$$\nP(M_2 \\mid M_1) = \\frac{8}{15}\n$$\n\n**Langkah 3: Kalikan kedua peluang**\n\n$$\nP(M_1 \\cap M_2) = \\frac{9}{16} \\times \\frac{8}{15} = \\frac{72}{240} = \\frac{3}{10}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya kedua bola merah adalah **$\\frac{3}{10}$** (Jawaban: **E**)."
   },
   {
     "id": 16,
-    "pertanyaan": "Tentukan penyelesaian pertidaksamaan 7x+2≤44.",
+    "pertanyaan": "Tentukan penyelesaian pertidaksamaan $7x + 2 \\le 44$.",
     "pilihan": [
-      "x≤6",
-      "x>6",
-      "x≤7",
-      "x<6",
-      "x≥6"
+      "$x \\le 6$",
+      "$x > 6$",
+      "$x \\le 7$",
+      "$x < 6$",
+      "$x \\ge 6$"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nKurangi kedua ruas dengan 2 dan bagi oleh koefisien x positif. Diperoleh x≤6.\n\n**Kesimpulan:** Pilihan A: x≤6."
+    "pembahasan": "**Langkah 1: Kurangi kedua ruas dengan $2$**\n\n$$\n\\begin{aligned}\n7x + 2 - 2 &\\le 44 - 2 \\\\\n7x &\\le 42\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi kedua ruas dengan $7$**\n\nKarena $7 > 0$, tanda pertidaksamaan tidak berubah:\n\n$$\nx \\le \\frac{42}{7} \\Rightarrow x \\le 6\n$$\n\n**Kesimpulan:** Jadi, penyelesaiannya adalah **$x \\le 6$** (Jawaban: **A**)."
   },
   {
     "id": 17,
-    "pertanyaan": "Sebuah persegi panjang memiliki panjang 32 cm dan lebar 24 cm. Panjang diagonalnya adalah ... cm.",
+    "pertanyaan": "Sebuah persegi panjang memiliki panjang $32\\text{ cm}$ dan lebar $24\\text{ cm}$. Panjang diagonalnya adalah ... cm.",
     "pilihan": [
       "56",
       "24",
@@ -327,11 +327,11 @@
       "40"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nGunakan Pythagoras: d²=32²+24²=1600, sehingga d=40.\n\n**Kesimpulan:** Pilihan E: 40."
+    "pembahasan": "**Langkah 1: Gunakan teorema Pythagoras**\n\n$$\nd^2 = p^2 + l^2\n$$\n\n**Langkah 2: Substitusikan $p = 32$ dan $l = 24$**\n\n$$\n\\begin{aligned}\nd^2 &= 32^2 + 24^2 \\\\\nd^2 &= 1024 + 576 \\\\\nd^2 &= 1600 \\\\\nd &= \\sqrt{1600} = 40\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang diagonalnya adalah **$40$ cm** (Jawaban: **E**)."
   },
   {
     "id": 18,
-    "pertanyaan": "Diketahui f(x)=7x+2. Jika f(t)=65, nilai t adalah ...",
+    "pertanyaan": "Diketahui $f(x) = 7x + 2$. Jika $f(t) = 65$, nilai $t$ adalah ...",
     "pilihan": [
       "10",
       "8",
@@ -340,20 +340,20 @@
       "9"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nSelesaikan 7t+2=65. Maka 7t=63, t=9.\n\n**Kesimpulan:** Pilihan E: 9."
+    "pembahasan": "**Langkah 1: Substitusikan $x = t$ ke fungsi $f(x)$**\n\n$$\nf(t) = 7t + 2 = 65\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $t$**\n\n$$\n\\begin{aligned}\n7t &= 65 - 2 \\\\\n7t &= 63 \\\\\nt &= \\frac{63}{7} = 9\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $t$ adalah **$9$** (Jawaban: **E**)."
   },
   {
     "id": 19,
-    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan 10. Jawaban boleh lebih dari satu.",
+    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan $10$. Jawaban boleh lebih dari satu.",
     "pilihan": [
-      "11²−10²=21",
-      "10×(10+1) adalah ganjil",
-      "10+11 adalah ganjil",
-      "10²=101",
-      "10²=100"
+      "$11^2 - 10^2 = 21$",
+      "$10 \\times (10 + 1)$ adalah ganjil",
+      "$10 + 11$ adalah ganjil",
+      "$10^2 = 101$",
+      "$10^2 = 100$"
     ],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nKuadrat 10 adalah 100. Jumlah dua bilangan berurutan ganjil, hasil kalinya genap. Selisih kuadrat berurutan 2n+1=21.\n\n**Kesimpulan:** Pilihan benar: A, C, E.",
+    "pembahasan": "**Langkah 1: Uji masing-masing pernyataan**\n\n- **A ($11^2 - 10^2 = 21$):** $121 - 100 = 21$. **(Benar)**\n- **B ($10 \\times (10 + 1)$ ganjil):** $10 \\times 11 = 110$ (bilangan genap). **(Salah)**\n- **C ($10 + 11$ ganjil):** $10 + 11 = 21$ (bilangan ganjil). **(Benar)**\n- **D ($10^2 = 101$):** Seharusnya $100$. **(Salah)**\n- **E ($10^2 = 100$):** $10 \\times 10 = 100$. **(Benar)**\n\n**Kesimpulan:** Jadi, pilihan yang benar adalah **A, C, dan E**.",
     "tipe_soal": "pilihan_ganda_kompleks",
     "jawaban_majemuk": [
       "A",
@@ -363,10 +363,10 @@
   },
   {
     "id": 20,
-    "pertanyaan": "Bilangan x,y memenuhi 2x+3y=47 dan 3x−y=10. Tentukan x+y.",
+    "pertanyaan": "Bilangan $x, y$ memenuhi $2x + 3y = 47$ dan $3x - y = 10$. Tentukan $x + y$.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah persamaan pertama dan tiga kali persamaan kedua: 11x=77, maka x=7. y=3x−10=11. Jadi x+y=18.\n\n**Kesimpulan:** Jawaban: 18.",
+    "pembahasan": "**Langkah 1: Eliminasi variabel $y$**\n\nKalikan persamaan kedua dengan $3$, lalu jumlahkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n2x + 3y &= 47 \\\\\n9x - 3y &= 30 \\\\\n\\hline\n11x &= 77 \\\\\nx &= 7\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan $x = 7$ untuk mencari $y$**\n\n$$\ny = 3x - 10 = 3(7) - 10 = 21 - 10 = 11\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 7 + 11 = 18\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y$ adalah **$18$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "18"
