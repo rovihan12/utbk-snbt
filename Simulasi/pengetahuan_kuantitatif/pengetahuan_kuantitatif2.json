@@ -1,20 +1,20 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Hasil $(1-1/2)(1-1/3)\\cdots(1-1/2025)$ adalah ...",
+    "pertanyaan": "Hasil $\\left(1 - \\frac{1}{2}\\right)\\left(1 - \\frac{1}{3}\\right) \\cdots \\left(1 - \\frac{1}{2025}\\right)$ adalah ...",
     "pilihan": [
-      "5/2025",
-      "4/2024",
-      "3/2025",
-      "2/2024",
-      "1/2025"
+      "$\\frac{5}{2025}$",
+      "$\\frac{4}{2024}$",
+      "$\\frac{3}{2025}$",
+      "$\\frac{2}{2024}$",
+      "$\\frac{1}{2025}$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nProduk teleskopis $(1/2)(2/3)\\cdots(2024/2025)=1/2025$.\n\n**Kesimpulan:** Pilihan E: 1/2025."
+    "pembahasan": "**Langkah 1: Sederhanakan setiap faktor di dalam kurung**\n\n$$\n\\left(1 - \\frac{1}{2}\\right)\\left(1 - \\frac{1}{3}\\right) \\cdots \\left(1 - \\frac{1}{2025}\\right) = \\frac{1}{2} \\times \\frac{2}{3} \\times \\frac{3}{4} \\times \\cdots \\times \\frac{2024}{2025}\n$$\n\n**Langkah 2: Gunakan sifat perkalian teleskopik (saling mencoret)**\n\n$$\n\\frac{1}{\\cancel{2}} \\times \\frac{\\cancel{2}}{\\cancel{3}} \\times \\frac{\\cancel{3}}{\\cancel{4}} \\times \\cdots \\times \\frac{\\cancel{2024}}{2025} = \\frac{1}{2025}\n$$\n\n**Kesimpulan:** Jadi, hasil perkalian tersebut adalah **$\\frac{1}{2025}$** (Jawaban: **E**)."
   },
   {
     "id": 2,
-    "pertanyaan": "Operasi $p∆q=p(q-1)-p$. Nilai $3∆(2∆4)$ adalah ...",
+    "pertanyaan": "Operasi $p \\Delta q = p(q - 1) - p$. Nilai $3 \\Delta (2 \\Delta 4)$ adalah ...",
     "pilihan": [
       "−11",
       "−6",
@@ -23,11 +23,11 @@
       "6"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\n$2∆4=2(4-2)=4$. Lalu $3∆4=3(4-2)=6$.\n\n**Kesimpulan:** Pilihan E: 6."
+    "pembahasan": "**Langkah 1: Sederhanakan rumus operasi $p \\Delta q$**\n\n$$\np \\Delta q = p(q - 1) - p = p(q - 1 - 1) = p(q - 2)\n$$\n\n**Langkah 2: Hitung bagian dalam kurung ($2 \\Delta 4$)**\n\n$$\n2 \\Delta 4 = 2(4 - 2) = 2(2) = 4\n$$\n\n**Langkah 3: Hitung $3 \\Delta 4$**\n\n$$\n3 \\Delta 4 = 3(4 - 2) = 3(2) = 6\n$$\n\n**Kesimpulan:** Jadi, nilai $3 \\Delta (2 \\Delta 4)$ adalah **$6$** (Jawaban: **E**)."
   },
   {
     "id": 3,
-    "pertanyaan": "Agar sistem $ax-4y=2$, $2x+3y=7$, $5x-y=9$ mempunyai solusi, nilai a adalah ...",
+    "pertanyaan": "Agar sistem $ax - 4y = 2$, $2x + 3y = 7$, $5x - y = 9$ mempunyai solusi, nilai $a$ adalah ...",
     "pilihan": [
       "0",
       "1",
@@ -36,7 +36,7 @@
       "4"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nDua persamaan terakhir menghasilkan x=2,y=1. Substitusi: 2a−4=2, a=3.\n\n**Kesimpulan:** Pilihan D: 3."
+    "pembahasan": "**Langkah 1: Cari nilai $x$ dan $y$ dari dua persamaan terakhir**\n\nDari $5x - y = 9$, diperoleh $y = 5x - 9$. Substitusikan ke persamaan $2x + 3y = 7$:\n\n$$\n\\begin{aligned}\n2x + 3(5x - 9) &= 7 \\\\\n2x + 15x - 27 &= 7 \\\\\n17x &= 34 \\\\\nx &= 2\n\\end{aligned}\n$$\n\nSubstitusikan $x = 2$ ke $y = 5x - 9$:\n\n$$\ny = 5(2) - 9 = 10 - 9 = 1\n$$\n\n**Langkah 2: Substitusikan $(x, y) = (2, 1)$ ke persamaan pertama**\n\n$$\n\\begin{aligned}\na(2) - 4(1) &= 2 \\\\\n2a - 4 &= 2 \\\\\n2a &= 6 \\\\\na &= 3\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $a$ adalah **$3$** (Jawaban: **D**)."
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@
       "54"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\n$12^{1/2}=2\\sqrt3$ dan $3^{5/2}=9\\sqrt3$. Produk 54.\n\n**Kesimpulan:** Pilihan E: 54."
+    "pembahasan": "**Langkah 1: Gunakan sifat eksponen negatif pada penyebut**\n\n$$\n\\frac{12^{1/2}}{(3^{-1/2})^5} = \\frac{12^{1/2}}{3^{-5/2}} = 12^{1/2} \\times 3^{5/2}\n$$\n\n**Langkah 2: Ubah ke bentuk akar dan hitung**\n\n- $12^{1/2} = \\sqrt{12} = 2\\sqrt{3}$\n- $3^{5/2} = 3^2 \\cdot 3^{1/2} = 9\\sqrt{3}$\n\nKalikan kedua nilai:\n\n$$\n2\\sqrt{3} \\times 9\\sqrt{3} = 18 \\times 3 = 54\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$54$** (Jawaban: **E**)."
   },
   {
     "id": 5,
@@ -62,11 +62,11 @@
       "5:8"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nJika total N, pria = $(2/5)(4/3)N=8N/15$. Wanita 7N/15.\n\n**Kesimpulan:** Pilihan A: 7:15."
+    "pembahasan": "**Langkah 1: Nyatakan jumlah siswa pria ($P$) dalam total siswa ($N$)**\n\n$$\n\\frac{3}{4} P = \\frac{2}{5} N \\Rightarrow P = \\frac{2}{5} \\times \\frac{4}{3} N = \\frac{8}{15} N\n$$\n\n**Langkah 2: Hitung jumlah siswa wanita ($W$) dan rasionya**\n\n$$\nW = N - P = N - \\frac{8}{15} N = \\frac{7}{15} N\n$$\n\nSehingga rasio siswa wanita terhadap seluruh siswa adalah:\n\n$$\nW : N = \\frac{7}{15} N : N = 7 : 15\n$$\n\n**Kesimpulan:** Jadi, rasio wanita terhadap seluruh siswa adalah **$7:15$** (Jawaban: **A**)."
   },
   {
     "id": 6,
-    "pertanyaan": "Matriks $K=\\begin{pmatrix}c&2\\\\3&4\\end{pmatrix}$, $L=\\begin{pmatrix}3&b\\\\a&4\\end{pmatrix}$, $M=\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}$ memenuhi $2K-L^T=M^2$. Nilai a−b+3c adalah ...",
+    "pertanyaan": "Matriks $K=\\begin{pmatrix}c&2\\\\3&4\\end{pmatrix}$, $L=\\begin{pmatrix}3&b\\\\a&4\\end{pmatrix}$, $M=\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}$ memenuhi $2K - L^T = M^2$. Nilai $a - b + 3c$ adalah ...",
     "pilihan": [
       "1",
       "3",
@@ -75,11 +75,11 @@
       "2"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n$M^2=\\begin{pmatrix}1&3\\\\0&4\\end{pmatrix}$. Samakan elemen: c=2,a=1,b=6. Jadi 1−6+6=1.\n\n**Kesimpulan:** Pilihan A: 1."
+    "pembahasan": "**Langkah 1: Hitung ruas kiri ($2K - L^T$) dan ruas kanan ($M^2$)**\n\n$$\n2K - L^T = \\begin{pmatrix}2c & 4 \\\\ 6 & 8\\end{pmatrix} - \\begin{pmatrix}3 & a \\\\ b & 4\\end{pmatrix} = \\begin{pmatrix}2c - 3 & 4 - a \\\\ 6 - b & 4\\end{pmatrix}\n$$\n\n$$\nM^2 = \\begin{pmatrix}1 & 1 \\\\ 0 & 2\\end{pmatrix}\\begin{pmatrix}1 & 1 \\\\ 0 & 2\\end{pmatrix} = \\begin{pmatrix}1 & 3 \\\\ 0 & 4\\end{pmatrix}\n$$\n\n**Langkah 2: Samakan elemen-elemen yang bersesuaian**\n\n- $2c - 3 = 1 \\Rightarrow 2c = 4 \\Rightarrow c = 2$\n- $4 - a = 3 \\Rightarrow a = 1$\n- $6 - b = 0 \\Rightarrow b = 6$\n\n**Langkah 3: Hitung $a - b + 3c$**\n\n$$\na - b + 3c = 1 - 6 + 3(2) = -5 + 6 = 1\n$$\n\n**Kesimpulan:** Jadi, nilai $a - b + 3c$ adalah **$1$** (Jawaban: **A**)."
   },
   {
     "id": 7,
-    "pertanyaan": "Matriks $K=\\begin{pmatrix}c&2\\\\3&4\\end{pmatrix}$, $L=\\begin{pmatrix}3&b\\\\a&4\\end{pmatrix}$, $M=\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}$ memenuhi $2K-L^T=M^2$. Nilai KL adalah ...",
+    "pertanyaan": "Matriks $K=\\begin{pmatrix}c&2\\\\3&4\\end{pmatrix}$, $L=\\begin{pmatrix}3&b\\\\a&4\\end{pmatrix}$, $M=\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}$ memenuhi $2K - L^T = M^2$. Nilai $KL$ adalah ...",
     "pilihan": [
       "$\\begin{pmatrix}1&1\\\\1&2\\end{pmatrix}$",
       "$\\begin{pmatrix}1&1\\\\0&1\\end{pmatrix}$",
@@ -88,11 +88,11 @@
       "$\\begin{pmatrix}8&20\\\\13&34\\end{pmatrix}$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nDari persamaan didapat c=2,a=1,b=6. Kalikan baris K dengan kolom L: 8,20,13,34.\n\n**Kesimpulan:** Pilihan E: $\\begin{pmatrix}8&20\\\\13&34\\end{pmatrix}$."
+    "pembahasan": "**Langkah 1: Gunakan nilai $a = 1$, $b = 6$, dan $c = 2$ dari persamaan $2K - L^T = M^2$**\n\n$$\nK = \\begin{pmatrix}2 & 2 \\\\ 3 & 4\\end{pmatrix}, \\quad L = \\begin{pmatrix}3 & 6 \\\\ 1 & 4\\end{pmatrix}\n$$\n\n**Langkah 2: Kalikan matriks $K$ dan $L$**\n\n$$\n\\begin{aligned}\nKL &= \\begin{pmatrix}2 & 2 \\\\ 3 & 4\\end{pmatrix}\\begin{pmatrix}3 & 6 \\\\ 1 & 4\\end{pmatrix} \\\\\n&= \\begin{pmatrix}2(3) + 2(1) & 2(6) + 2(4) \\\\ 3(3) + 4(1) & 3(6) + 4(4)\\end{pmatrix} \\\\\n&= \\begin{pmatrix}8 & 20 \\\\ 13 & 34\\end{pmatrix}\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasil perkalian $KL$ adalah **$\\begin{pmatrix}8 & 20 \\\\ 13 & 34\\end{pmatrix}$** (Jawaban: **E**)."
   },
   {
     "id": 8,
-    "pertanyaan": "Matriks $K=\\begin{pmatrix}c&2\\\\3&4\\end{pmatrix}$, $L=\\begin{pmatrix}3&b\\\\a&4\\end{pmatrix}$, $M=\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}$ memenuhi $2K-L^T=M^2$. Nilai $\\det(3K^TL^{-1}M)$ adalah ...",
+    "pertanyaan": "Matriks $K=\\begin{pmatrix}c&2\\\\3&4\\end{pmatrix}$, $L=\\begin{pmatrix}3&b\\\\a&4\\end{pmatrix}$, $M=\\begin{pmatrix}1&1\\\\0&2\\end{pmatrix}$ memenuhi $2K - L^T = M^2$. Nilai $\\det(3K^T L^{-1} M)$ adalah ...",
     "pilihan": [
       "2",
       "4",
@@ -101,20 +101,20 @@
       "10"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\ndet K=2, det L=6, det M=2. Faktor skalar 3 pada matriks 2×2 memberi $3^2×2×2/6=6$.\n\n**Kesimpulan:** Pilihan C: 6."
+    "pembahasan": "**Langkah 1: Hitung determinan masing-masing matriks ($a = 1, b = 6, c = 2$)**\n\n- $\\det(K) = 2(4) - 2(3) = 8 - 6 = 2$\n- $\\det(L) = 3(4) - 6(1) = 12 - 6 = 6$\n- $\\det(M) = 1(2) - 1(0) = 2$\n\n**Langkah 2: Gunakan sifat determinan matriks $2 \\times 2$**\n\n$$\n\\begin{aligned}\n\\det(3K^T L^{-1} M) &= 3^2 \\cdot \\det(K^T) \\cdot \\frac{1}{\\det(L)} \\cdot \\det(M) \\\\\n&= 9 \\times 2 \\times \\frac{1}{6} \\times 2 \\\\\n&= \\frac{36}{6} = 6\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $\\det(3K^T L^{-1} M)$ adalah **$6$** (Jawaban: **C**)."
   },
   {
     "id": 9,
-    "pertanyaan": "Manakah yang nilainya sama dengan 57 × 7?",
+    "pertanyaan": "Manakah yang nilainya sama dengan $57 \\times 7$?",
     "pilihan": [
-      "$2^5-5^1$",
-      "$2^{10}-5^4$",
-      "$2^8-5^2$",
-      "$5^4-2^6$",
-      "$5^6-2^4$"
+      "$2^5 - 5^1$",
+      "$2^{10} - 5^4$",
+      "$2^8 - 5^2$",
+      "$5^4 - 2^6$",
+      "$5^6 - 2^4$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\n57×7=399. Pilihan B adalah $2^{10}-5^4=1024-625=399$.\n\n**Kesimpulan:** Pilihan B: $2^{10}-5^4$."
+    "pembahasan": "**Langkah 1: Hitung nilai $57 \\times 7$**\n\n$$\n57 \\times 7 = 399\n$$\n\n**Langkah 2: Uji pilihan B ($2^{10} - 5^4$)**\n\n$$\n2^{10} - 5^4 = 1024 - 625 = 399\n$$\n\n**Kesimpulan:** Jadi, bentuk yang senilai adalah **$2^{10} - 5^4$** (Jawaban: **B**)."
   },
   {
     "id": 10,
@@ -127,14 +127,14 @@
       "9"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nPola satuan pangkat 3 adalah 3,9,7,1. Sisa 2025 dibagi 4 adalah 1, maka 3.\n\n**Kesimpulan:** Pilihan C: 3."
+    "pembahasan": "**Langkah 1: Cari pola angka satuan dari perpangkatan $3$**\n\n- $3^1 = 3$ (satuan **$3$**)\n- $3^2 = 9$ (satuan **$9$**)\n- $3^3 = 27$ (satuan **$7$**)\n- $3^4 = 81$ (satuan **$1$**)\n\nPola berulang setiap $4$ pangkat.\n\n**Langkah 2: Bagi eksponen dengan $4$ dan lihat sisanya**\n\n$$\n2025 = 4(506) + 1 \\quad (\\text{sisa } 1)\n$$\n\nKarena bersisa $1$, angka satuannya sama dengan angka satuan $3^1$, yaitu **$3$**.\n\n**Kesimpulan:** Jadi, angka satuan dari $43^{2025}$ adalah **$3$** (Jawaban: **C**)."
   },
   {
     "id": 11,
-    "pertanyaan": "Barisan aritmetika a,b,−1,c,d,e,f,g,23,h. Tentukan $a+c×f-h$.",
+    "pertanyaan": "Barisan aritmetika $a, b, -1, c, d, e, f, g, 23, h$. Tentukan $a + c \\times f - h$.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nU₉−U₃=24=6d, d=4. a=−9,c=3,f=15,h=27. Hasil −9+45−27=9.\n\n**Kesimpulan:** Jawaban: 9.",
+    "pembahasan": "**Langkah 1: Cari beda ($b_{\\text{beda}}$) barisan aritmetika**\n\nDiketahui $U_3 = -1$ dan $U_9 = 23$:\n\n$$\nU_9 - U_3 = 6d = 23 - (-1) = 24 \\Rightarrow d = 4\n$$\n\n**Langkah 2: Tentukan nilai $a, c, f,$ dan $h$**\n\n- $a = U_1 = U_3 - 2d = -1 - 8 = -9$\n- $c = U_4 = U_3 + d = -1 + 4 = 3$\n- $f = U_7 = U_3 + 4d = -1 + 16 = 15$\n- $h = U_{10} = U_9 + d = 23 + 4 = 27$\n\n**Langkah 3: Hitung $a + c \\times f - h$**\n\n$$\na + (c \\times f) - h = -9 + (3 \\times 15) - 27 = -9 + 45 - 27 = 9\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$9$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "9"
@@ -143,7 +143,7 @@
   },
   {
     "id": 12,
-    "pertanyaan": "Pada persegi panjang ABCD, E pada AB dan F pada DC, DE sejajar BF, BC=6, ∠BFC=60°. DE tegak lurus AF di G. Besar ∠DEB adalah ...",
+    "pertanyaan": "Pada persegi panjang ABCD, E pada AB dan F pada DC, DE sejajar BF, $BC = 6$, $\\angle BFC = 60^\\circ$. DE tegak lurus AF di G. Besar $\\angle DEB$ adalah ...",
     "pilihan": [
       "120°",
       "115°",
@@ -152,12 +152,12 @@
       "100°"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nDE membentuk sudut 60° terhadap arah horizontal ke kiri, sehingga ∠DEB=120°.\n\n**Kesimpulan:** Pilihan A: 120°.",
+    "pembahasan": "**Langkah 1: Gunakan sifat sudut sehadap / dalam sepihak**\n\nKarena $DE \\parallel BF$ dan $\\angle BFC = 60^\\circ$ (dengan $AB \\parallel DC$), maka sudut lancip yang dibentuk garis $DE$ dengan $AB$ adalah:\n\n$$\n\\angle DEA = \\angle BFC = 60^\\circ\n$$\n\n**Langkah 2: Hitung sudut pelurus $\\angle DEB$**\n\n$$\n\\angle DEB = 180^\\circ - \\angle DEA = 180^\\circ - 60^\\circ = 120^\\circ\n$$\n\n**Kesimpulan:** Jadi, besar $\\angle DEB$ adalah **$120^\\circ$** (Jawaban: **A**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to04-diagram12.png"
   },
   {
     "id": 13,
-    "pertanyaan": "Pada persegi panjang ABCD, E pada AB dan F pada DC, DE sejajar BF, BC=6, ∠BFC=60°. DE tegak lurus AF di G. Panjang AF adalah ...",
+    "pertanyaan": "Pada persegi panjang ABCD, E pada AB dan F pada DC, DE sejajar BF, $BC = 6$, $\\angle BFC = 60^\\circ$. DE tegak lurus AF di G. Panjang AF adalah ...",
     "pilihan": [
       "10",
       "12",
@@ -166,26 +166,26 @@
       "6"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nAF membentuk sudut 30° terhadap AB. Tinggi 6 = AF sin30°, maka AF=12.\n\n**Kesimpulan:** Pilihan B: 12.",
+    "pembahasan": "**Langkah 1: Tentukan sudut $\\angle FAD$ atau sudut antara $AF$ dan $AB$**\n\nKarena $DE \\perp AF$ dan garis $DE$ membentuk sudut $60^\\circ$ terhadap $AB$, maka garis $AF$ membentuk sudut:\n\n$$\n\\angle FAB = 90^\\circ - 60^\\circ = 30^\\circ\n$$\n\n**Langkah 2: Gunakan perbandingan trigonometri sinus**\n\nTinggi dari titik $F$ ke sisi $AB$ sama dengan $BC = 6$:\n\n$$\n\\sin 30^\\circ = \\frac{BC}{AF} \\Rightarrow \\frac{1}{2} = \\frac{6}{AF} \\Rightarrow AF = 12\n$$\n\n**Kesimpulan:** Jadi, panjang $AF$ adalah **$12$** (Jawaban: **B**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to04-diagram12.png"
   },
   {
     "id": 14,
-    "pertanyaan": "Pada persegi panjang ABCD, E pada AB dan F pada DC, DE sejajar BF, BC=6, ∠BFC=60°. DE tegak lurus AF di G. Luas segitiga AFB adalah ...",
+    "pertanyaan": "Pada persegi panjang ABCD, E pada AB dan F pada DC, DE sejajar BF, $BC = 6$, $\\angle BFC = 60^\\circ$. DE tegak lurus AF di G. Luas segitiga AFB adalah ...",
     "pilihan": [
-      "$36\\sqrt3$",
+      "$36\\sqrt{3}$",
       "36",
-      "$48\\sqrt3$",
-      "$24\\sqrt3$",
+      "$48\\sqrt{3}$",
+      "$24\\sqrt{3}$",
       "72"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nProyeksi AF horizontal $6\\sqrt3$, FC=$6/\\sqrt3=2\\sqrt3$. AB=$8\\sqrt3$. Luas = AB×6/2=$24\\sqrt3$.\n\n**Kesimpulan:** Pilihan D: $24\\sqrt3$.",
+    "pembahasan": "**Langkah 1: Hitung panjang alas $AB$**\n\n- Dari segitiga siku-siku dengan $AF = 12$ dan sudut $30^\\circ$: $DF = AF \\cos 30^\\circ = 12 \\left(\\frac{\\sqrt{3}}{2}\\right) = 6\\sqrt{3}$\n- Dari segitiga siku-siku $BCF$ dengan $BC = 6$ dan $\\angle BFC = 60^\\circ$: $FC = \\frac{BC}{\\tan 60^\\circ} = \\frac{6}{\\sqrt{3}} = 2\\sqrt{3}$\n\nMaka panjang $AB = DC = DF + FC = 6\\sqrt{3} + 2\\sqrt{3} = 8\\sqrt{3}$.\n\n**Langkah 2: Hitung luas segitiga $AFB$**\n\n$$\nL_{\\triangle AFB} = \\frac{1}{2} \\times AB \\times BC = \\frac{1}{2} \\times 8\\sqrt{3} \\times 6 = 24\\sqrt{3}\n$$\n\n**Kesimpulan:** Jadi, luas segitiga $AFB$ adalah **$24\\sqrt{3}$** (Jawaban: **D**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to04-diagram12.png"
   },
   {
     "id": 15,
-    "pertanyaan": "Fungsi $g((x+3)/(x-1))=2x$.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Fungsi $g\\left(\\frac{x + 3}{x - 1}\\right) = 2x$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -193,7 +193,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nUntuk a=10, x=5 sehingga invers=2. Untuk a=6, x=3 sehingga invers=3. Tidak satu hubungan pasti.\n\n**Kesimpulan:** Pilihan D: Informasi tidak cukup.",
+    "pembahasan": "**Langkah 1: Hitung kuantitas $P = g^{-1}(a)$ untuk $a = 10$ dan $a = 6$**\n\nSifat invers: $g\\left(\\frac{x + 3}{x - 1}\\right) = 2x \\iff g^{-1}(2x) = \\frac{x + 3}{x - 1}$.\n\n- Untuk $a = 10$: $2x = 10 \\Rightarrow x = 5$, sehingga:\n\n$$\ng^{-1}(10) = \\frac{5 + 3}{5 - 1} = \\frac{8}{4} = 2 \\quad (P = Q)\n$$\n\n- Untuk $a = 6$: $2x = 6 \\Rightarrow x = 3$, sehingga:\n\n$$\ng^{-1}(6) = \\frac{3 + 3}{3 - 1} = \\frac{6}{2} = 3 \\quad (P > Q)\n$$\n\n**Langkah 2: Bandingkan $P$ dan $Q$**\n\nKarena terdapat dua kemungkinan hubungan yang berbeda ($P = Q$ atau $P > Q$), informasi tidak cukup.\n\n**Kesimpulan:** Jadi, **Informasi tidak cukup** (Jawaban: **D**).",
     "tabel": {
       "header": [
         "P",
@@ -201,7 +201,7 @@
       ],
       "rows": [
         [
-          "$g^{-1}(a)$ untuk a=10 atau a=6",
+          "$g^{-1}(a)$ untuk $a=10$ atau $a=6$",
           "2"
         ]
       ]
@@ -209,7 +209,7 @@
   },
   {
     "id": 16,
-    "pertanyaan": "Persegi ABCD memiliki A pada sumbu y, B pada sumbu x, C(11,7) seperti gambar.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Persegi ABCD memiliki A pada sumbu-$y$, B pada sumbu-$x$, dan $C(11, 7)$ seperti gambar.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -217,7 +217,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nKarena AB tegak lurus BC dan sama panjang, B=(7,0), A=(0,4). Panjang sisi kuadrat $7^2+4^2=65$.\n\n**Kesimpulan:** Pilihan A: P > Q.",
+    "pembahasan": "**Langkah 1: Tentukan koordinat titik $B$ dan $A$**\n\nKarena $AB \\perp BC$ dan $AB = BC$, dengan $A(0, y_A)$ dan $B(x_B, 0)$:\n\nDari kekongruenan segitiga siku-siku pada sumbu koordinat diperoleh:\n\n- $x_B = 7$, sehingga $B(7, 0)$\n- $y_A = 11 - 7 = 4$, sehingga $A(0, 4)$\n\n**Langkah 2: Hitung luas persegi ($P = s^2$)**\n\n$$\nP = AB^2 = (7 - 0)^2 + (0 - 4)^2 = 49 + 16 = 65\n$$\n\n**Langkah 3: Bandingkan $P$ dan $Q$**\n\nDidapat $P = 65$ dan $Q = 64$, sehingga $P > Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P > Q$** (Jawaban: **A**).",
     "tabel": {
       "header": [
         "P",
@@ -234,7 +234,7 @@
   },
   {
     "id": 17,
-    "pertanyaan": "Jika $2f(x)+f(2-x)=3x$, pernyataan mana benar?\n(1) f(1)=1\n(2) f(2)=4\n(3) 2f(3)+f(−1)=9\n(4) f(0)=2",
+    "pertanyaan": "Jika $2f(x) + f(2 - x) = 3x$, pernyataan mana benar?\n(1) $f(1) = 1$\n(2) $f(2) = 4$\n(3) $2f(3) + f(-1) = 9$\n(4) $f(0) = 2$",
     "pilihan": [
       "(1), (2), dan (3)",
       "(1) dan (3)",
@@ -243,11 +243,11 @@
       "Semua pernyataan"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nSubstitusi x=1 memberi f(1)=1. Pasangan x=0 dan 2 memberi f(0)=−2,f(2)=4. x=3 langsung memberi (3).\n\n**Kesimpulan:** Pilihan A: (1), (2), dan (3)."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) dengan substitusi $x = 1$**\n\n$$\n2f(1) + f(1) = 3(1) \\Rightarrow 3f(1) = 3 \\Rightarrow f(1) = 1 \\quad \\textbf{(Benar)}\n$$\n\n**Langkah 2: Uji pernyataan (2) dan (4) dengan substitusi $x = 0$ dan $x = 2$**\n\n- Untuk $x = 0$: $2f(0) + f(2) = 0$\n- Untuk $x = 2$: $2f(2) + f(0) = 6$\n\nEliminasi $f(0)$: kalikan persamaan kedua dengan $2$, lalu kurangi persamaan pertama:\n\n$$\n3f(2) = 12 \\Rightarrow f(2) = 4 \\quad \\textbf{(Benar)}\n$$\n\nSubstitusikan $f(2) = 4$ ke persamaan pertama:\n\n$$\n2f(0) + 4 = 0 \\Rightarrow f(0) = -2 \\quad (\\text{Pernyataan 4 } \\textbf{Salah})\n$$\n\n**Langkah 3: Uji pernyataan (3) dengan substitusi $x = 3$**\n\n$$\n2f(3) + f(2 - 3) = 3(3) \\Rightarrow 2f(3) + f(-1) = 9 \\quad \\textbf{(Benar)}\n$$\n\n**Kesimpulan:** Jadi, pernyataan yang benar adalah **(1), (2), dan (3)** (Jawaban: **A**)."
   },
   {
     "id": 18,
-    "pertanyaan": "Segitiga ABC siku-siku di C, $\\tan A=2\\sqrt5/5$. Berapa pernyataan benar?\n(1) sin²A=5/9\n(2) tan²B=4/5\n(3) cos²B=4/9\n(4) sec²A=9/4",
+    "pertanyaan": "Segitiga ABC siku-siku di C, $\\tan A = \\frac{2\\sqrt{5}}{5}$. Berapa pernyataan benar?\n(1) $\\sin^2 A = \\frac{5}{9}$\n(2) $\\tan^2 B = \\frac{4}{5}$\n(3) $\\cos^2 B = \\frac{4}{9}$\n(4) $\\sec^2 A = \\frac{9}{4}$",
     "pilihan": [
       "0",
       "1",
@@ -256,12 +256,12 @@
       "4"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\ntan²A=4/5. sin²A=4/9, tan²B=5/4, cos²B=sin²A=4/9, sec²A=9/5. Hanya (3).\n\n**Kesimpulan:** Pilihan B: 1.",
+    "pembahasan": "**Langkah 1: Hitung sisi-sisi segitiga siku-siku**\n\nDari $\\tan A = \\frac{2\\sqrt{5}}{5}$ (sisi depan $= 2\\sqrt{5}$, sisi samping $= 5$):\n\n$$\n\\text{sisi miring} = \\sqrt{(2\\sqrt{5})^2 + 5^2} = \\sqrt{20 + 25} = \\sqrt{45} = 3\\sqrt{5}\n$$\n\n**Langkah 2: Uji keempat pernyataan**\n\n- **(1) $\\sin^2 A$:** $\\left(\\frac{2\\sqrt{5}}{3\\sqrt{5}}\\right)^2 = \\frac{4}{9}$ (bukan $\\frac{5}{9}$). **(Salah)**\n- **(2) $\\tan^2 B$:** $\\left(\\frac{5}{2\\sqrt{5}}\\right)^2 = \\frac{25}{20} = \\frac{5}{4}$ (bukan $\\frac{4}{5}$). **(Salah)**\n- **(3) $\\cos^2 B$:** Karena $A + B = 90^\\circ$, maka $\\cos^2 B = \\sin^2 A = \\frac{4}{9}$. **(Benar)**\n- **(4) $\\sec^2 A$:** $1 + \\tan^2 A = 1 + \\frac{4}{5} = \\frac{9}{5}$ (bukan $\\frac{9}{4}$). **(Salah)**\n\nHanya pernyataan (3) yang benar.\n\n**Kesimpulan:** Jadi, banyak pernyataan yang benar adalah **$1$** (Jawaban: **B**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to04-diagram18.png"
   },
   {
     "id": 19,
-    "pertanyaan": "Trapesium siku-siku ABCD dengan AB sejajar CD, CD>AB, BC=13. Berapakah luas?\n\n(1) CD=12\n(2) AB=7\n\nTentukan kecukupan data.",
+    "pertanyaan": "Trapesium siku-siku ABCD dengan AB sejajar CD, $CD > AB$, $BC = 13$. Berapakah luas?\n\n(1) $CD = 12$\n(2) $AB = 7$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -270,12 +270,12 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nMasing-masing belum menentukan tinggi. Bersama: selisih alas 5, tinggi $\\sqrt{13^2-5^2}=12$, luas 114.\n\n**Kesimpulan:** Pilihan C: Keduanya bersama cukup, masing-masing tidak cukup.",
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $CD = 12$ saja**\n\nTanpa mengetahui panjang $AB$, kita tidak dapat menentukan selisih alas maupun tinggi trapesium. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $AB = 7$ saja**\n\nTanpa mengetahui panjang $CD$, kita tidak dapat menentukan selisih alas maupun tinggi trapesium. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan pernyataan (1) dan (2)**\n\nSelisih alas adalah $CD - AB = 12 - 7 = 5$. Dengan teorema Pythagoras pada sisi miring $BC = 13$:\n\n$$\nt = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\n$$\n\nLuas trapesium dapat dihitung secara tunggal:\n\n$$\nL = \\frac{AB + CD}{2} \\times t = \\frac{7 + 12}{2} \\times 12 = 19 \\times 6 = 114\n$$\n\n**CUKUP**.\n\n**Kesimpulan:** Jadi, **Keduanya bersama cukup, masing-masing tidak cukup** (Jawaban: **C**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to04-diagram19.png"
   },
   {
     "id": 20,
-    "pertanyaan": "x bilangan bulat positif. Berapa x?\n\n(1) $x^2=\\sqrt x$\n(2) $n/x=n$, n≠0\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x$ bilangan bulat positif. Berapa $x$?\n\n(1) $x^2 = \\sqrt{x}$\n(2) $\\frac{n}{x} = n$, $n \\ne 0$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -284,6 +284,6 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) x⁴=x, positif hanya x=1. (2) bagi dengan n, diperoleh 1/x=1. Masing-masing cukup.\n\n**Kesimpulan:** Pilihan D: Masing-masing cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x^2 = \\sqrt{x}$**\n\nKuadratkan kedua ruas:\n\n$$\nx^4 = x \\Rightarrow x^4 - x = 0 \\Rightarrow x(x^3 - 1) = 0\n$$\n\nKarena $x$ bilangan bulat positif ($x > 0$), satu-satunya solusi adalah $x = 1$. **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $\\frac{n}{x} = n$ ($n \\ne 0$)**\n\nBagi kedua ruas dengan $n$ (diperbolehkan karena $n \\ne 0$):\n\n$$\n\\frac{1}{x} = 1 \\Rightarrow x = 1\n$$\n\nNilai $x$ dapat ditentukan secara tunggal ($x = 1$). **CUKUP**.\n\n**Kesimpulan:** Jadi, **Masing-masing cukup** (Jawaban: **D**)."
   }
 ]
