@@ -1,16 +1,16 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan 9. Jawaban boleh lebih dari satu.",
+    "pertanyaan": "Pilih semua pernyataan yang benar untuk bilangan $9$. Jawaban boleh lebih dari satu.",
     "pilihan": [
-      "9²=82",
-      "9×(9+1) adalah ganjil",
-      "10²−9²=19",
-      "9+10 adalah ganjil",
-      "9²=81"
+      "$9^2 = 82$",
+      "$9 \\times (9 + 1)$ adalah ganjil",
+      "$10^2 - 9^2 = 19$",
+      "$9 + 10$ adalah ganjil",
+      "$9^2 = 81$"
     ],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nKuadrat 9 adalah 81. Jumlah dua bilangan berurutan ganjil, hasil kalinya genap. Selisih kuadrat berurutan 2n+1=19.\n\n**Kesimpulan:** Pilihan benar: C, D, E.",
+    "pembahasan": "**Langkah 1: Uji masing-masing pernyataan**\n\n- **A ($9^2 = 82$):** Seharusnya $81$. **(Salah)**\n- **B ($9 \\times (9 + 1)$ ganjil):** $9 \\times 10 = 90$ (bilangan genap). **(Salah)**\n- **C ($10^2 - 9^2 = 19$):** $100 - 81 = 19$. **(Benar)**\n- **D ($9 + 10$ ganjil):** $9 + 10 = 19$ (bilangan ganjil). **(Benar)**\n- **E ($9^2 = 81$):** $9 \\times 9 = 81$. **(Benar)**\n\n**Kesimpulan:** Jadi, pilihan yang benar adalah **C, D, dan E**.",
     "tipe_soal": "pilihan_ganda_kompleks",
     "jawaban_majemuk": [
       "C",
@@ -20,7 +20,7 @@
   },
   {
     "id": 2,
-    "pertanyaan": "Diketahui f(x)=6x+1. Jika f(t)=49, nilai t adalah ...",
+    "pertanyaan": "Diketahui $f(x) = 6x + 1$. Jika $f(t) = 49$, nilai $t$ adalah ...",
     "pilihan": [
       "10",
       "7",
@@ -29,11 +29,11 @@
       "8"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nSelesaikan 6t+1=49. Maka 6t=48, t=8.\n\n**Kesimpulan:** Pilihan E: 8."
+    "pembahasan": "**Langkah 1: Substitusikan $x = t$ ke fungsi $f(x)$**\n\n$$\nf(t) = 6t + 1 = 49\n$$\n\n**Langkah 2: Selesaikan persamaan untuk $t$**\n\n$$\n\\begin{aligned}\n6t &= 49 - 1 \\\\\n6t &= 48 \\\\\nt &= \\frac{48}{6} = 8\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $t$ adalah **$8$** (Jawaban: **E**)."
   },
   {
     "id": 3,
-    "pertanyaan": "Bilangan 42 dan 48 dibagi oleh bilangan bulat positif yang sama hingga keduanya memiliki hasil bagi bulat. Pembagi terbesar adalah ...",
+    "pertanyaan": "Bilangan $42$ dan $48$ dibagi oleh bilangan bulat positif yang sama hingga keduanya memiliki hasil bagi bulat. Pembagi terbesar adalah ...",
     "pilihan": [
       "6",
       "18",
@@ -42,11 +42,11 @@
       "3"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nKarena 7 dan 8 berurutan, FPB keduanya 1. FPB kedua bilangan awal 6×1=6.\n\n**Kesimpulan:** Pilihan A: 6."
+    "pembahasan": "**Langkah 1: Cari faktorisasi prima kedua bilangan**\n\n- $42 = 2 \\times 3 \\times 7$\n- $48 = 2^4 \\times 3$\n\n**Langkah 2: Tentukan pembagi terbesar (FPB)**\n\nAmbil faktor prima yang sama dengan pangkat terkecil:\n\n$$\n\\text{FPB}(42, 48) = 2 \\times 3 = 6\n$$\n\n**Kesimpulan:** Jadi, pembagi terbesarnya adalah **$6$** (Jawaban: **A**)."
   },
   {
     "id": 4,
-    "pertanyaan": "Jari-jari lingkaran 6 cm. Gunakan π=22/7.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Jari-jari lingkaran $6\\text{ cm}$. Gunakan $\\pi = \\frac{22}{7}$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -54,7 +54,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nL=πr². Jadi L/π=r², sama dengan Q.\n\n**Kesimpulan:** Pilihan C: P = Q.",
+    "pembahasan": "**Langkah 1: Hitung kuantitas $P = \\frac{L}{\\pi}$**\n\nRumus luas lingkaran adalah $L = \\pi r^2$, dengan $r = 6\\text{ cm}$:\n\n$$\nP = \\frac{L}{\\pi} = \\frac{\\pi r^2}{\\pi} = r^2 = 6^2 = 36\n$$\n\n**Langkah 2: Bandingkan $P$ dan $Q$**\n\nDidapat $P = 36$ dan $Q = 36$, sehingga $P = Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P = Q$** (Jawaban: **C**).",
     "tabel": {
       "header": [
         "P",
@@ -62,7 +62,7 @@
       ],
       "rows": [
         [
-          "L/π",
+          "$\\frac{L}{\\pi}$",
           "36"
         ]
       ]
@@ -70,10 +70,10 @@
   },
   {
     "id": 5,
-    "pertanyaan": "Persegi panjang memiliki sisi 6 cm dan 11 cm. Tentukan kebenaran setiap pernyataan.",
+    "pertanyaan": "Persegi panjang memiliki sisi $6\\text{ cm}$ dan $11\\text{ cm}$. Tentukan kebenaran setiap pernyataan.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nLuas a×b=66; keliling 2(a+b)=34; diagonal kuadrat a²+b²=157.\n\n**Kesimpulan:** Urutan: Benar, Benar, Salah.",
+    "pembahasan": "**Langkah 1: Hitung besaran-besaran persegi panjang ($p = 11$, $l = 6$)**\n\n- **Kuadrat diagonal:** $d^2 = p^2 + l^2 = 11^2 + 6^2 = 121 + 36 = 157\\text{ cm}^2$\n- **Luas:** $L = p \\times l = 11 \\times 6 = 66\\text{ cm}^2$\n- **Keliling:** $K = 2(p + l) = 2(11 + 6) = 2(17) = 34\\text{ cm}$\n\n**Langkah 2: Uji ketiga pernyataan**\n\n- Kuadrat diagonalnya $157\\text{ cm}^2$. **(Benar)**\n- Luasnya $66\\text{ cm}^2$. **(Benar)**\n- Kelilingnya $36\\text{ cm}$ (seharusnya $34\\text{ cm}$). **(Salah)**\n\n**Kesimpulan:** Jadi, urutan kebenaran pernyataan adalah **Benar, Benar, Salah**.",
     "checkbox_tabel": {
       "header": [
         "Benar",
@@ -81,21 +81,21 @@
       ],
       "rows": [
         {
-          "label": "Kuadrat diagonalnya 157 cm².",
+          "label": "Kuadrat diagonalnya $157\\text{ cm}^2$.",
           "values": [
             true,
             false
           ]
         },
         {
-          "label": "Luasnya 66 cm².",
+          "label": "Luasnya $66\\text{ cm}^2$.",
           "values": [
             true,
             false
           ]
         },
         {
-          "label": "Kelilingnya 36 cm.",
+          "label": "Kelilingnya $36\\text{ cm}$.",
           "values": [
             false,
             true
@@ -111,7 +111,7 @@
   },
   {
     "id": 6,
-    "pertanyaan": "x,y bilangan bulat positif. Berapakah x?\n\n(1) x+y=13\n(2) x−y=3\n\nTentukan kecukupan data.",
+    "pertanyaan": "$x, y$ bilangan bulat positif. Berapakah $x$?\n\n(1) $x + y = 13$\n(2) $x - y = 3$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -120,11 +120,11 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nMasing-masing persamaan memiliki beberapa solusi. Bersama, 2x=16 sehingga x=8.\n\n**Kesimpulan:** Pilihan C: Keduanya bersama cukup, masing-masing tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $x + y = 13$ saja**\n\nTerdapat banyak pasangan $(x, y)$ bilangan bulat positif, misalnya $(12, 1), (11, 2), (8, 5), \\dots$. Nilai $x$ tidak tunggal. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $x - y = 3$ saja**\n\nTerdapat tak hingga pasangan $(x, y)$ bilangan bulat positif, misalnya $(4, 1), (5, 2), (8, 5), \\dots$. Nilai $x$ tidak tunggal. **TIDAK CUKUP**.\n\n**Langkah 3: Gabungkan pernyataan (1) dan (2)**\n\n$$\n\\begin{aligned}\n(x + y) + (x - y) &= 13 + 3 \\\\\n2x &= 16 \\\\\nx &= 8\n\\end{aligned}\n$$\n\nNilai $x$ dapat ditentukan secara tunggal ($x = 8$). **CUKUP**.\n\n**Kesimpulan:** Jadi, **Keduanya bersama cukup, masing-masing tidak cukup** (Jawaban: **C**)."
   },
   {
     "id": 7,
-    "pertanyaan": "Harga barang Rp280.000 mendapat diskon 20%. Berapa harga setelah diskon (rupiah)?",
+    "pertanyaan": "Harga barang Rp280.000 mendapat diskon $20\\%$. Berapa harga setelah diskon (rupiah)?",
     "pilihan": [
       "234000",
       "214000",
@@ -133,11 +133,11 @@
       "56000"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nBagian yang dibayar 80%. H=280000×80/100=224000.\n\n**Kesimpulan:** Pilihan C: 224000."
+    "pembahasan": "**Langkah 1: Tentukan persentase harga yang harus dibayar**\n\n$$\n100\\% - 20\\% = 80\\%\n$$\n\n**Langkah 2: Hitung harga setelah diskon**\n\n$$\n\\begin{aligned}\n\\text{Harga Akhir} &= \\frac{80}{100} \\times 280.000 \\\\\n&= 80 \\times 2.800 = 224.000\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, harga setelah diskon adalah **Rp$224.000$** (Jawaban: **C**)."
   },
   {
     "id": 8,
-    "pertanyaan": "Barisan aritmetika memiliki suku pertama 7 dan beda 2. Jumlah 12 suku pertamanya adalah ...",
+    "pertanyaan": "Barisan aritmetika memiliki suku pertama $7$ dan beda $2$. Jumlah $12$ suku pertamanya adalah ...",
     "pilihan": [
       "348",
       "209",
@@ -146,11 +146,11 @@
       "218"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nSuku ke-12 = 7+(12−1)×2=29. Jumlah Sₙ=n(a+Uₙ)/2=12×(7+29)/2=216.\n\n**Kesimpulan:** Pilihan D: 216."
+    "pembahasan": "**Langkah 1: Cari suku ke-12 ($U_{12}$)**\n\n$$\nU_n = a + (n - 1)b\n$$\n\n$$\nU_{12} = 7 + (12 - 1) \\times 2 = 7 + 22 = 29\n$$\n\n**Langkah 2: Hitung jumlah 12 suku pertama ($S_{12}$)**\n\n$$\n\\begin{aligned}\nS_{12} &= \\frac{n}{2}(a + U_{12}) \\\\\n&= \\frac{12}{2}(7 + 29) \\\\\n&= 6 \\times 36 = 216\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jumlah $12$ suku pertamanya adalah **$216$** (Jawaban: **D**)."
   },
   {
     "id": 9,
-    "pertanyaan": "Jika $4^x×8^{4}=2^{26}$, nilai x adalah ...",
+    "pertanyaan": "Jika $4^x \\times 8^4 = 2^{26}$, nilai $x$ adalah ...",
     "pilihan": [
       "6",
       "9",
@@ -159,11 +159,11 @@
       "7"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nUbah ke basis 2: 2x+12=26. Jadi 2x=14, x=7.\n\n**Kesimpulan:** Pilihan E: 7."
+    "pembahasan": "**Langkah 1: Samakan seluruh basis menjadi $2$**\n\n$$\n(2^2)^x \\times (2^3)^4 = 2^{26}\n$$\n\n$$\n2^{2x} \\times 2^{12} = 2^{26}\n$$\n\n**Langkah 2: Jumlahkan eksponen di ruas kiri**\n\n$$\n2^{2x + 12} = 2^{26}\n$$\n\n**Langkah 3: Samakan pangkat dan selesaikan untuk $x$**\n\n$$\n\\begin{aligned}\n2x + 12 &= 26 \\\\\n2x &= 14 \\\\\nx &= 7\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $x$ adalah **$7$** (Jawaban: **E**)."
   },
   {
     "id": 10,
-    "pertanyaan": "Empat bilangan bulat berbeda mempunyai rata-rata 12 dan median 11. Jika bilangan terkecil 6, nilai terbesar adalah ...",
+    "pertanyaan": "Empat bilangan bulat berbeda mempunyai rata-rata $12$ dan median $11$. Jika bilangan terkecil $6$, nilai terbesar adalah ...",
     "pilihan": [
       "19",
       "22",
@@ -172,11 +172,11 @@
       "20"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah semua 48. Dua tengah berjumlah 22. Terbesar =48−6−22=20.\n\n**Kesimpulan:** Pilihan E: 20."
+    "pembahasan": "**Langkah 1: Hitung jumlah seluruh data**\n\nMisalkan keempat bilangan terurut adalah $a < b < c < d$ dengan $a = 6$:\n\n$$\na + b + c + d = 4 \\times 12 = 48\n$$\n\n**Langkah 2: Gunakan informasi median untuk mencari jumlah dua bilangan tengah**\n\n$$\n\\text{Median} = \\frac{b + c}{2} = 11 \\Rightarrow b + c = 22\n$$\n\n**Langkah 3: Hitung nilai terbesar ($d$)**\n\n$$\n\\begin{aligned}\nd &= 48 - a - (b + c) \\\\\n&= 48 - 6 - 22 = 20\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai terbesarnya adalah **$20$** (Jawaban: **E**)."
   },
   {
     "id": 11,
-    "pertanyaan": "Sebuah persegi panjang memiliki panjang 28 cm dan lebar 21 cm. Panjang diagonalnya adalah ... cm.",
+    "pertanyaan": "Sebuah persegi panjang memiliki panjang $28\\text{ cm}$ dan lebar $21\\text{ cm}$. Panjang diagonalnya adalah ... cm.",
     "pilihan": [
       "21",
       "42",
@@ -185,7 +185,7 @@
       "35"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nGunakan Pythagoras: d²=28²+21²=1225, sehingga d=35.\n\n**Kesimpulan:** Pilihan E: 35."
+    "pembahasan": "**Langkah 1: Gunakan teorema Pythagoras**\n\n$$\nd^2 = p^2 + l^2\n$$\n\n**Langkah 2: Substitusikan $p = 28$ dan $l = 21$**\n\n$$\n\\begin{aligned}\nd^2 &= 28^2 + 21^2 \\\\\nd^2 &= 784 + 441 \\\\\nd^2 &= 1225 \\\\\nd &= \\sqrt{1225} = 35\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, panjang diagonalnya adalah **$35$ cm** (Jawaban: **E**)."
   },
   {
     "id": 12,
@@ -198,7 +198,7 @@
       "4"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah frekuensi 25. Jumlah nilai berbobot 104. Rata-rata $\\frac{104}{25}$.\n\n**Kesimpulan:** Pilihan C: $\\frac{104}{25}$.",
+    "pembahasan": "**Langkah 1: Hitung jumlah frekuensi ($\\sum f$)**\n\n$$\n\\sum f = 6 + 11 + 8 = 25\n$$\n\n**Langkah 2: Hitung jumlah hasil kali nilai dan frekuensi ($\\sum x_i f_i$)**\n\n$$\n\\sum x_i f_i = (2 \\times 6) + (4 \\times 11) + (6 \\times 8) = 12 + 44 + 48 = 104\n$$\n\n**Langkah 3: Hitung rata-rata tertimbang**\n\n$$\n\\bar{x} = \\frac{\\sum x_i f_i}{\\sum f} = \\frac{104}{25}\n$$\n\n**Kesimpulan:** Jadi, rata-rata tertimbangnya adalah **$\\frac{104}{25}$** (Jawaban: **C**).",
     "tabel": {
       "header": [
         "Nilai",
@@ -222,7 +222,7 @@
   },
   {
     "id": 13,
-    "pertanyaan": "Kotak berisi 8 bola merah dan 6 bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
+    "pertanyaan": "Kotak berisi $8$ bola merah dan $6$ bola biru. Dua bola diambil acak tanpa pengembalian. Peluang keduanya merah adalah ...",
     "pilihan": [
       "$\\frac{2}{7}$",
       "$\\frac{4}{13}$",
@@ -231,14 +231,14 @@
       "$\\frac{16}{49}$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nPeluang merah pertama 8/14, setelah itu 7/13. Produk $\\frac{4}{13}$.\n\n**Kesimpulan:** Pilihan B: $\\frac{4}{13}$."
+    "pembahasan": "**Langkah 1: Hitung peluang pengambilan pertama (merah)**\n\nTerdapat $8$ bola merah dari total $8 + 6 = 14$ bola:\n\n$$\nP(M_1) = \\frac{8}{14}\n$$\n\n**Langkah 2: Hitung peluang pengambilan kedua (merah, tanpa pengembalian)**\n\nSisa bola merah $7$ dari total sisa $13$ bola:\n\n$$\nP(M_2 \\mid M_1) = \\frac{7}{13}\n$$\n\n**Langkah 3: Kalikan kedua peluang**\n\n$$\nP(M_1 \\cap M_2) = \\frac{8}{14} \\times \\frac{7}{13} = \\frac{56}{182} = \\frac{4}{13}\n$$\n\n**Kesimpulan:** Jadi, peluang terambilnya kedua bola merah adalah **$\\frac{4}{13}$** (Jawaban: **B**)."
   },
   {
     "id": 14,
-    "pertanyaan": "Bilangan x,y memenuhi 2x+3y=39 dan 3x−y=9. Tentukan x+y.",
+    "pertanyaan": "Bilangan $x, y$ memenuhi $2x + 3y = 39$ dan $3x - y = 9$. Tentukan $x + y$.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlah persamaan pertama dan tiga kali persamaan kedua: 11x=66, maka x=6. y=3x−9=9. Jadi x+y=15.\n\n**Kesimpulan:** Jawaban: 15.",
+    "pembahasan": "**Langkah 1: Eliminasi variabel $y$**\n\nKalikan persamaan kedua dengan $3$, lalu jumlahkan dengan persamaan pertama:\n\n$$\n\\begin{aligned}\n2x + 3y &= 39 \\\\\n9x - 3y &= 27 \\\\\n\\hline\n11x &= 66 \\\\\nx &= 6\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan $x = 6$ untuk mencari $y$**\n\n$$\ny = 3x - 9 = 3(6) - 9 = 18 - 9 = 9\n$$\n\n**Langkah 3: Hitung $x + y$**\n\n$$\nx + y = 6 + 9 = 15\n$$\n\n**Kesimpulan:** Jadi, nilai $x + y$ adalah **$15$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "15"
@@ -247,7 +247,7 @@
   },
   {
     "id": 15,
-    "pertanyaan": "Titik A(-7,9) dan B(7,9) berada pada bidang koordinat. Jarak AB adalah ...",
+    "pertanyaan": "Titik $A(-7, 9)$ dan $B(7, 9)$ berada pada bidang koordinat. Jarak $AB$ adalah ...",
     "pilihan": [
       "12",
       "14",
@@ -256,11 +256,11 @@
       "18"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nOrdinat sama. Jarak adalah selisih mutlak absis: |7−(-7)|=14.\n\n**Kesimpulan:** Pilihan B: 14."
+    "pembahasan": "**Langkah 1: Bandingkan koordinat $y$ (ordinat)**\n\nKedua titik memiliki ordinat yang sama, yaitu $y_A = y_B = 9$, sehingga garis $AB$ sejajar dengan sumbu-$x$.\n\n**Langkah 2: Hitung jarak menggunakan selisih mutlak absis ($x$)**\n\n$$\n\\begin{aligned}\nAB &= |x_B - x_A| \\\\\n&= |7 - (-7)| \\\\\n&= |7 + 7| = 14\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, jarak $AB$ adalah **$14$** (Jawaban: **B**)."
   },
   {
     "id": 16,
-    "pertanyaan": "Diketahui x²=81 dengan x real. Tentukan nilai x.\n\n(1) x>0\n(2) x≠−9\n\nTentukan kecukupan data.",
+    "pertanyaan": "Diketahui $x^2 = 81$ dengan $x$ real. Tentukan nilai $x$.\n\n(1) $x > 0$\n(2) $x \\ne -9$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -269,11 +269,11 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nDua akar adalah ±9. Masing-masing kondisi mengeliminasi akar negatif, maka x=9.\n\n**Kesimpulan:** Pilihan D: Masing-masing cukup."
+    "pembahasan": "**Langkah 1: Cari solusi awal dari $x^2 = 81$**\n\n$$\nx = \\pm\\sqrt{81} = \\pm 9 \\quad (x = 9 \\text{ atau } x = -9)\n$$\n\n**Langkah 2: Uji pernyataan (1) $x > 0$**\n\nSyarat $x > 0$ mengeliminasi $x = -9$, sehingga tersisa satu nilai yaitu $x = 9$. **CUKUP**.\n\n**Langkah 3: Uji pernyataan (2) $x \\ne -9$**\n\nSyarat $x \\ne -9$ mengeliminasi $x = -9$, sehingga tersisa satu nilai yaitu $x = 9$. **CUKUP**.\n\n**Kesimpulan:** Jadi, **Masing-masing cukup** (Jawaban: **D**)."
   },
   {
     "id": 17,
-    "pertanyaan": "Dari 8 buku berbeda dipilih tiga untuk dipajang berurutan. Banyak susunan adalah ...",
+    "pertanyaan": "Dari $8$ buku berbeda dipilih tiga untuk dipajang berurutan. Banyak susunan adalah ...",
     "pilihan": [
       "280",
       "337",
@@ -282,11 +282,11 @@
       "336"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nPosisi pertama 8 pilihan, kedua 7, ketiga 6. Hasil 336.\n\n**Kesimpulan:** Pilihan E: 336."
+    "pembahasan": "**Langkah 1: Gunakan konsep permutasi (karena urutan diperhatikan)**\n\n- Posisi pertama: $8$ pilihan buku\n- Posisi kedua: $7$ pilihan buku tersisa\n- Posisi ketiga: $6$ pilihan buku tersisa\n\n**Langkah 2: Kalikan seluruh pilihan**\n\n$$\nP(8, 3) = 8 \\times 7 \\times 6 = 336\n$$\n\n**Kesimpulan:** Jadi, banyak susunan yang mungkin adalah **$336$** (Jawaban: **E**)."
   },
   {
     "id": 18,
-    "pertanyaan": "Sebuah barang dijual dengan laba 20% dari modal. Jika harga jual diturunkan 15%, laba atau rugi terhadap modal menjadi ...",
+    "pertanyaan": "Sebuah barang dijual dengan laba $20\\%$ dari modal. Jika harga jual diturunkan $15\\%$, laba atau rugi terhadap modal menjadi ...",
     "pilihan": [
       "Impas",
       "Untung 2%",
@@ -295,20 +295,20 @@
       "Rugi 5%"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nAmbil modal 100, harga jual 120. Setelah penurunan: 120×0,85=102. Laba 2%.\n\n**Kesimpulan:** Pilihan B: Untung 2%."
+    "pembahasan": "**Langkah 1: Misalkan modal awal $= 100$**\n\nDengan laba $20\\%$, harga jual awal adalah:\n\n$$\nH_{\\text{awal}} = 100 + 20\\%(100) = 120\n$$\n\n**Langkah 2: Hitung harga jual setelah diturunkan $15\\%$**\n\nPersentase yang dibayar adalah $100\\% - 15\\% = 85\\% = 0{,}85$:\n\n$$\nH_{\\text{baru}} = 120 \\times 0{,}85 = 102\n$$\n\n**Langkah 3: Hitung persentase laba terhadap modal**\n\n$$\n\\text{Laba} = 102 - 100 = 2 \\quad (\\text{Untung } 2\\%)\n$$\n\n**Kesimpulan:** Jadi, hasilnya adalah **Untung $2\\%$** (Jawaban: **B**)."
   },
   {
     "id": 19,
-    "pertanyaan": "Tentukan penyelesaian pertidaksamaan 6x+2≤32.",
+    "pertanyaan": "Tentukan penyelesaian pertidaksamaan $6x + 2 \\le 32$.",
     "pilihan": [
-      "x≥5",
-      "x≤5",
-      "x<5",
-      "x>5",
-      "x≤6"
+      "$x \\ge 5$",
+      "$x \\le 5$",
+      "$x < 5$",
+      "$x > 5$",
+      "$x \\le 6$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nKurangi kedua ruas dengan 2 dan bagi oleh koefisien x positif. Diperoleh x≤5.\n\n**Kesimpulan:** Pilihan B: x≤5."
+    "pembahasan": "**Langkah 1: Kurangi kedua ruas dengan $2$**\n\n$$\n\\begin{aligned}\n6x + 2 - 2 &\\le 32 - 2 \\\\\n6x &\\le 30\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi kedua ruas dengan $6$**\n\nKarena $6 > 0$, tanda pertidaksamaan tidak berubah:\n\n$$\nx \\le \\frac{30}{6} \\Rightarrow x \\le 5\n$$\n\n**Kesimpulan:** Jadi, penyelesaiannya adalah **$x \\le 5$** (Jawaban: **B**)."
   },
   {
     "id": 20,
@@ -321,7 +321,7 @@
       "80"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nJumlahkan nilai: 16+18+21+21=76.\n\n**Kesimpulan:** Pilihan D: 76.",
+    "pembahasan": "**Langkah 1: Catat jumlah peserta lokakarya setiap hari dari diagram**\n\n- Senin: $16$\n- Selasa: $18$\n- Rabu: $21$\n- Kamis: $21$\n\n**Langkah 2: Jumlahkan seluruh peserta**\n\n$$\n\\text{Total} = 16 + 18 + 21 + 21 = 76\n$$\n\n**Kesimpulan:** Jadi, total peserta lokakarya adalah **$76$** (Jawaban: **D**).",
     "chart": {
       "labels": [
         "Senin",
