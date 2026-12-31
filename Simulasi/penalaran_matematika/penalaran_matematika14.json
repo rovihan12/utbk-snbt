@@ -1,0 +1,471 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Panitia menjual tiket museum. Tarif dewasa Rp22.000 dan pelajar Rp13.000. 70 tiket terjual dengan penerimaan Rp1.117.000.\n\nJumlah tiket dewasa?",
+    "pilihan": [
+      "19",
+      "23",
+      "25",
+      "27",
+      "21"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nDalam ribuan rupiah, dewasa 22, pelajar 13, total 70 tiket. Misalkan dewasa $x$, maka pelajar $70-x$.\n\n**2. Substitusi dan perhitungan**\n$22x+13(70-x)=1117$. Jadi $9x=1117-910=207$, $x=23$ dan pelajar 47.\n\n**Kesimpulan:**\n23 (Pilihan B)."
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Panitia menjual tiket museum. Tarif dewasa Rp22.000 dan pelajar Rp13.000. 70 tiket terjual dengan penerimaan Rp1.117.000.\n\nJika harga dewasa turun menjadi Rp20.000 dan pelajar tetap, jumlah tiket tetap 70. Agar penerimaan sekurang-kurangnya sama dengan sebelumnya, jumlah minimal tiket dewasa? ",
+    "pilihan": [
+      "30",
+      "31",
+      "28",
+      "27",
+      "29"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTarif baru dalam ribu rupiah: dewasa 20, pelajar 13, total 70 tiket. Misalkan dewasa $x$.\n\n**2. Substitusi dan perhitungan**\n$20x+13(70-x)\\ge1117$. Jadi $7x\\ge207$, $x\\ge\\frac{207}{7}\\approx29{,}57$. Karena bilangan bulat, minimal 30 tiket.\n\n**Kesimpulan:**\n30 (Pilihan A)."
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Panitia menjual tiket museum. Tarif dewasa Rp22.000 dan pelajar Rp13.000. 70 tiket terjual dengan penerimaan Rp1.117.000.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\n$22x+13(70-x)=1117$. Jadi $9x=1117-910=207$, $x=23$ dan pelajar 47.\n\n**2. Substitusi dan perhitungan**\n1. Benar: pelajar $70-23=47$.\n2. Salah: penerimaan semua dewasa $70\\times22=1540>1117$.\n3. Benar: selisih tarif 9 ribu rupiah.\n\n**Kesimpulan:**\nBenar, Salah, Benar.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Tiket pelajar 47.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Jika semua dewasa, penerimaan lebih rendah.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Selisih tarif Rp9.000.",
+          "values": [
+            true,
+            false
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Salah",
+      "Benar"
+    ]
+  },
+  {
+    "id": 4,
+    "tipe_soal": "isian_singkat",
+    "pertanyaan": "Panitia menjual tiket museum. Tarif dewasa Rp22.000 dan pelajar Rp13.000. 70 tiket terjual dengan penerimaan Rp1.117.000.\n\nBiaya tetap Rp500.000. Laba aktual (ribu rupiah)?",
+    "pilihan": [],
+    "jawaban": "",
+    "jawaban_isian": [
+      "617"
+    ],
+    "format_isian": "integer",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nLaba = penerimaan dikurangi biaya tetap (ribu rupiah).\n\n**2. Substitusi dan perhitungan**\n$1117-500=617$.\n\n**Kesimpulan:**\n617."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Usaha kerajinan memproduksi 10 unit pada hari pertama, naik 3 unit setiap hari. Harga Rp4.000 per unit.\n\nTotal produksi 6 hari?",
+    "pilihan": [
+      "97",
+      "105",
+      "113",
+      "121",
+      "89"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBarisan aritmetika dengan $a=10$, $b=3$; $U_n=a+(n-1)b$.\n\n**2. Substitusi dan perhitungan**\n$U_6=10+5\\times3=25$. $S_6=\\frac{6}{2}(10+25)=105$.\n\n**Kesimpulan:**\n105 (Pilihan B).",
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3",
+        "Hari 4",
+        "Hari 5",
+        "Hari 6"
+      ],
+      "datasets": [
+        {
+          "label": "Produksi",
+          "data": [
+            10,
+            13,
+            16,
+            19,
+            22,
+            25
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Usaha kerajinan memproduksi 10 unit pada hari pertama, naik 3 unit setiap hari. Harga Rp4.000 per unit.\n\nPenerimaan jika produk hari ke-5 dan ke-6 seluruhnya terjual (ribu rupiah)?",
+    "pilihan": [
+      "218",
+      "188",
+      "173",
+      "158",
+      "203"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBarisan aritmetika dengan $a=10$, $b=3$; $U_n=a+(n-1)b$.\n\n**2. Substitusi dan perhitungan**\n$U_5=22$, $U_6=25$. Penerimaan $(22+25)\\times4=188$ ribu.\n\n**Kesimpulan:**\n188 (Pilihan B).",
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3",
+        "Hari 4",
+        "Hari 5",
+        "Hari 6"
+      ],
+      "datasets": [
+        {
+          "label": "Produksi",
+          "data": [
+            10,
+            13,
+            16,
+            19,
+            22,
+            25
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "tipe_soal": "pilihan_ganda_kompleks",
+    "pertanyaan": "Usaha kerajinan memproduksi 10 unit pada hari pertama, naik 3 unit setiap hari. Harga Rp4.000 per unit.\n\nPilih semua pernyataan benar.",
+    "pilihan": [
+      "Hari ke-4 19 unit.",
+      "Total tiga hari pertama 40.",
+      "Selisih hari terakhir dan pertama 15.",
+      "Hari ke-7 28.",
+      "Produksi turun tiap hari."
+    ],
+    "jawaban": "",
+    "jawaban_majemuk": [
+      "A",
+      "C",
+      "D"
+    ],
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBarisan aritmetika dengan $a=10$, $b=3$; $U_n=a+(n-1)b$.\n\n**2. Substitusi dan perhitungan**\nA. Benar: $U_4=10+3\\times3=19$.\nB. Salah: $S_3=10+13+16=39$.\nC. Benar: $U_6-U_1=5\\times3=15$.\nD. Benar: $U_7=28$.\nE. Salah: beda positif 3.\n\n**Kesimpulan:**\nPernyataan A, C, D benar.",
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3",
+        "Hari 4",
+        "Hari 5",
+        "Hari 6"
+      ],
+      "datasets": [
+        {
+          "label": "Produksi",
+          "data": [
+            10,
+            13,
+            16,
+            19,
+            22,
+            25
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "tipe_soal": "isian_singkat",
+    "pertanyaan": "Usaha kerajinan memproduksi 10 unit pada hari pertama, naik 3 unit setiap hari. Harga Rp4.000 per unit.\n\nTotal jika produksi berlanjut hingga hari ke-7?",
+    "pilihan": [],
+    "jawaban": "",
+    "jawaban_isian": [
+      "133"
+    ],
+    "format_isian": "integer",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBarisan aritmetika dengan $a=10$, $b=3$; $U_n=a+(n-1)b$.\n\n**2. Substitusi dan perhitungan**\n$S_6=105$, $U_7=28$. Total $105+28=133$.\n\n**Kesimpulan:**\n133.",
+    "chart": {
+      "labels": [
+        "Hari 1",
+        "Hari 2",
+        "Hari 3",
+        "Hari 4",
+        "Hari 5",
+        "Hari 6"
+      ],
+      "datasets": [
+        {
+          "label": "Produksi",
+          "data": [
+            10,
+            13,
+            16,
+            19,
+            22,
+            25
+          ],
+          "colors": [
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA",
+            "#4477AA"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Area halaman berbentuk persegi panjang $14\\times 9$ m. Di sepanjang empat sisi bagian dalam dibuat jalur lebar 2 m. Tarif pelapis Rp6.000/$\\text{m}^{2}$.\n\nLuas jalur ($\\text{m}^{2}$)?",
+    "pilihan": [
+      "76",
+      "88",
+      "82",
+      "70",
+      "64"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nUkuran luar $14\\times 9$ m. Jalur lebar 2 m mengurangi tiap dimensi bagian tengah sebanyak 4 m.\n\n**2. Substitusi dan perhitungan**\nLuas luar $14\\times9=126$. Tengah $(14-4)(9-4)=50$. Jalur $126-50=76$.\n\n**Kesimpulan:**\n76 (Pilihan A)."
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Area halaman berbentuk persegi panjang $14\\times 9$ m. Di sepanjang empat sisi bagian dalam dibuat jalur lebar 2 m. Tarif pelapis Rp6.000/$\\text{m}^{2}$.\n\nBiaya pelapis (ribu rupiah)?",
+    "pilihan": [
+      "492",
+      "384",
+      "420",
+      "528",
+      "456"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nUkuran luar $14\\times 9$ m. Jalur lebar 2 m mengurangi tiap dimensi bagian tengah sebanyak 4 m.\n\n**2. Substitusi dan perhitungan**\nLuas luar $14\\times9=126$. Tengah $(14-4)(9-4)=50$. Jalur $126-50=76$. Biaya $76\\times6=456$ ribu.\n\n**Kesimpulan:**\n456 (Pilihan E)."
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Area halaman berbentuk persegi panjang $14\\times 9$ m. Di sepanjang empat sisi bagian dalam dibuat jalur lebar 2 m. Tarif pelapis Rp6.000/$\\text{m}^{2}$.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nUkuran luar $14\\times 9$ m. Jalur lebar 2 m mengurangi tiap dimensi bagian tengah sebanyak 4 m.\n\n**2. Substitusi dan perhitungan**\n1. Benar: keliling $2(14+9)=46$.\n2. Salah: luas tengah $10\\times5=50$.\n3. Benar: lebar tengah $9-4=5$.\n\n**Kesimpulan:**\nBenar, Salah, Benar.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Keliling luar 46 m.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Luas tengah 122 $\\text{m}^{2}$.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Lebar tengah 5 m.",
+          "values": [
+            true,
+            false
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Salah",
+      "Benar"
+    ]
+  },
+  {
+    "id": 12,
+    "tipe_soal": "isian_singkat",
+    "pertanyaan": "Area halaman berbentuk persegi panjang $14\\times 9$ m. Di sepanjang empat sisi bagian dalam dibuat jalur lebar 2 m. Tarif pelapis Rp6.000/$\\text{m}^{2}$.\n\nJika jalur diperlebar jadi 3 m, luas jalur ($\\text{m}^{2}$)?",
+    "pilihan": [],
+    "jawaban": "",
+    "jawaban_isian": [
+      "102"
+    ],
+    "format_isian": "integer",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nJalur 3 m mengurangi kedua dimensi tengah sebesar 6 m.\n\n**2. Substitusi dan perhitungan**\n$L=14\\times9-(14-6)(9-6)=102$.\n\n**Kesimpulan:**\n102."
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Panitia lomba memiliki 6 relawan A, 4 relawan B, 4 relawan C. Pemilihan acak tanpa pengembalian.\n\nBanyak pasangan satu A dan satu B?",
+    "pilihan": [
+      "24",
+      "20",
+      "22",
+      "28",
+      "26"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTim A 6, B 4, C 4; total 14.\n\n**2. Substitusi dan perhitungan**\nAturan perkalian: $6\\times4=24$.\n\n**Kesimpulan:**\n24 (Pilihan A)."
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Panitia lomba memiliki 6 relawan A, 4 relawan B, 4 relawan C. Pemilihan acak tanpa pengembalian.\n\nPeluang dua relawan keduanya dari A?",
+    "pilihan": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{15}{91}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{6}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTim A 6, B 4, C 4; total 14.\n\n**2. Substitusi dan perhitungan**\nPasangan tak berurutan: $P=\\frac{\\binom{6}{2}}{\\binom{14}{2}}=\\frac{15}{91}=\\frac{15}{91}$.\n\n**Kesimpulan:**\n$\\frac{15}{91}$ (Pilihan C)."
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Panitia lomba memiliki 6 relawan A, 4 relawan B, 4 relawan C. Pemilihan acak tanpa pengembalian.\n\nBanyak cara memilih tiga relawan satu dari setiap tim?",
+    "pilihan": [
+      "112",
+      "88",
+      "80",
+      "104",
+      "96"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTim A 6, B 4, C 4; total 14.\n\n**2. Substitusi dan perhitungan**\nPilih satu orang tiap tim: $6\\times4\\times4=96$.\n\n**Kesimpulan:**\n96 (Pilihan E)."
+  },
+  {
+    "id": 16,
+    "tipe_soal": "isian_singkat",
+    "pertanyaan": "Panitia lomba memiliki 6 relawan A, 4 relawan B, 4 relawan C. Pemilihan acak tanpa pengembalian.\n\nBanyak cara memilih dua orang dari C?",
+    "pilihan": [],
+    "jawaban": "",
+    "jawaban_isian": [
+      "6"
+    ],
+    "format_isian": "integer",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTim A 6, B 4, C 4; total 14.\n\n**2. Substitusi dan perhitungan**\nUrutan tidak dibedakan: $\\binom{4}{2}=\\frac{4\\times3}{2}=6$.\n\n**Kesimpulan:**\n6."
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Tangki penampung hujan kapasitas 220 L, kosong. Pompa A 6 L/menit, B 11 L/menit. Saluran keluar 5 L/menit. Laju tetap.\n\nKedua pompa dan saluran keluar bekerja 4 menit. Volume?",
+    "pilihan": [
+      "40",
+      "56",
+      "44",
+      "52",
+      "48"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nKapasitas 220 L. Laju masuk A 6, B 11, keluar 5 L/menit.\n\n**2. Substitusi dan perhitungan**\nLaju bersih $6+11-5=12$. Volume $4\\times12=48$ L.\n\n**Kesimpulan:**\n48 (Pilihan E)."
+  },
+  {
+    "id": 18,
+    "tipe_soal": "isian_singkat",
+    "pertanyaan": "Tangki penampung hujan kapasitas 220 L, kosong. Pompa A 6 L/menit, B 11 L/menit. Saluran keluar 5 L/menit. Laju tetap.\n\nHanya A aktif 2 menit. Volume (liter)?",
+    "pilihan": [],
+    "jawaban": "",
+    "jawaban_isian": [
+      "12"
+    ],
+    "format_isian": "integer",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nKapasitas 220 L. Laju masuk A 6, B 11, keluar 5 L/menit.\n\n**2. Substitusi dan perhitungan**\nHanya A aktif, volume $2\\times6=12$ L.\n\n**Kesimpulan:**\n12."
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Tangki penampung hujan kapasitas 220 L, kosong. Pompa A 6 L/menit, B 11 L/menit. Saluran keluar 5 L/menit. Laju tetap.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nKapasitas 220 L. Laju masuk A 6, B 11, keluar 5 L/menit.\n\n**2. Substitusi dan perhitungan**\n1. Benar: $3\\times11=33$.\n2. Salah: $6+11=17>6$.\n3. Benar: $11-5=6$.\n\n**Kesimpulan:**\nBenar, Salah, Benar.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "B mengalirkan 33 L dalam 3 menit.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Dua pompa tanpa pembuangan lebih lambat dari A.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "B dan pembuangan punya laju bersih 6 L/menit.",
+          "values": [
+            true,
+            false
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Salah",
+      "Benar"
+    ]
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Tangki penampung hujan kapasitas 220 L, kosong. Pompa A 6 L/menit, B 11 L/menit. Saluran keluar 5 L/menit. Laju tetap.\n\nTangki setengah penuh. Waktu kedua pompa tanpa pembuangan hingga penuh dalam menit, bulatkan ke atas?",
+    "pilihan": [
+      "8",
+      "9",
+      "6",
+      "7",
+      "5"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nKapasitas 220 L. Laju masuk A 6, B 11, keluar 5 L/menit.\n\n**2. Substitusi dan perhitungan**\nSisa ruang $\\frac{220}{2}=110$ L. Waktu $t=\\frac{110}{17}$ menit. Bulatkan ke atas menjadi 7 menit.\n\n**Kesimpulan:**\n7 (Pilihan D)."
+  }
+]

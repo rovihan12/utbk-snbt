@@ -1,0 +1,598 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Data siswa lima SMP. Persentase perempuan SMP 1–2 masing-masing 60%, SMP 3–5 masing-masing 40%.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBerkacamata = total siswa × rasio, perempuan berkacamata = total berkacamata − laki-laki berkacamata.\n\n**2. Substitusi dan perhitungan**\n1. Benar: SMP1 $90(\\frac{2}{3})-24=36$, SMP2 $120(\\frac{1}{2})-18=42$; total 78.\n2. Benar: $18:30=3:5$.\n3. Salah: laki-laki SMP3–5 $60+84+90=234$; rata-rata 78.\n\n**Kesimpulan:**\nBenar, Benar, Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Perempuan berkacamata di SMP 1 dan 2 total 78.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Rasio laki-laki berkacamata SMP $2:4$ adalah 3:5.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Rata-rata laki-laki SMP 3–5 adalah 77.",
+          "values": [
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Benar",
+      "Salah"
+    ],
+    "tabel": {
+      "header": [
+        "Sekolah",
+        "Siswa",
+        "Rasio berkacamata",
+        "Laki-laki berkacamata"
+      ],
+      "rows": [
+        [
+          "1",
+          "90",
+          "2:3",
+          "24"
+        ],
+        [
+          "2",
+          "120",
+          "1:2",
+          "18"
+        ],
+        [
+          "3",
+          "100",
+          "7:10",
+          "42"
+        ],
+        [
+          "4",
+          "140",
+          "3:7",
+          "30"
+        ],
+        [
+          "5",
+          "150",
+          "8:15",
+          "56"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Data siswa lima SMP. Persentase perempuan SMP 1–2 masing-masing 60%, SMP 3–5 masing-masing 40%.\n\nSMP dengan perempuan berkacamata terbanyak?",
+    "pilihan": [
+      "SMP 1",
+      "SMP 2",
+      "SMP 3",
+      "SMP 4",
+      "SMP 5"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTotal berkacamata tiap SMP: $60{,}60{,}70{,}60{,}80$.\n\n**2. Substitusi dan perhitungan**\nKurangi data laki-laki: $60-24=36$, $60-18=42$, $70-42=28$, $60-30=30$, $80-56=24$. Maksimum 42 pada SMP 2.\n\n**Kesimpulan:**\nSMP 2 (Pilihan B).",
+    "tabel": {
+      "header": [
+        "Sekolah",
+        "Siswa",
+        "Rasio berkacamata",
+        "Laki-laki berkacamata"
+      ],
+      "rows": [
+        [
+          "1",
+          "90",
+          "2:3",
+          "24"
+        ],
+        [
+          "2",
+          "120",
+          "1:2",
+          "18"
+        ],
+        [
+          "3",
+          "100",
+          "7:10",
+          "42"
+        ],
+        [
+          "4",
+          "140",
+          "3:7",
+          "30"
+        ],
+        [
+          "5",
+          "150",
+          "8:15",
+          "56"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Data siswa lima SMP. Persentase perempuan SMP 1–2 masing-masing 60%, SMP 3–5 masing-masing 40%.\n\nDari SMP 1–4, sekolah dengan selisih laki-laki/perempuan tidak berkacamata kurang dari 10?",
+    "pilihan": [
+      "1, 2, dan 3",
+      "1 dan 3",
+      "2 dan 4",
+      "4",
+      "1, 2, 3, dan 4"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nLaki-laki total SMP1–$4:36$,48,60,84; perempuan: 54,72,40,56.\n\n**2. Substitusi dan perhitungan**\nLaki-laki tanpa kacamata: 12,30,18,54; perempuan tanpa kacamata: 18,30,12,26. Selisih absolut: 6,0,6,28; tiga pertama kurang dari 10.\n\n**Kesimpulan:**\n1, 2, dan 3 (Pilihan A).",
+    "tabel": {
+      "header": [
+        "Sekolah",
+        "Siswa",
+        "Rasio berkacamata",
+        "Laki-laki berkacamata"
+      ],
+      "rows": [
+        [
+          "1",
+          "90",
+          "2:3",
+          "24"
+        ],
+        [
+          "2",
+          "120",
+          "1:2",
+          "18"
+        ],
+        [
+          "3",
+          "100",
+          "7:10",
+          "42"
+        ],
+        [
+          "4",
+          "140",
+          "3:7",
+          "30"
+        ],
+        [
+          "5",
+          "150",
+          "8:15",
+          "56"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Data siswa lima SMP. Persentase perempuan SMP 1–2 masing-masing 60%, SMP 3–5 masing-masing 40%.\n\nSelisih jumlah laki-laki dan perempuan berkacamata di lima sekolah?",
+    "pilihan": [
+      "0",
+      "6",
+      "10",
+      "12",
+      "14"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nJumlah berkacamata $60+60+70+60+80=330$. Laki-laki $24+18+42+30+56=170$.\n\n**2. Substitusi dan perhitungan**\nPerempuan $330-170=160$; selisih $170-160=10$.\n\n**Kesimpulan:**\n10 (Pilihan C).",
+    "tabel": {
+      "header": [
+        "Sekolah",
+        "Siswa",
+        "Rasio berkacamata",
+        "Laki-laki berkacamata"
+      ],
+      "rows": [
+        [
+          "1",
+          "90",
+          "2:3",
+          "24"
+        ],
+        [
+          "2",
+          "120",
+          "1:2",
+          "18"
+        ],
+        [
+          "3",
+          "100",
+          "7:10",
+          "42"
+        ],
+        [
+          "4",
+          "140",
+          "3:7",
+          "30"
+        ],
+        [
+          "5",
+          "150",
+          "8:15",
+          "56"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Dua roda A dan B berjari-jari 90 cm dan 60 cm terhubung sabuk terbuka tanpa slip. P, Q adalah titik singgung sabuk lurus pada A dan B; P', Q' titik sabuk yang mula-mula berimpit dengan P, Q.\n\nJika PQ = $\\sqrt{89100}$ cm, jarak pusat (m)?",
+    "pilihan": [
+      "2",
+      "2,2",
+      "2,5",
+      "3",
+      "3,2"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nGaris singgung luar membentuk segitiga siku-siku dengan selisih radius $90-60=30$ cm.\n\n**2. Substitusi dan perhitungan**\n$d=\\sqrt{89100+30^2}=\\sqrt{90000}=300$ cm = 3 m.\n\n**Kesimpulan:**\n3 (Pilihan D).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/sabuk-roda.png"
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Dua roda A dan B berjari-jari 90 cm dan 60 cm terhubung sabuk terbuka tanpa slip. P, Q adalah titik singgung sabuk lurus pada A dan B; P', Q' titik sabuk yang mula-mula berimpit dengan P, Q.\n\nJika A berputar n kali, berapa putaran B?",
+    "pilihan": [
+      "$\\frac{9n}{2}$",
+      "$\\frac{6n}{5}$",
+      "$\\frac{3n}{2}$",
+      "$\\frac{2n}{3}$",
+      "$\\frac{n}{6}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nSabuk tanpa slip: jarak tempuh tepi roda sama. Keliling masing-masing $180\\pi$ dan $120\\pi$.\n\n**2. Substitusi dan perhitungan**\n$180\\pi n=120\\pi n_B$, maka $n_B=\\frac{3n}{2}$.\n\n**Kesimpulan:**\n$\\frac{3n}{2}$ (Pilihan C).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/sabuk-roda.png"
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Dua roda A dan B berjari-jari 90 cm dan 60 cm terhubung sabuk terbuka tanpa slip. P, Q adalah titik singgung sabuk lurus pada A dan B; P', Q' titik sabuk yang mula-mula berimpit dengan P, Q.\n\nJarak pusat 2 m. Jika P' bergerak hingga posisi awal Q', putaran A?",
+    "pilihan": [
+      "$\\frac{\\sqrt{409}}{18\\pi}$",
+      "$\\frac{\\sqrt{391}}{18\\pi}$",
+      "$\\frac{\\sqrt{391}}{9\\pi}$",
+      "$\\frac{\\sqrt{391}}{12\\pi}$",
+      "$\\frac{\\sqrt{391}}{6\\pi}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nPanjang ruas singgung $\\sqrt{200^{2}-(90-60)^2}=10\\sqrt{391}$ cm.\n\n**2. Substitusi dan perhitungan**\nPutaran A = panjang sabuk dibagi keliling $\\frac{10\\sqrt{391}}{180\\pi}=\\frac{\\sqrt{391}}{18\\pi}$.\n\n**Kesimpulan:**\n$\\frac{\\sqrt{391}}{18\\pi}$ (Pilihan B).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/sabuk-roda.png"
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Dua roda A dan B berjari-jari 90 cm dan 60 cm terhubung sabuk terbuka tanpa slip. P, Q adalah titik singgung sabuk lurus pada A dan B; P', Q' titik sabuk yang mula-mula berimpit dengan P, Q.\n\nBanyak putaran minimum B agar penanda pada masing-masing roda A dan B kembali ke posisi awal?",
+    "pilihan": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "18"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nUntuk penanda pada roda, putaran A dan B harus bilangan bulat. Sabuk tanpa slip memberi $90n_A=60n_B$.\n\n**2. Substitusi dan perhitungan**\nRasio $n_A:n_B=2:3$. Pasangan bulat positif terkecil (2,3), jadi B 3 putaran. Penanda sabuk berbeda dan memerlukan panjang sabuk.\n\n**Kesimpulan:**\n3 (Pilihan B).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/sabuk-roda.png"
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Papan petak $6\\times 6$ diisi pangkat dua, berurutan dari kiri ke kanan lalu ke baris berikut: 1, 2, 4, 8, 16, 32, 64, dan seterusnya.\n\nBilangan petak ketiga baris n?",
+    "pilihan": [
+      "$2^{6n-4}$",
+      "$2^{n+2}$",
+      "$2^{6n-2}$",
+      "$2^{3n}$",
+      "$2^{6n-3}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nPangkat dimulai dari nol; petak (baris $n$, kolom $j$) memiliki pangkat $6(n-1)+j-1$.\n\n**2. Substitusi dan perhitungan**\nUntuk kolom 3, $6(n-1)+2=6n-4$, nilai $2^{6n-4}$.\n\n**Kesimpulan:**\n$2^{6n-4}$ (Pilihan A).",
+    "tabel": {
+      "header": [
+        "Petak 1",
+        "Petak 2",
+        "Petak 3",
+        "Petak 4",
+        "Petak 5",
+        "Petak 6"
+      ],
+      "rows": [
+        [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32"
+        ],
+        [
+          "64",
+          "128",
+          "256",
+          "512",
+          "1024",
+          "2048"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Papan petak $6\\times 6$ diisi pangkat dua, berurutan dari kiri ke kanan lalu ke baris berikut: 1, 2, 4, 8, 16, 32, 64, dan seterusnya.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nPangkat petak (baris r, kolom c) adalah $6(r-1)+c-1$.\n\n**2. Substitusi dan perhitungan**\n1. Benar: $2^{6+3}=512$.\n2. Salah: $1+2+4+8+16=31$.\n3. Benar: $2^{30+5}=2^{35}$.\n\n**Kesimpulan:**\nBenar, Salah, Benar.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Petak ke-4 baris kedua adalah 512.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Jumlah lima petak pertama baris pertama 32.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Petak terakhir baris terakhir adalah $2^{35}$.",
+          "values": [
+            true,
+            false
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Salah",
+      "Benar"
+    ],
+    "tabel": {
+      "header": [
+        "Petak 1",
+        "Petak 2",
+        "Petak 3",
+        "Petak 4",
+        "Petak 5",
+        "Petak 6"
+      ],
+      "rows": [
+        [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32"
+        ],
+        [
+          "64",
+          "128",
+          "256",
+          "512",
+          "1024",
+          "2048"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Papan petak $6\\times 6$ diisi pangkat dua, berurutan dari kiri ke kanan lalu ke baris berikut: 1, 2, 4, 8, 16, 32, 64, dan seterusnya.\n\nPetak ke-n baris pertama dibagi $2^{2n-2}$. Jumlah enam hasil?",
+    "pilihan": [
+      "$\\frac{31}{32}$",
+      "$\\frac{63}{32}$",
+      "$\\frac{31}{64}$",
+      "$\\frac{31}{16}$",
+      "$\\frac{63}{64}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nNilai petak ke-n baris pertama $2^{n-1}$. Dibagi $2^{2n-2}$ menjadi $2^{1-n}$.\n\n**2. Substitusi dan perhitungan**\nDeret $1+\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{8}+\\frac{1}{16}+\\frac{1}{32}=\\frac{32+16+8+4+2+1}{32}=\\frac{63}{32}$.\n\n**Kesimpulan:**\n$\\frac{63}{32}$ (Pilihan B).",
+    "tabel": {
+      "header": [
+        "Petak 1",
+        "Petak 2",
+        "Petak 3",
+        "Petak 4",
+        "Petak 5",
+        "Petak 6"
+      ],
+      "rows": [
+        [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32"
+        ],
+        [
+          "64",
+          "128",
+          "256",
+          "512",
+          "1024",
+          "2048"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Papan petak $6\\times 6$ diisi pangkat dua, berurutan dari kiri ke kanan lalu ke baris berikut: 1, 2, 4, 8, 16, 32, 64, dan seterusnya.\n\nHasil bagi petak pertama baris ketiga dengan petak ketiga baris kedua?",
+    "pilihan": [
+      "4",
+      "8",
+      "16",
+      "32",
+      "64"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBaris ketiga kolom pertama berpangkat 12, baris kedua kolom ketiga berpangkat 8.\n\n**2. Substitusi dan perhitungan**\n$\\frac{2^{12}}{2^8}=2^{12-8}=16$.\n\n**Kesimpulan:**\n16 (Pilihan C).",
+    "tabel": {
+      "header": [
+        "Petak 1",
+        "Petak 2",
+        "Petak 3",
+        "Petak 4",
+        "Petak 5",
+        "Petak 6"
+      ],
+      "rows": [
+        [
+          "1",
+          "2",
+          "4",
+          "8",
+          "16",
+          "32"
+        ],
+        [
+          "64",
+          "128",
+          "256",
+          "512",
+          "1024",
+          "2048"
+        ]
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Lampu L terletak pada garis vertikal g. Dinding horizontal berjarak H dari lampu. Benda AB vertikal dengan B 1 m dari dinding, A 3 m dari dinding, dan posisi benda 4 m dari g. Bayangan A' pada dinding berjarak 10 m dari g.\n\nJarak L ke dinding (m)?",
+    "pilihan": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nProyeksi dari sumber: posisi bayangan $x'=\\frac{xH}{H-h}$. Titik A: $x=4,h=3,x'=10$.\n\n**2. Substitusi dan perhitungan**\n$10(H-3)=4H$; $6H=30$; $H=5$ m.\n\n**Kesimpulan:**\n5 (Pilihan B).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/proyeksi-benda.png"
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Lampu L terletak pada garis vertikal g. Dinding horizontal berjarak H dari lampu. Benda AB vertikal dengan B 1 m dari dinding, A 3 m dari dinding, dan posisi benda 4 m dari g. Bayangan A' pada dinding berjarak 10 m dari g.\n\nPanjang A'B' (m)?",
+    "pilihan": [
+      "$\\frac{23}{6}$",
+      "$\\frac{24}{5}$",
+      "5",
+      "$\\frac{26}{5}$",
+      "$\\frac{27}{8}$"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTinggi lampu diperoleh $10(H-3)=4H$, jadi 5 m. B berada 1 m dari dinding.\n\n**2. Substitusi dan perhitungan**\n$x'_B=\\frac{4\\times5}{5-1}=5$. Panjang $10-5=5$ m.\n\n**Kesimpulan:**\n5 (Pilihan C).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/proyeksi-benda.png"
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Lampu L terletak pada garis vertikal g. Dinding horizontal berjarak H dari lampu. Benda AB vertikal dengan B 1 m dari dinding, A 3 m dari dinding, dan posisi benda 4 m dari g. Bayangan A' pada dinding berjarak 10 m dari g.\n\nAB diputar $90^\\circ$ searah jarum jam dengan B tetap. Panjang bayangannya (m)?",
+    "pilihan": [
+      "2,7",
+      "2,6",
+      "2,5",
+      "2,4",
+      "2"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nSetelah rotasi mendatar, A dan B sama-sama 1 m dari dinding; jarak horizontal keduanya 2 m.\n\n**2. Substitusi dan perhitungan**\nFaktor proyeksi $\\frac{5}{5-1}=\\frac{5}{4}$. Panjang bayangan $2\\times5\\div 4=2{,}5$ m.\n\n**Kesimpulan:**\n2,5 (Pilihan C).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/proyeksi-benda.png"
+  },
+  {
+    "id": 16,
+    "pertanyaan": "Lampu L terletak pada garis vertikal g. Dinding horizontal berjarak H dari lampu. Benda AB vertikal dengan B 1 m dari dinding, A 3 m dari dinding, dan posisi benda 4 m dari g. Bayangan A' pada dinding berjarak 10 m dari g.\n\nJika H diubah menjadi 11 m, jarak L ke A'?",
+    "pilihan": [
+      "$4{,}5\\sqrt{3}$",
+      "$5{,}5\\sqrt{5}$",
+      "$5{,}5\\sqrt{2}$",
+      "$5{,}5\\sqrt{3}$",
+      "$4{,}5\\sqrt{5}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTinggi $H=11$; A 3 m dari dinding, jarak horizontal 4 m.\n\n**2. Substitusi dan perhitungan**\n$x'_A=\\frac{4\\times11}{11-3}=5{,}5$. Pythagoras: $d=\\sqrt{11^{2}+5{,}5^2}=5{,}5\\sqrt{5}$ m.\n\n**Kesimpulan:**\n$5{,}5\\sqrt{5}$ (Pilihan B).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/proyeksi-benda.png"
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Rapat OSIS dihadiri 15 laki-laki dan 9 perempuan. Tiga jabatan berbeda ketua, bendahara, sekretaris dipilih acak tanpa rangkap.\n\nBanyak susunan dengan bendahara perempuan?",
+    "pilihan": [
+      "1.890",
+      "4.554",
+      "4.968",
+      "7.590",
+      "8.280"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBendahara dipilih dari 9 perempuan. Dua jabatan lain berbeda dan tidak rangkap.\n\n**2. Substitusi dan perhitungan**\n$9\\times23\\times22=4554$ susunan.\n\n**Kesimpulan:**\n4.554 (Pilihan B)."
+  },
+  {
+    "id": 18,
+    "pertanyaan": "Rapat OSIS dihadiri 15 laki-laki dan 9 perempuan. Tiga jabatan berbeda ketua, bendahara, sekretaris dipilih acak tanpa rangkap.\n\nPeluang sekretaris perempuan, ketua dan bendahara berbeda jenis kelamin?",
+    "pilihan": [
+      "$\\frac{45}{253}$",
+      "$\\frac{55}{253}$",
+      "$\\frac{60}{253}$",
+      "$\\frac{75}{253}$",
+      "$\\frac{90}{253}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nSekretaris perempuan 9 pilihan; masih 8 perempuan dan 15 pria. Ketua dan bendahara beda jenis kelamin, dua urutan.\n\n**2. Substitusi dan perhitungan**\n$P=\\frac{9\\times2\\times15\\times8}{24\\times23\\times22}=\\frac{45}{253}$.\n\n**Kesimpulan:**\n$\\frac{45}{253}$ (Pilihan A)."
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Rapat OSIS dihadiri 15 laki-laki dan 9 perempuan. Tiga jabatan berbeda ketua, bendahara, sekretaris dipilih acak tanpa rangkap.\n\nPeluang tiga wakil tanpa jabatan terdiri dari kedua jenis kelamin?",
+    "pilihan": [
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{21}{46}$",
+      "$\\frac{135}{176}$",
+      "$\\frac{135}{184}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTiga wakil tanpa jabatan, total $\\binom{24}{3}$. Kejadian 1 pria 2 perempuan atau 2 pria 1 perempuan.\n\n**2. Substitusi dan perhitungan**\n$P=\\frac{15\\binom{9}{2}+9\\binom{15}{2}}{\\binom{24}{3}}=\\frac{1485}{2024}=\\frac{135}{184}$.\n\n**Kesimpulan:**\n$\\frac{135}{184}$ (Pilihan E)."
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Rapat OSIS dihadiri 15 laki-laki dan 9 perempuan. Tiga jabatan berbeda ketua, bendahara, sekretaris dipilih acak tanpa rangkap.\n\nPeluang ketua laki-laki atau sekretaris perempuan?",
+    "pilihan": [
+      "$\\frac{45}{184}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{135}{184}$",
+      "$\\frac{139}{184}$",
+      "$\\frac{7}{8}$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nGunakan inklusi-eksklusi; ketua pria $\\frac{15}{24}$, sekretaris perempuan $\\frac{9}{24}$, irisan $\\frac{15}{24}\\times9\\div 23$.\n\n**2. Substitusi dan perhitungan**\n$P=\\frac{15}{24}+\\frac{9}{24}-\\frac{135}{552}=\\frac{139}{184}$.\n\n**Kesimpulan:**\n$\\frac{139}{184}$ (Pilihan D)."
+  }
+]

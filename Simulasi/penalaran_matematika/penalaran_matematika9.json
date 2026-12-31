@@ -1,0 +1,326 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Dua belas kursi disusun dalam baris 3, 4, dan 5 kursi berbeda. Dua belas siswa termasuk Bima, Rheamanda, dan Kayla menempati kursi secara acak.\n\nCara Bima dan Rheamanda berdampingan di baris pertama?",
+    "pilihan": [
+      "$8\\times10!$",
+      "$4\\times10!$",
+      "$2\\times10!$",
+      "$3\\times10!$",
+      "$6\\times10!$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTiga kursi baris pertama memiliki dua pasangan berdampingan. Dua siswa dapat bertukar tempat dalam 2 cara.\n\n**2. Substitusi dan perhitungan**\nSepuluh siswa lain menempati sepuluh kursi tersisa dalam $10!$ cara. Total $2\\times2\\times10!=4\\times10!$.\n\n**Kesimpulan:**\n$4\\times10!$ (Pilihan B)."
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Dua belas kursi disusun dalam baris 3, 4, dan 5 kursi berbeda. Dua belas siswa termasuk Bima, Rheamanda, dan Kayla menempati kursi secara acak.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nRuang sampel penempatan Bima dan Rheamanda adalah $12\\times11$ pasangan kursi berurutan.\n\n**2. Substitusi dan perhitungan**\n1. Benar: semua siswa $12!$ susunan.\n2. Benar: 3 pasangan berdampingan pada baris kedua, dua urutan, $\\frac{6}{132}=\\frac{1}{22}$.\n3. Salah: $3\\times4\\div 132=\\frac{1}{11}$.\n\n**Kesimpulan:**\nBenar, Benar, Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "Semua siswa dapat disusun 12! cara.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Peluang kedua siswa berdampingan pada baris kedua 1/22.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Peluang Bima baris pertama dan Rheamanda baris kedua 1/12.",
+          "values": [
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Benar",
+      "Salah"
+    ]
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Dua belas kursi disusun dalam baris 3, 4, dan 5 kursi berbeda. Dua belas siswa termasuk Bima, Rheamanda, dan Kayla menempati kursi secara acak.\n\nJika A banyak susunan ketika Bima dan Rheamanda sama-sama di baris terakhir, nilai $\\frac{A}{9}$!?",
+    "pilihan": [
+      "300",
+      "280",
+      "220",
+      "200",
+      "180"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBaris terakhir mempunyai lima kursi. Bima 5 pilihan, Rheamanda 4, sepuluh lainnya $10!$.\n\n**2. Substitusi dan perhitungan**\n$A=5\\times4\\times10!$. $\\frac{A}{9!}=20\\times10=200$.\n\n**Kesimpulan:**\n200 (Pilihan D)."
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Dua belas kursi disusun dalam baris 3, 4, dan 5 kursi berbeda. Dua belas siswa termasuk Bima, Rheamanda, dan Kayla menempati kursi secara acak.\n\nPeluang Kayla baris kedua, Bima dan Rheamanda masing-masing di dua baris lain?",
+    "pilihan": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{11}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{3}{11}$",
+      "$\\frac{4}{11}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nKayla baris kedua: peluang $\\frac{4}{12}$. Dua siswa harus menempati baris pertama dan ketiga dalam dua urutan.\n\n**2. Substitusi dan perhitungan**\n$P=\\frac{4}{12}\\times\\frac{2\\times3\\times5}{11\\times10} =\\frac{1}{11}$.\n\n**Kesimpulan:**\n$\\frac{1}{11}$ (Pilihan B)."
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Kelulusan TOP 3 PTN cabang A–D membentuk barisan aritmetika tahunan mulai 2011. A: 2013 sebanyak 50, 2018 sebanyak 100. B: 2012 sebanyak 40, total 2011–2017 sebanyak 490. C: 2017 sebanyak 60. Total D 2011–2015 sebanyak 180.\n\nTentukan kebenaran.",
+    "pilihan": [],
+    "jawaban": "",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nA beda $(100-50)\\div 5=10$; A 2011=30. B: jika suku awal b dan beda d, $b+d=40$, $7(b+3d)=490$. Jadi $d=15,b=25$.\n\n**2. Substitusi dan perhitungan**\n1. Benar: A 2016 $30+5(10)=80$.\n2. Salah: A 2015=70, $B=85$, selisih 15.\n3. Salah: $S_A=3(30+80)=330$, $S_B=3(25+100)=375$, total 705.\n\n**Kesimpulan:**\nBenar, Salah, Salah.",
+    "checkbox_tabel": {
+      "header": [
+        "Benar",
+        "Salah"
+      ],
+      "rows": [
+        {
+          "label": "A pada 2016 sebanyak 80.",
+          "values": [
+            true,
+            false
+          ]
+        },
+        {
+          "label": "Selisih A dan B pada 2015 sebanyak 25.",
+          "values": [
+            false,
+            true
+          ]
+        },
+        {
+          "label": "Total A+B 2011–2016 adalah 675.",
+          "values": [
+            false,
+            true
+          ]
+        }
+      ]
+    },
+    "jawaban_checkbox": [
+      "Benar",
+      "Salah",
+      "Salah"
+    ]
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Kelulusan TOP 3 PTN cabang A–D membentuk barisan aritmetika tahunan mulai 2011. A: 2013 sebanyak 50, 2018 sebanyak 100. B: 2012 sebanyak 40, total 2011–2017 sebanyak 490. C: 2017 sebanyak 60. Total D 2011–2015 sebanyak 180.\n\nRasio total B:C 2011–2018 adalah 31:16. Jumlah C tahun 2022?",
+    "pilihan": [
+      "125",
+      "118",
+      "115",
+      "110",
+      "100"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nB awal 25, beda 15 dari $b+d=40,b+3d=70$. Total 8 tahun $4(25+130)=620$.\n\n**2. Substitusi dan perhitungan**\nRasio $31:16$ memberi C 320. $a+3{,}5d=40$ dan $a+6d=60$, jadi $d=8$, a=12. C 2022 $12+11(8)=100$.\n\n**Kesimpulan:**\n100 (Pilihan E)."
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Kelulusan TOP 3 PTN cabang A–D membentuk barisan aritmetika tahunan mulai 2011. A: 2013 sebanyak 50, 2018 sebanyak 100. B: 2012 sebanyak 40, total 2011–2017 sebanyak 490. C: 2017 sebanyak 60. Total D 2011–2015 sebanyak 180.\n\nJika A tahun 2018 lebih banyak 32 dari C, total C 2011–2019?",
+    "pilihan": [
+      "426",
+      "415",
+      "400",
+      "396",
+      "378"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nA 2018=100; C 2018=68 dan 2017=60, beda 8.\n\n**2. Substitusi dan perhitungan**\nC 2011 $60-6(8)=12$, C 2019=76. Total $\\frac{9}{2}(12+76)=396$.\n\n**Kesimpulan:**\n396 (Pilihan D)."
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Kelulusan TOP 3 PTN cabang A–D membentuk barisan aritmetika tahunan mulai 2011. A: 2013 sebanyak 50, 2018 sebanyak 100. B: 2012 sebanyak 40, total 2011–2017 sebanyak 490. C: 2017 sebanyak 60. Total D 2011–2015 sebanyak 180.\n\nTotal C dan D 2011–2019 sama; C tahun 2012=20. Total D 2011–2017?",
+    "pilihan": [
+      "280",
+      "290",
+      "300",
+      "315",
+      "324"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nC 2012=20, C 2017=60, beda 8, awal 12. Total 9 tahun 396. D $5(a+2d)=180$ dan $9(a+4d)=396$.\n\n**2. Substitusi dan perhitungan**\n$a+2d=36,a+4d=44$, jadi $d=4$, a=28. $S_7=7(28+3(4))=280$.\n\n**Kesimpulan:**\n280 (Pilihan A)."
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Lampu tepat di atas pusat meja bundar radius 1 m; radius bayangan meja di lantai 2 m. Titik P tepat di bawah lampu. Gelas silinder di tengah meja. Asumsikan sumber cahaya titik.\n\nLampu tinggi 3 m. Tinggi meja (m)?",
+    "pilihan": [
+      "1,5",
+      "1,8",
+      "2",
+      "2,4",
+      "2,5"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nFaktor proyeksi meja ke lantai $\\frac{3}{3-h}$ sama dengan rasio radius 2/1.\n\n**2. Substitusi dan perhitungan**\n$2(3-h)=3$, $h=1{,}5$ m.\n\n**Kesimpulan:**\n1,5 (Pilihan A).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/lampu-meja.png"
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Lampu tepat di atas pusat meja bundar radius 1 m; radius bayangan meja di lantai 2 m. Titik P tepat di bawah lampu. Gelas silinder di tengah meja. Asumsikan sumber cahaya titik.\n\nLampu tinggi 3 m dan gelas 10 cm. Rasio luas bagian atas gelas terhadap bayangannya di meja 1: ...",
+    "pilihan": [
+      "$(\\frac{13}{14})^{2}$",
+      "$(\\frac{15}{14})^{2}$",
+      "$(\\frac{14}{15})^{2}$",
+      "$(\\frac{14}{13})^{2}$",
+      "$(\\frac{16}{15})^{2}$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTinggi meja 1,5 m (faktor proyeksi 2). Jarak sumber ke meja 1,5 m dan ke atas gelas 1,4 m.\n\n**2. Substitusi dan perhitungan**\nFaktor panjang $\\frac{15}{14}$. Rasio luas gelas terhadap bayangan adalah $1:(\\frac{15}{14})^{2}$.\n\n**Kesimpulan:**\n$(\\frac{15}{14})^{2}$ (Pilihan B).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/lampu-meja.png"
+  },
+  {
+    "id": 11,
+    "pertanyaan": "Lampu tepat di atas pusat meja bundar radius 1 m; radius bayangan meja di lantai 2 m. Titik P tepat di bawah lampu. Gelas silinder di tengah meja. Asumsikan sumber cahaya titik.\n\nCheryl tinggi 1,5 m berdiri 4 m dari P di A lalu ke B 5 m dari P dengan sudut PAB $90^\\circ$. Lampu tinggi 3 m. Jarak ujung bayangan C dan D (m)?",
+    "pilihan": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "jawaban": "C",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nSegitiga PAB siku-siku di A: $AB=\\sqrt{5^{2}-4^2}=3$ m.\n\n**2. Substitusi dan perhitungan**\nProyeksi pada lantai dari tinggi 1,5 m memiliki faktor $3\\div (3-1{,}5)=2$. Maka $CD=2(3)=6$ m.\n\n**Kesimpulan:**\n6 (Pilihan C).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/lampu-meja.png"
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Lampu tepat di atas pusat meja bundar radius 1 m; radius bayangan meja di lantai 2 m. Titik P tepat di bawah lampu. Gelas silinder di tengah meja. Asumsikan sumber cahaya titik.\n\nLampu tinggi 3 m. Gelas 10 cm digeser ke tepi meja; abaikan diameter gelas. Panjang radial bayangan gelas di lantai (m)?",
+    "pilihan": [
+      "$\\frac{2}{5}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{7}$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nTinggi meja 1,5 m, gelas 0,1 m; jarak radial benda ke $P=1$ m.\n\n**2. Substitusi dan perhitungan**\nProyeksi dasar $3\\div (3-1{,}5)=2$; atas $3\\div (3-1{,}6)=\\frac{15}{7}$. Panjang radial $\\frac{15}{7}-2=\\frac{1}{7}$ m.\n\n**Kesimpulan:**\n$\\frac{1}{7}$ (Pilihan E).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/lampu-meja.png"
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Langit-langit ruang persegi ditutup panel persegi sisi 47 cm, tanpa celah kecuali jika disebutkan.\n\nLuas dalam $\\text{m}^{2}$ jika x panel?",
+    "pilihan": [
+      "$22{,}09x$",
+      "$0{,}2209x$",
+      "$0{,}2029x$",
+      "$2{,}902x$",
+      "$2{,}209x$"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nSisi panel 47 cm =0,47 m. Luas satu panel $0{,}47^{2}=0{,}2209$ $\\text{m}^{2}$.\n\n**2. Substitusi dan perhitungan**\nTotal x panel tanpa celah $L=0{,}2209x$ $\\text{m}^{2}$.\n\n**Kesimpulan:**\n$0{,}2209x$ (Pilihan B)."
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Langit-langit ruang persegi ditutup panel persegi sisi 47 cm, tanpa celah kecuali jika disebutkan.\n\nLuas jika digunakan 36 panel?",
+    "pilihan": [
+      "$8{,}46\\times 8{,}46$",
+      "$4{,}23\\times 4{,}23$",
+      "$2{,}28\\times 2{,}28$",
+      "$2{,}82\\times 2{,}82$",
+      "$16{,}92\\times 16{,}92$"
+    ],
+    "jawaban": "D",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\n36 panel disusun persegi: $\\sqrt{36}=6$ panel per sisi.\n\n**2. Substitusi dan perhitungan**\nSisi $6\\times0{,}47=2{,}82$ m. Luas $2{,}82\\times2{,}82=7{,}9524$ $\\text{m}^{2}$.\n\n**Kesimpulan:**\n$2{,}82\\times 2{,}82$ (Pilihan D)."
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Langit-langit ruang persegi ditutup panel persegi sisi 47 cm, tanpa celah kecuali jika disebutkan.\n\n25 panel dipasang dengan kisi antar-panel 4 cm dan kisi tepi 5 cm. Luas ($\\text{m}^{2}$)?",
+    "pilihan": [
+      "$2{,}57\\times 2{,}57$",
+      "$2{,}56\\times 2{,}56$",
+      "$2{,}65\\times 2{,}65$",
+      "$2{,}60\\times 2{,}60$",
+      "$2{,}61\\times 2{,}61$"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\n25 panel =5 per sisi, 4 celah internal 4 cm dan 2 celah tepi 5 cm.\n\n**2. Substitusi dan perhitungan**\nSisi $5(47)+4(4)+2(5)=261$ cm =2,61 m. Luas $2{,}61^{2}=6{,}8121$ $\\text{m}^{2}$.\n\n**Kesimpulan:**\n$2{,}61\\times 2{,}61$ (Pilihan E)."
+  },
+  {
+    "id": 16,
+    "pertanyaan": "Langit-langit ruang persegi ditutup panel persegi sisi 47 cm, tanpa celah kecuali jika disebutkan.\n\nDiskon 20% untuk lebih dari 40 panel. Biaya ruang sisi 3,29 m Rp3.920.000. Biaya 25 panel (rupiah)?",
+    "pilihan": [
+      "Rp2.500.000,00",
+      "Rp2.400.000,00",
+      "Rp2.250.000,00",
+      "Rp2.000.000,00",
+      "Rp1.800.000,00"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nSisi 3,29 m memuat $\\frac{3{,}29}{0{,}47}=7$ panel, total 49. Diskon 20% berlaku.\n\n**2. Substitusi dan perhitungan**\nHarga normal $\\frac{3920000}{49\\times0{,}8}=100000$. Untuk 25 panel tanpa diskon $25\\times100000=2500000$.\n\n**Kesimpulan:**\nRp2.500.000,00 (Pilihan A)."
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Peta wisata berupa grid 30 km per petak: A(0,2), B(3,0), C(4,1), D(5,3), E(2,3), F(1,5). Jalan mengikuti grid; rel kereta langsung DC dan EF.\n\nDari F, kunjungi C dan D dengan mobil, bensin 1 $\\frac{L}{15}$ km. Minimum liter?",
+    "pilihan": [
+      "15",
+      "18",
+      "20",
+      "21",
+      "24"
+    ],
+    "jawaban": "B",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nJarak grid F–D $\n\n**2. Substitusi dan perhitungan**\n1-5|+|5-3|=6$ petak; D–C 3 petak. F–C $3+4=7$ petak.|Rute F–D–C 9 petak, F–C–D 10 petak. Minimum $9\\times30=270$ km. Bensin $\\frac{270}{15}=18$ L.\n\n**Kesimpulan:**\n18 (Pilihan B).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/peta-wisata.png"
+  },
+  {
+    "id": 18,
+    "pertanyaan": "Peta wisata berupa grid 30 km per petak: A(0,2), B(3,0), C(4,1), D(5,3), E(2,3), F(1,5). Jalan mengikuti grid; rel kereta langsung DC dan EF.\n\nTuris dari D mengunjungi semua tujuan, kembali D. Bus Rp20.000/10 km; kereta DC/EF Rp150.000. Biaya minimum (rupiah)?",
+    "pilihan": [
+      "Rp 1.140.000,00",
+      "Rp 1.200.000,00",
+      "Rp 1.240.000,00",
+      "Rp 1.260.000,00",
+      "Rp 1.320.000,00"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nBus 60 ribu per petak; kereta DC dan EF masing-masing 150 ribu. Evaluasi semua $5!=120$ permutasi tujuan dengan biaya ruas termurah.\n\n**2. Substitusi dan perhitungan**\nRute D–C–B–A–F–E–D: $150+120+300+240+150+180=1140$ ribu. Enumerasi 120 urutan memberi minimum 1140 (termasuk urutan balik). \n\n**Kesimpulan:**\nRp 1.140.000,00 (Pilihan A).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/peta-wisata.png"
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Peta wisata berupa grid 30 km per petak: A(0,2), B(3,0), C(4,1), D(5,3), E(2,3), F(1,5). Jalan mengikuti grid; rel kereta langsung DC dan EF.\n\nPanjang rel EF (km)?",
+    "pilihan": [
+      "$30\\sqrt{5}$",
+      "$30\\sqrt{3}$",
+      "$50\\sqrt{5}$",
+      "$40\\sqrt{3}$",
+      "$40\\sqrt{5}$"
+    ],
+    "jawaban": "A",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nE(2,3), F(1,5); perubahan koordinat 1 dan 2 petak.\n\n**2. Substitusi dan perhitungan**\nRel lurus $30\\sqrt{1^{2}+2^2}=30\\sqrt{5}$ km.\n\n**Kesimpulan:**\n$30\\sqrt{5}$ (Pilihan A).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/peta-wisata.png"
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Peta wisata berupa grid 30 km per petak: A(0,2), B(3,0), C(4,1), D(5,3), E(2,3), F(1,5). Jalan mengikuti grid; rel kereta langsung DC dan EF.\n\nD–E–A ditempuh dari 07.00 hingga 13.00, berhenti di E 1,5 jam. Kecepatan rata-rata minimum selama waktu bergerak (tidak termasuk berhenti) dalam km/jam?",
+    "pilihan": [
+      "60",
+      "55",
+      "50",
+      "45",
+      "40"
+    ],
+    "jawaban": "E",
+    "pembahasan": "**Langkah Penyelesaian:**\n\n**1. Identifikasi data dan model**\nD–E 3 petak, E–A $2+1=3$ petak. Total $6\\times30=180$ km.\n\n**2. Substitusi dan perhitungan**\nDurasi 6 jam, waktu bergerak $6-1{,}5=4{,}5$ jam. Laju minimum $\\frac{180}{4{,}5}=40$ km/jam.\n\n**Kesimpulan:**\n40 (Pilihan E).",
+    "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/penalaran_matematika/images/peta-wisata.png"
+  }
+]
