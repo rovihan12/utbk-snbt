@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Didefinisikan $F(a)=(2a+1)/(a+2)$ jika a≤−3; $F(a)=a^2-3$ jika −3<a<3; $F(a)=2-a$ jika a≥3. Nilai $F(2F(3)+3)$ adalah ...",
+    "pertanyaan": "Didefinisikan $F(a) = \\frac{2a+1}{a+2}$ jika $a \\le -3$; $F(a) = a^2 - 3$ jika $-3 < a < 3$; $F(a) = 2 - a$ jika $a \\ge 3$. Nilai $F(2F(3) + 3)$ adalah ...",
     "pilihan": [
       "−1",
       "1",
@@ -10,7 +10,7 @@
       "3"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nF(3)=−1. Argumen berikutnya 2(−1)+3=1. F(1)=1−3=−2.\n\n**Kesimpulan:** Pilihan D: −2."
+    "pembahasan": "**Langkah 1: Hitung nilai $F(3)$**\n\nKarena $a = 3$ memenuhi syarat $a \\ge 3$, gunakan rumus $F(a) = 2 - a$:\n\n$$\nF(3) = 2 - 3 = -1\n$$\n\n**Langkah 2: Hitung argumen berikutnya $2F(3) + 3$**\n\n$$\n2F(3) + 3 = 2(-1) + 3 = -2 + 3 = 1\n$$\n\n**Langkah 3: Hitung nilai $F(1)$**\n\nKarena $a = 1$ memenuhi syarat $-3 < a < 3$, gunakan rumus $F(a) = a^2 - 3$:\n\n$$\nF(1) = 1^2 - 3 = 1 - 3 = -2\n$$\n\n**Kesimpulan:** Jadi, nilai $F(2F(3) + 3)$ adalah **$-2$** (Jawaban: **D**)."
   },
   {
     "id": 2,
@@ -23,15 +23,15 @@
       "13"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nTerdapat 9 segitiga kecil (6 menghadap atas, 3 ke bawah), 3 segitiga berukuran dua unit dan 1 segitiga besar. Total 13.\n\n**Kesimpulan:** Pilihan E: 13.",
+    "pembahasan": "**Langkah 1: Hitung segitiga berdasarkan ukurannya**\n\n- **Segitiga berukuran $1$ unit (kecil):** terdapat $6$ segitiga menghadap ke atas dan $3$ segitiga menghadap ke bawah, total $= 6 + 3 = 9$ segitiga.\n- **Segitiga berukuran $2$ unit (sedang):** terdapat $3$ segitiga.\n- **Segitiga berukuran $3$ unit (besar/keseluruhan):** terdapat $1$ segitiga.\n\n**Langkah 2: Jumlahkan seluruh segitiga**\n\n$$\n\\text{Total} = 9 + 3 + 1 = 13\n$$\n\n**Kesimpulan:** Jadi, banyak segitiga pada gambar adalah **$13$** (Jawaban: **E**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to06-diagram02.png"
   },
   {
     "id": 3,
-    "pertanyaan": "Data 8,4,9,6,w adalah bilangan bulat positif, jangkauan 7 dan rata-rata kurang dari 6. Jika median dikurangi rata-rata = K/20, nilai K adalah ...",
+    "pertanyaan": "Data $8, 4, 9, 6, w$ adalah bilangan bulat positif, jangkauan $7$ dan rata-rata kurang dari $6$. Jika median dikurangi rata-rata $= \\frac{K}{20}$, nilai $K$ adalah ...",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nJangkauan 7 mengharuskan w=2 atau 11. Rata-rata <6 hanya w=2. Urutan 2,4,6,8,9, median 6, mean 29/5. Selisih 1/5=4/20.\n\n**Kesimpulan:** Jawaban: 4.",
+    "pembahasan": "**Langkah 1: Tentukan nilai $w$ yang mungkin dari syarat jangkauan**\n\nData sementara selain $w$ adalah $4, 6, 8, 9$ (terkecil $4$, terbesar $9$, selisih $5$). Agar jangkauan menjadi $7$:\n\n- Jika $w$ terkecil: $9 - w = 7 \\Rightarrow w = 2$\n- Jika $w$ terbesar: $w - 4 = 7 \\Rightarrow w = 11$\n\n**Langkah 2: Uji syarat rata-rata kurang dari $6$ ($\\text{jumlah} < 30$)**\n\n- Untuk $w = 2$: jumlah $= 2 + 4 + 6 + 8 + 9 = 29 < 30$ (rata-rata $= \\frac{29}{5} = 5{,}8 < 6$, **memenuhi**).\n- Untuk $w = 11$: jumlah $= 4 + 6 + 8 + 9 + 11 = 38 > 30$ (tidak memenuhi).\n\n**Langkah 3: Hitung selisih median dan rata-rata untuk mencari $K$**\n\nData terurut: $2, 4, \\mathbf{6}, 8, 9$, sehingga median $= 6$.\n\n$$\n6 - \\frac{29}{5} = \\frac{30 - 29}{5} = \\frac{1}{5} = \\frac{4}{20}\n$$\n\nDiperoleh $\\frac{K}{20} = \\frac{4}{20} \\Rightarrow K = 4$.\n\n**Kesimpulan:** Jadi, nilai $K$ adalah **$4$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "4"
@@ -40,16 +40,16 @@
   },
   {
     "id": 4,
-    "pertanyaan": "Nilai $\\left(\\frac{25-5/2}{5-1/2}\\right)^2$ adalah ...",
+    "pertanyaan": "Nilai $\\left(\\frac{25 - \\frac{5}{2}}{5 - \\frac{1}{2}}\\right)^2$ adalah ...",
     "pilihan": [
-      "2/5",
-      "5/3",
+      "$\\frac{2}{5}$",
+      "$\\frac{5}{3}$",
       "0",
       "25",
       "5"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nPembilang 25−5/2=45/2. Penyebut 5−1/2=9/2. Hasil $(45/9)^2=25$.\n\n**Kesimpulan:** Pilihan D: 25."
+    "pembahasan": "**Langkah 1: Sederhanakan pembilang dan penyebut**\n\n- Pembilang: $25 - \\frac{5}{2} = \\frac{50 - 5}{2} = \\frac{45}{2}$\n- Penyebut: $5 - \\frac{1}{2} = \\frac{10 - 1}{2} = \\frac{9}{2}$\n\n**Langkah 2: Bagi pembilang dengan penyebut lalu kuadratkan**\n\n$$\n\\left(\\frac{\\frac{45}{2}}{\\frac{9}{2}}\\right)^2 = \\left(\\frac{45}{9}\\right)^2 = 5^2 = 25\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$25$** (Jawaban: **D**)."
   },
   {
     "id": 5,
@@ -62,11 +62,11 @@
       "288"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nDua pola jenis kelamin. Masing-masing 3!×3! susunan. Total 72.\n\n**Kesimpulan:** Pilihan C: 72."
+    "pembahasan": "**Langkah 1: Identifikasi pola tempat duduk selang-seling**\n\nTerdapat $2$ kemungkinan pola jenis kelamin:\n\n1. $\\text{P} - \\text{W} - \\text{P} - \\text{W} - \\text{P} - \\text{W}$\n2. $\\text{W} - \\text{P} - \\text{W} - \\text{P} - \\text{W} - \\text{P}$\n\n**Langkah 2: Hitung banyak susunan untuk masing-masing pola**\n\n- Menyusun $3$ pria: $3! = 6$ cara\n- Menyusun $3$ wanita: $3! = 6$ cara\n\n$$\n\\text{Total susunan} = 2 \\times (3! \\times 3!) = 2 \\times (6 \\times 6) = 72\n$$\n\n**Kesimpulan:** Jadi, banyak susunan yang mungkin adalah **$72$** (Jawaban: **C**)."
   },
   {
     "id": 6,
-    "pertanyaan": "Luas persegi 1.024 cm² dalam m² adalah ...",
+    "pertanyaan": "Luas persegi $1.024\\text{ cm}^2$ dalam $\\text{m}^2$ adalah ...",
     "pilihan": [
       "102,4",
       "10,24",
@@ -75,82 +75,82 @@
       "0,01024"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\n1 m²=10.000 cm². Maka 1024/10000=0,1024.\n\n**Kesimpulan:** Pilihan D: 0,1024."
+    "pembahasan": "**Langkah 1: Gunakan faktor konversi satuan luas**\n\nKarena $1\\text{ m} = 100\\text{ cm}$, maka:\n\n$$\n1\\text{ m}^2 = (100\\text{ cm})^2 = 10.000\\text{ cm}^2\n$$\n\n**Langkah 2: Konversikan $1.024\\text{ cm}^2$ ke $\\text{m}^2$**\n\n$$\n\\frac{1.024}{10.000} = 0{,}1024\\text{ m}^2\n$$\n\n**Kesimpulan:** Jadi, luas persegi tersebut adalah **$0{,}1024\\text{ m}^2$** (Jawaban: **D**)."
   },
   {
     "id": 7,
-    "pertanyaan": "Nilai $0{,}99999999/1{,}0001-0{,}99999991/1{,}0003$ adalah ...",
+    "pertanyaan": "Nilai $\\frac{0{,}99999999}{1{,}0001} - \\frac{0{,}99999991}{1{,}0003}$ adalah ...",
     "pilihan": [
       "$10^{-8}$",
-      "$3×10^{-8}$",
-      "$3×10^{-4}$",
+      "$3 \\times 10^{-8}$",
+      "$3 \\times 10^{-4}$",
       "$10^{-4}$",
-      "$2×10^{-4}$"
+      "$2 \\times 10^{-4}$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nPembilang masing-masing adalah $1-(0,0001)^2$ dan $1-(0,0003)^2$. Gunakan $(1-t^2)/(1+t)=1-t$. Selisih 0,0002.\n\n**Kesimpulan:** Pilihan E: $2×10^{-4}$."
+    "pembahasan": "**Langkah 1: Gunakan identitas selisih kuadrat $1 - t^2 = (1 - t)(1 + t)$**\n\nSehingga $\\frac{1 - t^2}{1 + t} = 1 - t$.\n\n- Pecahan pertama ($t = 0{,}0001$):\n\n$$\n\\frac{0{,}99999999}{1{,}0001} = \\frac{1 - (0{,}0001)^2}{1 + 0{,}0001} = 1 - 0{,}0001 = 0{,}9999\n$$\n\n- Pecahan kedua ($t = 0{,}0003$):\n\n$$\n\\frac{0{,}99999991}{1{,}0003} = \\frac{1 - (0{,}0003)^2}{1 + 0{,}0003} = 1 - 0{,}0003 = 0{,}9997\n$$\n\n**Langkah 2: Kurangkan kedua hasil**\n\n$$\n0{,}9999 - 0{,}9997 = 0{,}0002 = 2 \\times 10^{-4}\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$2 \\times 10^{-4}$** (Jawaban: **E**)."
   },
   {
     "id": 8,
-    "pertanyaan": "Prisma volume 144 memiliki alas segitiga K(2,4), L(8,4), M(12,8). Jarak M ke garis KL adalah ...",
+    "pertanyaan": "Prisma volume $144$ memiliki alas segitiga $K(2, 4), L(8, 4), M(12, 8)$. Jarak $M$ ke garis $KL$ adalah ...",
     "pilihan": [
       "6",
       "4",
-      "$6\\sqrt2$",
+      "$6\\sqrt{2}$",
       "8",
-      "$4\\sqrt2$"
+      "$4\\sqrt{2}$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nGaris KL horizontal y=4, sehingga jarak |8−4|=4.\n\n**Kesimpulan:** Pilihan B: 4.",
+    "pembahasan": "**Langkah 1: Tentukan persamaan garis $KL$**\n\nTitik $K(2, 4)$ dan $L(8, 4)$ memiliki ordinat yang sama ($y = 4$), sehingga garis $KL$ adalah garis horizontal $y = 4$.\n\n**Langkah 2: Hitung jarak titik $M(12, 8)$ ke garis $y = 4$**\n\n$$\n\\text{Jarak} = |y_M - 4| = |8 - 4| = 4\n$$\n\n**Kesimpulan:** Jadi, jarak titik $M$ ke garis $KL$ adalah **$4$** (Jawaban: **B**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to06-diagram08.png"
   },
   {
     "id": 9,
-    "pertanyaan": "Prisma volume 144 memiliki alas segitiga K(2,4), L(8,4), M(12,8). Luas alas segitiga adalah ...",
+    "pertanyaan": "Prisma volume $144$ memiliki alas segitiga $K(2, 4), L(8, 4), M(12, 8)$. Luas alas segitiga adalah ...",
     "pilihan": [
       "24",
       "12",
-      "$24\\sqrt2$",
+      "$24\\sqrt{2}$",
       "36",
-      "$12\\sqrt2$"
+      "$12\\sqrt{2}$"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nKL=6, tinggi terhadap KL=4. Luas 6×4/2=12.\n\n**Kesimpulan:** Pilihan B: 12.",
+    "pembahasan": "**Langkah 1: Tentukan alas ($KL$) dan tinggi ($t$) segitiga**\n\n- Alas: $KL = |x_L - x_K| = |8 - 2| = 6$\n- Tinggi (jarak $M$ ke garis $KL$): $t = |8 - 4| = 4$\n\n**Langkah 2: Hitung luas segitiga $KLM$**\n\n$$\nL_{\\text{alas}} = \\frac{1}{2} \\times KL \\times t = \\frac{1}{2} \\times 6 \\times 4 = 12\n$$\n\n**Kesimpulan:** Jadi, luas alas segitiga tersebut adalah **$12$** (Jawaban: **B**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to06-diagram08.png"
   },
   {
     "id": 10,
-    "pertanyaan": "Prisma volume 144 memiliki alas segitiga K(2,4), L(8,4), M(12,8). Tinggi prisma adalah ...",
+    "pertanyaan": "Prisma volume $144$ memiliki alas segitiga $K(2, 4), L(8, 4), M(12, 8)$. Tinggi prisma adalah ...",
     "pilihan": [
-      "$6\\sqrt2$",
-      "$12\\sqrt2$",
+      "$6\\sqrt{2}$",
+      "$12\\sqrt{2}$",
       "20",
-      "$18\\sqrt2$",
+      "$18\\sqrt{2}$",
       "12"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nTinggi = volume/luas alas =144/12=12.\n\n**Kesimpulan:** Pilihan E: 12.",
+    "pembahasan": "**Langkah 1: Gunakan rumus volume prisma**\n\n$$\nV = L_{\\text{alas}} \\times t_{\\text{prisma}}\n$$\n\n**Langkah 2: Hitung tinggi prisma ($V = 144$, $L_{\\text{alas}} = 12$)**\n\n$$\nt_{\\text{prisma}} = \\frac{V}{L_{\\text{alas}}} = \\frac{144}{12} = 12\n$$\n\n**Kesimpulan:** Jadi, tinggi prisma tersebut adalah **$12$** (Jawaban: **E**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to06-diagram08.png"
   },
   {
     "id": 11,
-    "pertanyaan": "Didefinisikan $p∆q=p+q+pq$. Jika p∆q=0 dan q≠−1, nilai p adalah ...",
+    "pertanyaan": "Didefinisikan $p \\Delta q = p + q + pq$. Jika $p \\Delta q = 0$ dan $q \\ne -1$, nilai $p$ adalah ...",
     "pilihan": [
-      "(q+1)/q",
-      "(q−1)/(q+1)",
-      "1/(q+1)",
-      "q/(q+1)",
-      "−q/(q+1)"
+      "$\\frac{q + 1}{q}$",
+      "$\\frac{q - 1}{q + 1}$",
+      "$\\frac{1}{q + 1}$",
+      "$\\frac{q}{q + 1}$",
+      "$-\\frac{q}{q + 1}$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nKelompokkan p: p(1+q)=−q. Bagi dengan 1+q.\n\n**Kesimpulan:** Pilihan E: −q/(q+1)."
+    "pembahasan": "**Langkah 1: Kelompokkan suku yang memuat variabel $p$**\n\n$$\n\\begin{aligned}\np + q + pq &= 0 \\\\\np + pq &= -q \\\\\np(1 + q) &= -q\n\\end{aligned}\n$$\n\n**Langkah 2: Bagi kedua ruas dengan $(1 + q)$ (diperbolehkan karena $q \\ne -1$)**\n\n$$\np = -\\frac{q}{q + 1}\n$$\n\n**Kesimpulan:** Jadi, nilai $p$ adalah **$-\\frac{q}{q + 1}$** (Jawaban: **E**)."
   },
   {
     "id": 12,
-    "pertanyaan": "Dua bilangan dua digit dibentuk dengan menggunakan masing-masing digit 2,5,8,9 tepat satu kali. Tentukan Benar/Salah.",
+    "pertanyaan": "Dua bilangan dua digit dibentuk dengan menggunakan masing-masing digit $2, 5, 8, 9$ tepat satu kali. Tentukan Benar/Salah.",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nBilangan terbesar 98 bukan kelipatan 4. Produk 28×59=1652 < 29×58=1682. Selisih terbesar 98−25=73. Selisih 82−59=23, tetapi 85−92=−7 sehingga selisih mutlak 7 <13.\n\n**Kesimpulan:** Urutan: Salah, Salah, Benar, Salah.",
+    "pembahasan": "**Langkah 1: Uji masing-masing pernyataan**\n\n- **Pernyataan 1 (Bilangan terbesar kelipatan $4$):** Bilangan dua digit terbesar adalah $98$. Karena $98 \\div 4 = 24{,}5$ (tidak habis dibagi $4$), maka pernyataan ini **Salah**.\n- **Pernyataan 2 (Hasil kali terkecil adalah $29 \\times 58$):** Bandingkan dengan $28 \\times 59$:\n  - $29 \\times 58 = 1682$\n  - $28 \\times 59 = 1652 < 1682$\n  \n  Jadi hasil kali terkecil bukan $29 \\times 58$. **(Salah)**\n- **Pernyataan 3 (Selisih terbesar adalah $73$):** Bilangan terbesar $98$ dikurangi bilangan terkecil $25$ adalah $98 - 25 = 73$. **(Benar)**\n- **Pernyataan 4 (Selisih terkecil adalah $13$):** Selisih mutlak $|85 - 92| = 7 < 13$, sehingga selisih terkecil bukan $13$. **(Salah)**\n\n**Kesimpulan:** Jadi, urutan kebenaran pernyataan adalah **Salah, Salah, Benar, Salah**.",
     "checkbox_tabel": {
       "header": [
         "Benar",
@@ -165,7 +165,7 @@
           ]
         },
         {
-          "label": "Hasil kali terkecil adalah 29×58.",
+          "label": "Hasil kali terkecil adalah $29 \\times 58$.",
           "values": [
             false,
             true
@@ -196,7 +196,7 @@
   },
   {
     "id": 13,
-    "pertanyaan": "Kurva $f(x)=(x-1)^2+3$ adalah translasi $g(x)=x^2-4x+5$ oleh T(a,b). Nilai b−2a adalah ...",
+    "pertanyaan": "Kurva $f(x) = (x - 1)^2 + 3$ adalah translasi $g(x) = x^2 - 4x + 5$ oleh $T(a, b)$. Nilai $b - 2a$ adalah ...",
     "pilihan": [
       "−1",
       "2",
@@ -205,24 +205,24 @@
       "0"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nPuncak g=(2,1), puncak f=(1,3). Translasi (−1,2). b−2a=4.\n\n**Kesimpulan:** Pilihan C: 4."
+    "pembahasan": "**Langkah 1: Ubah $g(x)$ ke bentuk puncak untuk mencari titik puncak kedua kurva**\n\n- Kurva awal: $g(x) = x^2 - 4x + 5 = (x - 2)^2 + 1 \\Rightarrow$ puncak di $(2, 1)$.\n- Kurva bayangan: $f(x) = (x - 1)^2 + 3 \\Rightarrow$ puncak di $(1, 3)$.\n\n**Langkah 2: Tentukan vektor translasi $T(a, b)$**\n\n$$\n(a, b) = (1 - 2,\\; 3 - 1) = (-1, 2)\n$$\n\n**Langkah 3: Hitung $b - 2a$**\n\n$$\nb - 2a = 2 - 2(-1) = 2 + 2 = 4\n$$\n\n**Kesimpulan:** Jadi, nilai $b - 2a$ adalah **$4$** (Jawaban: **C**)."
   },
   {
     "id": 14,
-    "pertanyaan": "Kurva $f(x)=(x-1)^2+3$ adalah translasi $g(x)=x^2-4x+5$ oleh T(a,b). Bayangan $h(x)=-x^2+x-1$ adalah ...",
+    "pertanyaan": "Kurva $f(x) = (x - 1)^2 + 3$ adalah translasi $g(x) = x^2 - 4x + 5$ oleh $T(a, b)$. Bayangan $h(x) = -x^2 + x - 1$ adalah ...",
     "pilihan": [
-      "$x^2-2x+5$",
-      "$-x^2+3x-5$",
-      "$x^2+x-1$",
-      "$-x^2-x-1$",
-      "$-x^2-x+1$"
+      "$x^2 - 2x + 5$",
+      "$-x^2 + 3x - 5$",
+      "$x^2 + x - 1$",
+      "$-x^2 - x - 1$",
+      "$-x^2 - x + 1$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nT(−1,2): $k(x)=h(x+1)+2=-x^2-x+1$.\n\n**Kesimpulan:** Pilihan E: $-x^2-x+1$."
+    "pembahasan": "**Langkah 1: Gunakan vektor translasi $T(-1, 2)$**\n\nTranslasi oleh $T(a, b) = (-1, 2)$ mengubah $h(x)$ menjadi $k(x) = h(x - a) + b = h(x + 1) + 2$.\n\n**Langkah 2: Substitusikan $(x + 1)$ ke dalam $h(x) = -x^2 + x - 1$**\n\n$$\n\\begin{aligned}\nk(x) &= -(x + 1)^2 + (x + 1) - 1 + 2 \\\\\n&= -(x^2 + 2x + 1) + x + 2 \\\\\n&= -x^2 - 2x - 1 + x + 2 \\\\\n&= -x^2 - x + 1\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, bayangannya adalah **$-x^2 - x + 1$** (Jawaban: **E**)."
   },
   {
     "id": 15,
-    "pertanyaan": "Kurva $f(x)=(x-1)^2+3$ adalah translasi $g(x)=x^2-4x+5$ oleh T(a,b). Bayangan h(x)=−x²+x−1 adalah k(x). Pernyataan benar?\n(1) k(1)=−3\n(2) k(0)=−5\n(3) Sumbu simetri x=1/2\n(4) Puncak (−1/2,5/4)",
+    "pertanyaan": "Kurva $f(x) = (x - 1)^2 + 3$ adalah translasi $g(x) = x^2 - 4x + 5$ oleh $T(a, b)$. Bayangan $h(x) = -x^2 + x - 1$ adalah $k(x)$. Pernyataan benar?\n(1) $k(1) = -3$\n(2) $k(0) = -5$\n(3) Sumbu simetri $x = \\frac{1}{2}$\n(4) Puncak $\\left(-\\frac{1}{2}, \\frac{5}{4}\\right)$",
     "pilihan": [
       "(1), (2), dan (3)",
       "(1) dan (3)",
@@ -231,11 +231,11 @@
       "Semua pernyataan"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\n$k(x)=-x^2-x+1$. k(1)=−1, k(0)=1, sumbu −1/2, puncak (−1/2,5/4).\n\n**Kesimpulan:** Pilihan D: Hanya (4)."
+    "pembahasan": "**Langkah 1: Gunakan persamaan bayangan $k(x) = -x^2 - x + 1$**\n\n**Langkah 2: Uji keempat pernyataan**\n\n- **(1) $k(1)$:** $-(1)^2 - 1 + 1 = -1$ (bukan $-3$). **(Salah)**\n- **(2) $k(0)$:** $-0^2 - 0 + 1 = 1$ (bukan $-5$). **(Salah)**\n- **(3) Sumbu simetri:** $x_p = -\\frac{b}{2a} = -\\frac{-1}{2(-1)} = -\\frac{1}{2}$ (bukan $\\frac{1}{2}$). **(Salah)**\n- **(4) Titik puncak:** $y_p = k\\left(-\\frac{1}{2}\\right) = -\\left(-\\frac{1}{2}\\right)^2 - \\left(-\\frac{1}{2}\\right) + 1 = -\\frac{1}{4} + \\frac{1}{2} + 1 = \\frac{5}{4}$. Jadi puncak di $\\left(-\\frac{1}{2}, \\frac{5}{4}\\right)$. **(Benar)**\n\n**Kesimpulan:** Jadi, hanya pernyataan **(4)** yang benar (Jawaban: **D**)."
   },
   {
     "id": 16,
-    "pertanyaan": "Daerah arsiran pada gambar dibatasi sumbu y, garis k dan l. Berapa pernyataan benar?\n(1) Daerah memenuhi 2x+y≤8\n(2) Daerah memenuhi 2x+3y≥12\n(3) P=(3,1)\n(4) Luas daerah=6.",
+    "pertanyaan": "Daerah arsiran pada gambar dibatasi sumbu-$y$, garis $k$ dan $l$. Berapa pernyataan benar?\n(1) Daerah memenuhi $2x + y \\le 8$\n(2) Daerah memenuhi $2x + 3y \\ge 12$\n(3) $P = (3, 1)$\n(4) Luas daerah $= 6$.",
     "pilihan": [
       "0",
       "1",
@@ -244,12 +244,12 @@
       "4"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nGaris k melalui (0,8),(4,0) dan l melalui (0,4),(6,0). Potong keduanya: P=(3,2), bukan (3,1). Luas = 4×3/2=6.\n\n**Kesimpulan:** Pilihan D: 3.",
+    "pembahasan": "**Langkah 1: Tentukan persamaan garis $k$ dan $l$**\n\n- Garis $k$ melalui $(0, 8)$ dan $(4, 0)$: $8x + 4y = 32 \\Rightarrow 2x + y = 8$. Daerah arsiran di bawah garis $k$, sehingga $2x + y \\le 8$. **(1 Benar)**\n- Garis $l$ melalui $(0, 4)$ dan $(6, 0)$: $4x + 6y = 24 \\Rightarrow 2x + 3y = 12$. Daerah arsiran di atas garis $l$, sehingga $2x + 3y \\ge 12$. **(2 Benar)**\n\n**Langkah 2: Cari titik potong $P$**\n\nEliminasi $x$ dengan mengurangkan kedua persamaan:\n\n$$\n(2x + 3y) - (2x + y) = 12 - 8 \\Rightarrow 2y = 4 \\Rightarrow y = 2\n$$\n\nSubstitusikan $y = 2$ ke $2x + y = 8 \\Rightarrow 2x = 6 \\Rightarrow x = 3$. Jadi $P = (3, 2)$, bukan $(3, 1)$. **(3 Salah)**\n\n**Langkah 3: Hitung luas daerah arsiran (segitiga)**\n\nAlas pada sumbu-$y$ dari $y = 4$ sampai $y = 8$ (panjang $= 4$), dan tinggi adalah absis titik $P$ ($x = 3$):\n\n$$\nL = \\frac{1}{2} \\times 4 \\times 3 = 6 \\quad \\textbf{(4 Benar)}\n$$\n\n**Kesimpulan:** Jadi, terdapat **$3$** pernyataan yang benar (Jawaban: **D**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to06-diagram16.png"
   },
   {
     "id": 17,
-    "pertanyaan": "Diketahui $x=2025^2-2028×2022$ dan $y=2026^2-2028×2024$.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Diketahui $x = 2025^2 - 2028 \\times 2022$ dan $y = 2026^2 - 2028 \\times 2024$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -257,7 +257,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nIdentitas $a^2-(a+d)(a-d)=d^2$. x=9, y=4.\n\n**Kesimpulan:** Pilihan A: P > Q.",
+    "pembahasan": "**Langkah 1: Gunakan identitas aljabar $a^2 - (a + d)(a - d) = a^2 - (a^2 - d^2) = d^2$**\n\n- Untuk $x$: ambil $a = 2025$ dan $d = 3$:\n\n$$\nx = 2025^2 - (2025 + 3)(2025 - 3) = 3^2 = 9\n$$\n\n- Untuk $y$: ambil $a = 2026$ dan $d = 2$:\n\n$$\ny = 2026^2 - (2026 + 2)(2026 - 2) = 2^2 = 4\n$$\n\n**Langkah 2: Bandingkan $P$ dan $Q$**\n\nDidapat $P = x = 9$ dan $Q = y = 4$, sehingga $P > Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P > Q$** (Jawaban: **A**).",
     "tabel": {
       "header": [
         "P",
@@ -265,15 +265,15 @@
       ],
       "rows": [
         [
-          "x",
-          "y"
+          "$x$",
+          "$y$"
         ]
       ]
     }
   },
   {
     "id": 18,
-    "pertanyaan": "4 m kain menghasilkan 5 kemeja. Harga 2 m Rp150.000.\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "$4\\text{ m}$ kain menghasilkan $5$ kemeja. Harga $2\\text{ m}$ Rp150.000.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -281,7 +281,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nHarga per meter Rp75.000 dan kain per kemeja 0,8 m. Biaya Rp60.000.\n\n**Kesimpulan:** Pilihan C: P = Q.",
+    "pembahasan": "**Langkah 1: Hitung harga kain per meter dan kebutuhan kain per kemeja**\n\n- Harga per meter: $\\frac{\\text{Rp150.000}}{2} = \\text{Rp75.000/m}$\n- Kain per kemeja: $\\frac{4\\text{ m}}{5} = 0{,}8\\text{ m}$\n\n**Langkah 2: Hitung kuantitas $P$ (biaya kain $1$ kemeja)**\n\n$$\nP = 0{,}8 \\times \\text{Rp75.000} = \\text{Rp60.000}\n$$\n\n**Langkah 3: Bandingkan $P$ dan $Q$**\n\nDidapat $P = \\text{Rp60.000}$ dan $Q = \\text{Rp60.000}$, sehingga $P = Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P = Q$** (Jawaban: **C**).",
     "tabel": {
       "header": [
         "P",
@@ -297,7 +297,7 @@
   },
   {
     "id": 19,
-    "pertanyaan": "Jika $ab^2c^3>0$, apakah abc>0?\n\n(1) b<0\n(2) c>0\n\nTentukan kecukupan data.",
+    "pertanyaan": "Jika $ab^2c^3 > 0$, apakah $abc > 0$?\n\n(1) $b < 0$\n(2) $c > 0$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -306,11 +306,11 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nDari ab²c³>0, ac>0. Tanda abc sama dengan tanda b. (1) menjawab tidak, (2) tidak menentukan b.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Sederhanakan informasi awal $ab^2c^3 > 0$**\n\nPisahkan faktor berpangkat genap (selalu positif untuk bilangan bukan nol):\n\n$$\n(b^2 c^2) \\cdot (ac) > 0 \\Rightarrow ac > 0\n$$\n\nSehingga tanda dari $abc = (ac) \\cdot b$ sepenuhnya bergantung pada tanda dari $b$.\n\n**Langkah 2: Uji pernyataan (1) $b < 0$**\n\nKarena $ac > 0$ dan $b < 0$, maka $abc < 0$ (menjawab **TIDAK** dengan pasti). **CUKUP**.\n\n**Langkah 3: Uji pernyataan (2) $c > 0$**\n\nTanda $b$ tetap tidak diketahui (bisa positif maupun negatif). **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   },
   {
     "id": 20,
-    "pertanyaan": "Segitiga bertitik (4,6),(8,6),(x,y). Apakah segitiga sama kaki?\n\n(1) y=9\n(2) x=6\n\nTentukan kecukupan data.",
+    "pertanyaan": "Segitiga bertitik $(4, 6), (8, 6), (x, y)$. Apakah segitiga sama kaki?\n\n(1) $y = 9$\n(2) $x = 6$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -319,6 +319,6 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) x dapat berubah sehingga tidak pasti. (2) x=6 adalah garis sumbu tegak lurus alas, sehingga kedua sisi lainnya sama.\n\n**Kesimpulan:** Pilihan B: (2) saja cukup, (1) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Identifikasi alas segitiga**\n\nTitik $(4, 6)$ dan $(8, 6)$ membentuk ruas garis mendatar pada $y = 6$, dengan titik tengah di $x = \\frac{4 + 8}{2} = 6$.\n\n**Langkah 2: Uji pernyataan (1) $y = 9$**\n\nNilai $x$ dapat berubah-ubah (misalnya $x = 6$ menghasilkan sama kaki, tetapi $x = 100$ tidak sama kaki). **TIDAK CUKUP**.\n\n**Langkah 3: Uji pernyataan (2) $x = 6$**\n\nTitik $(6, y)$ (selama $y \\ne 6$ agar membentuk segitiga) terletak tepat pada garis sumbu tegak lurus alas, sehingga jaraknya ke $(4, 6)$ dan $(8, 6)$ pasti selalu sama panjang. **CUKUP**.\n\n**Kesimpulan:** Jadi, **(2) saja cukup, (1) saja tidak cukup** (Jawaban: **B**)."
   }
 ]
