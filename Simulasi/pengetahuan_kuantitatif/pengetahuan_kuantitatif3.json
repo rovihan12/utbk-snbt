@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "pertanyaan": "Didefinisikan $R(A@B\\#C*D)=2C-D/[3(A+B)]$. Nilai $R(1@1\\#4*6)$ adalah ...",
+    "pertanyaan": "Didefinisikan $R(A@B\\#C*D) = 2C - \\frac{D}{3(A+B)}$. Nilai $R(1@1\\#4*6)$ adalah ...",
     "pilihan": [
       "4",
       "5",
@@ -10,24 +10,24 @@
       "2"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\n$2×4-6/[3(1+1)]=8-1=7$.\n\n**Kesimpulan:** Pilihan D: 7."
+    "pembahasan": "**Langkah 1: Identifikasi nilai $A, B, C,$ dan $D$**\n\nDari $R(1@1\\#4*6)$ diperoleh $A = 1$, $B = 1$, $C = 4$, dan $D = 6$.\n\n**Langkah 2: Substitusikan ke rumus operasi $R$**\n\n$$\n\\begin{aligned}\nR(1@1\\#4*6) &= 2(4) - \\frac{6}{3(1 + 1)} \\\\\n&= 8 - \\frac{6}{3(2)} \\\\\n&= 8 - \\frac{6}{6} \\\\\n&= 8 - 1 = 7\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $R(1@1\\#4*6)$ adalah **$7$** (Jawaban: **D**)."
   },
   {
     "id": 2,
-    "pertanyaan": "Jika $x≠1,-2$, hasil kali $(6+x-x^2)/(x-1)$ dan $(2x-2)/(x+2)$ adalah ...",
+    "pertanyaan": "Jika $x \\ne 1, -2$, hasil kali $\\frac{6 + x - x^2}{x - 1}$ dan $\\frac{2x - 2}{x + 2}$ adalah ...",
     "pilihan": [
-      "3x−6",
-      "6−3x",
-      "6x−3",
-      "2x−6",
-      "6−2x"
+      "$3x - 6$",
+      "$6 - 3x$",
+      "$6x - 3$",
+      "$2x - 6$",
+      "$6 - 2x$"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nFaktorkan $6+x-x^2=(3-x)(x+2)$ dan $2x-2=2(x-1)$. Hasil 2(3−x).\n\n**Kesimpulan:** Pilihan E: 6−2x."
+    "pembahasan": "**Langkah 1: Faktorkan pembilang pada kedua pecahan**\n\n- $6 + x - x^2 = (3 - x)(x + 2)$\n- $2x - 2 = 2(x - 1)$\n\n**Langkah 2: Kalikan dan sederhanakan faktor yang sama**\n\n$$\n\\begin{aligned}\n\\frac{(3 - x)\\cancel{(x + 2)}}{\\cancel{(x - 1)}} \\times \\frac{2\\cancel{(x - 1)}}{\\cancel{(x + 2)}} &= 2(3 - x) \\\\\n&= 6 - 2x\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, hasil kalinya adalah **$6 - 2x$** (Jawaban: **E**)."
   },
   {
     "id": 3,
-    "pertanyaan": "Nilai w yang memenuhi $\\begin{pmatrix}3&5\\\\w&2\\end{pmatrix}+\\begin{pmatrix}8&2\\\\3&9\\end{pmatrix}=\\begin{pmatrix}2&3\\\\2w-5&1\\end{pmatrix}\\begin{pmatrix}1&2\\\\3&1\\end{pmatrix}$ adalah ...",
+    "pertanyaan": "Nilai $w$ yang memenuhi $\\begin{pmatrix}3&5\\\\w&2\\end{pmatrix} + \\begin{pmatrix}8&2\\\\3&9\\end{pmatrix} = \\begin{pmatrix}2&3\\\\2w-5&1\\end{pmatrix}\\begin{pmatrix}1&2\\\\3&1\\end{pmatrix}$ adalah ...",
     "pilihan": [
       "9",
       "8",
@@ -36,11 +36,11 @@
       "5"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nElemen kiri bawah: w+3=(2w−5)+3=2w−2, sehingga w=5. Elemen kanan bawah juga 11.\n\n**Kesimpulan:** Pilihan E: 5."
+    "pembahasan": "**Langkah 1: Hitung ruas kiri (penjumlahan matriks)**\n\n$$\n\\begin{pmatrix}3+8 & 5+2 \\\\ w+3 & 2+9\\end{pmatrix} = \\begin{pmatrix}11 & 7 \\\\ w+3 & 11\\end{pmatrix}\n$$\n\n**Langkah 2: Hitung ruas kanan (perkalian matriks)**\n\n$$\n\\begin{pmatrix}2(1)+3(3) & 2(2)+3(1) \\\\ (2w-5)(1)+1(3) & (2w-5)(2)+1(1)\\end{pmatrix} = \\begin{pmatrix}11 & 7 \\\\ 2w-2 & 4w-9\\end{pmatrix}\n$$\n\n**Langkah 3: Samakan elemen yang bersesuaian**\n\nDari elemen baris ke-2 kolom ke-1:\n\n$$\nw + 3 = 2w - 2 \\Rightarrow w = 5\n$$\n\n(Cek elemen baris ke-2 kolom ke-2: $4(5) - 9 = 11$, sesuai.)\n\n**Kesimpulan:** Jadi, nilai $w$ adalah **$5$** (Jawaban: **E**)."
   },
   {
     "id": 4,
-    "pertanyaan": "Nilai $((4×3^{-1})/6^5)^{-1/3}$ adalah ...",
+    "pertanyaan": "Nilai $\\left(\\frac{4 \\times 3^{-1}}{6^5}\\right)^{-1/3}$ adalah ...",
     "pilihan": [
       "3",
       "6",
@@ -49,11 +49,11 @@
       "24"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nBagian dalam $4/(3×6^5)=1/5832=18^{-3}$. Pangkat −1/3 memberi 18.\n\n**Kesimpulan:** Pilihan D: 18."
+    "pembahasan": "**Langkah 1: Sederhanakan bagian di dalam kurung**\n\n$$\n\\frac{4 \\times 3^{-1}}{6^5} = \\frac{4}{3 \\times 6^5} = \\frac{4}{3 \\times 7776} = \\frac{4}{23328} = \\frac{1}{5832}\n$$\n\nPerhatikan bahwa $5832 = 18^3$, sehingga bagian dalam kurung adalah $18^{-3}$.\n\n**Langkah 2: Pangkatkan dengan $-\\frac{1}{3}$**\n\n$$\n(18^{-3})^{-1/3} = 18^{(-3)\\left(-\\frac{1}{3}\\right)} = 18^1 = 18\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$18$** (Jawaban: **D**)."
   },
   {
     "id": 5,
-    "pertanyaan": "Grafik $f(x)=3x-2$ dan $g(x)=x^2-nx-14$ berpotongan di K(r,7) dan L(p,q). Garis m melalui K dan L. Nilai g(3) adalah ...",
+    "pertanyaan": "Grafik $f(x) = 3x - 2$ dan $g(x) = x^2 - nx - 14$ berpotongan di $K(r, 7)$ dan $L(p, q)$. Garis $m$ melalui $K$ dan $L$. Nilai $g(3)$ adalah ...",
     "pilihan": [
       "−17",
       "−3",
@@ -62,24 +62,24 @@
       "7"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\nK pada f: 3r−2=7 sehingga r=3. Karena K juga pada g, g(3)=7.\n\n**Kesimpulan:** Pilihan E: 7."
+    "pembahasan": "**Langkah 1: Cari absis $r$ titik potong $K(r, 7)$**\n\nKarena $K(r, 7)$ terletak pada grafik $f(x) = 3x - 2$:\n\n$$\nf(r) = 3r - 2 = 7 \\Rightarrow 3r = 9 \\Rightarrow r = 3\n$$\n\n**Langkah 2: Tentukan nilai $g(3)$**\n\nKarena $K(3, 7)$ juga terletak pada grafik $g(x)$, maka nilai $g(3)$ sama dengan ordinat titik $K$:\n\n$$\ng(3) = 7\n$$\n\n**Kesimpulan:** Jadi, nilai $g(3)$ adalah **$7$** (Jawaban: **E**)."
   },
   {
     "id": 6,
-    "pertanyaan": "Grafik $f(x)=3x-2$ dan $g(x)=x^2-nx-14$ berpotongan di K(r,7) dan L(p,q). Garis m melalui K dan L. Gradien m adalah ...",
+    "pertanyaan": "Grafik $f(x) = 3x - 2$ dan $g(x) = x^2 - nx - 14$ berpotongan di $K(r, 7)$ dan $L(p, q)$. Garis $m$ melalui $K$ dan $L$. Gradien $m$ adalah ...",
     "pilihan": [
-      "1/3",
+      "$\\frac{1}{3}$",
       "1",
       "3",
       "2",
       "−3"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nK dan L berada pada garis f yang sama, gradiennya 3.\n\n**Kesimpulan:** Pilihan C: 3."
+    "pembahasan": "**Langkah 1: Identifikasi persamaan garis $m$**\n\nTitik $K$ dan $L$ merupakan titik potong antara garis lurus $f(x) = 3x - 2$ dan parabola $g(x)$. Karena hanya ada satu garis lurus yang dapat melalui dua titik berbeda, maka garis $m$ adalah garis $f(x) = 3x - 2$ itu sendiri.\n\n**Langkah 2: Tentukan gradien**\n\nPada bentuk $y = mx + c$, gradien $m$ adalah koefisien $x$, yaitu $m = 3$.\n\n**Kesimpulan:** Jadi, gradien garis $m$ adalah **$3$** (Jawaban: **C**)."
   },
   {
     "id": 7,
-    "pertanyaan": "Grafik $f(x)=3x-2$ dan $g(x)=x^2-nx-14$ berpotongan di K(r,7) dan L(p,q). Garis m melalui K dan L. Garis $y=ax+b$ sejajar m dan melalui (2,2). Nilai 2a+b adalah ...",
+    "pertanyaan": "Grafik $f(x) = 3x - 2$ dan $g(x) = x^2 - nx - 14$ berpotongan di $K(r, 7)$ dan $L(p, q)$. Garis $m$ melalui $K$ dan $L$. Garis $y = ax + b$ sejajar $m$ dan melalui $(2, 2)$. Nilai $2a + b$ adalah ...",
     "pilihan": [
       "2",
       "−1",
@@ -88,14 +88,14 @@
       "4"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nSubstitusi titik (2,2) ke garis, langsung diperoleh 2a+b=2.\n\n**Kesimpulan:** Pilihan A: 2."
+    "pembahasan": "**Langkah 1: Substitusikan titik $(2, 2)$ ke persamaan garis $y = ax + b$**\n\nKarena garis tersebut melalui titik $(2, 2)$, maka untuk $x = 2$ berlaku $y = 2$:\n\n$$\n2 = a(2) + b \\Rightarrow 2a + b = 2\n$$\n\n**Kesimpulan:** Jadi, nilai $2a + b$ adalah **$2$** (Jawaban: **A**)."
   },
   {
     "id": 8,
-    "pertanyaan": "Susun lima huruf berbeda A,B,C,D,E. Huruf ketiga B,C, atau D dan huruf pertama bukan A. Berapa susunan?",
+    "pertanyaan": "Susun lima huruf berbeda A, B, C, D, E. Huruf ketiga B, C, atau D dan huruf pertama bukan A. Berapa susunan?",
     "pilihan": [],
     "jawaban": "",
-    "pembahasan": "**Langkah penyelesaian**\n\nPilih posisi ketiga 3 cara. Posisi pertama tersedia 3 huruf selain A dan huruf ketiga. Tiga posisi tersisa 3!=6 cara. Total 54.\n\n**Kesimpulan:** Jawaban: 54.",
+    "pembahasan": "**Langkah 1: Isi posisi dengan syarat khusus**\n\n- **Posisi ketiga** (harus B, C, atau D): **$3$** cara.\n- **Posisi pertama** (bukan A dan bukan huruf yang sudah dipakai di posisi ketiga): $5 - 2 = \\mathbf{3}$ cara.\n\n**Langkah 2: Isi tiga posisi tersisa**\n\nTersisa $3$ huruf untuk $3$ posisi lainnya (posisi kedua, keempat, dan kelima):\n\n$$\n3! = 3 \\times 2 \\times 1 = 6\\text{ cara}\n$$\n\n**Langkah 3: Kalikan seluruh banyak cara**\n\n$$\n\\text{Total susunan} = 3 \\times 3 \\times 6 = 54\n$$\n\n**Kesimpulan:** Jadi, banyak susunan yang mungkin adalah **$54$**.",
     "tipe_soal": "isian_singkat",
     "jawaban_isian": [
       "54"
@@ -104,7 +104,7 @@
   },
   {
     "id": 9,
-    "pertanyaan": "Jika $-4/(3-\\sqrt{10})=M+N\\sqrt{10}$, nilai M+N adalah ...",
+    "pertanyaan": "Jika $\\frac{-4}{3 - \\sqrt{10}} = M + N\\sqrt{10}$, nilai $M + N$ adalah ...",
     "pilihan": [
       "20",
       "16",
@@ -113,11 +113,11 @@
       "−4"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nKalikan sekawan: $-4(3+\\sqrt{10})/(9-10)=12+4\\sqrt{10}$, jumlah 16.\n\n**Kesimpulan:** Pilihan B: 16."
+    "pembahasan": "**Langkah 1: Rasionalkan penyebut dengan mengalikan sekawan**\n\n$$\n\\begin{aligned}\n\\frac{-4}{3 - \\sqrt{10}} \\times \\frac{3 + \\sqrt{10}}{3 + \\sqrt{10}} &= \\frac{-4(3 + \\sqrt{10})}{3^2 - (\\sqrt{10})^2} \\\\\n&= \\frac{-4(3 + \\sqrt{10})}{9 - 10} \\\\\n&= \\frac{-4(3 + \\sqrt{10})}{-1} \\\\\n&= 12 + 4\\sqrt{10}\n\\end{aligned}\n$$\n\n**Langkah 2: Identifikasi nilai $M, N$ dan jumlahkan**\n\nDiperoleh $M = 12$ dan $N = 4$, sehingga:\n\n$$\nM + N = 12 + 4 = 16\n$$\n\n**Kesimpulan:** Jadi, nilai $M + N$ adalah **$16$** (Jawaban: **B**)."
   },
   {
     "id": 10,
-    "pertanyaan": "Salah satu akar $x^2-bx+3b-25=0$ adalah 1. Selisih kuadrat kedua akar (besar dikurangi kecil) adalah ...",
+    "pertanyaan": "Salah satu akar $x^2 - bx + 3b - 25 = 0$ adalah $1$. Selisih kuadrat kedua akar (besar dikurangi kecil) adalah ...",
     "pilihan": [
       "−120",
       "−100",
@@ -126,24 +126,24 @@
       "144"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\n$1-b+3b-25=0$ memberi b=12. Akar lain 11. Selisih $121-1=120$.\n\n**Kesimpulan:** Pilihan D: 120."
+    "pembahasan": "**Langkah 1: Substitusikan $x = 1$ untuk mencari $b$**\n\n$$\n\\begin{aligned}\n1^2 - b(1) + 3b - 25 &= 0 \\\\\n2b - 24 &= 0 \\\\\nb &= 12\n\\end{aligned}\n$$\n\n**Langkah 2: Cari akar lainnya**\n\nPersamaan menjadi $x^2 - 12x + 11 = 0$, sehingga:\n\n$$\n(x - 1)(x - 11) = 0 \\Rightarrow x_1 = 1 \\text{ atau } x_2 = 11\n$$\n\n**Langkah 3: Hitung selisih kuadrat kedua akar**\n\n$$\n11^2 - 1^2 = 121 - 1 = 120\n$$\n\n**Kesimpulan:** Jadi, selisih kuadrat kedua akarnya adalah **$120$** (Jawaban: **D**)."
   },
   {
     "id": 11,
-    "pertanyaan": "Data terurut 5,p,q,r,7,s,8,8 memiliki setiap nilai berbeda dengan frekuensi sama (tidak ada modus tunggal). Tentukan $(s-q)/(r-p)$.",
+    "pertanyaan": "Data terurut $5, p, q, r, 7, s, 8, 8$ memiliki setiap nilai berbeda dengan frekuensi sama (tidak ada modus tunggal). Tentukan $\\frac{s - q}{r - p}$.",
     "pilihan": [
       "1",
-      "4/3",
-      "3/2",
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{2}$",
       "2",
-      "7/3"
+      "$\\frac{7}{3}$"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\nAgar setiap frekuensi sama, data harus 5,5,6,6,7,7,8,8. Jadi (7−6)/(6−5)=1.\n\n**Kesimpulan:** Pilihan A: 1."
+    "pembahasan": "**Langkah 1: Tentukan nilai $p, q, r,$ dan $s$**\n\nKarena terdapat $8$ data dan angka $8$ muncul $2$ kali, agar setiap nilai berbeda memiliki frekuensi sama (yaitu masing-masing $2$ kali), data terurutnya haruslah:\n\n$$\n5, 5, 6, 6, 7, 7, 8, 8\n$$\n\nSehingga $p = 5$, $q = 6$, $r = 6$, dan $s = 7$.\n\n**Langkah 2: Hitung nilai $\\frac{s - q}{r - p}$**\n\n$$\n\\frac{s - q}{r - p} = \\frac{7 - 6}{6 - 5} = \\frac{1}{1} = 1\n$$\n\n**Kesimpulan:** Jadi, nilainya adalah **$1$** (Jawaban: **A**)."
   },
   {
     "id": 12,
-    "pertanyaan": "Grafik kuadrat $f(x)=ax^2+bx+c$ memiliki titik maksimum (1,4) dan melalui (0,3). Jika f(0)=f(p) dan p≠0, nilai p adalah ...",
+    "pertanyaan": "Grafik kuadrat $f(x) = ax^2 + bx + c$ memiliki titik maksimum $(1, 4)$ dan melalui $(0, 3)$. Jika $f(0) = f(p)$ dan $p \\ne 0$, nilai $p$ adalah ...",
     "pilihan": [
       "−1",
       "2",
@@ -152,12 +152,12 @@
       "4"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nSumbu simetri x=1, sehingga titik dengan absis 0 dan 2 memiliki ordinat sama.\n\n**Kesimpulan:** Pilihan B: 2.",
+    "pembahasan": "**Langkah 1: Gunakan sifat simetri parabola**\n\nKarena titik puncak (maksimum) berada di $(1, 4)$, sumbu simetri parabola adalah garis $x = 1$.\n\n**Langkah 2: Tentukan absis $p$**\n\nDua titik dengan nilai fungsi sama ($f(0) = f(p)$) berjarak sama dari sumbu simetri $x = 1$:\n\n$$\n\\frac{0 + p}{2} = 1 \\Rightarrow p = 2\n$$\n\n**Kesimpulan:** Jadi, nilai $p$ adalah **$2$** (Jawaban: **B**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to05-diagram13.png"
   },
   {
     "id": 13,
-    "pertanyaan": "Grafik kuadrat $f(x)=ax^2+bx+c$ memiliki titik maksimum (1,4) dan melalui (0,3). Nilai a−b+2c adalah ...",
+    "pertanyaan": "Grafik kuadrat $f(x) = ax^2 + bx + c$ memiliki titik maksimum $(1, 4)$ dan melalui $(0, 3)$. Nilai $a - b + 2c$ adalah ...",
     "pilihan": [
       "3",
       "5",
@@ -166,12 +166,12 @@
       "7"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n$f(x)=-(x-1)^2+4=-x^2+2x+3$. Jadi −1−2+6=3.\n\n**Kesimpulan:** Pilihan A: 3.",
+    "pembahasan": "**Langkah 1: Tentukan persamaan fungsi kuadrat $f(x)$**\n\nGunakan bentuk puncak $f(x) = a(x - x_p)^2 + y_p$ dengan $(x_p, y_p) = (1, 4)$:\n\n$$\nf(x) = a(x - 1)^2 + 4\n$$\n\nSubstitusikan titik $(0, 3)$:\n\n$$\n3 = a(0 - 1)^2 + 4 \\Rightarrow a + 4 = 3 \\Rightarrow a = -1\n$$\n\nUraikan ke bentuk umum:\n\n$$\nf(x) = -(x - 1)^2 + 4 = -(x^2 - 2x + 1) + 4 = -x^2 + 2x + 3\n$$\n\nDiperoleh $a = -1$, $b = 2$, dan $c = 3$.\n\n**Langkah 2: Hitung $a - b + 2c$**\n\n$$\na - b + 2c = -1 - 2 + 2(3) = -3 + 6 = 3\n$$\n\n**Kesimpulan:** Jadi, nilai $a - b + 2c$ adalah **$3$** (Jawaban: **A**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to05-diagram13.png"
   },
   {
     "id": 14,
-    "pertanyaan": "Grafik kuadrat $f(x)=ax^2+bx+c$ memiliki titik maksimum (1,4) dan melalui (0,3). Nilai f(4) adalah ...",
+    "pertanyaan": "Grafik kuadrat $f(x) = ax^2 + bx + c$ memiliki titik maksimum $(1, 4)$ dan melalui $(0, 3)$. Nilai $f(4)$ adalah ...",
     "pilihan": [
       "27",
       "15",
@@ -180,12 +180,12 @@
       "−5"
     ],
     "jawaban": "E",
-    "pembahasan": "**Langkah penyelesaian**\n\n$f(x)=-(x-1)^2+4$. f(4)=−9+4=−5.\n\n**Kesimpulan:** Pilihan E: −5.",
+    "pembahasan": "**Langkah 1: Gunakan persamaan fungsi $f(x) = -(x - 1)^2 + 4$**\n\n**Langkah 2: Substitusikan $x = 4$**\n\n$$\n\\begin{aligned}\nf(4) &= -(4 - 1)^2 + 4 \\\\\n&= -(3)^2 + 4 \\\\\n&= -9 + 4 = -5\n\\end{aligned}\n$$\n\n**Kesimpulan:** Jadi, nilai $f(4)$ adalah **$-5$** (Jawaban: **E**).",
     "gambar": "https://raw.githubusercontent.com/rovihan12/utbk-snbt/main/Simulasi/pengetahuan_kuantitatif/images/pk-to05-diagram13.png"
   },
   {
     "id": 15,
-    "pertanyaan": "Diketahui $g(2x+4)=(x-1)/(x+4)$, x≠−4. Pernyataan benar?\n(1) $g^{-1}(3/2)=0$\n(2) $g^{-1}(1/5)=8$\n(3) $g^{-1}(1/10)=7$\n(4) $g^{-1}(2/7)=10$",
+    "pertanyaan": "Diketahui $g(2x + 4) = \\frac{x - 1}{x + 4}$, $x \\ne -4$. Pernyataan benar?\n(1) $g^{-1}\\left(\\frac{3}{2}\\right) = 0$\n(2) $g^{-1}\\left(\\frac{1}{5}\\right) = 8$\n(3) $g^{-1}\\left(\\frac{1}{10}\\right) = 7$\n(4) $g^{-1}\\left(\\frac{2}{7}\\right) = 10$",
     "pilihan": [
       "(1), (2), dan (3)",
       "(1) dan (3)",
@@ -194,11 +194,11 @@
       "Semua pernyataan"
     ],
     "jawaban": "D",
-    "pembahasan": "**Langkah penyelesaian**\n\nUntuk keluaran t, $x=(1+4t)/(1-t)$ dan $g^{-1}(t)=2x+4$. Hasilnya −24; 8,5; 64/9; 10. Hanya (4) benar.\n\n**Kesimpulan:** Pilihan D: Hanya (4)."
+    "pembahasan": "**Langkah 1: Rumuskan invers fungsi $g^{-1}(t)$**\n\nMisalkan $t = \\frac{x - 1}{x + 4}$:\n\n$$\n\\begin{aligned}\nt(x + 4) &= x - 1 \\\\\ntx + 4t &= x - 1 \\\\\n4t + 1 &= x(1 - t) \\\\\nx &= \\frac{1 + 4t}{1 - t}\n\\end{aligned}\n$$\n\nMaka $g^{-1}(t) = 2x + 4$.\n\n**Langkah 2: Uji keempat pernyataan**\n\n- **(1) $t = \\frac{3}{2}$:** $x = \\frac{1 + 6}{-1/2} = -14 \\Rightarrow g^{-1}\\left(\\frac{3}{2}\\right) = 2(-14) + 4 = -24$. **(Salah)**\n- **(2) $t = \\frac{1}{5}$:** $x = \\frac{1 + 4/5}{4/5} = \\frac{9}{4} \\Rightarrow g^{-1}\\left(\\frac{1}{5}\\right) = 2\\left(\\frac{9}{4}\\right) + 4 = 8{,}5$. **(Salah)**\n- **(3) $t = \\frac{1}{10}$:** $x = \\frac{1 + 4/10}{9/10} = \\frac{14}{9} \\Rightarrow g^{-1}\\left(\\frac{1}{10}\\right) = 2\\left(\\frac{14}{9}\\right) + 4 = \\frac{64}{9}$. **(Salah)**\n- **(4) $t = \\frac{2}{7}$:** $x = \\frac{1 + 8/7}{5/7} = \\frac{15}{5} = 3 \\Rightarrow g^{-1}\\left(\\frac{2}{7}\\right) = 2(3) + 4 = 10$. **(Benar)**\n\n**Kesimpulan:** Jadi, hanya pernyataan **(4)** yang benar (Jawaban: **D**)."
   },
   {
     "id": 16,
-    "pertanyaan": "Manakah yang BUKAN faktor persekutuan $45^2+135$ dan $18^2-6^2$?\n(1) 9\n(2) 15\n(3) 24\n(4) 45",
+    "pertanyaan": "Manakah yang BUKAN faktor persekutuan $45^2 + 135$ dan $18^2 - 6^2$?\n(1) 9\n(2) 15\n(3) 24\n(4) 45",
     "pilihan": [
       "(1), (2), dan (3)",
       "(1) dan (3)",
@@ -207,11 +207,11 @@
       "Semua pernyataan"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nBilangan pertama 2160, kedua 288. FPB=144. 9 dan 24 membagi 144; 15 dan 45 tidak.\n\n**Kesimpulan:** Pilihan C: (2) dan (4)."
+    "pembahasan": "**Langkah 1: Hitung nilai kedua bilangan**\n\n- Bilangan pertama: $45^2 + 135 = 2025 + 135 = 2160$\n- Bilangan kedua: $18^2 - 6^2 = 324 - 36 = 288$\n\n**Langkah 2: Tentukan FPB dari $2160$ dan $288$**\n\n- $2160 = 2^4 \\times 3^3 \\times 5$\n- $288 = 2^5 \\times 3^2$\n\n$$\n\\text{FPB}(2160, 288) = 2^4 \\times 3^2 = 16 \\times 9 = 144\n$$\n\n**Langkah 3: Cek bilangan yang BUKAN faktor dari $144$**\n\n- (1) $9$ membagi habis $144$ (faktor persekutuan).\n- (2) $15$ **tidak** membagi habis $144$ (**bukan** faktor persekutuan).\n- (3) $24$ membagi habis $144$ (faktor persekutuan).\n- (4) $45$ **tidak** membagi habis $144$ (**bukan** faktor persekutuan).\n\n**Kesimpulan:** Jadi, yang bukan faktor persekutuan adalah **(2) dan (4)** (Jawaban: **C**)."
   },
   {
     "id": 17,
-    "pertanyaan": "Sistem $3y-5z=7$, $2x-3y+4z=13$, $x+6y-8z=24$ memiliki solusi (a,b,c).\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Sistem $3y - 5z = 7$, $2x - 3y + 4z = 13$, $x + 6y - 8z = 24$ memiliki solusi $(a, b, c)$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -219,7 +219,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "C",
-    "pembahasan": "**Langkah penyelesaian**\n\nMisalkan t=3b−4c. Dua persamaan terakhir menjadi 2a−t=13 dan a+2t=24. Substitusi memberi a=10 dan t=7. Maka 2a−9b+12c=2a−3t=20−21=−1.\n\n**Kesimpulan:** Pilihan C: P = Q.",
+    "pembahasan": "**Langkah 1: Misalkan $t = 3b - 4c$**\n\nDua persamaan terakhir menjadi:\n\n- $2a - t = 13$\n- $a + 2t = 24$\n\n**Langkah 2: Selesaikan sistem untuk $a$ dan $t$**\n\nKalikan persamaan pertama dengan $2$, lalu jumlahkan dengan persamaan kedua:\n\n$$\n\\begin{aligned}\n4a - 2t &= 26 \\\\\na + 2t &= 24 \\\\\n\\hline\n5a &= 50 \\Rightarrow a = 10\n\\end{aligned}\n$$\n\nSubstitusikan $a = 10$ ke $2a - t = 13$:\n\n$$\n2(10) - t = 13 \\Rightarrow t = 7\n$$\n\n**Langkah 3: Hitung kuantitas $P$ dan bandingkan dengan $Q$**\n\n$$\nP = 2a - 9b + 12c = 2a - 3(3b - 4c) = 2a - 3t = 2(10) - 3(7) = 20 - 21 = -1\n$$\n\nDidapat $P = -1$ dan $Q = -1$, sehingga $P = Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P = Q$** (Jawaban: **C**).",
     "tabel": {
       "header": [
         "P",
@@ -227,15 +227,15 @@
       ],
       "rows": [
         [
-          "2a−9b+12c",
-          "−1"
+          "$2a - 9b + 12c$",
+          "$-1$"
         ]
       ]
     }
   },
   {
     "id": 18,
-    "pertanyaan": "Garis $2x-5y+7=0$ melalui (2a,3) dan (b+1,a).\n\nBandingkan kuantitas P dan Q.",
+    "pertanyaan": "Garis $2x - 5y + 7 = 0$ melalui $(2a, 3)$ dan $(b + 1, a)$.\n\nBandingkan kuantitas P dan Q.",
     "pilihan": [
       "P > Q",
       "P < Q",
@@ -243,7 +243,7 @@
       "Informasi tidak cukup"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\nTitik pertama memberi 4a−8=0, a=2. Titik kedua memberi 2b−1=0, b=1/2. P=3, Q=4,5.\n\n**Kesimpulan:** Pilihan B: P < Q.",
+    "pembahasan": "**Langkah 1: Substitusikan titik pertama $(2a, 3)$ untuk mencari $a$**\n\n$$\n\\begin{aligned}\n2(2a) - 5(3) + 7 &= 0 \\\\\n4a - 15 + 7 &= 0 \\\\\n4a - 8 &= 0 \\\\\na &= 2\n\\end{aligned}\n$$\n\n**Langkah 2: Substitusikan titik kedua $(b + 1, 2)$ untuk mencari $b$**\n\n$$\n\\begin{aligned}\n2(b + 1) - 5(2) + 7 &= 0 \\\\\n2b + 2 - 10 + 7 &= 0 \\\\\n2b - 1 &= 0 \\\\\nb &= \\frac{1}{2}\n\\end{aligned}\n$$\n\n**Langkah 3: Bandingkan kuantitas $P$ dan $Q$**\n\n- $P = a + 2b = 2 + 2\\left(\\frac{1}{2}\\right) = 2 + 1 = 3$\n- $Q = 2a + b = 2(2) + \\frac{1}{2} = 4{,}5$\n\nSehingga $P < Q$.\n\n**Kesimpulan:** Jadi, hubungan yang benar adalah **$P < Q$** (Jawaban: **B**).",
     "tabel": {
       "header": [
         "P",
@@ -251,15 +251,15 @@
       ],
       "rows": [
         [
-          "a+2b",
-          "2a+b"
+          "$a + 2b$",
+          "$2a + b$"
         ]
       ]
     }
   },
   {
     "id": 19,
-    "pertanyaan": "Barisan aritmetika bilangan bulat memiliki beda 5. Apakah a₂₀₂₁ ganjil?\n\n(1) a₃×a₂ genap\n(2) a₄×a₂ genap\n\nTentukan kecukupan data.",
+    "pertanyaan": "Barisan aritmetika bilangan bulat memiliki beda $5$. Apakah $a_{2021}$ ganjil?\n\n(1) $a_3 \\times a_2$ genap\n(2) $a_4 \\times a_2$ genap\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -268,11 +268,11 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "B",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) selalu benar karena kedua suku berurutan berbeda paritas. (2) a₄ dan a₂ berparitas sama, jadi keduanya genap. a₂₀₂₁ ganjil; (2) cukup.\n\n**Kesimpulan:** Pilihan B: (2) saja cukup, (1) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $a_3 \\times a_2$ genap**\n\nKarena beda barisan $b = 5$ (ganjil), dua suku berurutan $a_2$ dan $a_3$ selalu berbeda paritas (satu genap, satu ganjil). Hasil kalinya pasti selalu genap, baik $a_2$ genap maupun $a_2$ ganjil. Jadi paritas $a_{2021}$ tidak dapat dipastikan. **TIDAK CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $a_4 \\times a_2$ genap**\n\nSelisih indeks $4 - 2 = 2$ (genap), sehingga $a_4 - a_2 = 2 \\times 5 = 10$ (genap). Artinya $a_4$ dan $a_2$ berparitas sama. Agar hasil kalinya genap, maka keduanya pasti **genap** ($a_2$ genap).\n\nSelisih indeks $2021 - 2 = 2019$ (ganjil), sehingga $a_{2021} = a_2 + 2019(5) = \\text{genap} + \\text{ganjil} = \\mathbf{ganjil}$. **CUKUP**.\n\n**Kesimpulan:** Jadi, **(2) saja cukup, (1) saja tidak cukup** (Jawaban: **B**)."
   },
   {
     "id": 20,
-    "pertanyaan": "Segitiga A(2,2), B(4,2), C(3,d), d≠2. Apakah garis y=mx memotong segitiga?\n\n(1) m>1 dan d<2\n(2) m>0 dan d<0\n\nTentukan kecukupan data.",
+    "pertanyaan": "Segitiga $A(2, 2), B(4, 2), C(3, d), d \\ne 2$. Apakah garis $y = mx$ memotong segitiga?\n\n(1) $m > 1$ dan $d < 2$\n(2) $m > 0$ dan $d < 0$\n\nTentukan kecukupan data.",
     "pilihan": [
       "(1) saja cukup, (2) saja tidak cukup",
       "(2) saja cukup, (1) saja tidak cukup",
@@ -281,6 +281,6 @@
       "Keduanya bersama tidak cukup"
     ],
     "jawaban": "A",
-    "pembahasan": "**Langkah penyelesaian**\n\n(1) seluruh segitiga berada pada y≤2, sedangkan y=mx>2 saat x≥2, jadi tidak. (2) m kecil dapat memotong, m besar tidak.\n\n**Kesimpulan:** Pilihan A: (1) saja cukup, (2) saja tidak cukup."
+    "pembahasan": "**Langkah 1: Uji pernyataan (1) $m > 1$ dan $d < 2$**\n\nKarena $d < 2$, seluruh titik pada segitiga $ABC$ berada pada daerah $x \\ge 2$ dan $y \\le 2$.\n\nSementara itu, garis $y = mx$ dengan $m > 1$ saat $x \\ge 2$ akan selalu bernilai $y = mx > 1 \\cdot 2 = 2$. Jadi garis selalu berada **di atas** segitiga dan tidak pernah memotongnya (menjawab **TIDAK** dengan pasti). **CUKUP**.\n\n**Langkah 2: Uji pernyataan (2) $m > 0$ dan $d < 0$**\n\nNilai $m$ bisa sangat kecil (misalnya $m = 0{,}1$) sehingga garis memotong segitiga, atau sangat besar (misalnya $m = 2$) sehingga garis tidak memotong segitiga. Karena tidak konsisten, maka **TIDAK CUKUP**.\n\n**Kesimpulan:** Jadi, **(1) saja cukup, (2) saja tidak cukup** (Jawaban: **A**)."
   }
 ]
